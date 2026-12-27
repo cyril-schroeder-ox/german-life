@@ -1,0 +1,21 @@
+/* ---------- speech: recorded clips, else the German voice of the device ---------- */
+/* The recordings live in the repository german-life-audio, served next to this one (in the Claude artifact: beside the page): index.json {packs:[{f,n}],c:{hash of the text:[pack,offset,length]}}
+   and packs of Opus clips. They are downloaded for offline use, except on mobile data, where a pack is only loaded once it is needed. */
+const VOICE={base:window.claude?'audio/':'../german-life-audio/audio/',idx:null,packs:{},el:null,turn:0},ACACHE='lebenslauf-audio';
+const spoken=s=>s.replace(/\{[^}]*\}/g,'').replace(/\s+/g,' ').trim();
+const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(16).padStart(8,'0')};
+/* What is ordered in a shop has too many combinations to record: it is put together from its parts. */
+const pieces=s=>{const m=s.match(/^Ich hätte gern (.+?)(, bitte)?\.$/);return m?['Ich hätte gern',...m[1].split(/, | (?=und )/),...(m[2]?['bitte']:[])]:[s]};
+const acache=()=>window.caches?caches.open(ACACHE).catch(()=>null):null;
+async function voiceLoad(){if(!document.createElement('audio').canPlayType('audio/webm; codecs=opus'))return;const c=await acache();
+ try{const r=await fetch(VOICE.base+'index.json',{cache:'no-cache'});if(r.ok){const x=await r.clone().json();if(x.packs){VOICE.idx=x;if(c)await c.put('index.json',r)}}}catch(e){}
+ if(!VOICE.idx){const r=c&&await c.match('index.json');if(!r)return;VOICE.idx=await r.json()}
+ const n=navigator.connection;if(!c||n&&(n.saveData||n.type=='cellular'))return;
+ for(const p of VOICE.idx.packs)await voicePack(p.f);for(const k of await c.keys())if(!k.url.endsWith('/index.json')&&!VOICE.idx.packs.some(p=>k.url.endsWith('/'+p.f)))c.delete(k)}
+function voicePack(f){return VOICE.packs[f]||=(async()=>{try{const c=await acache();let r=c&&await c.match(f);if(!r){r=await fetch(VOICE.base+f);if(!r.ok)throw 0;if(c)await c.put(f,r.clone()).catch(()=>{})}return await r.blob()}catch(e){delete VOICE.packs[f];return null}})()}
+async function clip(t){const e=VOICE.idx?.c[fnv(t)];if(!e)return null;const b=await voicePack(VOICE.idx.packs[e[0]].f);return b&&b.slice(e[1],e[1]+e[2],'audio/webm')}
+const playClip=b=>new Promise((res,rej)=>{const a=VOICE.el||=new Audio(),u=URL.createObjectURL(b);a.src=u;a.onended=()=>{URL.revokeObjectURL(u);res()};a.onerror=rej;a.play().catch(rej)});
+async function speak(s){s=spoken(s);const turn=++VOICE.turn;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}
+ let L=[await clip(s)];if(!L[0])L=await Promise.all(pieces(s).map(clip));if(turn!=VOICE.turn)return;
+ if(!L.every(Boolean))return deviceSay(s);try{for(const b of L){if(turn!=VOICE.turn)return;await playClip(b)}}catch(e){if(e?.name!='AbortError'&&turn==VOICE.turn)deviceSay(s)}}
+function deviceSay(s){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';u.rate=.88;const V=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),v=V.find(v=>/de[-_]DE/i.test(v.lang)&&/natural|neural|google/i.test(v.name))||V.find(v=>/de[-_]DE/i.test(v.lang))||V[0];if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
