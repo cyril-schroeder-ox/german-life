@@ -48,8 +48,9 @@ def ordinal(n, end):
 
 
 MONTH = 'Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
-LETTERS = {'DDR': 'De-De-Er', 'WG': 'We-Ge', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'PIN': 'Pin', 'LKW': 'El-Ka-We', 'PKW': 'Pe-Ka-We', 'TÜV': 'Tüff', 'CD': 'Ce-De',
-           'km/h': 'Kilometer pro Stunde', 'km': 'Kilometer', 'kg': 'Kilo', 'z. B.': 'zum Beispiel', 'Nr.': 'Nummer', 'Str.': 'Straße', 'ca.': 'circa', '€': 'Euro', '%': 'Prozent', '&': 'und', 'EU': 'E-U', 'VHS': 'Vau-Ha-Es', 'OV': 'O-Vau'}
+LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'PIN': 'Pin', 'LKW': 'El-Ka-We', 'PKW': 'Pe-Ka-We', 'TÜV': 'Tüff', 'CD': 'Ce-De',
+           'km/h': 'Kilometer pro Stunde', 'km': 'Kilometer', 'kg': 'Kilo', 'z. B.': 'zum Beispiel', 'Nr.': 'Nummer', 'Str.': 'Straße', 'ca.': 'circa', '€': 'Euro', '%': 'Prozent', '&': 'und', 'EU': 'E-U', 'VHS': 'Vau-Ha-Ess', 'OV': 'O-Vau',
+           'Ärztin': 'Ährztin', 'Igel': 'Iegel', 'mähen': 'mä-en', 'dauern': 'dau-ern'}  # the last ones are unclear as they are written
 
 
 def aloud(s):
@@ -69,6 +70,20 @@ def plain(s):
     s = re.sub(r'(\d+)[.:](\d\d) Uhr', r'\1 Uhr \2', s)
     s = re.sub(r'\d+', lambda m: num(int(m[0])), aloud(s)).lower()
     return re.sub(r'[^a-zäöü]', '', s.replace('ß', 'ss'))
+
+
+def sound(s):
+    """Spelling that sounds alike becomes the same, for words heard on their own: teuer = Toya."""
+    for a, b in (('chs', 'x'), ('sch', 'S'), ('sh', 'S'), ('ch', 'C'), ('ck', 'k'), ('ph', 'f'), ('th', 't'), ('dt', 't'), ('äu', 'oi'), ('eu', 'oi'), ('oy', 'oi'), ('ai', 'ei'),
+                 ('ay', 'ei'), ('ey', 'ei'), ('ie', 'i'), ('v', 'f'), ('c', 'k'), ('y', 'i'), ('ä', 'e'), ('qu', 'kw'), ('z', 'ts')):
+        s = s.replace(a, b)
+    s = re.sub(r'(?<=[aeiouöü])h', '', re.sub(r'er$', 'a', s))
+    s = re.sub(r'(.)\1+', r'\1', s)
+    return s[:-1] + {'d': 't', 'b': 'p', 'g': 'k'}.get(s[-1], s[-1]) if s else s
+
+
+def alike(a, b):
+    return max(difflib.SequenceMatcher(None, f(a), f(b), autojunk=False).ratio() for f in (str, sound))
 
 
 TTS = ASR = None
@@ -91,10 +106,12 @@ def record(job):
     text, work = job
     say, sentence, best = aloud(text), text[-1] in '.!?…“', (-1, None, '')
     voice = MAN if sentence and int(fnv(text), 16) % 2 else WOMAN
-    for speed in (.95, .88, 1.0, .82) if sentence else (.88, .95, .8, 1.02):
+    tries = [(say, 12, v) for v in ((.95, .88, 1.0, .82) if sentence else (.88, .95, .8, 1.02))]
+    tries += [(say if sentence else say + end, 20, v) for v in (.9, .8, 1.0) for end in '.!']
+    for words, steps, speed in tries:
         g = so.GenerationConfig()
-        g.sid, g.num_steps, g.speed, g.extra = voice, 12, speed, {'lang': 'de'}
-        a = TTS.generate(say, g)
+        g.sid, g.num_steps, g.speed, g.extra = voice, steps, speed, {'lang': 'de'}
+        a = TTS.generate(words, g)
         x, sr = np.asarray(a.samples, np.float32), a.sample_rate
         loud = np.nonzero(np.abs(x) > .012)[0]
         if not len(loud):
@@ -104,10 +121,10 @@ def record(job):
         s = ASR.create_stream()
         s.accept_waveform(sr, np.concatenate([np.zeros(sr // 3, np.float32), x, np.zeros(sr // 2, np.float32)]))
         ASR.decode_stream(s)
-        q = difflib.SequenceMatcher(None, plain(text), plain(s.result.text), autojunk=False).ratio()
+        q = alike(plain(text), plain(s.result.text))
         if q > best[0]:
             best = (q, x, s.result.text)
-        if q > .93:
+        if q > .9:
             break
     q, x, heard = best
     if x is None:
