@@ -42,3 +42,9 @@ Weihnacht·s Baum Kugel | die Weihnacht; der Weihnachtsbaum, Weihnachtsbäume; d
 Kranken Haus Bett | krank; das Krankenhaus, Krankenhäuser; das Krankenhausbett, Krankenhausbetten | ill; hospital; hospital bed | 🏥
 Rente·n Versicherung·s Nummer | die Rente; die Rentenversicherung, Rentenversicherungen; die Rentenversicherungsnummer, Rentenversicherungsnummern | pension; pension insurance; pension insurance number | 🔢
 Donau Dampf Schiff Fahrt·s Gesellschaft·s Kapitän | die Donau; der Donaudampf; das Donaudampfschiff, Donaudampfschiffe; die Donaudampfschifffahrt; die Donaudampfschifffahrtsgesellschaft, Donaudampfschifffahrtsgesellschaften; der Donaudampfschifffahrtsgesellschaftskapitän, Donaudampfschifffahrtsgesellschaftskapitäne | the Danube; steam on the Danube; Danube steamship; Danube steam navigation; Danube steam navigation company; captain of the Danube steam navigation company | 🚢
+
+train firma
+Kaffee Pause·n Raum | der Kaffee; die Kaffeepause, Kaffeepausen; der Kaffeepausenraum, Kaffeepausenräume | coffee; coffee break; coffee break room | ☕
+Arbeit·s Platz Beschreibung | die Arbeit; der Arbeitsplatz, Arbeitsplätze; die Arbeitsplatzbeschreibung, Arbeitsplatzbeschreibungen | work; workplace; job description | 📄
+Gehalt·s Erhöhung·s Gespräch | das Gehalt; die Gehaltserhöhung, Gehaltserhöhungen; das Gehaltserhöhungsgespräch, Gehaltserhöhungsgespräche | salary; pay rise; talk about a pay rise | 💰
+Groß Raum Büro | groß; der Großraum, Großräume; das Großraumbüro, Großraumbüros | big; large area; open-plan office | 🖥️

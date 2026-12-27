@@ -1,0 +1,17 @@
+# The parts of a CV: entry | English | heading
+cv
+2019 bis heute: Leiter des Teams Verkauf | 2019 to the present: head of the sales team | Berufserfahrung
+2014 bis 2019: Kollege im Büro Becker | 2014 to 2019: employee at the Becker office | Berufserfahrung
+2013: drei Monate als Praktikant bei der Post | 2013: three months as an intern at the post office | Berufserfahrung
+2010 bis 2013: Studium an der Universität Köln | 2010 to 2013: studies at the University of Cologne | Ausbildung
+2010: Abitur, Note 2,1 | 2010: final school exams, grade 2.1 | Ausbildung
+2001 bis 2010: Gymnasium in Bremen | 2001 to 2010: secondary school in Bremen | Ausbildung
+Deutsch: sehr gut | German: very good | Kenntnisse
+Englisch: gut | English: good | Kenntnisse
+Führerschein Klasse B | driving licence, class B | Kenntnisse
+Computer: Texte und Tabellen | computer: texts and tables | Kenntnisse
+geboren am 4. Mai 1992 in Hamburg | born on 4 May 1992 in Hamburg | Persönliche Daten
+Gartenstraße 12, 50667 Köln | address: Gartenstraße 12, 50667 Cologne | Persönliche Daten
+Telefon: 0221 55 82 10 | telephone number | Persönliche Daten
+Klavier spielen | playing the piano | Hobbys
+Kochen und Wandern | cooking and hiking | Hobbys

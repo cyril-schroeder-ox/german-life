@@ -379,3 +379,109 @@ Den Kuchen in drei Teile schneiden. | Cut the cake into three layers. | 🔪 | �
 Viel Sahne schlagen. | Whip a lot of cream. | 🥛 | 🫒 | 🍷
 Die Kirschen auf den Kuchen legen. | Put the cherries on the cake. | 🍒 | 🍋 | 🍌
 Kirschwasser nicht vergessen! | Don't forget the cherry brandy! | 🥃 | 💧 | ☕
+
+read stairs
+- An den Fahrraddieb im zweiten Stock: Das ist MEIN Fahrrad! Es ist rot und es hat meinen Namen drauf. Bitte stell es sofort zurück. Ich weiß, wo du wohnst. Haha. Gruß, Jonas | To the bicycle thief on the second floor: that is MY bicycle! It is red and it has my name on it. Please put it back at once. I know where you live. Haha. Regards, Jonas
+? Was will Jonas? | What does Jonas want? | sein Fahrrad | ein rotes Auto | eine neue Wohnung
+? Wo wohnt der Dieb? | Where does the thief live? | im zweiten Stock | im Keller | bei Jonas
+- Liebe Nachbarn! Am Samstag feiern wir ab 20 Uhr Geburtstag. Es kann etwas lauter werden. Kommt doch vorbei und trinkt ein Glas mit uns! Eure WG aus dem dritten Stock | Dear neighbours! On Saturday we are celebrating a birthday from 8 pm. It may get a little louder. Do come by and have a glass with us! Your flat share on the third floor
+? Warum schreibt die WG diesen Zettel? | Why does the flat share write this note? | weil es am Samstag laut wird | weil sie ausziehen | weil jemand krank ist
+? Was sollen die Nachbarn machen? | What should the neighbours do? | mitfeiern | die Polizei rufen | leise sein
+- Wer war das?! Der Papiermüll gehört NICHT in die Biotonne. Wir haben es jetzt schon dreimal gesagt. Beim nächsten Mal liegt der Müll vor Ihrer Tür. Mit freundlichen Grüßen, die Hausgemeinschaft | Who was that?! Paper does NOT go in the organic waste bin. We have said it three times now. Next time the rubbish will be outside your door. Kind regards, the residents
+? Was war falsch? | What was wrong? | Papier in der Biotonne | eine Pizza im Treppenhaus | zu laute Musik
+? Was passiert beim nächsten Mal? | What happens next time? | Der Müll kommt vor die Tür. | Es gibt Kuchen. | Der Vermieter lacht.
+- An den lieben Menschen, der jede Nacht um zwei Uhr Klavier spielt: Sie spielen wirklich schön. Aber ich muss um sechs aufstehen. Geht es auch am Nachmittag? Danke! Frau Wolf, erster Stock | To the dear person who plays the piano at two every night: you really play beautifully. But I have to get up at six. Would the afternoon work too? Thank you! Mrs Wolf, first floor
+? Was stört Frau Wolf? | What bothers Mrs Wolf? | die Musik in der Nacht | der Hund | das Licht im Keller
+? Was schlägt sie vor? | What does she suggest? | am Nachmittag zu spielen | auszuziehen | mehr zu üben
+- Diese Woche ist Familie Kaya mit der Treppe dran. Letzte Woche war niemand dran, und genau so sieht es hier aus. Der Besen steht im Keller. Er beißt nicht. | This week it is the Kaya family's turn to do the stairs. Last week it was nobody's turn, and that is exactly what it looks like here. The broom is in the cellar. It does not bite.
+? Wer muss diese Woche die Treppe putzen? | Who has to clean the stairs this week? | Familie Kaya | der Hund | niemand
+? Wo ist der Besen? | Where is the broom? | im Keller | auf dem Balkon | im Supermarkt
+
+signs house
+Ruhezeiten: 13–15 Uhr und 22–6 Uhr | quiet hours: 1–3 pm and 10 pm–6 am | 🤫 No noise at midday and at night | 🎉 Parties until six | 🕐 The office is open then
+Bitte keine Werbung einwerfen! | No advertising please! | 📭 Don't put leaflets in this letterbox | 📮 Post your letters here | 📰 Newspapers for sale
+Haustür nach 22 Uhr abschließen! | Lock the front door after 10 pm! | 🔑 Turn the key at night | 🚪 Leave the door open | 🛎️ Ring after ten
+Fahrräder abstellen verboten! | No bicycles! | 🚲 Don't leave your bike here | 🅿️ Bike parking | 🔧 Bike repairs
+Aufzug außer Betrieb. Bitte Treppe benutzen! | Lift out of order. Please use the stairs! | 🪜 Walk up | ⬆️ The lift is faster | 🧹 Clean the stairs
+Frisch gestrichen! | Wet paint! | 🎨 Don't touch, the paint is wet | 🧊 Fresh food | 🧽 Just cleaned
+Zu verschenken! | Free to a good home! | 🎁 You may take it | 💶 It is for sale | 🗑️ It is rubbish, don't touch
+
+chat team | emre
+Morgen! Der Kunde möchte das Ergebnis schon am Mittwoch haben. 😱 | Morning! The client wants to have the result by Wednesday. 😱
+= Okay, was müssen wir dafür noch erledigen? | OK, what do we still have to get done for that?
+x Mittwoch kommt nach Dienstag. | Wednesday comes after Tuesday.
+x Der Kunde ist ein Mann. | The client is a man.
+Der Praktikant ist krank, und ich bin allein. | The intern is ill, and I am on my own.
+= Ich helfe dir. Welchen Teil soll ich machen? | I'll help you. Which part should I do?
+x Allein ist es am schönsten. | It's nicest alone.
+x Gute Besserung, Emre! | Get well soon, Emre!
+Danke! Du könntest die Zahlen prüfen. Bis heute Abend? | Thanks! You could check the figures. By tonight?
+= Bis fünf schaffe ich das. Dann ist aber Feierabend! | I can do that by five. But then it's time to go home!
+x Zahlen sind Freunde. | Figures are friends.
+x Ich hätte gern zwei Brötchen. | I would like two rolls.
+
+reply interview
+bankerin | Erzählen Sie mir etwas über sich! | Tell me something about yourself!
+= Gern. Ich arbeite seit fünf Jahren in einem Büro und leite gern Projekte. | Gladly. I have worked in an office for five years and like leading projects.
+x Nein, das ist privat. | No, that's private.
+x Ich bin im Mai geboren, an einem Dienstag. | I was born in May, on a Tuesday.
+bankerin | Was sind Ihre Stärken? | What are your strengths?
+= Ich bleibe ruhig, auch wenn es stressig wird. | I stay calm, even when it gets stressful.
+x Ich kann vierzehn Stunden schlafen. | I can sleep for fourteen hours.
+x Ihr Büro ist sehr stark. | Your office is very strong.
+bankerin | Und was ist Ihre größte Schwäche? | And what is your greatest weakness?
+= Ich sage zu oft Ja. Daran arbeite ich gerade. | I say yes too often. I am working on that at the moment.
+x Schokolade. Und Sie? | Chocolate. And you?
+x Ich habe keine Schwächen. Nur die anderen. | I have no weaknesses. Only the others do.
+bankerin | Wie viel möchten Sie verdienen? | How much would you like to earn?
+= Ich stelle mir 48 000 Euro im Jahr vor. | I have 48,000 euros a year in mind.
+x Alles, was Sie haben. | Everything you have.
+x Ich verdiene Respekt! | I deserve respect!
+bankerin | Haben Sie noch Fragen an uns? | Do you have any questions for us?
+= Ja. Wie sieht ein normaler Tag in Ihrem Team aus? | Yes. What does a normal day in your team look like?
+x Wann ist Feierabend? | When is home time?
+x Nein, tschüss! | No, bye!
+
+reply coffee
+emre | Hast du schon gehört? Frau Sommer wird befördert! | Have you heard? Ms Sommer is being promoted!
+= Echt? Das freut mich für sie! | Really? I'm pleased for her!
+x Ja, sie ist im Sommer geboren. | Yes, she was born in summer.
+x Gute Besserung! | Get well soon!
+becker | Na, wie war Ihr Wochenende? | So, how was your weekend?
+= Schön, danke! Wir waren wandern. Und Ihres? | Nice, thanks! We went hiking. And yours?
+x Es hatte zwei Tage. | It had two days.
+x Mit freundlichen Grüßen | Kind regards
+bankerin | Wollen wir uns nicht duzen? Ich bin die Julia. | Shall we not say du? I'm Julia.
+= Sehr gern! Dann sage ich ab jetzt Julia. | I'd love to! Then from now on I'll say Julia.
+x Nein, Frau Sommer, das wollen Sie nicht. | No, Ms Sommer, you don't want that.
+x Guten Tag, Frau Julia Sommer! | Good day, Ms Julia Sommer!
+emre | Die Kaffeemaschine ist schon wieder kaputt! | The coffee machine is broken again!
+= Oh nein! Dann gehen wir eben zum Bäcker. | Oh no! Then we'll just go to the bakery.
+x Prima, dann schlafen alle besser. | Great, then everybody will sleep better.
+x Sie hat Urlaub. | She is on holiday.
+
+read tax
+- Sehr geehrte Damen und Herren, Ihre Steuererklärung für das letzte Jahr fehlt noch. Bitte schicken Sie uns die Formulare und alle Belege bis zum 31. Juli. Wenn Sie mehr Zeit brauchen, schreiben Sie uns bitte vorher. Mit freundlichen Grüßen, Ihr Finanzamt | Dear Sir or Madam, your tax return for last year is still missing. Please send us the forms and all receipts by 31 July. If you need more time, please write to us beforehand. Kind regards, your tax office
+? Was fehlt dem Finanzamt? | What is the tax office missing? | die Steuererklärung | der Pass | das Gehalt
+? Was macht man, wenn man mehr Zeit braucht? | What do you do if you need more time? | Man schreibt vorher einen Brief. | Man wartet einfach. | Man bezahlt im August.
+- Ihr Bescheid: Sie haben im letzten Jahr 8 200 Euro Steuern bezahlt. Sie müssen nur 7 350 Euro bezahlen. Wir überweisen Ihnen 850 Euro auf Ihr Konto. | Your notice: last year you paid 8,200 euros in tax. You only have to pay 7,350 euros. We will transfer 850 euros to your account.
+? Wer bekommt Geld? | Who gets money? | Sie | das Finanzamt | die Bank
+? Wie viel Geld ist es? | How much money is it? | 850 Euro | 8 200 Euro | 7 350 Euro
+- Liebe Kollegen, wer mit dem Fahrrad zur Arbeit fährt, bekommt genauso viel Geld zurück wie mit dem Auto. Man rechnet nur die Kilometer von der Wohnung zum Büro, nicht den Weg zurück. Eure Julia | Dear colleagues, whoever cycles to work gets back just as much money as by car. You only count the kilometres from home to the office, not the way back. Yours, Julia
+? Wer bekommt mehr zurück? | Who gets more back? | Es ist für alle gleich. | wer mit dem Auto fährt | wer zu Hause bleibt
+? Welchen Weg rechnet man? | Which way do you count? | nur den Weg zum Büro | den Weg hin und zurück | den Weg in den Urlaub
+
+read outing
+- Einladung zum Betriebsausflug! Wir treffen uns am Freitag um neun Uhr am Bahnhof. Bitte bringt gute Schuhe und eine Jacke mit. Das Essen bezahlt die Firma. Wer kein Fleisch isst, sagt bitte Emre Bescheid. | Invitation to the works outing! We are meeting at the station at nine on Friday. Please bring good shoes and a jacket. The company is paying for the food. If you do not eat meat, please tell Emre.
+? Wo trifft man sich? | Where do they meet? | am Bahnhof | im Büro | am See
+? Wer bezahlt das Essen? | Who pays for the food? | die Firma | Emre | jeder für sich
+- Der Ausflug war toll! Erst sind wir mit dem Boot gefahren, dann hat es geregnet, und der Chef ist ins Wasser gefallen. Danach haben wir im Restaurant gegessen. Der Chef hat im Bademantel eine Rede gehalten. | The outing was great! First we went by boat, then it rained, and the boss fell into the water. After that we ate at a restaurant. The boss gave a speech in a bathrobe.
+? Was ist dem Chef passiert? | What happened to the boss? | Er ist ins Wasser gefallen. | Er hat den Bus verpasst. | Er hat sein Boot verkauft.
+? Was hat er beim Essen getragen? | What did he wear during the meal? | einen Bademantel | einen Anzug | einen Helm
+
+signs tax
+Bitte ziehen Sie eine Nummer! | Please take a number! | 🎫 Take a ticket and wait | 💶 Withdraw money | 📞 Call us
+Sprechzeiten nur nach Vereinbarung | By appointment only | 📅 You need an appointment | 🚪 Just come in | 🗣️ Speak quietly
+Briefkasten für Steuererklärungen | Letterbox for tax returns | 📮 Put your tax return in here | 📰 Newspapers | ♻️ Waste paper
+Heute geschlossen: Betriebsausflug | Closed today: works outing | 🚣 Nobody is here today | 🎉 Come and join in | 🕐 Open longer today
+Kasse: nur Kartenzahlung | Cash desk: card payment only | 💳 No cash | 💶 Cash only | 🃏 Card games

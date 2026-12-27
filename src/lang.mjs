@@ -10,6 +10,10 @@ export function english(DICT,D,js){
  for(const c of Object.values(D.order).flat())add(c[1]);
  for(const c of Object.values(D.compounds).flat())add(c[1],c[2]);
  for(const x of Object.values(D.train).flat())for(const c of x.cars)add(c.en);
+ for(const r of Object.values(D.riddle).flat())for(const c of r.clues)add(c[1]);
+ for(const f of D.file)add(f.en,f.crime[1],f.end[2],...f.who.map(w=>w[3]),...f.clues.map(c=>c[1]));
+ for(const f of D.fest)add(f.en,f.say[2],...f.q.map(q=>q[1]));
+ for(const c of D.cv)add(c[1]);
  for(const x of D.tenses)add(...x.slice(2));
  for(const d of D.dusie)add(d[2],d[5]);
  for(const c of Object.values(D.signs).flat())add(...c.slice(1));

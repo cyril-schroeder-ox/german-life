@@ -4,7 +4,7 @@
 const STAGES=Object.fromEntries(DATA.stages.map(s=>[s.k,s])),ORDER=DATA.stages.map(s=>s.k);
 const stage=()=>STAGES[G.stage],myLook=()=>({...LOOKS[stage().k],...G.look,...(G.stage=='gross'?{hair:'#d8d4ce'}:G.stage=='rente'?{hair:'#b4aca4'}:{})});
 Object.assign(LOOKS,{baby:{baby:1,s:.95,hair:'#6b4a2c',top:'#ffcc00',leg:'#f7f3e8',skin:'#f6cfab'},kind:{s:.82,top:'#ffcc00',leg:'#34506b',skin:'#f3cba8',bag:'#2f7d6d'},teen:{s:.93,top:'#e8694f',leg:'#2d4f7c',skin:'#f3cba8',bag:'#1d1d1b'},student:{top:'#4b8f78',leg:'#33363f',skin:'#f3cba8',bag:'#a5733f'},
- reise:{top:'#3f86c9',leg:'#6b5a44',skin:'#f3cba8',bag:'#d0342c'},job:{top:'#f4f1ea',leg:'#33363f',skin:'#f3cba8',bag:'#5b4a3a'},liebe:{top:'#c9527a',leg:'#33405f',skin:'#f3cba8'},eltern:{top:'#ffcc00',leg:'#34506b',skin:'#f3cba8'},rente:{top:'#6b8f5a',leg:'#5b4a3a',skin:'#efc6a4'},gross:{top:'#7a5b8a',leg:'#4c4c48',skin:'#ecc3a2'},
+ reise:{top:'#3f86c9',leg:'#6b5a44',skin:'#f3cba8',bag:'#d0342c'},job:{top:'#f4f1ea',leg:'#33363f',skin:'#f3cba8',bag:'#5b4a3a'},karriere:{top:'#33405f',leg:'#33363f',skin:'#f3cba8',bag:'#8a5d31'},liebe:{top:'#c9527a',leg:'#33405f',skin:'#f3cba8'},eltern:{top:'#ffcc00',leg:'#34506b',skin:'#f3cba8'},rente:{top:'#6b8f5a',leg:'#5b4a3a',skin:'#efc6a4'},gross:{top:'#7a5b8a',leg:'#4c4c48',skin:'#ecc3a2'},
  mama:{hair:'#5a3a24',top:'#d8574a',leg:'#4b4a66',skin:'#f3cba8',lang:1},papa:{hair:'#7a5a34',top:'#3f7fa8',leg:'#3a3f4a',skin:'#eebf97'},opa:{hair:'#c9c5c0',top:'#6b7d5a',leg:'#4c4c48',skin:'#ecbf9b'},oma:{hair:'#dcd8d2',top:'#8f5a9a',leg:'#4a4354',skin:'#efc6a4',bun:1},
  lehrerin:{hair:'#a5502c',top:'#2f7d6d',leg:'#33363f',skin:'#f5d2b4',bun:1},freund:{s:.88,hair:'#d9b05a',top:'#4f86c6',leg:'#5b4a3a',skin:'#f5d2b4'},freundin:{s:.88,hair:'#2b1d18',top:'#e07aa0',leg:'#5b6f86',skin:'#d9a074',lang:1},trainer:{hair:'#1d1a1c',top:'#d0342c',leg:'#1d1d1b',skin:'#c98f62',cap:'#f4f7f8'},fahrlehrer:{hair:'#8d8d8d',top:'#e9e4d8',leg:'#4c4c48',skin:'#eebf97'},eismann:{hair:'#1d1a1c',top:'#f6f3ea',leg:'#403530',skin:'#e6b28a',cap:'#f6f3ea',apron:'#c9527a'},
  emre:{hair:'#1d1a1c',top:'#e0913a',leg:'#33405f',skin:'#dba87c'},prof:{hair:'#b9b5b0',top:'#33405f',leg:'#33363f',skin:'#f3cba8',bun:1},krause:{hair:'#8a6a4a',top:'#8d9a6b',leg:'#4c4c48',skin:'#f3cba8'},baecker:{hair:'#7a5a34',top:'#f6f3ea',leg:'#403530',skin:'#f3cba8',cap:'#f6f3ea',apron:'#c9a25a'},
@@ -72,9 +72,9 @@ async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.sk[k]?.in),p=pro
  Object.assign(G,{newd:[],fresh:0,d:G.d+1,energy:100,food:clamp(G.food,45,100),t:480,todo:null,req:null,wx:Math.random()<.2?'rain':'sun'});save();planSoon()}
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.filter(learned).length/w.length};
 function grownReq(k){const S=stage(),a=S.lines[k]&&k!='home'?S.lines[k]:k=='mile'?S.mile.ask:S.place[k].ask;return {k,at:k=='mile'?S.mile.at:S.place[k]?k:'home',who:a[0],de:a[1],en:a[2]}}
-function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');
+function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();
  if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3,k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
-function enter(k){if(G.stage=='baby')return babyGo(k);if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
+function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
 
 /* A visit: some words of the place, one of its games, then something about life there. */
 let inPlay=false;

@@ -74,60 +74,106 @@ imperative
 [Wasch] dir die Hände, Paul! | Wash your hands, Paul! | Wasch, Wascht, Waschen Sie | One person you know well: the verb without -st, and no umlaut.
 [Atmen Sie] tief ein, Frau Sommer! | Breathe in deeply, Ms Sommer! | Atmen Sie, Atme, Atmet | Someone you call Sie: verb plus Sie.
 
+
+polite
+[Könnten] Sie mir bitte helfen? | Could you help me, please? | Könnten, Können, Konnten | Könnten is the polite form of können. The two dots make the difference: konnten is the past.
+Ich [hätte] gern einen Termin. | I would like an appointment. | hätte, habe, hatte | Hätte gern is the polite way to say what you would like. Without the dots it is the past: hatte.
+[Würden] Sie bitte das Fenster schließen? | Would you close the window, please? | Würden, Werden, Wollen | Würden with the verb at the end makes a request polite.
+Wenn ich mehr Zeit [hätte], würde ich Klavier lernen. | If I had more time, I would learn the piano. | hätte, habe, hatte | It is not real, only imagined: hätte.
+Wenn ich Sie [wäre], würde ich warten. | If I were you, I would wait. | wäre, bin, war | It is not real, only imagined: wäre.
+An deiner Stelle [würde] ich mehr schlafen. | In your place I would sleep more. | würde, werde, wurde | Advice sounds friendlier with würde.
+[Dürfte] ich kurz stören? | Might I interrupt for a moment? | Dürfte, Darf, Durfte | Dürfte is even more polite than darf.
+Es [wäre] schön, wenn Sie heute antworten. | It would be nice if you replied today. | wäre, ist, war | A wish instead of an order: es wäre schön.
+Das [könnte] ein Problem werden. | That could become a problem. | könnte, kann, konnte | You are not sure: könnte.
+Ich [würde] lieber zu Hause arbeiten. | I would rather work from home. | würde, werde, wurde | A wish: würde lieber with the verb at the end.
+
 order kind
-Ich gehe heute in die Schule. | I am going to school today.
-Heute gehe ich in die Schule. | Today I am going to school.
-Mein Hund heißt Bello. | My dog is called Bello.
-Wo ist mein Heft? | Where is my exercise book?
-Kommst du mit ins Schwimmbad? | Are you coming to the pool?
-Ich möchte ein Eis essen. | I would like to eat an ice cream.
+Ich *gehe* heute in die Schule. | I am going to school today.
+Heute *gehe* ich in die Schule. | Today I am going to school.
+Mein Hund *heißt* Bello. | My dog is called Bello.
+Wo *ist* mein Heft? | Where is my exercise book?
+*Kommst* du mit ins Schwimmbad? | Are you coming to the pool?
+Ich *möchte* ein Eis *essen*. | I would like to eat an ice cream.
+Am Samstag *spielen* wir Fußball. | On Saturday we play football.
+*Kann* ich mit dir *spielen*? | Can I play with you?
 order teen
-Morgen schreiben wir eine Prüfung. | Tomorrow we have an exam.
-Der Film fängt um acht Uhr an. | The film starts at eight.
-Ich rufe dich heute Abend an. | I will call you this evening.
-Kannst du mir bitte helfen? | Can you help me, please?
-Am Samstag spielen wir gegen Bremen. | On Saturday we are playing against Bremen.
-Ich muss heute lange lernen. | I have to study for a long time today.
+Morgen *schreiben* wir eine Prüfung. | Tomorrow we have an exam.
+Der Film *fängt* um acht Uhr *an*. | The film starts at eight.
+Ich *rufe* dich heute Abend *an*. | I will call you this evening.
+*Kannst* du mir bitte *helfen*? | Can you help me, please?
+Am Samstag *spielen* wir gegen Bremen. | On Saturday we are playing against Bremen.
+Ich *muss* heute lange *lernen*. | I have to study for a long time today.
+Warum *hast* du nicht *angerufen*? | Why didn't you call?
+Ich bin müde, weil ich lange gelernt *habe*. | I am tired because I studied for a long time.
+Ich weiß, dass du recht *hast*. | I know that you are right.
 order student
-Ich stehe jeden Tag um sieben auf. | I get up at seven every day.
-Wo kann ich mich anmelden? | Where can I register?
-Wir kaufen am Montag zusammen ein. | We are going shopping together on Monday.
-Darf ich hier mein Fahrrad abstellen? | May I leave my bike here?
-Im Winter ist die Mensa geschlossen. | The canteen is closed in winter.
+Ich *stehe* jeden Tag um sieben *auf*. | I get up at seven every day.
+Wo *kann* ich mich *anmelden*? | Where can I register?
+Wir *kaufen* am Montag zusammen *ein*. | We are going shopping together on Monday.
+*Darf* ich hier mein Fahrrad *abstellen*? | May I leave my bike here?
+Im Winter *ist* die Mensa *geschlossen*. | The canteen is closed in winter.
+Ich bleibe zu Hause, weil ich morgen eine Prüfung *habe*. | I am staying at home because I have an exam tomorrow.
+Weißt du, ob die Bibliothek heute offen *ist*? | Do you know whether the library is open today?
+Emre sagt, dass er heute das Bad *putzt*. | Emre says that he is cleaning the bathroom today.
 order travel
-Wann fährt der Zug nach Wien ab? | When does the train to Vienna depart?
-In Köln müssen wir umsteigen. | We have to change in Cologne.
-Gestern haben wir das Schloss besucht. | Yesterday we visited the castle.
-Wir sind mit dem Schiff gefahren. | We went by ship.
-Können Sie mir den Weg zeigen? | Can you show me the way?
+Wann *fährt* der Zug nach Wien *ab*? | When does the train to Vienna depart?
+In Köln *müssen* wir *umsteigen*. | We have to change in Cologne.
+Gestern *haben* wir das Schloss *besucht*. | Yesterday we visited the castle.
+Wir *sind* mit dem Schiff *gefahren*. | We went by ship.
+*Können* Sie mir den Weg *zeigen*? | Can you show me the way?
+Wenn das Wetter gut *ist*, gehen wir wandern. | If the weather is good, we will go hiking.
+Wenn das Wetter gut ist, *gehen* wir wandern. | If the weather is good, we will go hiking.
+Ich nehme den Bus, weil der Zug Verspätung *hat*. | I am taking the bus because the train is late.
 order job
-Ich habe Ihre E-Mail gestern bekommen. | I got your e-mail yesterday.
-Könnten Sie mir bitte den Vertrag schicken? | Could you please send me the contract?
-Nächste Woche habe ich leider keine Zeit. | Unfortunately I have no time next week.
-Ich arbeite hier seit drei Jahren. | I have worked here for three years.
-Um wie viel Uhr beginnt die Besprechung? | What time does the meeting start?
+Ich *habe* Ihre E-Mail gestern *bekommen*. | I got your e-mail yesterday.
+*Könnten* Sie mir bitte den Vertrag *schicken*? | Could you please send me the contract?
+Nächste Woche *habe* ich leider keine Zeit. | Unfortunately I have no time next week.
+Ich *arbeite* hier seit drei Jahren. | I have worked here for three years.
+Um wie viel Uhr *beginnt* die Besprechung? | What time does the meeting start?
+Ich schreibe Ihnen, weil ich eine Frage zum Vertrag *habe*. | I am writing to you because I have a question about the contract.
+Mein Chef hat gesagt, dass ich im August Urlaub *bekomme*. | My boss said that I will get a holiday in August.
+Wissen Sie, wann Herr Becker aus der Besprechung *kommt*? | Do you know when Mr Becker will come out of the meeting?
+order career
+Ich *würde* gern in Ihrem Team *arbeiten*. | I would like to work in your team.
+*Könnten* wir den Termin auf Montag *verschieben*? | Could we move the appointment to Monday?
+Ich *schlage* einen neuen Termin *vor*. | I suggest a new appointment.
+Wenn ich mehr Zeit *hätte*, würde ich ein Buch schreiben. | If I had more time, I would write a book.
+Wenn ich Chef wäre, *würde* ich die Besprechung absagen. | If I were the boss, I would cancel the meeting.
+Ich habe gehört, dass man Emre befördert *hat*. | I have heard that Emre has been promoted.
+Wir *haben* das Projekt gestern *erledigt*. | We got the project done yesterday.
+Warum *möchten* Sie bei uns *arbeiten*? | Why would you like to work for us?
+
 order love
-Ich habe dich sehr vermisst. | I missed you very much.
-Wollen wir am Sonntag spazieren gehen? | Shall we go for a walk on Sunday?
-Im Mai ziehen wir zusammen um. | In May we are moving together.
-Ich möchte mein Leben mit dir teilen. | I would like to share my life with you.
-Wir haben uns im Urlaub kennengelernt. | We got to know each other on holiday.
+Ich *habe* dich sehr *vermisst*. | I missed you very much.
+*Wollen* wir am Sonntag spazieren *gehen*? | Shall we go for a walk on Sunday?
+Im Mai *ziehen* wir zusammen *um*. | In May we are moving together.
+Ich *möchte* mein Leben mit dir *teilen*. | I would like to share my life with you.
+Wir *haben* uns im Urlaub *kennengelernt*. | We got to know each other on holiday.
+Ich freue mich, dass du heute Abend *kommst*. | I am glad that you are coming this evening.
+Als ich dich zum ersten Mal *sah*, war ich sofort verliebt. | When I saw you for the first time I was in love at once.
 order family
-Du darfst erst nach dem Essen spielen. | You may only play after the meal.
-Ich glaube, dass Emma krank ist. | I think that Emma is ill.
-Hast du schon deine Zähne geputzt? | Have you brushed your teeth yet?
-Wenn es regnet, bleiben wir zu Hause. | If it rains, we stay at home.
-Papa holt dich um vier Uhr ab. | Dad will pick you up at four.
+Du *darfst* erst nach dem Essen *spielen*. | You may only play after the meal.
+Ich glaube, dass Emma krank *ist*. | I think that Emma is ill.
+*Hast* du schon deine Zähne *geputzt*? | Have you brushed your teeth yet?
+Wenn es regnet, *bleiben* wir zu Hause. | If it rains, we stay at home.
+Papa *holt* dich um vier Uhr *ab*. | Dad will pick you up at four.
+Emma weint, weil sie nicht ins Bett *will*. | Emma is crying because she doesn't want to go to bed.
+Du bekommst ein Eis, wenn du dein Zimmer *aufräumst*. | You will get an ice cream if you tidy your room.
+Emma will spielen, obwohl es schon spät *ist*. | Emma wants to play although it is already late.
 order retired
-Früher habe ich viel gearbeitet. | I used to work a lot.
-Die Blumen müssen jeden Tag gegossen werden. | The flowers have to be watered every day.
-Seit ich Zeit habe, lerne ich Klavier. | Since I have had time, I have been learning the piano.
-Gestern haben wir im Wald Pilze gesammelt. | Yesterday we collected mushrooms in the forest.
+Früher *habe* ich viel *gearbeitet*. | I used to work a lot.
+Die Blumen *müssen* jeden Tag gegossen *werden*. | The flowers have to be watered every day.
+Seit ich Zeit habe, *lerne* ich Klavier. | Since I have had time, I have been learning the piano.
+Gestern *haben* wir im Wald Pilze *gesammelt*. | Yesterday we collected mushrooms in the forest.
+Ich gehe jeden Tag spazieren, weil es gesund *ist*. | I go for a walk every day because it is healthy.
+Obwohl es *regnet*, arbeitet Heinz im Garten. | Although it is raining, Heinz is working in the garden.
 order late
-Wir werden dich nie vergessen. | We will never forget you.
-Sie war immer für uns da. | She was always there for us.
-Oma hat uns viele Geschichten erzählt. | Grandma told us many stories.
-Ich denke oft an die alte Zeit. | I often think of the old days.
+Wir *werden* dich nie *vergessen*. | We will never forget you.
+Sie *war* immer für uns da. | She was always there for us.
+Oma *hat* uns viele Geschichten *erzählt*. | Grandma told us many stories.
+Ich *denke* oft an die alte Zeit. | I often think of the old days.
+Als ich klein *war*, hatten wir noch kein Telefon. | When I was little, we didn't have a telephone yet.
+Ich bin froh, dass wir so viel Zeit zusammen *hatten*. | I am glad that we had so much time together.
 
 compounds tiere
 Schild + Kröte | tortoise | shield toad | 🐢

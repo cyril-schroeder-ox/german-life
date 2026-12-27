@@ -1,0 +1,122 @@
+# The year as the player's own calendar turns its pages: fest key | German | English | picture | date | colour of the sky | extra game
+# say who | text; word | noun, plural | English | picture; ? question | English | right | wrong | wrong; note | text
+fest koenige | die Heiligen Drei Könige | Epiphany | 👑 | 6. Januar | #9db8d6
+say oma | Es klingelt! Drei Kinder mit Kronen stehen vor der Tür. | The bell rings! Three children with crowns are at the door.
+word | die Krone, Kronen | crown | 👑
+word | der Stern, Sterne | star | ⭐
+word | die Kreide, - | chalk | 🖍️
+word | die Tür, Türen | door | 🚪
+? Was tragen die Kinder auf dem Kopf? | What are the children wearing on their heads? | Kronen aus Papier | Helme | Mützen
+? Wofür sammeln sie Geld? | What are they collecting money for? | für arme Kinder | für ein neues Fahrrad | für den Zoo
+? Was schreiben sie mit Kreide an die Tür? | What do they write on the door with chalk? | 20*C+M+B*27 | Bitte nicht stören! | den Namen der Straße
+note | On 6 January the „Sternsinger“, children dressed as the Three Kings, go from house to house, sing and collect money for children in need. With chalk they write a blessing above the door, with the year split in two: 20*C+M+B*27. It stays there all year. In Bavaria and two other states the day is a holiday.
+
+fest valentin | der Valentinstag | Valentine's Day | 💐 | 14. Februar | #e9b9c6
+say freundin | Ich habe eine Karte bekommen, aber es steht kein Name drauf! | I got a card, but there is no name on it!
+word | die Rose, Rosen | rose | 🌹
+word | die Karte, Karten | card | 💌
+word | der Strauß, Sträuße | bunch of flowers | 💐
+word | das Herz, Herzen | heart | ❤️
+? Was fehlt auf der Karte? | What is missing on the card? | der Name | das Herz | die Farbe
+? Dein Freund bringt dir Blumen. Was sagst du? | Your friend brings you flowers. What do you say? | Oh, wie schön! Vielen Dank! | Gute Besserung! | Herein!
+? Wie viele Rosen soll man schenken? | How many roses should you give? | fünf oder sieben | genau dreizehn | keine
+note | Valentine's Day came to Germany after 1950 and is a day for couples, not for classmates. Flowers come in odd numbers, and you take off the paper before you hand them over. Red roses mean love, so don't bring them to your boss.
+
+fest mai | der Tanz in den Mai | May Day | 🎀 | 1. Mai | #a8d3e8
+say nachbar | Heute Abend tanzen wir in den Mai! Und morgen hat jeder frei. | Tonight we dance into May! And tomorrow everybody has the day off.
+word | der Maibaum, Maibäume | maypole | 🎀
+word | das Feuer, Feuer | fire | 🔥
+word | der Wagen, Wagen | wagon, car | 🛒
+word | der Frühling, - | spring | 🌷
+? Warum haben am 1. Mai alle frei? | Why does everybody have the day off on 1 May? | Es ist der Tag der Arbeit. | Es ist zu kalt. | Es ist immer ein Sonntag.
+? Was steht mitten im Dorf? | What stands in the middle of the village? | ein hoher Baum mit bunten Bändern | ein Bett | ein Flugzeug
+? Was machen die Leute in der Nacht davor? | What do people do the night before? | Sie tanzen. | Sie putzen das Bad. | Sie schreiben eine Prüfung.
+note | The evening before 1 May people „tanzen in den Mai“ around bonfires, and villages put up a maypole. In the Rhineland a young man sets a birch with ribbons in front of the house of the woman he loves, in leap years it is the other way round. 1 May itself is „Tag der Arbeit“, with trade union marches in the morning and hikes with a hand cart full of drinks in the afternoon.
+
+fest mutter | der Muttertag | Mother's Day | 🌷 | zweiter Sonntag im Mai | #f1d9b0
+say papa | Leise! Mama schläft noch. Wir machen Frühstück für sie. | Quiet! Mum is still asleep. We are making breakfast for her.
+word | das Frühstück, - | breakfast | 🥐
+word | der Kaffee, - | coffee | ☕
+word | die Blume, Blumen | flower | 🌼
+word | das Gedicht, Gedichte | poem | 📜
+? Warum sollst du leise sein? | Why should you be quiet? | Mama schläft noch. | Das Baby liest. | Es regnet.
+? Was macht ihr für Mama? | What are you making for Mum? | Frühstück im Bett | eine Prüfung | einen Schneemann
+? Was sagst du zu Mama? | What do you say to Mum? | Alles Liebe zum Muttertag! | Schönen Feierabend! | Der Nächste, bitte!
+note | Mother's Day is the second Sunday in May. Small children bring a poem or a painted card home from nursery, big ones phone. It is one of the few Sundays on which flower shops may open. Fathers have their own day: Ascension, always a Thursday, when groups of men pull a cart of beer through the countryside.
+
+fest pfingsten | Pfingsten | Pentecost | ⛺ | sieben Wochen nach Ostern | #8fcbe0
+say freund | Endlich drei Tage frei! Wir fahren mit dem Zelt an den See. | Three days off at last! We are going to the lake with the tent.
+word | das Zelt, Zelte | tent | ⛺
+word | der See, Seen | lake | 🏞️
+word | der Ochse, Ochsen | ox | 🐂
+word | der Stau, Staus | traffic jam | 🚗
+? Wie lange habt ihr frei? | How long do you have off? | drei Tage | drei Stunden | drei Wochen
+? Wo schlaft ihr? | Where do you sleep? | im Zelt am See | im Hotel | im Auto
+? Was gibt es an Pfingsten auf der Autobahn? | What is there on the motorway at Pentecost? | einen langen Stau | viel Schnee | gar keine Autos
+note | Pentecost is seven weeks after Easter, and the Monday is a holiday too. Half the country drives off for the long weekend. An old custom in the south leads an ox decorated with flowers to the summer meadow. Someone who is overdressed is still „geschmückt wie ein Pfingstochse“.
+
+fest oktober | das Oktoberfest | The Oktoberfest | 🥨 | September, trotz des Namens | #9cc7e6
+say emre | O'zapft is! Komm, wir suchen einen Platz im Zelt. | The barrel is open! Come on, let's find a seat in the tent.
+word | die Brezel, Brezeln | pretzel | 🥨
+word | das Zelt, Zelte | tent | 🎪
+word | das Riesenrad, Riesenräder | big wheel | 🎡
+word | das Lebkuchenherz, Lebkuchenherzen | gingerbread heart | 💝
+? Wann fängt das Oktoberfest an? | When does the Oktoberfest begin? | im September | im Oktober | im Januar
+? Was sagt man, wenn man zusammen trinkt? | What do you say when you drink together? | Prost! | Gesundheit! | Gute Nacht!
+? Wie nennen die Münchner das Fest? | What do people in Munich call it? | die Wiesn | die Party | das Bier
+note | The Oktoberfest began in 1810 with the wedding of the crown prince, on a meadow that still gives it its name: „die Wiesn“. The mayor opens the first barrel at noon and shouts „O'zapft is!“. Seats in the tents are booked months ahead, but there is always room before noon on weekdays. The bow of a dirndl tied on the left means single, on the right taken.
+
+fest einheit | der Tag der Deutschen Einheit | German Unity Day | 🇩🇪 | 3. Oktober | #b7cbd6
+say opa | Heute ist Feiertag. Ich erzähle dir, wie das damals mit der Mauer war. | Today is a holiday. I'll tell you what it was like with the Wall back then.
+word | die Mauer, Mauern | wall | 🧱
+word | die Grenze, Grenzen | border | 🚧
+word | die Fahne, Fahnen | flag | 🇩🇪
+word | das Land, Länder | country | 🗺️
+? Was feiert man an diesem Tag? | What is celebrated on this day? | Ost und West sind wieder ein Land. | Der Sommer ist da. | Die Schule fängt an.
+? Was hat das Land früher geteilt? | What used to divide the country? | eine Grenze mit einer Mauer | ein großer See | der Rhein
+? Was ist an einem Feiertag geschlossen? | What is closed on a holiday? | die Geschäfte | die Augen | der Himmel
+note | On 3 October 1990 East and West Germany became one country again. The big celebration moves to a different city every year. The Wall fell on 9 November, but that date also carries the memory of the pogrom of 1938, so the quieter day was chosen. It is the only holiday made by a law of the whole country.
+
+fest halloween | Halloween und Allerheiligen | Halloween and All Saints | 🎃 | 31. Oktober | #5a5478
+say freundin | Süßes oder Saures! Kommst du mit von Haus zu Haus? | Trick or treat! Are you coming from house to house?
+word | der Kürbis, Kürbisse | pumpkin | 🎃
+word | das Gespenst, Gespenster | ghost | 👻
+word | die Kerze, Kerzen | candle | 🕯️
+word | die Süßigkeit, Süßigkeiten | sweet | 🍬
+? Was rufen die Kinder an der Tür? | What do the children shout at the door? | Süßes oder Saures! | Frohe Ostern! | Einsteigen, bitte!
+? Was machen viele Familien am Tag danach? | What do many families do the day after? | Sie gehen zum Friedhof. | Sie gehen schwimmen. | Sie kaufen ein Auto.
+? Was stellt man auf das Grab? | What do you put on the grave? | eine Kerze | einen Kürbis | einen Teller Suppe
+note | Children have only gone from door to door since the 1990s. In the Protestant north 31 October is a holiday for another reason: in 1517 Martin Luther is said to have nailed his theses to a church door. In the Catholic south 1 November is „Allerheiligen“, a silent day. Families light red candles on the graves, and dancing in public is forbidden.
+
+fest advent | der Advent | Advent | 🕯️ | vier Sonntage vor Weihnachten | #41557a | doors
+say mama | Heute zünden wir die erste Kerze an. Und du darfst ein Türchen öffnen! | Today we light the first candle. And you may open a little door!
+word | die Kerze, Kerzen | candle | 🕯️
+word | der Kranz, Kränze | wreath | 🌿
+word | der Kalender, Kalender | calendar | 📅
+word | der Stiefel, Stiefel | boot | 🥾
+? Wie viele Kerzen hat der Kranz? | How many candles does the wreath have? | vier | zwölf | vierundzwanzig
+? Was stellen die Kinder am 5. Dezember vor die Tür? | What do the children put outside the door on 5 December? | ihre Stiefel | den Müll | ihre Bücher
+? Wer kommt in der Nacht? | Who comes in the night? | der Nikolaus | der Osterhase | der Vermieter
+note | On each of the four Sundays before Christmas another candle on the wreath is lit. „Advent, Advent, ein Lichtlein brennt“, says the best-known rhyme. The calendar with 24 doors is a German invention of about 1900: a mother in Swabia sewed 24 biscuits on a card so that her son would stop asking when it was Christmas.
+
+fest abend | der Heilige Abend | Christmas Eve | 🎄 | 24. Dezember | #2f4468
+say mama | Das Glöckchen klingelt! Jetzt darfst du ins Wohnzimmer. | The little bell is ringing! Now you may come into the living room.
+word | der Weihnachtsbaum, Weihnachtsbäume | Christmas tree | 🎄
+word | das Geschenk, Geschenke | present | 🎁
+word | die Glocke, Glocken | bell | 🔔
+word | die Gans, Gänse | goose | 🪿
+? Wann bekommen die Kinder die Geschenke? | When do the children get their presents? | am Abend des 24. Dezember | am Morgen des 25. Dezember | am 6. Januar
+? Was sagt man zu allen? | What do you say to everyone? | Frohe Weihnachten! | Guten Appetit! | Alles Gute zum Geburtstag!
+? Was gibt es am ersten Feiertag oft zu essen? | What do people often eat on the first day of Christmas? | Gans mit Knödeln | Eis mit Sahne | Müsli
+note | At about two in the afternoon the shops close and the streets go quiet. Some go to church, all come home for the presents, „die Bescherung“. In many families a bell rings when the Christ Child has been. 25 and 26 December are both holidays, for the goose and for visiting relatives. The tree stays until 6 January.
+
+fest silvester | Silvester | New Year's Eve | 🎆 | 31. Dezember | #1d2747 | countdown
+say alex | Noch zehn Sekunden bis Mitternacht! Zähl mit! | Ten seconds to midnight! Count along!
+word | das Feuerwerk, Feuerwerke | fireworks | 🎆
+word | der Sekt, - | sparkling wine | 🥂
+word | die Mitternacht, - | midnight | 🕛
+word | das Schwein, Schweine | pig | 🐖
+? Was wünscht man sich vor Mitternacht? | What do people wish each other before midnight? | Einen guten Rutsch! | Gute Besserung! | Guten Appetit!
+? Und nach Mitternacht? | And after midnight? | Frohes neues Jahr! | Gute Reise! | Bis gestern!
+? Welches Tier bringt Glück? | Which animal brings luck? | das Schwein | die Schlange | die Spinne
+note | „Guten Rutsch!“, a good slide, is the wish for the last days of the year. People eat raclette or fondue, watch the English sketch „Dinner for One“, which is on every channel and almost unknown in England, and at midnight everybody shoots fireworks in the street. Little pigs made of marzipan bring luck, and so do chimney sweeps.
