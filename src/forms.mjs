@@ -1,5 +1,5 @@
 /* German word forms: from the dictionary form of a noun, verb or adjective to everything it can turn into in a text. */
-const SEPARABLE_SEIN=new Set(['reisen','wandern','laufen']);
+const SEPARABLE_SEIN=new Set(['reisen','wandern','laufen','klettern','passieren']);
 
 /* infinitive  er-form  simple past  participle. * = past with sein. du: only when it does not follow from the er-form. */
 const STRONG=`
@@ -13,6 +13,7 @@ schlafen schläft schlief geschlafen|schlagen schlägt schlug geschlagen|schlie�
 sehen sieht sah gesehen|singen singt sang gesungen|sitzen sitzt saß gesessen|sprechen spricht sprach gesprochen|springen springt sprang *gesprungen|stehen steht stand gestanden|stehlen stiehlt stahl gestohlen|steigen steigt stieg *gestiegen
 sterben stirbt starb *gestorben|stinken stinkt stank gestunken|stoßen stößt stieß gestoßen|streiten streitet stritt gestritten|tragen trägt trug getragen|treffen trifft traf getroffen|trinken trinkt trank getrunken|tun tut tat getan
 unterschreiben unterschreibt unterschrieb unterschrieben|verbinden verbindet verband verbunden|vergessen vergisst vergaß vergessen|verlieren verliert verlor verloren|versprechen verspricht versprach versprochen|verstehen versteht verstand verstanden
+bestehen besteht bestand bestanden|stechen sticht stach gestochen|betreten betritt betrat betreten|treten tritt trat *getreten|umarmen umarmt umarmte umarmt|krankschreiben krankschreibt krankschrieb krankgeschrieben
 wachsen wächst wuchs *gewachsen|waschen wäscht wusch gewaschen|weisen weist wies gewiesen|überweisen überweist überwies überwiesen|werfen wirft warf geworfen|ziehen zieht zog gezogen|umsteigen steigt stieg *gestiegen|erfinden erfindet erfand erfunden`;
 const S=Object.fromEntries(STRONG.trim().split(/[|\n]/).map(l=>{const [i,er,past,pp]=l.trim().split(' ');return [i,{er,past,pp:pp.replace('*',''),sein:pp[0]=='*'}]}));
 
@@ -29,7 +30,7 @@ const NOT_INSEP=new Set(['beten','bellen','gehen','geben','gelten','erben','ernt
 export function conjugate(base,pre=''){
  const f=FULL[base];let r;
  if(f)r={pres:f.slice(0,6),past:f[6],pp:f[7],sein:!!f[8]};
- else{const stem=base.replace(/(?<=[^e])n$|en$/,m=>m=='n'?'':''),s=S[base],hard=/[td]$|(ch|[^lrhmnaeiouäöü])[mn]$/.test(stem),e=hard?'e':'',hiss=/[sßzx]$/.test(stem),el=/el$/.test(stem);
+ else{const stem=base.replace(/(?<=[^e])n$|en$/,m=>m=='n'?'':''),s=S[base],hard=/[td]$|(ch|[^lrhmnaeiouäöü])[mn]$/.test(stem),e=hard?'e':'',hiss=/[sßzx]$/.test(stem),el=/[^i]eln$/.test(base);
   let du=stem+(hiss?'t':e+'st'),er=stem+e+'t';
   if(s){er=s.er;if(er!=stem+e+'t'){const b=hard?er.replace(/(?<=[^t]|d)t$/,''):er.replace(/t$/,'');du=/[sßz]$/.test(b)?er:(hard&&/[^d]t$/.test(er)?er:b)+'st'}}
   const past=s?s.past:stem+e+'te',insep=INSEP.test(base)&&!NOT_INSEP.has(base)||/ieren$/.test(base)&&base.length>6;
@@ -41,7 +42,7 @@ export function finite(v){const {pres,past}=v,weak=/te$/.test(past),hiss=/[sßz]
  const du=pres[1];out.add(/[sßz]t$/.test(du)&&/[sßzx]$/.test(v.base.replace(/en$/,''))?du.slice(0,-1):du.replace(/e?st$/,''));out.add(v.base.replace(/e?n$/,''));out.add(pres[0]);if(v.base=='sein')for(const x of ['sei','seien'])out.add(x);out.delete('');return [...out]}
 export function verbForms(v){const out=new Set([v.inf,v.pp]);for(const f of finite(v))out.add(v.pre+f);if(v.pre)out.add(v.pre+'zu'+v.base);return [...out]}
 /* The sein group of prefix verbs differs from the plain verb now and then. */
-export const usesSein=(v)=>/^(auf|aus)$/.test(v.pre)&&v.base=='stehen'?v.pre=='auf':v.pre&&v.base=='ziehen'?v.pre=='um'||v.pre=='aus'||v.pre=='ein':v.sein;
+export const usesSein=(v)=>v.pre=='ein'&&v.base=='schlafen'?true:/^(auf|aus)$/.test(v.pre)&&v.base=='stehen'?v.pre=='auf':v.pre&&v.base=='ziehen'?v.pre=='um'||v.pre=='zusammen'||v.pre=='aus'||v.pre=='ein':v.sein;
 
 /* A noun: singular, plural and the endings of the cases. weak: -n or -en in every case but the nominative. */
 export function nounForms(sg,pl,g,weak){const out=new Set([sg]);

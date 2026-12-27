@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],gloss:[]},GAPS=['cases','adjectives','past','because','imperative'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],gloss:[]},GAPS=['cases','adjectives','past','because','imperative'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -22,6 +22,7 @@ export function readContent(dir){
   if(cmd=='shop'&&key){const L=[];C.shop[key]={hi:R.slice(0,2),who:R[2],items:L};add=a=>{need(a,4);const [g,...w]=a[0].split(',')[0].split(' ');L.push({g,w:w.join(' '),pl:a[0].split(',')[1].trim(),en:a[1],pic:a[2],eur:+a[3]});if(w.length==1&&a[0].split(',')[1].trim().split(' ').length==1)C.extra.push([a[0],a[1],a[2],where])};continue}
   if(cmd=='menu'&&key&&rest!=null){const L=[];C.menu[key]={who:R[0],name:R[1],items:L};add=a=>{need(a,4);L.push({de:a[0],en:a[1],pic:a[2],eur:+a[3],f:a[4]||''})};continue}
   if(l=='trash'){add=a=>C.trash.push(need(a,4));continue}
+  if(l=='tenses'){add=a=>C.tenses.push(need(a,5));continue}
   if(l=='dusie'){add=a=>C.dusie.push(need(a,6));continue}
   if(l=='glossary'){add=a=>C.gloss.push([...need(a,2),where]);continue}
   if(GAPS.includes(l)){const L=C.cases[l]=[];add=a=>{need(a,4);if(!/\[.+\]/.test(a[0]))fail('no [gap]');L.push([a[0],a[1],a[2].split(',').map(x=>x.trim()),a[3]])};continue}

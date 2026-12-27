@@ -11,17 +11,17 @@ meal | der Döner, Döner | doner kebab | 🥙
 meal | die Currywurst, Currywürste | sausage in curry sauce | 🌭
 meal | die Linsensuppe, Linsensuppen | lentil soup | 🍲
 
-place uni | die Universität | 🏛️ | uni | read uni,dusie,compounds uni | siezen
+place uni | die Universität | 🏛️ | uni | perfect,read uni,dusie,compounds uni | siezen
 ask prof | Die Vorlesung beginnt um Viertel nach zehn im Hörsaal zwei. | The lecture starts at quarter past ten in lecture hall two.
-place mensa | die Mensa | 🍛 | mensa | menu mensa,order student | mahlzeit
+place mensa | die Mensa | 🍛 | mensa | dat,menu mensa,order student | mahlzeit
 ask emre | Hast du Hunger? In der Mensa gibt es heute Spätzle. | Are you hungry? There is spaetzle in the canteen today.
 place amt | das Bürgeramt | 🏢 | amt | form,dusie,signs office | anmeldung
 ask krause | Guten Tag. Sie müssen noch Ihre Wohnung anmelden. | Good day. You still have to register your address.
 place super | der Supermarkt | 🛒 | shopping,rubbish | deposit,trash,shop super | pfand
 ask emre | Der Kühlschrank ist leer. Kannst du einkaufen gehen? | The fridge is empty. Can you go shopping?
-place baker | die Bäckerei | 🥨 | baker | shop bakery,pay,cases | brot
+place baker | die Bäckerei | 🥨 | baker | cases,shop bakery,pay | brot
 ask baecker | Guten Morgen! Die Brezeln sind noch ganz warm! | Good morning! The pretzels are still quite warm!
-place wash | der Waschsalon | 🧺 | flat | prep,sep,chat wg | putzplan
+place wash | der Waschsalon | 🧺 | flat | tense,chat wg,sep,prep | putzplan
 ask emre | Wir haben keine sauberen Handtücher mehr. Gehst du waschen? | We have no clean towels left. Will you do the washing?
 mile uni | die Bachelorprüfung | bachelor's exam
 ask prof | Heute ist Ihre letzte Prüfung. Kommen Sie bitte in mein Büro. | Today is your last exam. Please come to my office.

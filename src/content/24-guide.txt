@@ -19,6 +19,23 @@ In the plural every noun has the article _die_. There are five common ways to fo
 nothing, for many words in -er and -el | _der Lehrer_ | _die Lehrer_
 Some words only gain the dots: _der Apfel_, _die Äpfel_.
 
+guide object | den Hund, einen Hund | The object | 👀
+The person or thing that something is done to is the object. For _der_ words the article changes, for all others it stays the same:
+_Das ist der Hund._ | _Ich sehe den Hund._
+_Das ist ein Hund._ | _Ich habe einen Hund._
+_Das ist die Katze._ | _Ich sehe die Katze._
+_Das ist das Pferd._ | _Ich sehe das Pferd._
+So _den_ and _einen_ tell you: this one is not acting. _Den Hund sieht die Katze._ means that the cat sees the dog.
+
+guide dative | mit dem Hund | The dative | 🎁
+After _mit_, _von_, _zu_, _bei_, _aus_, _nach_ and _seit_ the articles change:
+_der Hund_ | _mit dem Hund_
+_das Kind_ | _mit dem Kind_
+_die Katze_ | _mit der Katze_
+_die Kinder_ | _mit den Kindern_
+The one who is given something stands in the dative too: _Ich gebe dem Hund Wasser._
+Common short forms: _zu dem_ is _zum_, _zu der_ is _zur_, _in dem_ is _im_, _bei dem_ is _beim_.
+
 guide cases | der, den, dem | The cases | 🎯
 The article shows what a noun does in the sentence. The one who acts stands in the nominative, the one something is done to in the accusative, the one who receives in the dative.
  | masculine | feminine | neuter | plural
@@ -60,6 +77,14 @@ Verbs such as _aufstehen_ come apart. The first part goes to the end of the sent
 With _möchten_ or _müssen_ it stays together: _Ich muss um sieben Uhr aufstehen._
 In the past -ge- slips in between: _Ich bin um sieben Uhr aufgestanden._
 Read to the end before you decide what a sentence means: _Ich rufe dich an._ is about a phone call, _Ich höre auf._ about stopping.
+
+guide tenses | gestern, heute, morgen | Yesterday, today, tomorrow | 📅
+There are three patterns to know first:
+_gestern_ | _Ich habe Fußball gespielt._ | I played football.
+_heute_ | _Ich spiele Fußball._ | I am playing football.
+_morgen_ | _Ich werde Fußball spielen._ | I will play football.
+The past takes _haben_ or _sein_ and the future takes _werden_. Each time the second part goes to the very end.
+There is no difference between “I play” and “I am playing”. With a word such as _morgen_ the plain form is enough for the future: _Morgen spiele ich Fußball._
 
 guide past | gestern | The past | ⏪
 People speak about the past with _haben_ or _sein_ and a form that goes to the end:
@@ -103,3 +128,24 @@ ie | as in “see” | _spielen_
 eu and äu | as in “boy” | _neun_, _die Häuser_
 ch | a soft hiss after e, i, ä, ö, ü; at the back of the throat after a, o, u | _ich_, _das Buch_
 Words are stressed on the first syllable, almost always.
+
+guide adjectives | der alte Mann, ein alter Mann | Adjective endings | 🎨
+After _ist_ an adjective has no ending: _Der Mann ist alt._ In front of a noun it has one. Someone has to show the gender: the article, or else the adjective.
+_der alte Mann_ | _ein alter Mann_
+_die alte Stadt_ | _eine alte Stadt_
+_das alte Haus_ | _ein altes Haus_
+_die alten Häuser_ | _alte Häuser_
+After _den_, _dem_, _einem_ and _einer_ it is -en: _mit dem alten Mann_.
+You will be understood without the right ending, so use this page to read, not to worry.
+
+guide because | weil, dass, wenn | Joining sentences | 🔗
+_und_, _oder_ and _aber_ change nothing: _Ich bin müde, aber ich gehe tanzen._
+_weil_ (because), _dass_ (that), _wenn_ (if, when), _ob_ (whether), _obwohl_ (although) and _als_ (when, in the past) send the verb to the end: _Ich bleibe zu Hause, weil ich krank bin._
+_deshalb_ (that is why) is followed by the verb: _Es regnet, deshalb nehme ich den Bus._
+
+guide imperative | Komm! Kommen Sie! | Telling people what to do | ☝️
+_du_ | _Komm!_ | the _du_ form without its ending
+_ihr_ | _Kommt!_ | the _ihr_ form
+_Sie_ | _Kommen Sie!_ | verb and _Sie_
+_bitte_ makes it friendly: _Komm bitte her!_
+_sein_ is irregular: _Sei leise!_, _Seid leise!_, _Seien Sie leise!_

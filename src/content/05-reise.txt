@@ -8,7 +8,7 @@ few wirt | Schauen Sie sich erst einmal die Stadt an! | Have a look at the town 
 recall | Karten spielen | play cards
 meal | die Knödel, pl | dumplings | 🥟
 meal | die Käsespätzle, pl | noodles with cheese | 🧀
-meal | das Rösti, Rösti | fried grated potatoes | 🥔
+meal | die Rösti, - | fried grated potatoes | 🥔
 meal | der Kaiserschmarrn, - | shredded pancake | 🥞
 
 place rail | der Bahnhof | 🚉 | rail | train,clock,signs rail | bahn
@@ -17,11 +17,11 @@ place info | die Touristeninformation | ℹ️ | town | way,read towns,dusie | d
 ask info | Suchen Sie etwas? Ich habe einen Stadtplan für Sie! | Are you looking for something? I have a map of the town for you!
 place inn | das Wirtshaus | 🍺 | menu,polite | menu inn,pay,cases | trinkgeld
 ask kellner | Hier ist noch ein Tisch frei. Kommen Sie rein! | There is a free table here. Come in!
-place castle | das Schloss | 🏰 | sights | read sights,order travel,compounds town | schloesser
+place castle | das Schloss | 🏰 | sights | story,read sights,order travel,compounds town | schloesser
 ask info | Die Führung durch das Schloss beginnt in zehn Minuten! | The tour of the castle starts in ten minutes!
-place alps | die Berge | 🏔️ | nature | signs nature,conj,prep | huette
+place alps | die Berge | 🏔️ | nature | perfect,signs nature,conj,prep | huette
 ask wanderer | Grüß Gott! Heute ist gutes Wetter für die Berge. | Hello! The weather is good for the mountains today.
-place chemist | die Apotheke | 💊 | help | reply help,dusie | apotheke
+place chemist | die Apotheke | 💊 | help | reply help,dat,dusie | apotheke
 ask apotheker | Geht es Ihnen nicht gut? Kommen Sie zu mir in die Apotheke. | Are you not well? Come and see me at the pharmacy.
 mile rail | die Heimreise | the journey home
 ask schaffner | Der letzte Zug nach Hause wartet. Bitte einsteigen! | The last train home is waiting. All aboard!

@@ -84,3 +84,4 @@ summary{font-size:20px;font-weight:600;padding:12px 0;cursor:pointer;border-bott
 @media(max-width:380px){#needs{gap:7px}.need>i{width:22px}.grow i{width:92px}.arts .tile{font-size:26px}.pics.words .tile{font-size:20px}}
 @media(max-height:640px){#art{height:21%}.pics .tile{min-height:94px}.pic{font-size:70px}.line{font-size:32px;margin:4px 0 12px}}
 mark{background:none;color:inherit;font-weight:700;border-bottom:3px solid var(--new)}
+.say.on{box-shadow:inset 0 0 0 2.5px var(--new)}.note h2 .de,.note h2{line-height:1.25}

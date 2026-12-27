@@ -11,13 +11,13 @@ meal | die Kartoffelpuffer, pl | potato pancakes | 🥔
 meal | der Grießbrei, - | semolina pudding | 🥣
 meal | die Klöße, pl | dumplings | 🥟
 
-place tale | die Märchenstunde | 📖 | tale | read tales,past,song entchen | grimm
+place tale | die Märchenstunde | 📖 | tale | read tales,past,story,song entchen | grimm
 ask paul | Erzählst du mir ein Märchen? Bitte, bitte! | Will you tell me a fairy tale? Please, please!
 place cake | die Konditorei | 🍰 | cake | cook kirsch,shop cafe,article | kaffeekuchen
 ask gisela | Im Café gibt es Schwarzwälder Kirschtorte. Kommst du? | There is Black Forest gateau at the café. Are you coming?
-place grave | der Friedhof | 🕯️ | farewell | read farewell,order late | friedhof
+place grave | der Friedhof | 🕯️ | farewell | past,read farewell,order late | friedhof
 ask alex | Heute gehen wir zum Friedhof und bringen Oma Blumen. | Today we are going to the cemetery to bring Grandma flowers.
-place school | der Schultag | 🎒 | thentoday | because,plural,sums | schultuete
+place school | der Schultag | 🎒 | thentoday | tense,because,plural,sums | schultuete
 ask emma | Paul kommt heute in die Schule! Kommt ihr zur Feier? | Paul is starting school today! Are you coming to the ceremony?
 place easter | das Ostereiersuchen | 🐣 | easter | prep,memory,read feast | ostern
 ask paul | Der Osterhase war da! Hilfst du mir suchen? | The Easter bunny has been! Will you help me look?

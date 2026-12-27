@@ -914,7 +914,7 @@ die Generation, Generationen | generation
 rufen | to call, to shout
 fangen | to catch
 nerven | to annoy
-krankschreiben | to sign off sick
+krank·schreiben | to sign off sick
 fertig | finished, ready
 Hause | home (zu Hause: at home, nach Hause: home)
 spät | late
@@ -949,3 +949,4 @@ die VHS, - | adult education centre
 die Schildkröte, Schildkröten | tortoise, turtle
 der Waschbär, Waschbären, -en | raccoon
 das Faultier, Faultiere | sloth
+träumen | to dream

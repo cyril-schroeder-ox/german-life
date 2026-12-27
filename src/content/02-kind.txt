@@ -14,7 +14,7 @@ meal | die Suppe, Suppen | soup | 🍲
 place school | die Grundschule | 🏫 | things,numbers | clock,sums,order kind | schultuete
 ask lehrerin | Guten Morgen, Kinder! Die Schule fängt an. | Good morning, children! School is starting.
 bye lehrerin | Super gemacht! Bis morgen! | Well done! See you tomorrow!
-place kiosk | der Kiosk | 🍬 | sweets,colours | shop kiosk | taschengeld
+place kiosk | der Kiosk | 🍬 | sweets,colours | shop kiosk,akk | taschengeld
 ask freund | Ich habe Taschengeld. Komm, wir gehen zum Kiosk! | I have pocket money. Come on, let's go to the kiosk!
 place play | der Spielplatz | 🛝 | play,where | prep,plural | draussen
 ask freund | Kommst du mit auf den Spielplatz? | Are you coming to the playground?
@@ -22,7 +22,7 @@ place zoo | der Zoo | 🦁 | zoo | memory,plural,compounds tiere | zoo
 ask opa | Wir gehen heute in den Zoo. Die Affen warten schon! | We are going to the zoo today. The monkeys are waiting!
 place pool | das Schwimmbad | 🏊 | sport,week | signs pool,order kind | seepferdchen
 ask papa | Pack deine Badehose ein, wir gehen ins Schwimmbad! | Pack your trunks, we are going to the pool!
-place martin | der Marktplatz | 🏮 | family,seasons | song martin,song entchen,article | laterne
+place martin | der Marktplatz | 🏮 | family,seasons | article,song martin,song entchen | laterne
 ask oma | Komm zum Marktplatz! Wir singen heute Lieder. | Come to the market square! We are singing songs today.
 mile school | die Fahrradprüfung | cycling test
 ask lehrerin | Heute ist die Fahrradprüfung. Bring deinen Helm mit! | Today is the cycling test. Bring your helmet!

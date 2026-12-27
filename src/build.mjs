@@ -33,6 +33,7 @@ for(const [k,s] of Object.entries(C.shop)){de(s.hi[0],'shop '+k);for(const i of 
 for(const [k,s] of Object.entries(C.menu)){de(s.name,'menu '+k);for(const i of s.items)de(i.de,'menu '+k)}
 for(const t of C.trash)de(t[0],'trash');for(const d of C.dusie){de(d[1],'dusie');de(d[3],'dusie');de(d[4],'dusie')}
 for(const [k,L] of Object.entries(C.cases))for(const c of L)de(c[0].replace(/[[\]]/g,''),k);
+for(const [o,v] of C.tenses){de(o,'tenses');de(v,'tenses');if(!DICT[v]?.v)problems.push('tenses: no verb '+v)}
 for(const [k,L] of Object.entries(C.order))for(const c of L)de(c[0],'order '+k);for(const [k,L] of Object.entries(C.signs))for(const c of L)de(c[0],'signs '+k);
 for(const [k,L] of Object.entries(C.read))for(const r of L){de(r.t,'read '+k);for(const q of r.q){de(q[0],'read '+k);for(const a of q.slice(2))de(a,'read '+k)}}
 for(const o of [C.chat,C.reply])for(const [k,L] of Object.entries(o))for(const l of L){de(l.de,k);if(l.a.length<3)problems.push(`${k}: too few answers`);for(const a of l.a)de(a[0],k)}
@@ -47,6 +48,7 @@ for(const m of js.matchAll(/\{w:'([^']+)',(?:go|x):/g))if(!DICT[m[1]])problems.p
 const seen=new Set(T.flatMap(([s])=>s.match(/[\p{L}][\p{L}’'-]*/gu)||[]));for(const t of [...seen])seen.add(t.toLowerCase());
 later.used=seen;for(const f of later)f();for(const k of soft)for(const f of adjForms(k))if(seen.has(f))claim(f,k);
 for(const [k,w] of Object.entries(C.words)){if(!k.includes(' ')&&!parseDe(w.ex[0]).some(x=>x.w==k))problems.push(`${w.where}: “${w.ex[0]}” does not contain ${k}`);if(k.includes(' ')&&!w.ex[0].includes(k))problems.push(`${w.where}: phrase not in its sentence`)}
+for(const s of C.stages)for(const p of Object.values(s.place))for(const x of p.play)if(!new RegExp(`(^|[ {,]|async )${x.split(' ')[0]}[(:]`,'m').test(js))problems.push(`${s.k}: no game ${x}`);
 const miss=new Map();for(const [s,w] of T)for(const x of parseDe(s))if(x.word&&(!x.w||x.w[0]!='#'&&!DICT[x.w]))miss.set(x.t,`${w}: ${s}`);
 if(miss.size){console.error(`No entry for ${miss.size} words:`);for(const [t,s] of miss)console.error(`  ${t}   (${s})`)}
 for(const p of problems)console.error(p);if(miss.size||problems.length)process.exit(1);
@@ -54,7 +56,7 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide};
+const DATA={stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
 let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p)).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA)).replace('__LANGS__',()=>lit(langs));
 html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
 const assets=fs.readdirSync(path.join(SRC,'assets')).sort(),put=(d,f,x)=>{fs.mkdirSync(path.dirname(path.join(d,f)),{recursive:true});fs.writeFileSync(path.join(d,f),x)};

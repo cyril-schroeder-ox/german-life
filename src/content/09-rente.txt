@@ -11,13 +11,13 @@ meal | der Eintopf, Eintöpfe | stew | 🍲
 meal | die Forelle, Forellen | trout | 🐟
 meal | der Sauerbraten, Sauerbraten | marinated pot roast | 🥩
 
-place garden | der Schrebergarten | 🌻 | garden | order retired,prep,read garden | schrebergarten
+place garden | der Schrebergarten | 🌻 | garden | story,order retired,prep,read garden | schrebergarten
 ask heinz | Die Tomaten sind reif! Komm in den Garten! | The tomatoes are ripe! Come to the garden!
-place market | der Wochenmarkt | 🥕 | market | shop market,pay,numbers | markt
+place market | der Wochenmarkt | 🥕 | market | adjectives,shop market,pay,numbers | markt
 ask verkaeuferin | Frische Erdbeeren! Heute besonders günstig! | Fresh strawberries! Especially good value today!
 place vhs | die Volkshochschule | 🖥️ | computer,learning | signs office,compounds all,conj | vhs
 ask kursleiter | Der Computerkurs fängt gleich an. Wir warten auf Sie! | The computer course is about to start. We are waiting for you!
-place woods | der Wald | 🌲 | woods | signs nature,article,read woods | pilze
+place woods | der Wald | 🌲 | woods | dat,signs nature,article,read woods | pilze
 ask alex | Im Wald gibt es Pilze. Nimmst du den Korb mit? | There are mushrooms in the forest. Will you bring the basket?
 place spa | die Kur | ♨️ | body,health2 | imperative,reply doctor,plural | kur
 ask aerztin | Ihr Rücken braucht Ruhe. Ich schicke Sie zur Kur. | Your back needs rest. I am sending you to a health resort.

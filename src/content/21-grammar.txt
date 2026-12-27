@@ -196,3 +196,27 @@ dusie
 👴 | dein Opa | your grandpa | Wie geht es dir, Opa? | Wie geht es Ihnen, Opa? | Family is always du, at any age.
 🏋️ | ein Mann in deinem Sportverein | a man in your sports club | Machst du auch mit? | Machen Sie auch mit? | In sports clubs nearly everybody says du.
 👩‍🏫 | deine Professorin | your professor | Darf ich Sie etwas fragen? | Darf ich dich etwas fragen? | Teachers and professors are Sie.
+
+tenses
+Fußball | spielen | played football | am playing football | play football
+einen Film | sehen | watched a film | am watching a film | watch a film
+einen Kuchen | backen | baked a cake | am baking a cake | bake a cake
+ein Buch | lesen | read a book | am reading a book | read a book
+nach Hause | gehen | went home | am going home | go home
+nach Berlin | fahren | went to Berlin | am going to Berlin | go to Berlin
+lange | schlafen | slept for a long time | am sleeping for a long time | sleep for a long time
+eine Pizza | essen | ate a pizza | am eating a pizza | eat a pizza
+viel Wasser | trinken | drank a lot of water | am drinking a lot of water | drink a lot of water
+Oma | besuchen | visited Grandma | am visiting Grandma | visit Grandma
+Lena | anrufen | called Lena | am calling Lena | call Lena
+früh | aufstehen | got up early | am getting up early | get up early
+im See | schwimmen | swam in the lake | am swimming in the lake | swim in the lake
+zu Hause | bleiben | stayed at home | am staying at home | stay at home
+einen Brief | schreiben | wrote a letter | am writing a letter | write a letter
+Brot | kaufen | bought bread | am buying bread | buy bread
+Deutsch | lernen | studied German | am studying German | study German
+Musik | hören | listened to music | am listening to music | listen to music
+das Zimmer | aufräumen | tidied the room | am tidying the room | tidy the room
+viel | arbeiten | worked a lot | am working a lot | work a lot
+mit dem Hund | laufen | ran with the dog | am running with the dog | run with the dog
+in den Urlaub | fliegen | flew off on holiday | am flying off on holiday | fly off on holiday
