@@ -540,10 +540,12 @@ function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req?.k==k){used(G.
 const wordList=L=>`<div class="wl">${L.map(rowOf).join('')}</div>`;
 async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.sk[k]?.in),p=prog();art('night');await tell(`<h2>${qde(W('Gute Nacht!'))}</h2><div class="prog"><b>${p.n}</b> ${t('of %1 words read without help',p.all)}<i><u style="width:${p.part*100}%"></u></i></div>${L.length?`<h3>${t('New today')}</h3>${wordList(L)}`:''}`,t('Sleep'));
  Object.assign(G,{newd:[],fresh:0,d:G.d+1,energy:100,food:clamp(G.food,45,100),t:480,todo:null,req:null,wx:Math.random()<.2?'rain':'sun'});save();planSoon()}
+/* The share of a place's games not played yet: errands lead there first. */
+const unplayed=p=>p.play.filter(g=>!G.fun[g]).length/p.play.length;
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.filter(learned).length/w.length};
 function grownReq(k){const S=stage(),a=S.lines[k]&&k!='home'?S.lines[k]:k=='mile'?S.mile.ask:S.place[k].ask;return {k,at:k=='mile'?S.mile.at:S.place[k]?k:'home',who:a[0],de:a[1],en:a[2]}}
 function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();
- if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3,k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
+ if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-.4*unplayed(S.place[k]),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
 function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
 
 /* A visit: some words of the place, one of its games, then something about life there. */
@@ -1067,7 +1069,7 @@ function page(){const B=$('bk');if(!B)return;for(const b of $('bt').children)b.s
 const langBtn=id=>Object.keys(LANGS).length?`<button class="btn ghost" id="${id}">${G.lang=='en'?'Español':'English'}</button>`:'',otherLang=()=>{G.lang=G.lang=='en'?Object.keys(LANGS)[0]:'en';hudKey='';hud();save()};
 function openBook(){query='';sheet(`${lineage()}${recallable().length>3?`<div class="row"><div>${t('Daily revision')}<span class="pr">${revDone()?'✓':dueNow().length||''}</span></div><button class="go" id="brev" aria-label="${t('Start')}">${I.go}</button></div>`:''}
  <div class="tabs" id="bt">${TABS().map(([k,n])=>`<button data-t="${k}">${n}</button>`).join('')}</div><input id="bq" type="search" placeholder="${t('Search')}" aria-label="${t('Search')}" autocomplete="off"><div id="bk"></div>
- <div class="foot"><button class="btn ghost" id="blook">${t('Appearance')}</button>${langBtn('blang')}<button class="btn ghost" id="bover">${t('Start over')}</button><small>${voiceLeft()} f72e9c4</small></div>`,'tall');inBook=true;page();{const l=$('sheet').querySelector('.life'),o=l.querySelector('.on');l.scrollLeft=o.offsetLeft-l.offsetLeft-90}
+ <div class="foot"><button class="btn ghost" id="blook">${t('Appearance')}</button>${langBtn('blang')}<button class="btn ghost" id="bover">${t('Start over')}</button><small>${voiceLeft()} 06c2ce7</small></div>`,'tall');inBook=true;page();{const l=$('sheet').querySelector('.life'),o=l.querySelector('.on');l.scrollLeft=o.offsetLeft-l.offsetLeft-90}
  $('bt').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;page()}};$('bq').oninput=e=>{query=e.target.value;page()};if($('brev'))$('brev').onclick=()=>{closeAll();dayStart(true)};$('blook').onclick=()=>lookSheet().then(()=>openBook());if($('blang'))$('blang').onclick=()=>{otherLang();openBook()};
  $('bover').onclick=e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent=t('Erase this life?')}};
  $('bk').onclick=e=>{const g=e.target.closest('[data-g]'),n=e.target.closest('[data-n]'),pl=e.target.closest('[data-p]');if(pl){closeAll();return playGame(pl.dataset.p)}if(!g&&!n)return;const G1=g&&DATA.guide[g.dataset.g];sub(g?`<div class="note"><span class="pic">${G1.pic}</span><h2>${qde(G1.de)}</h2>${guideHTML(G1)}</div>`:noteHTML(n.dataset.n))}}
