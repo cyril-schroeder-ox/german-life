@@ -1,0 +1,952 @@
+glossary
+der | the (masculine); in the dative also: the (feminine)
+die | the (feminine); the (plural)
+das | the (neuter); that
+den | the (der in the accusative); the (die, plural, in the dative)
+dem | the (der or das in the dative)
+des | of the (der or das in the genitive)
+ein | a, an; one | eine einen einem einer eines
+kein | no, not a | keine keinen keinem keiner keines
+mein | my | meine meinen meinem meiner meines
+dein | your | deine deinen deinem deiner deines
+sein | to be; his | bin bist ist sind seid war warst waren wart gewesen sei seine seinen seinem seiner seines
+unser | our | unsere unseren unserem unserer unseres
+euer | your (several people) | eure euren eurem eurer eures
+Ihr | your (formal); you (several people) | Ihre Ihren Ihrem Ihrer Ihres
+ich | I
+du | you
+er | he; it
+sie | she; they; her; them
+Sie | you (formal); she; they
+es | it
+wir | we
+ihr | you (several people); her; their | ihre ihren ihrem ihrer ihres
+mich | me; myself
+mir | me, to me
+dich | you; yourself
+dir | you, to you
+ihn | him; it
+ihm | him, to him
+uns | us; ourselves
+euch | you (several people), yourselves
+Ihnen | you, to you (formal)
+ihnen | them, to them
+sich | himself, herself, itself, themselves
+man | you, people, one
+wer | who
+wen | whom
+was | what; something
+wo | where
+wohin | where to
+woraus | what … made of
+womit | with what
+wann | when
+warum | why
+wie | how; like, as
+welcher | which | welche welches welchen welchem
+dieser | this, these | diese dieses diesen diesem
+jeder | every, each | jede jedes jeden jedem
+alle | all, everybody | allen aller
+alles | everything
+nichts | nothing
+niemand | nobody | niemandem niemanden
+jemand | somebody | jemandem jemanden
+etwas | something; a little
+einige | some
+ein paar | a few
+paar | a few (ein paar)
+viel | much, a lot | viele vielen vieler
+mehr | more
+beide | both | beiden
+ander | other, different | andere anderen anderer anderes anderem
+anders | different, differently
+und | and
+oder | or
+aber | but
+denn | because; (makes a question friendlier)
+sondern | but (instead)
+dass | that
+ob | whether, if
+wenn | if; when, whenever
+als | when (in the past); than; as
+bevor | before
+damit | with it; so that
+dafür | for it, in return
+darüber | about it
+dazu | with it, to it
+danach | afterwards
+nicht | not
+nur | only
+auch | also, too
+schon | already
+sehr | very
+so | so, like this
+ganz | quite; whole
+zu | to; too; closed
+in | in; into
+im | in the (in dem)
+ins | into the (in das)
+an | at, on; to
+am | at the, on the (an dem)
+ans | to the (an das)
+aufs | onto the (auf das)
+aus | out of, from; off
+bei | at, near; in case of
+beim | at the, while (bei dem)
+mit | with
+nach | after; to
+von | from, of; by
+vom | from the (von dem)
+zum | to the (zu dem)
+zur | to the (zu der)
+bis | until; as far as
+für | for
+durch | through
+gegen | against
+ohne | without
+um | at (a time); around; about
+über | over, above; about
+seit | since, for
+per | by
+wegen | because of
+statt | instead of
+außer | except; out of
+ab | from (a time); off
+fern | far (fernsehen: to watch TV)
+hin | there (away from me); down
+her | here (towards me)
+los | off, away; let's go
+weg | away, gone
+zurück | back
+vorbei | past, over; by
+rein | in
+raus | out
+herein | in
+drin | inside
+hier | here
+da | there; then
+dort | there
+dahin | there; until then: bis dahin
+oben | at the top, up
+unten | at the bottom, down
+draußen | outside
+überall | everywhere
+nirgends | nowhere
+mitten | in the middle
+jetzt | now
+heute | today
+morgen | tomorrow
+morgens | in the morning
+abends | in the evening
+nachts | at night
+montags | on Mondays
+immer | always
+nie | never
+oft | often
+manchmal | sometimes
+wieder | again
+bald | soon
+gerade | just, right now
+dann | then
+zuerst | first
+erst | first; only, not until
+endlich | at last
+plötzlich | suddenly
+später | later
+vorher | before that
+täglich | daily
+dreimal | three times
+stundenlang | for hours
+lange | for a long time
+kurz | short; for a moment
+fast | almost
+genug | enough
+bisschen | a bit
+gern | gladly; like doing | lieber
+liebstes | favourite | liebste liebsten
+leider | unfortunately
+vielleicht | maybe
+wirklich | really
+natürlich | of course
+klar | clear; sure
+bestimmt | definitely
+genau | exactly
+besonders | especially
+übrigens | by the way
+sonst | otherwise
+doch | but; yes I do; (makes a request friendlier)
+mal | just, sometime; time(s)
+einmal | once
+okay | OK
+hallo | hello
+hey | hey
+na | well; hey
+oh | oh
+ah | ah
+ach | oh
+au | ouch
+willkommen | welcome
+gleichfalls | same to you
+tschüss | bye
+super | great
+prima | great
+toll | great
+bereit | ready
+besetzt | taken, busy
+verheiratet | married
+besser | better | bessere besseren besseres besserer
+beste | best | besten bester bestes
+gut | good; well | gute guten guter gutes gutem
+hoch | high | hohe hohen hoher hohes höher höchste höchsten
+nah | near | nahe nächste nächsten nächster nächstes
+dunkel | dark | dunkle dunklen dunkler dunkles
+lang | long | lange langen langer langes länger
+warm | warm
+nass | wet
+voll | full
+leer | empty
+offen | open
+frei | free
+leid | sorry (es tut mir leid: I am sorry)
+recht | right (recht haben: to be right)
+neu | new
+rund | round
+lieb | dear, sweet; fond
+rosa | pink
+braun | brown
+hundert | hundred
+tausend | thousand
+halb | half
+erster | first | erste ersten erstes erstem
+zweiter | second | zweite zweiten zweites
+dritter | third | dritte dritten drittes
+fünfter | fifth | fünfte fünften
+letzter | last | letzte letzten letztes
+eigen | own
+sanft | gentle
+heilig | holy
+himmlisch | heavenly
+einsam | lonely
+still | still, silent
+tief | deep
+riesig | huge
+fremd | foreign, strange
+windig | windy
+salzig | salty
+giftig | poisonous
+schlau | cunning, smart
+weich | soft
+schwer | heavy; difficult
+schlecht | bad
+früh | early
+direkt | direct
+stark | strong
+möglich | possible
+sicher | sure; safe
+berühmt | famous
+reif | ripe
+günstig | good value
+komisch | strange, funny
+lebendig | alive
+freundlich | friendly
+geehrt | honoured (Sehr geehrte …: Dear …)
+bissig | likely to bite
+golden | golden
+deutsch | German
+Schwarzwälder | from the Black Forest
+Brandenburger | of Brandenburg
+Berliner | of Berlin; Berliner
+wau | woof
+miau | meow
+muh | moo
+oink | oink
+ä | the letter a with two dots, as in bed
+ö | the letter o with two dots: say e with round lips
+ü | the letter u with two dots: say ee with round lips
+ß | a sharp s, written ss in Switzerland
+baden | to have a bath
+gack | cluck
+quak | quack
+piep | tweet
+plus | plus
+minus | minus
+Cent | cent
+Euro | euro | Euros
+bar | in cash
+biiitte | pleeease
+Moin | hello (in the north)
+Servus | hello, bye (in Bavaria and Austria)
+Grüezi | hello (in Switzerland)
+Kölle Alaaf | long live Cologne
+Kölle | Cologne (in the local dialect)
+Alaaf | hurrah (carnival call in Cologne)
+Kamelle | sweets (carnival call in Cologne)
+Alex | a name
+Emma | a name
+Paul | a name
+Lena | a name
+Jonas | a name
+Emre | a name
+Demir | a surname
+Gisela | a name
+Helga | a name
+Ben | a name
+Tim | a name
+Peter | a name
+Bello | a typical name for a dog
+Becker | a surname; an old word for baker
+Krause | a surname
+
+Hänsel | Hansel
+Gretel | Gretel
+Schneewittchen | Snow White
+Rumpelstilzchen | Rumpelstiltskin
+Goethe | the best-known German poet (1749–1832)
+Johannes | a name
+Gutenberg | the inventor of printing in Europe
+Ludwig | a name; King Ludwig II of Bavaria
+Richard | a name
+Wagner | a composer (1813–1883)
+Grimm | the Brothers Grimm, collectors of fairy tales
+Neuschwanstein | a castle in Bavaria
+Manitu | Manitou
+Prof | professor
+Berlin | the capital of Germany
+Hamburg | a city in the north
+München | Munich
+Köln | Cologne
+Bremen | a city in the north
+Nürnberg | Nuremberg
+Mainz | a city on the Rhine
+Wien | Vienna
+Zürich | Zurich
+Deutschland | Germany
+Österreich | Austria
+die Schweiz, - | Switzerland
+England | England
+Asien | Asia
+Bayern | Bavaria
+Ostfriesland | East Frisia, on the North Sea coast
+die DDR, - | GDR, East Germany (1949–1990)
+der Rhein, - | the Rhine
+die Elbe, - | the Elbe (a river)
+die Zugspitze, - | the highest mountain in Germany
+die Alpen, pl | the Alps
+der Süden, - | the south
+der Norden, - | the north
+Elysium | Elysium, the home of the blessed
+Englisch | English (language)
+Mathe | maths
+Schweizerdeutsch | Swiss German
+Hochdeutsch | standard German
+b | b
+ß | the letter ß, called Eszett
+Moment | moment | Momente
+der Skat, - | skat, a card game for three
+machen | to make, to do
+haben | to have | hab hätte hätten hättest
+werden | to become; will; to be (done) | wurden wurde würde würden
+wollen | to want
+können | to be able to, can | könnten könnte
+gehen | to go; to walk
+kommen | to come
+geben | to give (es gibt: there is)
+nehmen | to take
+sehen | to see
+hören | to hear
+sagen | to say
+sprechen | to speak
+heißen | to be called; to mean
+wohnen | to live (somewhere)
+leben | to live
+bleiben | to stay
+brauchen | to need
+bekommen | to get
+stehen | to stand; to suit; to be written
+sitzen | to sit
+setzen | to put, to sit down
+liegen | to lie
+legen | to lay, to put
+hängen | to hang
+halten | to hold; to stop
+tragen | to carry; to wear
+bringen | to bring
+holen | to fetch
+packen | to pack
+ein·packen | to pack
+fahren | to go (by vehicle), to drive
+los·fahren | to set off
+fliegen | to fly
+reiten | to ride
+reisen | to travel
+ziehen | to pull; to move
+an·ziehen | to put on (clothes)
+aus·ziehen | to move out; to take off
+ein·ziehen | to move in
+zusammen·ziehen | to move in together
+drücken | to push, to press
+tun | to do
+zeigen | to show
+öffnen | to open
+schließen | to close
+auf·machen | to open
+an·machen | to switch on
+aus·machen | to switch off
+aus·schalten | to switch off
+raus·gehen | to go out
+raus·bringen | to take out
+raus·nehmen | to take out
+weg·legen | to put away
+weg·laufen | to run away
+hin·setzen | to sit down
+her·bringen | to bring here
+rein·kommen | to come in
+vorbei·kommen | to come by
+vorbei·bringen | to bring round
+mit·kommen | to come along
+mit·nehmen | to take along
+mit·geben | to give (someone) to take along
+vor·lesen | to read aloud
+vor·schlagen | to suggest
+vor·haben | to have plans
+auf·stehen | to get up
+auf·setzen | to put on (a hat)
+an·schauen | to look at
+ein·schlafen | to fall asleep
+ein·sperren | to lock up
+ab·stellen | to switch off; to leave, to park
+zurück·bleiben | to stay behind
+zurück·liegen | to be behind (in a match)
+wieder·sehen | to see again
+wieder·kommen | to come back
+an·nehmen | to accept
+an·treffen | to find (someone) at home
+frei·halten | to keep clear
+fern·sehen | to watch TV
+aus·fallen | to be cancelled
+dazu·geben | to add
+aus·stechen | to cut out | ausgestochen
+klar·kommen | to manage
+schauen | to look
+denken | to think
+kennen | to know (a person, a place)
+bitten | to ask (for)
+beginnen | to begin
+dauern | to last, to take (time)
+klingeln | to ring
+scheinen | to shine; to seem
+leuchten | to glow
+brennen | to burn
+regnen | to rain
+blitzen | to flash
+donnern | to thunder
+blühen | to bloom
+fallen | to fall
+werfen | to throw
+schießen | to shoot
+bauen | to build
+zählen | to count
+schlagen | to hit, to beat
+drehen | to turn
+kleben | to stick
+steigen | to climb, to go up
+führen | to lead
+leiten | to run, to lead
+läuten | to ring (bells)
+stinken | to stink
+rauchen | to smoke
+braten | to fry
+mischen | to mix
+würzen | to season
+verzieren | to decorate
+fressen | to eat (of animals)
+bluten | to bleed
+brechen | to break
+untersuchen | to examine
+heben | to lift
+stoßen | to push
+rollen | to roll
+tropfen | to drip
+beeilen | to hurry (sich beeilen)
+klappen | to work out
+fehlen | to be missing; to be wrong
+stimmen | to be right
+passen | to fit, to suit
+schaffen | to manage, to pass
+bestehen | to pass (an exam) | bestanden
+reichen | to be enough
+auf·geben | to give up
+lassen | to let; to leave
+mögen | to like
+atmen | to breathe
+ein·atmen | to breathe in
+wechseln | to change
+entwerten | to stamp, to validate
+betreten | to step on, to enter
+gewähren | to grant
+duschen | to shower
+umarmen | to hug
+erfinden | to invent
+besuchen | to visit
+verkaufen | to sell
+telefonieren | to be on the phone
+mähen | to mow
+fotografieren | to take photos
+wachen | to be awake, to keep watch
+weilen | to linger
+stoppen | to stop
+wünschen | to wish
+behalten | to keep
+
+der Tag, Tage | day
+die Nacht, Nächte | night
+der Morgen, Morgen | morning
+der Abend, Abende | evening
+die Stunde, Stunden | hour
+die Minute, Minuten | minute
+die Uhr, Uhren | clock; o'clock
+das Viertel, Viertel | quarter
+die Woche, Wochen | week
+der Monat, Monate | month
+das Jahr, Jahre | year
+die Zeit, Zeiten | time
+die Mitte, - | middle
+der Januar, - | January
+der April, - | April
+der Mai, - | May
+der Juni, - | June
+der August, - | August
+der September, - | September
+der Oktober, - | October
+der November, - | November
+der Dezember, - | December
+der Advent, - | Advent, the four weeks before Christmas
+der Mann, Männer | man; husband
+die Frau, Frauen | woman; wife; Ms
+der Herr, Herren, -n | gentleman; Mr
+die Dame, Damen | lady
+die Leute, pl | people
+der Mensch, Menschen, -en | person, human being
+der Vater, Väter | father
+die Mutter, Mütter | mother
+die Großmutter, Großmütter | grandmother
+der Großvater, Großväter | grandfather
+die Großeltern, pl | grandparents
+die Familie, Familien | family
+der Schatz, Schätze | darling; treasure
+das Mädchen, Mädchen | girl
+der Name, Namen, -n | name
+der Vorname, Vornamen, -n | first name
+der Schüler, Schüler | pupil
+der Student, Studenten, -en | student
+der Studierende, Studierenden, -n | student
+die Professorin, Professorinnen | professor (woman)
+der Meister, Meister | master
+der Spieler, Spieler | player
+der Bäcker, Bäcker | baker
+der Metzger, Metzger | butcher
+der Kellner, Kellner | waiter
+die Verkäuferin, Verkäuferinnen | shop assistant (woman)
+der Polizist, Polizisten, -en | police officer
+der Bürgermeister, Bürgermeister | mayor
+der Bote, Boten, -n | courier, messenger
+der Tourist, Touristen, -en | tourist
+der Vegetarier, Vegetarier | vegetarian
+der Förster, Förster | forester
+der Jäger, Jäger | hunter
+der Räuber, Räuber | robber
+der Prinz, Prinzen, -en | prince
+der Pirat, Piraten, -en | pirate
+die Müllerstochter, Müllerstöchter | miller's daughter
+der Müller, Müller | miller
+der Zauberlehrling, Zauberlehrlinge | sorcerer's apprentice
+der Empfänger, Empfänger | recipient (man)
+die Empfängerin, Empfängerinnen | recipient (woman)
+der Anwohner, Anwohner | resident
+der Nichtschwimmer, Nichtschwimmer | non-swimmer
+der Pilzberater, Pilzberater | mushroom adviser
+der Nikolaus, - | Saint Nicholas
+der Weihnachtsmann, Weihnachtsmänner | Father Christmas
+das Christkind, - | the Christ Child
+der Gott, Götter | god
+der Römer, Römer | Roman
+der Hut, Hüte | hat
+der Schuh, Schuhe | shoe
+der Schulhof, Schulhöfe | schoolyard
+der Finger, Finger | finger
+das Gesicht, Gesichter | face
+der Hahn, Hähne | tap; rooster
+das Loch, Löcher | hole
+der Teddy, Teddys | teddy bear
+der See, Seen | lake
+der Himmel, Himmel | sky; heaven
+das Blatt, Blätter | leaf; sheet
+der Quatsch, - | nonsense
+die Maus, Mäuse | mouse
+der Schultag, Schultage | day of school
+die Schultüte, Schultüten | school cone
+die Schule, Schulen | school
+die Grundschule, Grundschulen | primary school
+das Mittagessen, Mittagessen | lunch
+das Essen, Essen | food, meal
+das Abendessen, Abendessen | dinner
+die Hausaufgabe, Hausaufgaben | homework
+der Kiosk, Kioske | kiosk
+das Taschengeld, - | pocket money
+der Spielplatz, Spielplätze | playground
+der Zoo, Zoos | zoo
+das Schwimmbad, Schwimmbäder | swimming pool
+die Badehose, Badehosen | swimming trunks
+der Marktplatz, Marktplätze | market square
+das Lied, Lieder | song
+der Helm, Helme | helmet
+die Fahrradprüfung, Fahrradprüfungen | cycling test
+der Fahrradführerschein, Fahrradführerscheine | cycling licence
+das Glück, - | luck; happiness
+das Dreieck, Dreiecke | triangle
+die Ecke, Ecken | corner
+die Spinne, Spinnen | spider
+das Gras, Gräser | grass
+der Regenbogen, Regenbogen | rainbow
+die Aufgabe, Aufgaben | exercise, task
+das Bild, Bilder | picture
+die Burg, Burgen | castle
+der Boden, Böden | floor, ground; bottom
+das Rad, Räder | wheel; bike
+das Geschäft, Geschäfte | shop, business
+der Schneemann, Schneemänner | snowman
+das Gymnasium, Gymnasien | secondary school leading to university
+die Vokabel, Vokabeln | vocabulary item
+die Eisdiele, Eisdielen | ice cream parlour
+das Kino, Kinos | cinema
+der Sportplatz, Sportplätze | sports ground
+das Training, Trainings | training
+das Jugendzentrum, Jugendzentren | youth centre
+die Fahrschule, Fahrschulen | driving school
+die Fahrstunde, Fahrstunden | driving lesson
+das Abitur, - | final exams at the Gymnasium
+das Wort, Wörter | word
+die Antwort, Antworten | answer
+die Pflanze, Pflanzen | plant
+die Frucht, Früchte | fruit
+der Kern, Kerne | stone, pip; core
+der Essig, - | vinegar
+der Krimi, Krimis | thriller, crime story
+die Party, Partys | party
+das Studium, Studien | course of study, degree
+die WG, WGs | shared flat (short for Wohngemeinschaft)
+das WG-Zimmer, WG-Zimmer | room in a shared flat
+die Universität, Universitäten | university
+die Mensa, Mensen | canteen (at university)
+die Spätzle, pl | soft egg noodles from Swabia
+das Bürgeramt, Bürgerämter | citizens' office
+der Supermarkt, Supermärkte | supermarket
+der Kühlschrank, Kühlschränke | fridge
+die Bäckerei, Bäckereien | bakery
+der Waschsalon, Waschsalons | launderette
+das Büro, Büros | office
+der Glückwunsch, Glückwünsche | congratulations
+die Bachelorprüfung, Bachelorprüfungen | bachelor's exam
+die Seite, Seiten | page; side
+die Karotte, Karotten | carrot
+der Brokkoli, - | broccoli
+der Appetit, - | appetite
+die Nummer, Nummern | number
+die Gartenstraße, - | Garden Street
+die Bahnhofstraße, - | Station Street
+das T-Shirt, T-Shirts | T-shirt
+die Tonne, Tonnen | bin; ton
+der Ofen, Öfen | oven
+das Bad, Bäder | bathroom; bath
+die Reise, Reisen | journey
+die Jugendherberge, Jugendherbergen | youth hostel
+die Nachtruhe, - | quiet hours at night
+die Stadt, Städte | town, city
+der Bahnhof, Bahnhöfe | station
+die Touristeninformation, Touristeninformationen | tourist information
+das Wirtshaus, Wirtshäuser | inn
+das Schloss, Schlösser | castle, palace; lock
+die Apotheke, Apotheken | pharmacy
+die Fahrt, Fahrten | journey, trip
+die Heimreise, Heimreisen | journey home
+die Glocke, Glocken | bell
+der Bus, Busse | bus
+das Oktoberfest, Oktoberfeste | the beer festival in Munich
+die Traube, Trauben | grape
+die Tasche, Taschen | bag; pocket
+der Beruf, Berufe | profession, job
+der Teller, Teller | plate
+die Musik, - | music
+die Runde, Runden | round
+das Kartenspielen, - | playing cards
+die Bank, Banken | bank
+die Arztpraxis, Arztpraxen | doctor's surgery
+der Baumarkt, Baumärkte | DIY store
+die Post, - | post, post office
+die Kneipe, Kneipen | pub
+das Gespräch, Gespräche | conversation, talk
+die Firma, Firmen | company
+das Projekt, Projekte | project
+
+die E-Mail, E-Mails | e-mail
+der Plan, Pläne | plan
+der Automat, Automaten, -en | machine (for tickets, cash, drinks)
+das Grad, Grad | degree
+die Besserung, - | recovery
+die Wand, Wände | wall (inside)
+das Licht, Lichter | light
+das Wohl, - | health, well-being
+der Abschied, Abschiede | farewell
+der Kochkurs, Kochkurse | cookery course
+der Kartoffelsalat, Kartoffelsalate | potato salad
+das Möbelhaus, Möbelhäuser | furniture store
+die Schwiegereltern, pl | parents-in-law
+der Weihnachtsmarkt, Weihnachtsmärkte | Christmas market
+das Standesamt, Standesämter | registry office
+die Hochzeit, Hochzeiten | wedding
+der Zentimeter, Zentimeter | centimetre
+der Meter, Meter | metre
+der Quadratmeter, Quadratmeter | square metre
+der Liter, Liter | litre
+das Gramm, Gramm | gram
+die Kita, Kitas | nursery (short for Kindertagesstätte)
+der Kindergarten, Kindergärten | nursery school
+die Kinderärztin, Kinderärztinnen | paediatrician (woman)
+die Drogerie, Drogerien | drugstore
+die Werkstatt, Werkstätten | garage, workshop
+das Geräusch, Geräusche | noise
+der Elternabend, Elternabende | parents' evening
+der Karneval, - | carnival
+der Auszug, Auszüge | moving out
+das Rauchen, - | smoking
+die Masern, pl | measles
+der Balkon, Balkone | balcony
+das Hemd, Hemden | shirt
+die Falte, Falten | crease, fold
+der Tank, Tanks | tank
+die Einfahrt, Einfahrten | driveway, entrance
+das Fest, Feste | party, festival
+der Ruhestand, - | retirement
+die Freude, Freuden | joy
+die Tagesschau, - | the TV news at eight
+der Stammtisch, Stammtische | table for regulars
+der Schrebergarten, Schrebergärten | allotment garden
+der Wochenmarkt, Wochenmärkte | weekly market
+die Volkshochschule, Volkshochschulen | adult education centre
+der Computerkurs, Computerkurse | computer course
+der Computer, Computer | computer
+die Kur, Kuren | stay at a health resort
+der Zeitungskiosk, Zeitungskioske | newspaper kiosk
+die Überraschung, Überraschungen | surprise
+der Apfelbaum, Apfelbäume | apple tree
+das Würstchen, Würstchen | small sausage
+der Text, Texte | text
+die Werbung, Werbungen | advertising
+die App, Apps | app
+das Klavier, Klaviere | piano
+das Fell, Felle | fur
+der Stachel, Stacheln | spine, prickle
+die Nuss, Nüsse | nut
+das Treppensteigen, - | climbing stairs
+das Ende, Enden | end
+das Plastik, - | plastic
+die Märchenstunde, Märchenstunden | fairy tale hour
+die Konditorei, Konditoreien | cake shop
+das Café, Cafés | café
+die Kirschtorte, Kirschtorten | cherry gateau
+der Friedhof, Friedhöfe | cemetery
+das Ostereiersuchen, - | Easter egg hunt
+das Fotostudio, Fotostudios | photo studio
+das Familienfoto, Familienfotos | family photo
+das Fotoalbum, Fotoalben | photo album
+die Feier, Feiern | party, ceremony
+das Lebkuchenhaus, Lebkuchenhäuser | gingerbread house
+die Wahrheit, Wahrheiten | truth
+die Decke, Decken | blanket; ceiling
+das Beileid, - | sympathy
+das Internet, - | internet
+das Telefon, Telefone | telephone
+die Farbe, Farben | colour
+das Schaf, Schafe | sheep
+das Land, Länder | country; countryside
+die Vanille, - | vanilla
+der Einkaufszettel, Einkaufszettel | shopping list
+die Packung, Packungen | packet, carton
+das Gulasch, Gulasch | goulash
+das Gasthaus, Gasthäuser | inn
+der Schweinebraten, Schweinebraten | roast pork
+das Sauerkraut, - | pickled cabbage
+der Apfelstrudel, Apfelstrudel | apple strudel
+die Gemüsesuppe, Gemüsesuppen | vegetable soup
+der Karton, Kartons | cardboard box
+die Bananenschale, Bananenschalen | banana skin
+der Kaffeesatz, - | coffee grounds
+die Eierschale, Eierschalen | eggshell
+die Milchpackung, Milchpackungen | milk carton
+die Dose, Dosen | tin, can
+der Joghurtbecher, Joghurtbecher | yoghurt pot
+die Weinflasche, Weinflaschen | wine bottle
+das Marmeladenglas, Marmeladengläser | jam jar
+der Staubsaugerbeutel, Staubsaugerbeutel | vacuum cleaner bag
+die Pfandflasche, Pfandflaschen | deposit bottle
+die Batterie, Batterien | battery
+der Sportverein, Sportvereine | sports club
+das Schiff, Schiffe | ship
+der Beckenrand, Beckenränder | edge of the pool
+die Umkleide, Umkleiden | changing room
+die Ruhezone, Ruhezonen | quiet zone
+die Einbahnstraße, Einbahnstraßen | one-way street
+die Vorfahrt, - | right of way
+die Umleitung, Umleitungen | diversion
+die Sackgasse, Sackgassen | dead end
+das Halteverbot, Halteverbote | no stopping
+die Ausfahrt, Ausfahrten | exit (for cars)
+die Fahrbahn, Fahrbahnen | carriageway, road
+der Notausgang, Notausgänge | emergency exit
+der Betrieb, Betriebe | operation; business (außer Betrieb: out of order)
+der Zutritt, - | entry, access
+der Raucherbereich, Raucherbereiche | smoking area
+der Fahrschein, Fahrscheine | ticket (bus, train)
+das Schließfach, Schließfächer | locker
+der Bahnsteig, Bahnsteige | platform
+die Abfahrt, Abfahrten | departure
+das Betreten, - | stepping on, entering
+der Rasen, Rasen | lawn
+das Trinkwasser, - | drinking water
+die Vorsicht, - | caution; careful!
+die Leine, Leinen | lead, leash
+der Privatweg, Privatwege | private path
+die Lawinengefahr, Lawinengefahren | danger of avalanches
+die Parkscheibe, Parkscheiben | parking disc
+die Umweltzone, Umweltzonen | low-emission zone
+das Tempo, - | speed
+das Gedicht, Gedichte | poem
+der Besen, Besen | broom
+das Problem, Probleme | problem
+der Buchdruck, - | book printing
+die Komödie, Komödien | comedy
+der Horrorfilm, Horrorfilme | horror film
+der Beginn, - | beginning
+das Kapitel, Kapitel | chapter
+der Gruß, Grüße | greeting, regards | Grüßen
+das Haustier, Haustiere | pet
+die Hauptstadt, Hauptstädte | capital city
+die Welt, Welten | world
+der Hafen, Häfen | harbour
+der Sonntagmorgen, Sonntagmorgen | Sunday morning
+der Montagabend, Montagabende | Monday evening
+der Fischmarkt, Fischmärkte | fish market
+das Kaffeehaus, Kaffeehäuser | coffee house
+die Melange, - | Viennese coffee with a lot of milk
+das Velo, Velos | bicycle (in Switzerland)
+der Franken, Franken | franc
+das Dirndl, Dirndl | dirndl, traditional dress
+die Lederhose, Lederhosen | leather trousers
+die Maß, - | a litre of beer (in Bavaria)
+der Tanz, Tänze | dance
+der Dank, - | thanks
+der Kaffeeautomat, Kaffeeautomaten, -en | coffee machine
+der Stock, - | floor, storey
+die Filiale, Filialen | branch
+die Mandarine, Mandarinen | mandarin
+der Tropfen, Tropfen | drop
+der Gummistiefel, Gummistiefel | wellington boot
+die Regenjacke, Regenjacken | rain jacket
+das Pausenbrot, Pausenbrote | sandwich for the break
+die Regel, Regeln | rule
+der Kleingartenverein, Kleingartenvereine | allotment club
+der Sonnenschein, - | sunshine
+die Mittagsruhe, - | quiet time at midday
+die Hecke, Hecken | hedge
+der Steinpilz, Steinpilze | porcini mushroom
+der Fliegenpilz, Fliegenpilze | fly agaric
+die Grenze, Grenzen | border
+der Nebel, - | fog
+die Kappe, Kappen | cap
+der Esel, Esel | donkey
+der Lärm, - | noise | Lärms
+das Stroh, - | straw
+das Gold, - | gold
+das Feuer, Feuer | fire
+die Spende, Spenden | donation
+das Tierheim, Tierheime | animal shelter
+der Ostersonntag, - | Easter Sunday
+der Busch, Büsche | bush
+die Chips, pl | crisps
+die Zahl, Zahlen | number, figure
+die Lieblingszahl, Lieblingszahlen | favourite number
+die Kopfschmerzen, pl | headache
+das Medikament, Medikamente | medicine
+zahlen | to pay
+der Job, Jobs | job
+die Freizeit, - | free time
+der Wille, Willen | will | willen
+der Hausschuh, Hausschuhe | slipper
+das Entchen, Entchen | duckling
+das Köpfchen, Köpfchen | little head
+das Schwänzchen, Schwänzchen | little tail
+die Höh | height (die Höhe)
+die Ruh | rest (die Ruhe)
+der Götterfunken, - | spark of the gods
+der Flügel, Flügel | wing
+der Teig, Teige | dough
+das Plätzchen, Plätzchen | Christmas biscuit
+das Kirschwasser, - | cherry brandy
+das Seepferdchen, Seepferdchen | seahorse; the first swimming badge
+der Martinstag, - | Saint Martin's Day
+der Verein, Vereine | club
+die Mahlzeit, Mahlzeiten | meal; hello (at lunchtime)
+die Anmeldung, Anmeldungen | registration
+der Putzplan, Putzpläne | cleaning rota
+die Bahn, Bahnen | railway
+die Hütte, Hütten | hut
+die Krankschreibung, Krankschreibungen | sick note
+die Sonntagsruhe, - | quiet on Sundays
+die Klingel, Klingeln | doorbell
+die Spargelzeit, - | asparagus season
+der Polterabend, Polterabende | noisy evening before a wedding
+die Elternzeit, - | parental leave
+der Tatort, Tatorte | crime scene; a crime series
+der TÜV, - | the car inspection
+der Wahlsonntag, Wahlsonntage | Election Sunday
+der Osterbaum, Osterbäume | Easter tree
+die Generation, Generationen | generation
+rufen | to call, to shout
+fangen | to catch
+nerven | to annoy
+krank·schreiben | to sign off sick
+fertig | finished, ready
+Hause | home (zu Hause: at home, nach Hause: home)
+spät | late
+herzlich | warm, heartfelt
+grüß | greet (Grüß Gott: hello, in the south)
+spazieren | to stroll (spazieren gehen: to go for a walk)
+lächeln | to smile
+Besonderes | special (nichts Besonderes: nothing special)
+dran | on it (dran sein: to be one's turn)
+läuft's | is it going (läuft es)
+die Liebe, - | love
+die Glasflasche, Glasflaschen | glass bottle
+die Kiste, Kisten | box, crate
+die Freundschaft, Freundschaften | friendship
+der Lehrer, Lehrer | teacher (man)
+die Kleidung, - | clothes
+die Matschhose, Matschhosen | mud trousers
+das Spaghettieis, - | ice cream that looks like spaghetti
+OV | original version
+OmU | original with subtitles
+die Semmel, Semmeln | bread roll (in the south)
+die Schrippe, Schrippen | bread roll (in Berlin)
+der Weck, - | bread roll (in the south-west)
+die Kehrwoche, Kehrwochen | sweeping week, when it is your turn to clean the stairs
+die Barzahlung, - | payment in cash
+die Schnecke, Schnecken | snail; pastry in the shape of one
+die Scherben, pl | broken pieces
+die Ausbildung, Ausbildungen | apprenticeship, training
+die Fasnacht, - | carnival in the south-west
+das Pfund, - | pound, half a kilo
+die VHS, - | adult education centre
+die Schildkröte, Schildkröten | tortoise, turtle
+der Waschbär, Waschbären, -en | raccoon
+das Faultier, Faultiere | sloth
+träumen | to dream

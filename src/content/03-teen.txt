@@ -1,0 +1,116 @@
+stage teen | die Jugend | Youth | 🎧
+hello | Du gehst jetzt aufs Gymnasium. Freunde sind wichtig, aber die Noten auch! | You are at secondary school now. Friends matter, but so do your marks!
+home mama | Na, wie war dein Tag? | So, how was your day?
+eat papa | Das Essen steht auf dem Tisch. Kommst du? | The food is on the table. Are you coming?
+sleep mama | Leg jetzt das Handy weg und geh schlafen! | Put your phone away now and go to sleep!
+work papa | Lern noch ein bisschen Vokabeln, bitte. | Please study some vocabulary.
+few papa | Du hast schon alles gelernt. Mach mal Pause! | You have learned everything already. Take a break!
+recall | Vokabeln lernen | study vocabulary
+meal | die Pizza, Pizzen | pizza | 🍕
+meal | das Käsebrot, Käsebrote | bread with cheese | 🧀
+meal | die Nudeln, pl | pasta | 🍝
+meal | die Bratwurst, Bratwürste | fried sausage | 🌭
+
+place school | das Gymnasium | 🏫 | subjects,study | tense,conj,read teen,order teen | noten
+ask lehrerin | Guten Morgen! Nehmt bitte eure Hefte raus. | Good morning! Please take out your exercise books.
+place ice | die Eisdiele | 🍨 | ice | akk,shop ice,plural | eis
+ask freundin | Mir ist so heiß! Gehen wir ein Eis essen? | I am so hot! Shall we go and get ice cream?
+place cinema | das Kino | 🎬 | film | clock,seats,read film | fsk
+ask freundin | Heute Abend läuft ein guter Film. Kommst du mit ins Kino? | There is a good film on tonight. Are you coming to the cinema?
+place pitch | der Sportplatz | ⚽ | match,feel | perfect,sep,reply coach | verein
+ask trainer | Um vier Uhr ist Training. Sei bitte pünktlich! | Training is at four. Please be on time!
+place club | das Jugendzentrum | 🎸 | phone,friends | chat lena,tense,reply teen,song freude | ja
+ask freund | Wir treffen uns im Jugendzentrum. Bis gleich! | We are meeting at the youth centre. See you soon!
+place drive | die Fahrschule | 🚗 | road | cases,signs road,prep | tempo
+ask fahrlehrer | Bist du bereit für deine Fahrstunde? | Are you ready for your driving lesson?
+mile school | das Abitur | final school exams
+ask lehrerin | Heute schreibt ihr das Abitur. Bitte seid um acht Uhr da! | Today you sit your final exams. Please be there at eight!
+start lehrerin | Bitte schaltet die Handys aus. Ihr könnt jetzt anfangen. | Please switch off your phones. You may begin now.
+pass | Du hast das Abitur geschafft! Jetzt kannst du studieren. | You passed your final exams! Now you can go to university.
+fail | Das hat leider nicht gereicht. Du darfst es noch einmal versuchen. | Unfortunately that was not enough. You may try once more.
+
+words subjects | School subjects
+die Geschichte, Geschichten | history; story | 📜 | In Geschichte lernen wir etwas über die Römer. | In history we learn about the Romans.
+die Biologie, - | biology | 🧬 | In Biologie lernen wir, wie Pflanzen wachsen. | In biology we learn how plants grow.
+die Chemie, - | chemistry | 🧪 | In Chemie wird das Wasser plötzlich rot. | In chemistry the water suddenly turns red.
+die Kunst, Künste | art | 🎨 | In Kunst malen wir ein großes Bild. | In art we paint a big picture.
+die Fremdsprache, Fremdsprachen | foreign language | 🗣️ | Englisch ist meine erste Fremdsprache. | English is my first foreign language.
+der Stundenplan, Stundenpläne | timetable | 📅 | Im Stundenplan steht, wann wir Mathe haben. | The timetable says when we have maths.
+
+words study | Studying
+lernen | to learn, to study | 📚 | Morgen ist die Prüfung, ich muss noch lernen. | The exam is tomorrow, I still have to study.
+die Prüfung, Prüfungen | exam | 📝 | Vor der Prüfung bin ich immer nervös. | I am always nervous before the exam.
+die Note, Noten | mark, grade | 💯 | Eine Eins ist die beste Note. | A one is the best mark.
+verstehen | to understand | 💡 | Können Sie das erklären? Ich verstehe es nicht. | Can you explain that? I don't understand it.
+wissen | to know (a fact) | | Ich weiß{wissen} die Antwort nicht. | I don't know the answer.
+der Fehler, Fehler | mistake | ❌ | Dieses Wort ist falsch, das ist ein Fehler. | This word is wrong, that is a mistake.
+richtig | right, correct | ✅ | Deine Antwort ist richtig, sehr gut! | Your answer is correct, very good!
+falsch | wrong | | Drei plus drei ist sieben? Das ist falsch! | Three plus three is seven? That is wrong!
+schwierig | difficult | 🤯 | Die Aufgabe ist schwierig, keiner versteht sie. | The exercise is difficult, nobody understands it.
+einfach | easy, simple | | Die Aufgabe war einfach, alle haben sie verstanden. | The exercise was easy, everyone understood it.
+
+words ice | At the ice cream parlour
+die Kugel, Kugeln | scoop; ball | 🍨 | Eine Kugel Eis kostet zwei Euro. | One scoop of ice cream costs two euros.
+die Erdbeere, Erdbeeren | strawberry | 🍓 | Die Erdbeere ist eine rote, süße Frucht. | The strawberry is a red, sweet fruit.
+die Zitrone, Zitronen | lemon | 🍋 | Die Zitrone ist gelb und sehr sauer. | The lemon is yellow and very sour.
+die Kirsche, Kirschen | cherry | 🍒 | Die Kirsche ist klein und rot und hat einen Kern. | The cherry is small and red and has a stone.
+die Sahne, - | cream | 🍦 | Möchtest du Sahne auf dein Eis? | Would you like cream on your ice cream?
+möchten | to like: would like | | Ich möchte bitte zwei Kugeln Eis. | I would like two scoops of ice cream, please.
+kosten | to cost | 🏷️ | Was kostet ein Eis? Zwei Euro. | How much does an ice cream cost? Two euros.
+süß | sweet; cute | 🍭 | Honig ist sehr süß. | Honey is very sweet.
+sauer | sour; cross | 😖 | Essig schmeckt sauer. | Vinegar tastes sour.
+
+words film | At the cinema
+der Film, Filme | film | 🎬 | Der Film dauert zwei Stunden. | The film lasts two hours.
+die Karte, Karten | ticket; card; map | 🎟️ | Ohne Karte kommst du nicht ins Kino. | You cannot get into the cinema without a ticket.
+der Platz, Plätze | seat; square; space | 💺 | Mein Platz ist in Reihe fünf. | My seat is in row five.
+die Reihe, Reihen | row | | Wir sitzen in der ersten Reihe. | We are sitting in the front row.
+lustig | funny | 😂 | Der Film war lustig, wir haben viel gelacht. | The film was funny, we laughed a lot.
+spannend | exciting, gripping | 😲 | Der Krimi ist so spannend, ich kann nicht aufhören. | The thriller is so gripping, I cannot stop.
+langweilig | boring | 🥱 | Der Film war langweilig, Papa ist eingeschlafen. | The film was boring, Dad fell asleep.
+an·fangen | to start | ▶️ | Beeil dich, der Film fängt gleich an! | Hurry up, the film is about to start!
+
+words match | At the match
+das Spiel, Spiele | game, match | 🏟️ | Das Spiel dauert neunzig Minuten. | The match lasts ninety minutes.
+die Mannschaft, Mannschaften | team | 👥 | Eine Mannschaft hat elf Spieler. | A team has eleven players.
+gewinnen | to win | 🏆 | Drei zu null! Wir gewinnen! | Three nil! We are winning!
+verlieren | to lose | 😞 | Null zu fünf? So verlieren wir das Spiel! | Nil five? We are losing the match like this!
+das Tor, Tore | goal; gate | 🥅 | Tor! Jetzt steht es eins zu null. | Goal! It is one nil now.
+pünktlich | on time | ⏰ | Das Training beginnt um vier. Sei pünktlich! | Training starts at four. Be on time!
+mit·machen | to join in | 🙋 | Wir spielen Fußball. Willst du mitmachen? | We are playing football. Do you want to join in?
+
+words feel | Feelings
+froh | glad, happy | 😊 | Ich bin froh, dass du da bist. | I am glad you are here.
+traurig | sad | 😢 | Sein Hund ist gestorben, er ist sehr traurig. | His dog has died, he is very sad.
+wütend | angry | 😡 | Du hast mein Handy kaputt gemacht! Ich bin wütend! | You broke my phone! I am angry!
+nervös | nervous | 😬 | Gleich ist die Prüfung, ich bin nervös. | The exam is soon, I am nervous.
+verliebt | in love | 😍 | Er denkt immer an sie. Er ist verliebt. | He is always thinking of her. He is in love.
+die Angst, Ängste | fear | 😱 | Ich habe Angst vor Spinnen. | I am afraid of spiders.
+
+words phone | On the phone
+das Handy, Handys | mobile phone | 📱 | Mein Handy klingelt. Wer ruft an? | My phone is ringing. Who is calling?
+die Nachricht, Nachrichten | message; news | 💬 | Lena hat mir eine Nachricht geschickt. | Lena has sent me a message.
+das Foto, Fotos | photo | 📸 | Bitte lächeln, ich mache ein Foto! | Smile please, I am taking a photo!
+an·rufen | to call, to phone | 📞 | Ich rufe dich heute Abend an. | I will call you this evening.
+das Passwort, Passwörter | password | 🔑 | Sag niemandem dein Passwort! | Don't tell anyone your password!
+der Akku, Akkus | battery | 🔋 | Mein Akku ist leer, ich brauche Strom. | My battery is empty, I need power.
+
+words friends | Friends
+der Geburtstag, Geburtstage | birthday | 🎂 | Alles Gute zum Geburtstag! | Happy birthday!
+feiern | to celebrate | 🥳 | Am Samstag feiern wir meinen Geburtstag. | On Saturday we are celebrating my birthday.
+das Geheimnis, Geheimnisse | secret | 🤫 | Das ist ein Geheimnis, sag es niemandem! | That is a secret, don't tell anyone!
+treffen | to meet | 🤝 | Um fünf treffen wir uns am Bahnhof. | We are meeting at the station at five.
+ein·laden | to invite | 💌 | Ich lade dich zu meiner Party ein. | I am inviting you to my party.
+versprechen | to promise | 🤞 | Ich komme ganz bestimmt, das verspreche ich dir. | I will definitely come, I promise you.
+helfen | to help | 🛟 | Der Tisch ist schwer. Kannst du mir helfen? | The table is heavy. Can you help me?
+
+words road | On the road
+die Ampel, Ampeln | traffic light | 🚦 | Die Ampel ist rot, wir müssen halten. | The light is red, we have to stop.
+die Kreuzung, Kreuzungen | junction | ✖️ | An der Kreuzung treffen sich zwei Straßen. | Two roads meet at the junction.
+links | left | ⬅️ | In England fährt man links. | In England they drive on the left.
+rechts | right | ➡️ | In Deutschland fährt man rechts. | In Germany they drive on the right.
+geradeaus | straight ahead | ⬆️ | Nicht links, nicht rechts, sondern geradeaus! | Not left, not right, but straight ahead!
+ab·biegen | to turn (off) | ↪️ | An der Ampel biegen Sie links ab. | At the traffic light you turn left.
+langsam | slow | 🐌 | Vor der Schule muss man langsam fahren. | You have to drive slowly outside the school.
+schnell | fast | 🏎️ | Auf der Autobahn fahren die Autos schnell. | The cars drive fast on the motorway.
+der Führerschein, Führerscheine | driving licence | 🪪 | Ohne Führerschein darfst du nicht Auto fahren. | You are not allowed to drive without a licence.

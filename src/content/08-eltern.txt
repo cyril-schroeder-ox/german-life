@@ -1,0 +1,103 @@
+stage eltern | die Familie | Having a family | 👨‍👩‍👧
+hello | Deine Tochter ist da! Sie heißt Emma. | Your daughter is here! Her name is Emma.
+home alex | Emma schläft endlich. Setz dich kurz hin! | Emma is asleep at last. Sit down for a moment!
+eat emma | Ich hab Hunger! Wann gibt es Essen? | I'm hungry! When is dinner?
+sleep alex | Emma ist im Bett. Wir sollten auch schlafen gehen. | Emma is in bed. We should go to sleep too.
+work emma | Spielst du mit mir Karten? Biiitte! | Will you play cards with me? Pleeease!
+few emma | Ich will jetzt lieber malen! | I'd rather paint now!
+recall | mit Emma Karten spielen | play cards with Emma
+meal | die Fischstäbchen, pl | fish fingers | 🐟
+meal | der Kartoffelbrei, - | mashed potatoes | 🥔
+meal | der Milchreis, - | rice pudding | 🍚
+meal | die Pommes, pl | chips, fries | 🍟
+
+place kita | die Kita | 🧸 | baby,upbringing | reply kita,imperative,memory | elternzeit
+ask erzieherin | Emma hat heute den ersten Tag in der Kita. Bringen Sie sie bitte her! | It is Emma's first day at nursery today. Please bring her here!
+place paed | die Kinderärztin | 🩹 | sick | past,reply paed,conj,read notes | uheft
+ask alex | Emma hat Fieber. Gehst du mit ihr zur Kinderärztin? | Emma has a temperature. Will you take her to the paediatrician?
+place chemist | die Drogerie | 🧴 | household,laundry | adjectives,shop drugstore,plural,pay | tatort
+ask alex | Wir haben keine Windeln mehr! Kannst du welche kaufen? | We have run out of nappies! Can you buy some?
+place garage | die Werkstatt | 🔧 | car | signs car,sep,because | tuev
+ask meister | Ihr Auto macht komische Geräusche? Bringen Sie es vorbei! | Your car is making strange noises? Bring it round!
+place school | die Schule | 🏫 | school,opinion | read letter,because,dusie | noten2
+ask lehrerin | Heute Abend ist Elternabend. Kommen Sie bitte um neunzehn Uhr. | There is a parents' evening tonight. Please come at seven.
+place carnival | der Karneval | 🎭 | party | song kamelle,story,order family,compounds fest | karneval
+ask emma | Heute ist Karneval! Ich gehe als Pirat! | It's carnival today! I'm going as a pirate!
+mile home | der Auszug | moving out
+ask emma | Ich bin jetzt neunzehn. Heute ziehe ich aus! Hilfst du mir? | I am nineteen now. I am moving out today! Will you help me?
+start emma | Bevor ich gehe: Weißt du noch alles von früher? | Before I go: do you still remember everything from the old days?
+pass | Danke für alles! Ich rufe euch jeden Sonntag an. | Thank you for everything! I will call you every Sunday.
+fail | Ich bleibe doch noch eine Woche. | I will stay another week after all.
+
+words baby | A small child
+schwanger | pregnant | 🤰 | Sie ist schwanger, im Mai kommt das Baby. | She is pregnant, the baby is due in May.
+die Geburt, Geburten | birth | 👶 | Bei der Geburt war Emma 52 Zentimeter groß. | At birth Emma was 52 centimetres long.
+die Tochter, Töchter | daughter | 👧 | Emma ist unsere Tochter. | Emma is our daughter.
+der Sohn, Söhne | son | 👦 | Unser Nachbar hat einen Sohn, er heißt Ben. | Our neighbour has a son, he is called Ben.
+der Kinderwagen, Kinderwagen | pram | 🍼 | Das Baby liegt im Kinderwagen. | The baby is lying in the pram.
+wachsen | to grow | 📏 | Emma wächst so schnell, die Hose ist schon zu kurz! | Emma is growing so fast, her trousers are already too short!
+das Märchen, Märchen | fairy tale | 🐺 | „Hänsel und Gretel“ ist ein Märchen. | "Hansel and Gretel" is a fairy tale.
+
+words upbringing | Bringing up a child
+erlauben | to allow | ✅ | Papa erlaubt mir, bis zehn Uhr zu bleiben. | Dad allows me to stay until ten.
+verboten | forbidden | 🚫 | Rauchen ist hier verboten! | Smoking is forbidden here!
+dürfen | to be allowed to, may | | Darf ich noch ein Eis essen? Nein, das war genug. | May I have another ice cream? No, that was enough.
+müssen | to have to, must | | Es ist spät. Du musst jetzt ins Bett. | It is late. You have to go to bed now.
+sollen | to be supposed to, should | | Der Arzt sagt, ich soll mehr trinken. | The doctor says I should drink more.
+teilen | to share; to divide | 🍕 | Ein Kuchen für zwei Kinder: Bitte teilt ihn! | One cake for two children: please share it!
+auf·passen | to look after; to pay attention | 👀 | Oma passt heute auf Emma auf. | Grandma is looking after Emma today.
+streiten | to argue | 😠 | Die Kinder streiten um das Spielzeug. | The children are arguing over the toy.
+
+words sick | When a child is ill
+der Hals, Hälse | throat; neck | 🧣 | Mein Hals tut weh, ich kann nicht sprechen. | My throat hurts, I cannot speak.
+der Zahn, Zähne | tooth | 🦷 | Emma verliert ihren ersten Zahn. | Emma is losing her first tooth.
+impfen | to vaccinate | 💉 | Die Ärztin impft das Kind gegen Masern. | The doctor vaccinates the child against measles.
+das Pflaster, Pflaster | plaster | 🩹 | Es blutet! Ich brauche ein Pflaster. | It is bleeding! I need a plaster.
+hin·fallen | to fall over | 🤕 | Lauf nicht so schnell, sonst fällst du hin! | Don't run so fast or you will fall over!
+trösten | to comfort | 🤗 | Emma weint, Papa tröstet sie. | Emma is crying, Dad comforts her.
+
+words household | At the drugstore
+die Windel, Windeln | nappy | 👶 | Das Baby ist nass und braucht eine neue Windel. | The baby is wet and needs a new nappy.
+die Seife, Seifen | soap | 🧼 | Wasch dir die Hände mit Seife! | Wash your hands with soap!
+die Zahnbürste, Zahnbürsten | toothbrush | 🪥 | Mit der Zahnbürste putze ich mir die Zähne. | I brush my teeth with the toothbrush.
+die Sonnencreme, Sonnencremes | sun cream | 🧴 | Die Sonne ist stark, nimm Sonnencreme! | The sun is strong, use sun cream!
+das Taschentuch, Taschentücher | tissue, handkerchief | 🤧 | Meine Nase läuft. Hast du ein Taschentuch? | My nose is running. Do you have a tissue?
+
+words laundry | Housework
+die Wäsche, - | laundry | 🧺 | Die nasse Wäsche hängt auf dem Balkon. | The wet laundry is hanging on the balcony.
+die Waschmaschine, Waschmaschinen | washing machine | 🌀 | Die Waschmaschine wäscht die Kleider. | The washing machine washes the clothes.
+bügeln | to iron | 👔 | Das Hemd hat Falten, ich muss es bügeln. | The shirt is creased, I have to iron it.
+der Staubsauger, Staubsauger | vacuum cleaner | 🧹 | Der Staubsauger ist laut, aber der Teppich wird sauber. | The vacuum cleaner is loud, but the carpet gets clean.
+die Spülmaschine, Spülmaschinen | dishwasher | 🍽️ | Die schmutzigen Teller kommen in die Spülmaschine. | The dirty plates go into the dishwasher.
+
+words car | At the garage
+der Reifen, Reifen | tyre | 🛞 | Im Reifen ist keine Luft mehr. | There is no air left in the tyre.
+bremsen | to brake | 🛑 | Vorsicht, ein Kind! Schnell bremsen! | Careful, a child! Brake quickly!
+der Motor, Motoren | engine | ⚙️ | Der Motor ist kaputt, das Auto fährt nicht. | The engine is broken, the car does not go.
+tanken | to fill up (with fuel) | ⛽ | Der Tank ist leer, wir müssen tanken. | The tank is empty, we have to fill up.
+der Stau, Staus | traffic jam | 🚗 | Auf der Autobahn ist Stau, nichts geht mehr. | There is a traffic jam on the motorway, nothing is moving.
+parken | to park | 🅿️ | Hier darf man nicht parken, das ist eine Einfahrt. | You may not park here, this is a driveway.
+die Autobahn, Autobahnen | motorway | 🛣️ | Auf der Autobahn darf man schnell fahren. | You may drive fast on the motorway.
+
+words school | Parents' evening
+das Zeugnis, Zeugnisse | school report | 📜 | Im Zeugnis stehen alle Noten. | The report shows all the marks.
+der Ausflug, Ausflüge | outing, trip | 🚌 | Die Klasse macht einen Ausflug in den Zoo. | The class is going on a trip to the zoo.
+die Klasse, Klassen | class | 🧑‍🤝‍🧑 | In meiner Klasse sind 25 Kinder. | There are 25 children in my class.
+die Ferien, pl | (school) holidays | 🏖️ | In den Ferien ist keine Schule. | There is no school in the holidays.
+erklären | to explain | 👩‍🏫 | Ich verstehe das nicht. Kannst du es mir erklären? | I don't understand that. Can you explain it to me?
+
+words opinion | Giving an opinion
+die Meinung, Meinungen | opinion | 💭 | Meiner Meinung nach hat Emma recht. | In my opinion Emma is right.
+glauben | to believe, to think | 🙏 | Ich glaube, es regnet morgen. | I think it will rain tomorrow.
+wichtig | important | ❗ | Schule ist wichtig für die Zukunft. | School is important for the future.
+weil | because | | Ich bleibe zu Hause, weil ich krank bin. | I am staying at home because I am ill.
+deshalb | therefore, that is why | | Ich bin krank, deshalb bleibe ich zu Hause. | I am ill, that is why I am staying at home.
+obwohl | although | | Er geht zur Arbeit, obwohl er krank ist. | He goes to work although he is ill.
+
+words party | Carnival
+das Kostüm, Kostüme | costume | 🦸 | Zum Karneval trägt Emma ein Kostüm. | Emma wears a costume for carnival.
+sich verkleiden | to dress up | 🎭 | An Karneval verkleiden sich alle Leute. | Everybody dresses up at carnival.
+der Umzug, Umzüge | parade; move | 🎺 | Beim Umzug fliegen Bonbons durch die Luft. | At the parade sweets fly through the air.
+laut | loud | 📢 | Die Musik ist zu laut, ich höre dich nicht! | The music is too loud, I cannot hear you!
+leise | quiet | 🤫 | Sei leise, das Baby schläft! | Be quiet, the baby is asleep!
+der Spaß, - | fun | 🎈 | Das Fest war toll, wir hatten viel Spaß. | The party was great, we had a lot of fun.

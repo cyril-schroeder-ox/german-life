@@ -1,0 +1,222 @@
+cases
+Ich sehe [den] Hund. | I see the dog. | den, der, dem | The dog is what you see, so it is in the accusative: der becomes den.
+[Der] Hund sieht mich. | The dog sees me. | Der, Den, Dem | The dog is doing the seeing, so it stays in the nominative: der.
+Ich gebe [dem] Hund Wasser. | I give the dog water. | dem, den, der | Something is given to the dog, so it is in the dative: der becomes dem.
+Ich gehe in [den] Park. | I am going into the park. | den, dem, der | Moving into a place takes the accusative after in.
+Ich bin in [dem] Park. | I am in the park. | dem, den, der | Being in a place takes the dative after in. In dem is often shortened to im.
+Wir fahren mit [dem] Zug. | We are going by train. | dem, den, der | Mit always takes the dative.
+Sie kauft [eine] Zeitung. | She buys a newspaper. | eine, einen, einer | Zeitung is feminine. Eine stays the same in the accusative.
+Er kauft [einen] Apfel. | He buys an apple. | einen, ein, einem | Apfel is masculine and it is what he buys: ein becomes einen.
+Ich möchte [ein] Eis. | I would like an ice cream. | ein, einen, eine | Eis is neuter. Ein stays the same in the accusative.
+Das Geschenk ist für [den] Vater. | The present is for the father. | den, dem, der | Für always takes the accusative.
+Ich wohne bei [meiner] Oma. | I live at my grandma's. | meiner, meine, meinen | Bei always takes the dative: feminine words get -er.
+Der Ball liegt unter [dem] Tisch. | The ball is lying under the table. | dem, den, der | Lying somewhere means no movement to a new place: dative.
+Der Ball rollt unter [den] Tisch. | The ball rolls under the table. | den, dem, der | Rolling to a new place takes the accusative after unter.
+Ich hänge das Bild an [die] Wand. | I hang the picture on the wall. | die, der, dem | Hanging it up is a movement: accusative, and die stays die.
+Das Bild hängt an [der] Wand. | The picture is hanging on the wall. | der, die, den | It already hangs there: dative, and die becomes der.
+Nach [dem] Essen trinken wir Kaffee. | After the meal we drink coffee. | dem, das, den | Nach always takes the dative: das becomes dem.
+Wir kommen aus [der] Schweiz. | We come from Switzerland. | der, die, dem | Aus always takes the dative: die becomes der.
+Ich helfe [der] Frau. | I am helping the woman. | der, die, den | Helfen takes the dative, unlike to help in English.
+Das ist das Auto [meines] Vaters. | That is my father's car. | meines, meinen, meinem | Whose car? The genitive of a masculine word: -es, and the noun gets -s.
+Ohne [einen] Schlüssel komme ich nicht rein. | Without a key I cannot get in. | einen, einem, ein | Ohne always takes the accusative.
+Sie spielt mit [den] Kindern. | She plays with the children. | den, die, dem | Dative plural: die becomes den, and the noun ends in -n.
+Der Kellner bringt [mir] die Karte. | The waiter brings me the menu. | mir, mich, ich | Brought to whom? Dative: mir.
+Kannst du [mich] hören? | Can you hear me? | mich, mir, ich | Hearing takes the accusative: mich.
+Ich rufe [dich] morgen an. | I will call you tomorrow. | dich, dir, du | Anrufen takes the accusative: dich.
+
+adjectives
+der [alte] Mann | the old man | alte, alter, alten | After der the adjective ends in -e.
+ein [alter] Mann | an old man | alter, alte, altes | Ein does not show the gender, so the adjective does: -er for masculine words.
+ein [kleines] Kind | a small child | kleines, kleine, kleiner | Ein does not show the gender, so the adjective does: -es for neuter words.
+eine [schöne] Blume | a beautiful flower | schöne, schönes, schöner | Feminine words get -e.
+Ich sehe den [alten] Baum. | I see the old tree. | alten, alte, alter | After den the adjective ends in -en.
+mit dem [neuen] Auto | with the new car | neuen, neue, neues | In the dative it is always -en after an article.
+die [alten] Fotos | the old photos | alten, alte, alter | In the plural it is always -en after die.
+[kalte] Milch | cold milk | kalte, kalter, kaltes | Without an article the adjective takes the ending of die.
+[kaltes] Wasser | cold water | kaltes, kalte, kalter | Without an article the adjective takes the ending of das.
+Der Kuchen ist [gut]. | The cake is good. | gut, gute, guter | After ist the adjective has no ending.
+in einer [kleinen] Stadt | in a small town | kleinen, kleine, kleiner | In the dative it is always -en after an article.
+Guten Morgen! Ein [schöner] Tag! | Good morning! A beautiful day! | schöner, schöne, schönes | Tag is masculine and ein does not show it: -er.
+
+past
+Ich [habe] Pizza gegessen. | I ate pizza. | habe, bin, werde | Most verbs form the past with haben.
+Ich [bin] nach Hause gegangen. | I went home. | bin, habe, werde | Moving from one place to another takes sein.
+Wir haben Fußball [gespielt]. | We played football. | gespielt, spielen, spielte | Regular verbs: ge- in front, -t at the end.
+Hast du gut [geschlafen]? | Did you sleep well? | geschlafen, geschlaft, schlafen | Schlafen is irregular: it ends in -en.
+Sie [ist] früh aufgestanden. | She got up early. | ist, hat, wird | A change of state takes sein.
+Er hat mich [angerufen]. | He called me. | angerufen, geanruft, anrufen | In separable verbs ge- goes between the two parts.
+Es [war] einmal ein König. | Once upon a time there was a king. | war, ist, hat | Stories are told in the simple past.
+Der Wolf [ging] in den Wald. | The wolf went into the forest. | ging, gegangen, gehte | Gehen is irregular: ging.
+Früher [hatte] ich lange Haare. | I used to have long hair. | hatte, habe, hätte | Haben, sein and the modal verbs are mostly used in the simple past.
+Wir haben die Wohnung [verkauft]. | We sold the flat. | verkauft, geverkauft, verkaufen | Verbs with ver- take no ge-.
+Ich habe lange [telefoniert]. | I was on the phone for a long time. | telefoniert, getelefoniert, telefonieren | Verbs in -ieren take no ge-.
+Die Oma [erzählte] eine Geschichte. | Grandma told a story. | erzählte, erzählt, erzählen | The regular simple past ends in -te.
+
+because
+Ich bleibe zu Hause, weil ich krank [bin]. | I am staying at home because I am ill. | bin, ist, sein | After weil the verb goes to the end.
+Er lernt viel, [weil] er eine Prüfung hat. | He studies a lot because he has an exam. | weil, deshalb, obwohl | The second part gives the reason: weil.
+Es regnet, [deshalb] nehme ich den Bus. | It is raining, that is why I take the bus. | deshalb, weil, obwohl | The second part is the result: deshalb, followed by the verb.
+Sie geht schwimmen, [obwohl] es kalt ist. | She goes swimming although it is cold. | obwohl, weil, deshalb | You would not expect it: obwohl.
+Ich glaube, [dass] er recht hat. | I think that he is right. | dass, das, was | Dass introduces a clause and sends the verb to the end.
+[Wenn] es regnet, bleiben wir zu Hause. | If it rains, we stay at home. | Wenn, Wann, Weil | Wenn means if or whenever. Wann is only for questions.
+Ich bin müde, [aber] ich gehe tanzen. | I am tired, but I am going dancing. | aber, oder, denn | A contrast: aber. It does not change the word order.
+[Als] ich klein war, wohnten wir auf dem Land. | When I was little, we lived in the country. | Als, Wenn, Wann | Once in the past: als.
+Möchtest du Tee [oder] Kaffee? | Would you like tea or coffee? | oder, und, aber | A choice: oder.
+Ich weiß{wissen} nicht, [ob] er kommt. | I don't know whether he is coming. | ob, wenn, dass | Whether is ob.
+
+imperative
+[Komm] bitte her, Paul! | Come here please, Paul! | Komm, Kommen Sie, Kommt | One person you know well: the verb without -st.
+[Kommen Sie] bitte herein, Frau Wolf! | Please come in, Ms Wolf! | Kommen Sie, Komm, Kommt | Someone you call Sie: verb plus Sie.
+[Kommt] bitte, Kinder! | Come on please, children! | Kommt, Komm, Kommen Sie | Several people you know well: the ihr form.
+[Iss] dein Gemüse, Emma! | Eat your vegetables, Emma! | Iss, Esst, Essen Sie | Verbs that change e to i keep it: du isst, iss!
+[Nehmen Sie] Platz, Herr Becker! | Take a seat, Mr Becker! | Nehmen Sie, Nimm, Nehmt | Someone you call Sie: verb plus Sie.
+[Seid] leise, Kinder! | Be quiet, children! | Seid, Sei, Seien Sie | Sein is irregular: sei, seid, seien Sie.
+[Wasch] dir die Hände, Paul! | Wash your hands, Paul! | Wasch, Wascht, Waschen Sie | One person you know well: the verb without -st, and no umlaut.
+[Atmen Sie] tief ein, Frau Sommer! | Breathe in deeply, Ms Sommer! | Atmen Sie, Atme, Atmet | Someone you call Sie: verb plus Sie.
+
+order kind
+Ich gehe heute in die Schule. | I am going to school today.
+Heute gehe ich in die Schule. | Today I am going to school.
+Mein Hund heißt Bello. | My dog is called Bello.
+Wo ist mein Heft? | Where is my exercise book?
+Kommst du mit ins Schwimmbad? | Are you coming to the pool?
+Ich möchte ein Eis essen. | I would like to eat an ice cream.
+order teen
+Morgen schreiben wir eine Prüfung. | Tomorrow we have an exam.
+Der Film fängt um acht Uhr an. | The film starts at eight.
+Ich rufe dich heute Abend an. | I will call you this evening.
+Kannst du mir bitte helfen? | Can you help me, please?
+Am Samstag spielen wir gegen Bremen. | On Saturday we are playing against Bremen.
+Ich muss heute lange lernen. | I have to study for a long time today.
+order student
+Ich stehe jeden Tag um sieben auf. | I get up at seven every day.
+Wo kann ich mich anmelden? | Where can I register?
+Wir kaufen am Montag zusammen ein. | We are going shopping together on Monday.
+Darf ich hier mein Fahrrad abstellen? | May I leave my bike here?
+Im Winter ist die Mensa geschlossen. | The canteen is closed in winter.
+order travel
+Wann fährt der Zug nach Wien ab? | When does the train to Vienna depart?
+In Köln müssen wir umsteigen. | We have to change in Cologne.
+Gestern haben wir das Schloss besucht. | Yesterday we visited the castle.
+Wir sind mit dem Schiff gefahren. | We went by ship.
+Können Sie mir den Weg zeigen? | Can you show me the way?
+order job
+Ich habe Ihre E-Mail gestern bekommen. | I got your e-mail yesterday.
+Könnten Sie mir bitte den Vertrag schicken? | Could you please send me the contract?
+Nächste Woche habe ich leider keine Zeit. | Unfortunately I have no time next week.
+Ich arbeite hier seit drei Jahren. | I have worked here for three years.
+Um wie viel Uhr beginnt die Besprechung? | What time does the meeting start?
+order love
+Ich habe dich sehr vermisst. | I missed you very much.
+Wollen wir am Sonntag spazieren gehen? | Shall we go for a walk on Sunday?
+Im Mai ziehen wir zusammen um. | In May we are moving together.
+Ich möchte mein Leben mit dir teilen. | I would like to share my life with you.
+Wir haben uns im Urlaub kennengelernt. | We got to know each other on holiday.
+order family
+Du darfst erst nach dem Essen spielen. | You may only play after the meal.
+Ich glaube, dass Emma krank ist. | I think that Emma is ill.
+Hast du schon deine Zähne geputzt? | Have you brushed your teeth yet?
+Wenn es regnet, bleiben wir zu Hause. | If it rains, we stay at home.
+Papa holt dich um vier Uhr ab. | Dad will pick you up at four.
+order retired
+Früher habe ich viel gearbeitet. | I used to work a lot.
+Die Blumen müssen jeden Tag gegossen werden. | The flowers have to be watered every day.
+Seit ich Zeit habe, lerne ich Klavier. | Since I have had time, I have been learning the piano.
+Gestern haben wir im Wald Pilze gesammelt. | Yesterday we collected mushrooms in the forest.
+order late
+Wir werden dich nie vergessen. | We will never forget you.
+Sie war immer für uns da. | She was always there for us.
+Oma hat uns viele Geschichten erzählt. | Grandma told us many stories.
+Ich denke oft an die alte Zeit. | I often think of the old days.
+
+compounds tiere
+Schild + Kröte | tortoise | shield toad | 🐢
+Eis + Bär | polar bear | ice bear | 🐻‍❄️
+See + Hund | seal | sea dog | 🦭
+Fleder + Maus | bat | flutter mouse | 🦇
+Tinten + Fisch | squid | ink fish | 🦑
+Wasch + Bär | raccoon | wash bear | 🦝
+compounds uni
+Hand + Schuh | glove | hand shoe | 🧤
+Kühl + Schrank | fridge | cool cupboard | 🧊
+Fahr + Rad | bicycle | ride wheel | 🚲
+Schreib + Tisch | desk | write table | 🖥️
+Wasser + Kocher | kettle | water boiler | 🫖
+Haus + Aufgabe | homework | house task | 📓
+compounds town
+Bahn + Hof | station | railway yard | 🚉
+Rat + Haus | town hall | council house | 🏛️
+Flug + Zeug | plane | flight thing | ✈️
+Jugend + Herberge | youth hostel | youth hostel | 🛏️
+Stadt + Plan | town map | town plan | 🗺️
+Schwimm + Bad | swimming pool | swim bath | 🏊
+compounds money
+Geld + Automat | cash machine | money machine | 🏧
+Brief + Kasten | letterbox | letter box | 📮
+Feuer + Zeug | lighter | fire thing | 🔥
+Regen + Schirm | umbrella | rain screen | ☂️
+Spar + Schwein | piggy bank | saving pig | 🐷
+Kranken + Kasse | health insurance company | sick fund | 🏥
+compounds love
+Schwieger + Mutter | mother-in-law | in-law mother | 👵
+Lieblings + Farbe | favourite colour | favourite colour | 🎨
+Hochzeits + Reise | honeymoon | wedding journey | 🏝️
+Kuschel + Tier | cuddly toy | cuddle animal | 🧸
+Nacht + Tisch | bedside table | night table | 🌙
+Glüh + Birne | light bulb | glow pear | 💡
+compounds fest
+Kinder + Garten | nursery | children garden | 🧸
+Staub + Sauger | vacuum cleaner | dust sucker | 🧹
+Zahn + Arzt | dentist | tooth doctor | 🦷
+Kranken + Wagen | ambulance | sick car | 🚑
+Spiel + Zeug | toys | play thing | 🧩
+Luft + Ballon | balloon | air balloon | 🎈
+compounds all
+Schlag + Zeug | drums | hit thing | 🥁
+Fern + Seher | television | far seer | 📺
+Glücks + Pilz | lucky person | luck mushroom | 🍄
+Sonnen + Blume | sunflower | sun flower | 🌻
+Erd + Beere | strawberry | earth berry | 🍓
+Schnee + Mann | snowman | snow man | ⛄
+Stachel + Schwein | porcupine | spike pig | 🦔
+Donners + Tag | Thursday | thunder's day | ⚡
+Ohr + Wurm | catchy tune | ear worm | 🎵
+Feier + Abend | end of the working day | celebration evening | 🌇
+
+dusie
+👧 | Emma, sieben Jahre alt | Emma, seven years old | Wie heißt du? | Wie heißen Sie? | Children are always du.
+👮 | ein Polizist auf der Straße | a police officer in the street | Können Sie mir helfen? | Kannst du mir helfen? | Officials are always Sie. Saying du to the police can even lead to a fine.
+👵 | eine alte Frau im Bus | an old lady on the bus | Möchten Sie sich setzen? | Möchtest du dich setzen? | Adults you don't know are Sie.
+🐶 | der Hund von Jonas | Jonas's dog | Bist du ein guter Hund? | Sind Sie ein guter Hund? | Animals are always du.
+🧑‍🎓 | ein Student in deinem Kurs | a student in your course | Hast du heute Zeit? | Haben Sie heute Zeit? | Students say du to each other, even when they have never met.
+👨‍⚕️ | dein Arzt | your doctor | Haben Sie einen Termin für mich? | Hast du einen Termin für mich? | Doctors and patients say Sie.
+👨‍👩‍👧 | deine Eltern | your parents | Kommt ihr mit? | Kommen Sie mit? | Several people you call du are ihr.
+🧑‍💼 | dein neuer Chef | your new boss | Wie geht es Ihnen? | Wie geht es dir? | At work begin with Sie and wait until the other person offers du.
+🛒 | die Verkäuferin im Supermarkt | the shop assistant in the supermarket | Wissen Sie, wo das Brot ist? | Weißt du, wo das Brot ist? | Strangers in shops are Sie.
+👴 | dein Opa | your grandpa | Wie geht es dir, Opa? | Wie geht es Ihnen, Opa? | Family is always du, at any age.
+🏋️ | ein Mann in deinem Sportverein | a man in your sports club | Machst du auch mit? | Machen Sie auch mit? | In sports clubs nearly everybody says du.
+👩‍🏫 | deine Professorin | your professor | Darf ich Sie etwas fragen? | Darf ich dich etwas fragen? | Teachers and professors are Sie.
+
+tenses
+Fußball | spielen | played football | am playing football | play football
+einen Film | sehen | watched a film | am watching a film | watch a film
+einen Kuchen | backen | baked a cake | am baking a cake | bake a cake
+ein Buch | lesen | read a book | am reading a book | read a book
+nach Hause | gehen | went home | am going home | go home
+nach Berlin | fahren | went to Berlin | am going to Berlin | go to Berlin
+lange | schlafen | slept for a long time | am sleeping for a long time | sleep for a long time
+eine Pizza | essen | ate a pizza | am eating a pizza | eat a pizza
+viel Wasser | trinken | drank a lot of water | am drinking a lot of water | drink a lot of water
+Oma | besuchen | visited Grandma | am visiting Grandma | visit Grandma
+Lena | anrufen | called Lena | am calling Lena | call Lena
+früh | aufstehen | got up early | am getting up early | get up early
+im See | schwimmen | swam in the lake | am swimming in the lake | swim in the lake
+zu Hause | bleiben | stayed at home | am staying at home | stay at home
+einen Brief | schreiben | wrote a letter | am writing a letter | write a letter
+Brot | kaufen | bought bread | am buying bread | buy bread
+Deutsch | lernen | studied German | am studying German | study German
+Musik | hören | listened to music | am listening to music | listen to music
+das Zimmer | aufräumen | tidied the room | am tidying the room | tidy the room
+viel | arbeiten | worked a lot | am working a lot | work a lot
+mit dem Hund | laufen | ran with the dog | am running with the dog | run with the dog
+in den Urlaub | fliegen | flew off on holiday | am flying off on holiday | fly off on holiday

@@ -1,0 +1,105 @@
+stage rente | der Ruhestand | Retirement | 🌻
+hello | Nie wieder Montag! Du hast jetzt Zeit für alles, was dir Freude macht. | No more Mondays! You now have time for everything you enjoy.
+home alex | Schatz, was steht heute in der Zeitung? | Darling, what is in the paper today?
+eat alex | Ich habe Spargel gekauft. Das Essen ist gleich fertig. | I have bought asparagus. The food is almost ready.
+sleep alex | Nach der Tagesschau gehen wir ins Bett. | After the evening news we are going to bed.
+work heinz | Am Stammtisch fehlt noch einer zum Skat. Kommst du? | We are one short for skat at our table. Are you coming?
+few heinz | Heute machen wir keinen Skat. Vielleicht morgen! | No skat today. Maybe tomorrow!
+recall | Skat spielen | play skat
+meal | der Spargel, - | asparagus | 🌱
+meal | der Eintopf, Eintöpfe | stew | 🍲
+meal | die Forelle, Forellen | trout | 🐟
+meal | der Sauerbraten, Sauerbraten | marinated pot roast | 🥩
+
+place garden | der Schrebergarten | 🌻 | garden | story,order retired,prep,read garden | schrebergarten
+ask heinz | Die Tomaten sind reif! Komm in den Garten! | The tomatoes are ripe! Come to the garden!
+place market | der Wochenmarkt | 🥕 | market | adjectives,shop market,pay,numbers | markt
+ask verkaeuferin | Frische Erdbeeren! Heute besonders günstig! | Fresh strawberries! Especially good value today!
+place vhs | die Volkshochschule | 🖥️ | computer,learning | signs office,compounds all,conj | vhs
+ask kursleiter | Der Computerkurs fängt gleich an. Wir warten auf Sie! | The computer course is about to start. We are waiting for you!
+place woods | der Wald | 🌲 | woods | dat,signs nature,article,read woods | pilze
+ask alex | Im Wald gibt es Pilze. Nimmst du den Korb mit? | There are mushrooms in the forest. Will you bring the basket?
+place spa | die Kur | ♨️ | body,health2 | imperative,reply doctor,plural | kur
+ask aerztin | Ihr Rücken braucht Ruhe. Ich schicke Sie zur Kur. | Your back needs rest. I am sending you to a health resort.
+place news | der Zeitungskiosk | 🗞️ | news,vote | read news,because,past | wahl
+ask nachbar | Haben Sie das schon gelesen? Kommen Sie mal an den Kiosk! | Have you read this yet? Do come over to the kiosk!
+mile garden | die Goldene Hochzeit | the golden wedding
+ask alex | Fünfzig Jahre! Alle feiern heute mit uns im Garten. | Fifty years! Everyone is celebrating with us in the garden today.
+start alex | Erinnerst du dich an alles? Dann los! | Do you remember everything? Here we go!
+pass | Auf die nächsten fünfzig Jahre! Und Emma hat eine Überraschung. | To the next fifty years! And Emma has a surprise.
+fail | Wir feiern lieber am Wochenende, dann haben alle Zeit. | We had better celebrate at the weekend, when everyone has time.
+
+words garden | In the garden
+der Garten, Gärten | garden | 🏡 | Im Garten wachsen Blumen und Tomaten. | Flowers and tomatoes grow in the garden.
+pflanzen | to plant | 🌱 | Im Herbst pflanzen wir einen Apfelbaum. | In autumn we plant an apple tree.
+gießen | to water; to pour | 🚿 | Es hat nicht geregnet, wir müssen die Blumen gießen. | It has not rained, we have to water the flowers.
+ernten | to harvest | 🧺 | Die Äpfel sind reif, wir können sie ernten. | The apples are ripe, we can harvest them.
+die Tomate, Tomaten | tomato | 🍅 | Die Tomate ist rot und kommt in den Salat. | The tomato is red and goes into the salad.
+die Wiese, Wiesen | meadow | 🌾 | Auf der Wiese stehen Kühe und fressen Gras. | Cows stand in the meadow and eat grass.
+der Zaun, Zäune | fence | 🚧 | Um den Garten steht ein Zaun aus Holz. | There is a wooden fence around the garden.
+grillen | to barbecue | 🍖 | Das Wetter ist gut, heute grillen wir Würstchen. | The weather is good, today we are barbecuing sausages.
+die Biene, Bienen | bee | 🐝 | Die Biene macht Honig. | The bee makes honey.
+
+words market | At the weekly market
+das Obst, - | fruit | 🍎 | Äpfel und Birnen sind Obst. | Apples and pears are fruit.
+die Gurke, Gurken | cucumber | 🥒 | Die Gurke ist lang und grün. | The cucumber is long and green.
+die Möhre, Möhren | carrot | 🥕 | Der Hase frisst eine Möhre. | The rabbit is eating a carrot.
+der Pilz, Pilze | mushroom | 🍄 | Dieser Pilz ist giftig, iss ihn nicht! | This mushroom is poisonous, don't eat it!
+die Wurst, Würste | sausage | 🌭 | Beim Metzger kaufe ich Wurst. | I buy sausage at the butcher's.
+der Honig, - | honey | 🍯 | Honig kommt von den Bienen und ist süß. | Honey comes from bees and is sweet.
+das Kilo, Kilos | kilo | ⚖️ | Tausend Gramm sind ein Kilo. | A thousand grams are one kilo.
+das Angebot, Angebote | offer | 🏷️ | Heute im Angebot: zwei Brote für drei Euro! | On offer today: two loaves for three euros!
+
+words computer | The computer course
+der Rechner, Rechner | computer | 🖥️ | Mein alter Rechner ist langsam, ich brauche einen neuen Computer. | My old computer is slow, I need a new one.
+die Datei, Dateien | file | 📄 | Vergiss nicht, die Datei zu speichern! | Don't forget to save the file!
+speichern | to save (a file) | 💾 | Ich speichere den Text auf dem Computer. | I am saving the text on the computer.
+löschen | to delete; to extinguish | 🗑️ | Diese E-Mail ist Werbung, ich lösche sie. | This e-mail is advertising, I am deleting it.
+der Bildschirm, Bildschirme | screen | 🖥️ | Der Bildschirm ist schwarz, ich sehe nichts. | The screen is black, I cannot see anything.
+herunter·laden | to download | ⬇️ | Ich lade die App auf mein Handy herunter. | I am downloading the app to my phone.
+
+words learning | Learning something new
+der Kurs, Kurse | course | 🎓 | Der Kurs beginnt am Montag und dauert zehn Wochen. | The course begins on Monday and lasts ten weeks.
+üben | to practise | 🎹 | Wer gut Klavier spielen will, muss viel üben. | If you want to play the piano well you have to practise a lot.
+vergessen | to forget | 🤷 | Wie heißt er? Ich habe seinen Namen vergessen. | What is he called? I have forgotten his name.
+sich erinnern | to remember | 💭 | Ich erinnere mich gern an meine Kindheit. | I like to remember my childhood.
+versuchen | to try | 🎯 | Es klappt nicht? Versuch es noch einmal! | It doesn't work? Try again!
+
+words woods | In the forest
+der Fuchs, Füchse | fox | 🦊 | Der Fuchs hat ein rotes Fell und ist schlau. | The fox has red fur and is cunning.
+der Igel, Igel | hedgehog | 🦔 | Der Igel hat viele Stacheln. | The hedgehog has many spines.
+das Eichhörnchen, Eichhörnchen | squirrel | 🐿️ | Das Eichhörnchen sammelt Nüsse. | The squirrel collects nuts.
+das Reh, Rehe | roe deer | 🦌 | Das Reh lebt im Wald und hat große, braune Augen. | The deer lives in the forest and has big brown eyes.
+sammeln | to collect | 🧺 | Im Herbst sammeln wir Pilze. | In autumn we collect mushrooms.
+der Korb, Körbe | basket | 🧺 | Die Pilze lege ich in den Korb. | I put the mushrooms in the basket.
+die Luft, - | air | 💨 | Mach das Fenster auf, ich brauche frische Luft! | Open the window, I need fresh air!
+ruhig | calm, quiet | 🧘 | Hier gibt es keine Autos, es ist ganz ruhig. | There are no cars here, it is very quiet.
+
+words body | The body
+der Rücken, Rücken | back | 🧍 | Ich habe schwer getragen, jetzt tut mir der Rücken weh. | I carried heavy things, now my back hurts.
+das Knie, Knie | knee | 🦵 | Beim Treppensteigen tut mir das Knie weh. | My knee hurts when I climb stairs.
+das Herz, Herzen | heart | ❤️ | Mein Herz schlägt schnell. | My heart is beating fast.
+der Arm, Arme | arm | 💪 | An jedem Arm ist eine Hand. | There is a hand on each arm.
+das Bein, Beine | leg | 🦵 | Er hat sich das Bein gebrochen und kann nicht laufen. | He has broken his leg and cannot walk.
+
+words health2 | Resting
+sich aus·ruhen | to rest | 🛌 | Du hast viel gearbeitet, jetzt musst du dich ausruhen. | You have worked a lot, now you must rest.
+sich bewegen | to move | 🤸 | Wer sich viel bewegt, bleibt gesund. | People who move a lot stay healthy.
+die Übung, Übungen | exercise | 🧘 | Diese Übung ist gut für den Rücken. | This exercise is good for the back.
+auf·hören | to stop | ✋ | Sie rauchen zu viel, hören Sie damit auf! | You smoke too much, stop it!
+stark | strong | 🏋️ | Er kann hundert Kilo heben, er ist stark. | He can lift a hundred kilos, he is strong.
+
+words news | In the newspaper
+die Zeitung, Zeitungen | newspaper | 📰 | Morgens lese ich die Zeitung. | I read the newspaper in the morning.
+der Krieg, Kriege | war | 🪖 | 1945 war der Krieg zu Ende. | The war was over in 1945.
+der Frieden, - | peace | 🕊️ | Nach dem Krieg kam endlich der Frieden. | After the war peace came at last.
+die Umwelt, - | environment | 🌍 | Plastik ist schlecht für die Umwelt. | Plastic is bad for the environment.
+passieren | to happen | 💥 | Hier ist Polizei. Was ist denn passiert? | There are police here. What has happened?
+gestern | yesterday | ⏪ | Heute ist Montag, gestern war Sonntag. | Today is Monday, yesterday was Sunday.
+
+words vote | Politics
+wählen | to vote; to choose | 🗳️ | Ab achtzehn Jahren darf man wählen. | You may vote from the age of eighteen.
+die Regierung, Regierungen | government | 🏛️ | Die Regierung macht ein neues Gesetz. | The government is making a new law.
+das Gesetz, Gesetze | law | ⚖️ | Das ist verboten, so steht es im Gesetz. | That is forbidden, the law says so.
+das Recht, Rechte | right; law | 📜 | Jedes Kind hat ein Recht auf Schule. | Every child has a right to go to school.
+die Freiheit, Freiheiten | freedom | 🗽 | 1989 fiel die Mauer und die Menschen hatten ihre Freiheit. | In 1989 the wall fell and people had their freedom.

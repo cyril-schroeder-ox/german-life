@@ -1,0 +1,86 @@
+stage gross | die Großeltern | Grandparents | 👵
+hello | Emma hat ein Kind! Dein Enkel heißt Paul. | Emma has a child! Your grandson is called Paul.
+home alex | Paul kommt heute zu Besuch! Ich freue mich so. | Paul is coming to visit today! I am so happy.
+eat alex | Komm essen! Es gibt Suppe wie früher bei deiner Oma. | Come and eat! There is soup like your grandma used to make.
+sleep alex | Das war ein langer, schöner Tag. Schlaf gut! | That was a long, lovely day. Sleep well!
+work paul | Spielst du mit mir Karten? Du gewinnst immer! | Will you play cards with me? You always win!
+few paul | Ich will jetzt lieber raus in den Garten! | I would rather go out into the garden now!
+recall | mit Paul Karten spielen | play cards with Paul
+meal | die Nudelsuppe, Nudelsuppen | noodle soup | 🍜
+meal | die Kartoffelpuffer, pl | potato pancakes | 🥔
+meal | der Grießbrei, - | semolina pudding | 🥣
+meal | die Klöße, pl | dumplings | 🥟
+
+place tale | die Märchenstunde | 📖 | tale | read tales,past,story,song entchen | grimm
+ask paul | Erzählst du mir ein Märchen? Bitte, bitte! | Will you tell me a fairy tale? Please, please!
+place cake | die Konditorei | 🍰 | cake | cook kirsch,shop cafe,article | kaffeekuchen
+ask gisela | Im Café gibt es Schwarzwälder Kirschtorte. Kommst du? | There is Black Forest gateau at the café. Are you coming?
+place grave | der Friedhof | 🕯️ | farewell | past,read farewell,order late | friedhof
+ask alex | Heute gehen wir zum Friedhof und bringen Oma Blumen. | Today we are going to the cemetery to bring Grandma flowers.
+place school | der Schultag | 🎒 | thentoday | tense,because,plural,sums | schultuete
+ask emma | Paul kommt heute in die Schule! Kommt ihr zur Feier? | Paul is starting school today! Are you coming to the ceremony?
+place easter | das Ostereiersuchen | 🐣 | easter | prep,memory,read feast | ostern
+ask paul | Der Osterhase war da! Hilfst du mir suchen? | The Easter bunny has been! Will you help me look?
+place photo | das Fotostudio | 📷 | remember | chat enkel,adjectives,compounds all | generation
+ask emma | Wir machen heute ein Familienfoto. Zieht euch etwas Schönes an! | We are taking a family photo today. Put on something nice!
+mile home | das Fotoalbum | the photo album
+ask alex | Schau mal, unser altes Fotoalbum! Setz dich zu mir. | Look, our old photo album! Sit down with me.
+start alex | So viele Bilder, so viele Wörter! | So many pictures, so many words!
+pass | Es war ein schönes Leben. | It has been a beautiful life.
+fail | Morgen schauen wir noch mehr Bilder an. | Tomorrow we will look at more pictures.
+
+words tale | Fairy tales
+Es war einmal | once upon a time | 📖 | Es war einmal eine Prinzessin, die lebte in einem Schloss. | Once upon a time there was a princess who lived in a castle.
+der Wolf, Wölfe | wolf | 🐺 | Der böse Wolf wollte die Großmutter fressen. | The bad wolf wanted to eat the grandmother.
+die Hexe, Hexen | witch | 🧙 | Im Lebkuchenhaus wohnte eine böse Hexe. | A wicked witch lived in the gingerbread house.
+der Zwerg, Zwerge | dwarf | 🧔 | Schneewittchen wohnte bei den sieben Zwergen. | Snow White lived with the seven dwarfs.
+die Prinzessin, Prinzessinnen | princess | 👸 | Der Prinz küsste die Prinzessin. | The prince kissed the princess.
+der Frosch, Frösche | frog | 🐸 | Der Frosch war in Wahrheit ein Prinz. | The frog was in truth a prince.
+böse | bad, evil; angry | 😈 | Die böse Hexe sperrte Hänsel ein. | The wicked witch locked Hansel up.
+erzählen | to tell (a story) | 🗣️ | Oma erzählt mir eine Geschichte. | Grandma is telling me a story.
+sterben | to die | 🥀 | Und wenn sie nicht gestorben sind, dann leben sie noch heute. | And if they have not died, they are still living today.
+
+words cake | Coffee and cake
+die Torte, Torten | cream cake, gateau | 🎂 | Zum Geburtstag gibt es eine große Torte mit Kerzen. | For the birthday there is a big cake with candles.
+das Stück, Stücke | piece | 🍰 | Ich nehme nur ein kleines Stück Kuchen. | I will only have a small piece of cake.
+der Tee, Tees | tea | 🍵 | In Ostfriesland trinkt man viel Tee. | People drink a lot of tea in East Frisia.
+der Zucker, - | sugar | 🍚 | Nehmen Sie Milch und Zucker in den Kaffee? | Do you take milk and sugar in your coffee?
+genießen | to enjoy | 😌 | Die Sonne scheint und wir genießen den Tag. | The sun is shining and we are enjoying the day.
+gemütlich | cosy | 🛋️ | Eine Kerze, eine Decke und Tee: So ist es gemütlich. | A candle, a blanket and tea: that is cosy.
+
+words farewell | Saying farewell
+das Grab, Gräber | grave | 🪦 | Auf dem Grab liegen frische Blumen. | There are fresh flowers on the grave.
+der Tod, Tode | death | 🖤 | Nach dem Tod seiner Frau war er sehr allein. | After the death of his wife he was very lonely.
+trauern | to grieve | 🥀 | Die Familie trauert um den Großvater. | The family is grieving for the grandfather.
+das Leben, Leben | life | 🌳 | Das Leben ist schön, aber kurz. | Life is beautiful but short.
+die Ruhe, - | peace, quiet | 🕊️ | Auf dem Friedhof ist es still, hier findet man Ruhe. | It is still in the cemetery, one finds peace here.
+herzliches Beileid | my deepest sympathy | 🤝 | Ihr Mann ist gestorben? Mein herzliches Beileid. | Your husband has died? My deepest sympathy.
+
+words thentoday | Then and now
+früher | in the past; earlier | ⏪ | Früher gab es kein Internet. | There was no internet in the past.
+heutzutage | nowadays | 📱 | Heutzutage hat fast jedes Kind ein Handy. | Nowadays almost every child has a phone.
+jung | young | 🧒 | Mit zwanzig ist man noch jung. | At twenty you are still young.
+alt | old | 🧓 | Mit neunzig ist man alt. | At ninety you are old.
+damals | back then | 🎞️ | 1960 war alles anders. Damals hatten wir kein Telefon. | In 1960 everything was different. Back then we had no telephone.
+das Jahrhundert, Jahrhunderte | century | ⏳ | Hundert Jahre sind ein Jahrhundert. | A hundred years are a century.
+sich verändern | to change | 🦋 | Die Stadt hat sich sehr verändert, alles ist neu. | The town has changed a lot, everything is new.
+gleich | same; in a moment | ⚖️ | Beide Hosen sind blau, sie haben die gleiche Farbe. | Both pairs of trousers are blue, they are the same colour.
+
+words easter | Easter
+Ostern | Easter | 🐣 | An Ostern suchen die Kinder bunte Eier. | At Easter the children look for coloured eggs.
+der Osterhase, Osterhasen, -n | Easter bunny | 🐰 | Der Osterhase versteckt die Eier im Garten. | The Easter bunny hides the eggs in the garden.
+das Nest, Nester | nest | 🪺 | Die Vögel bauen ein Nest im Baum. | The birds are building a nest in the tree.
+das Lamm, Lämmer | lamb | 🐑 | Das Lamm ist das Kind vom Schaf. | The lamb is the sheep's child.
+färben | to dye, to colour | 🎨 | Vor Ostern färben wir Eier rot, gelb und blau. | Before Easter we dye eggs red, yellow and blue.
+überraschen | to surprise | 🎁 | Sag nichts, wir wollen Paul mit einem Geschenk überraschen! | Say nothing, we want to surprise Paul with a present!
+
+words remember | Remembering
+der Enkel, Enkel | grandson | 👦 | Der Sohn meiner Tochter ist mein Enkel. | My daughter's son is my grandson.
+die Enkelin, Enkelinnen | granddaughter | 👧 | Die Tochter meiner Tochter ist meine Enkelin. | My daughter's daughter is my granddaughter.
+die Erinnerung, Erinnerungen | memory | 📷 | Dieses Foto ist eine schöne Erinnerung an den Urlaub. | This photo is a lovely memory of the holiday.
+die Kindheit, - | childhood | 🧸 | In meiner Kindheit wohnten wir auf dem Land. | In my childhood we lived in the country.
+die Jugend, - | youth | 🎧 | In meiner Jugend war ich oft im Kino. | In my youth I often went to the cinema.
+dankbar | grateful | 🙏 | Ihr habt mir so viel geholfen, ich bin euch dankbar. | You have helped me so much, I am grateful to you.
+stolz | proud | 🏅 | Paul hat gute Noten, wir sind stolz auf ihn. | Paul has good marks, we are proud of him.
+sich freuen | to be happy, to look forward | 😊 | Ich freue mich auf deinen Besuch. | I am looking forward to your visit.
+zusammen | together | 👨‍👩‍👧‍👦 | An Weihnachten sitzt die ganze Familie zusammen. | The whole family sits together at Christmas.

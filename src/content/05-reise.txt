@@ -1,0 +1,101 @@
+stage reise | die Reise | Travelling | 🧳
+hello | Du nimmst deinen Rucksack und reist ein Jahr lang durch Deutschland, Österreich und die Schweiz. | You take your rucksack and travel through Germany, Austria and Switzerland for a year.
+home wirt | Willkommen in der Jugendherberge! Haben Sie gut geschlafen? | Welcome to the youth hostel! Did you sleep well?
+eat wirt | Das Abendessen ist fertig. Es gibt Knödel! | Dinner is ready. There are dumplings!
+sleep wirt | Ab zweiundzwanzig Uhr ist hier Nachtruhe. | It is quiet time here from ten in the evening.
+work wirt | Möchten Sie sich an den Tisch setzen und Karten spielen? | Would you like to sit down at the table and play cards?
+few wirt | Schauen Sie sich erst einmal die Stadt an! | Have a look at the town first!
+recall | Karten spielen | play cards
+meal | die Knödel, pl | dumplings | 🥟
+meal | die Käsespätzle, pl | noodles with cheese | 🧀
+meal | die Rösti, - | fried grated potatoes | 🥔
+meal | der Kaiserschmarrn, - | shredded pancake | 🥞
+
+place rail | der Bahnhof | 🚉 | rail | train,clock,signs rail | bahn
+ask schaffner | Ihr Zug fährt heute von einem anderen Gleis. Kommen Sie schnell! | Your train leaves from a different platform today. Come quickly!
+place info | die Touristeninformation | ℹ️ | town | way,read towns,dusie | dialekt
+ask info | Suchen Sie etwas? Ich habe einen Stadtplan für Sie! | Are you looking for something? I have a map of the town for you!
+place inn | das Wirtshaus | 🍺 | menu,polite | menu inn,pay,cases | trinkgeld
+ask kellner | Hier ist noch ein Tisch frei. Kommen Sie rein! | There is a free table here. Come in!
+place castle | das Schloss | 🏰 | sights | story,read sights,order travel,compounds town | schloesser
+ask info | Die Führung durch das Schloss beginnt in zehn Minuten! | The tour of the castle starts in ten minutes!
+place alps | die Berge | 🏔️ | nature | perfect,signs nature,conj,prep | huette
+ask wanderer | Grüß Gott! Heute ist gutes Wetter für die Berge. | Hello! The weather is good for the mountains today.
+place chemist | die Apotheke | 💊 | help | reply help,dat,dusie | apotheke
+ask apotheker | Geht es Ihnen nicht gut? Kommen Sie zu mir in die Apotheke. | Are you not well? Come and see me at the pharmacy.
+mile rail | die Heimreise | the journey home
+ask schaffner | Der letzte Zug nach Hause wartet. Bitte einsteigen! | The last train home is waiting. All aboard!
+start schaffner | Die Fahrkarten, bitte! Und ein paar Fragen habe ich auch. | Tickets, please! And I have a few questions too.
+pass | Eine gute Fahrt! Zu Hause wartet eine Arbeit auf Sie. | Have a good journey! A job is waiting for you at home.
+fail | Sie bleiben besser noch ein paar Tage hier. | You had better stay here for a few more days.
+
+words rail | At the station
+der Zug, Züge | train | 🚆 | Der Zug nach München fährt von Gleis 4. | The train to Munich leaves from platform 4.
+das Gleis, Gleise | platform, track | 🛤️ | Der Zug steht heute auf Gleis sieben. | The train is on platform seven today.
+die Fahrkarte, Fahrkarten | ticket (for a journey) | 🎫 | Ohne Fahrkarte darf man nicht mit dem Zug fahren. | You may not take the train without a ticket.
+die Verspätung, Verspätungen | delay | ⏱️ | Der Zug kommt später, er hat zwanzig Minuten Verspätung. | The train is coming later, it is twenty minutes late.
+ab·fahren | to depart | 🚄 | Der Zug fährt um acht Uhr ab. | The train departs at eight.
+an·kommen | to arrive | 🏁 | Wann kommen wir in Hamburg an? Um zehn. | When do we arrive in Hamburg? At ten.
+um·steigen | to change (trains) | 🔁 | Es gibt keinen direkten Zug, wir müssen in Köln umsteigen. | There is no direct train, we have to change in Cologne.
+ein·steigen | to get on | 🚪 | Der Zug fährt gleich los. Bitte einsteigen! | The train is about to leave. All aboard!
+aus·steigen | to get off | 👣 | Wir sind da, hier steigen wir aus. | We are there, this is where we get off.
+der Koffer, Koffer | suitcase | 🧳 | Für die Reise packe ich einen Koffer. | I am packing a suitcase for the journey.
+
+words town | Finding the way
+die Straße, Straßen | street, road | 🛣️ | Die Autos fahren auf der Straße. | The cars drive on the road.
+die Brücke, Brücken | bridge | 🌉 | Über den Fluss führt eine alte Brücke. | An old bridge crosses the river.
+das Rathaus, Rathäuser | town hall | 🏛️ | Im Rathaus arbeitet der Bürgermeister. | The mayor works in the town hall.
+die Kirche, Kirchen | church | ⛪ | Am Sonntag läuten die Glocken der Kirche. | The church bells ring on Sunday.
+die Haltestelle, Haltestellen | stop (bus, tram) | 🚏 | Der Bus hält an der Haltestelle. | The bus stops at the bus stop.
+der Stadtplan, Stadtpläne | town map | 🗺️ | Auf dem Stadtplan sehe ich alle Straßen. | I can see all the streets on the map.
+weit | far | | Zu Fuß ist es zu weit, wir nehmen den Bus. | It is too far to walk, we will take the bus.
+suchen | to look for | 🔍 | Entschuldigung, ich suche den Bahnhof. | Excuse me, I am looking for the station.
+finden | to find | 🔎 | Wo ist mein Schlüssel? Ich kann ihn nicht finden! | Where is my key? I cannot find it!
+zu Fuß | on foot | 🚶 | Ich habe kein Auto, ich gehe zu Fuß. | I have no car, I go on foot.
+
+words menu | In the restaurant
+die Speisekarte, Speisekarten | menu | 📜 | Ich möchte bestellen. Haben Sie eine Speisekarte? | I would like to order. Do you have a menu?
+bestellen | to order | 🙋 | Der Kellner kommt. Was möchtest du bestellen? | The waiter is coming. What would you like to order?
+das Bier, Biere | beer | 🍺 | Auf dem Oktoberfest trinkt man viel Bier. | People drink a lot of beer at the Oktoberfest.
+der Wein, Weine | wine | 🍷 | Aus Trauben macht man Wein. | Wine is made from grapes.
+die Rechnung, Rechnungen | bill | 🧾 | Wir möchten bezahlen. Die Rechnung, bitte! | We would like to pay. The bill, please!
+das Trinkgeld, Trinkgelder | tip | 🪙 | Der Kellner war nett, er bekommt Trinkgeld. | The waiter was nice, he gets a tip.
+der Löffel, Löffel | spoon | 🥄 | Suppe isst man mit einem Löffel. | You eat soup with a spoon.
+die Gabel, Gabeln | fork | 🍴 | Spaghetti isst man mit der Gabel. | You eat spaghetti with a fork.
+das Messer, Messer | knife | 🔪 | Mit dem Messer schneide ich das Fleisch. | I cut the meat with the knife.
+
+words polite | Being polite
+Guten Tag | good day, hello | 👋 | Guten Tag, Herr Becker! Wie geht es Ihnen? | Good day, Mr Becker! How are you?
+bitte | please; you're welcome | 🙏 | Einen Kaffee, bitte! | A coffee, please!
+danke | thank you | 💐 | Hier ist Ihr Kaffee. Danke schön! | Here is your coffee. Thank you!
+Entschuldigung | excuse me; sorry | 🙇 | Entschuldigung, wo ist hier die Toilette? | Excuse me, where is the toilet here?
+Auf Wiedersehen | goodbye | 🚶 | Ich muss jetzt gehen. Auf Wiedersehen! | I have to go now. Goodbye!
+
+words sights | Sights
+das Museum, Museen | museum | 🖼️ | Im Museum hängen viele berühmte Bilder. | Many famous pictures hang in the museum.
+die Führung, Führungen | guided tour | 🚩 | Bei der Führung erklärt uns eine Frau das Schloss. | On the tour a woman explains the castle to us.
+der Eintritt, Eintritte | admission | 🎟️ | Der Eintritt kostet zwölf Euro, für Kinder ist er frei. | Admission costs twelve euros, it is free for children.
+der König, Könige | king | 👑 | Der König wohnte in einem großen Schloss. | The king lived in a big castle.
+der Turm, Türme | tower | 🗼 | Vom Turm kann man die ganze Stadt sehen. | You can see the whole town from the tower.
+die Mauer, Mauern | wall (outside) | 🧱 | Bis 1989 stand in Berlin eine Mauer. | Until 1989 a wall stood in Berlin.
+geöffnet | open | 🟢 | Das Museum ist von neun bis siebzehn Uhr geöffnet. | The museum is open from nine to five.
+geschlossen | closed | 🔒 | Montags ist das Museum geschlossen. | The museum is closed on Mondays.
+
+words nature | In the mountains
+der Berg, Berge | mountain | ⛰️ | Die Zugspitze ist der höchste Berg in Deutschland. | The Zugspitze is the highest mountain in Germany.
+der Wald, Wälder | forest | 🌲 | Im Wald stehen viele Bäume. | There are many trees in the forest.
+der Fluss, Flüsse | river | 🏞️ | Der Rhein ist ein langer Fluss. | The Rhine is a long river.
+das Meer, Meere | sea | 🌊 | Das Wasser im Meer ist salzig. | The water in the sea is salty.
+wandern | to hike | 🥾 | Am Wochenende wandern wir auf einen Berg. | At the weekend we hike up a mountain.
+der Weg, Wege | path, way | 🛤️ | Dieser Weg führt durch den Wald. | This path leads through the forest.
+das Wetter, - | weather | 🌤️ | Morgen wird das Wetter gut, die Sonne scheint. | The weather will be good tomorrow, the sun will shine.
+das Gewitter, Gewitter | thunderstorm | ⛈️ | Bei einem Gewitter blitzt und donnert es. | In a thunderstorm there is lightning and thunder.
+
+words help | When you need help
+Hilfe | help | 🆘 | Hilfe! Ich kann nicht schwimmen! | Help! I cannot swim!
+krank | ill | 🤒 | Ich habe Fieber, ich bin krank. | I have a temperature, I am ill.
+die Schmerzen, pl | pain | 🤕 | Mein Kopf tut weh. Haben Sie etwas gegen Schmerzen? | My head hurts. Do you have something for pain?
+die Tablette, Tabletten | pill, tablet | 💊 | Nehmen Sie morgens und abends eine Tablette. | Take one tablet in the morning and one in the evening.
+die Polizei, - | police | 👮 | Jemand hat mein Geld gestohlen! Ruf die Polizei! | Somebody has stolen my money! Call the police!
+stehlen | to steal | 🦹 | Pass auf deine Tasche auf, hier wird viel gestohlen. | Watch your bag, a lot gets stolen here.
+der Unfall, Unfälle | accident | 🚑 | Zwei Autos hatten einen Unfall. | Two cars had an accident.

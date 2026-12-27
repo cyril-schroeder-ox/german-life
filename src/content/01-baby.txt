@@ -1,0 +1,93 @@
+stage baby | das Baby | Baby | 👶
+hello | Hallo, kleines Baby! | Hello, little baby!
+
+words people | Family
+die Mama, Mamas | mum | 👩 | Mama hat ihr Baby lieb. | Mum loves her baby.
+der Papa, Papas | dad | 👨 | Papa ist ein Mann und mein Vater. | Dad is a man and my father.
+die Oma, Omas | grandma | 👵 | Mamas Mutter ist meine Oma. | Mum's mother is my grandma.
+der Opa, Opas | grandpa | 👴 | Opa ist alt und hat weiße Haare. | Grandpa is old and has white hair.
+das Baby, Babys | baby | 👶 | Das Baby ist noch ganz klein. | The baby is still very small.
+
+words body | Body
+der Kopf, Köpfe | head | 👤 | Der Hut sitzt auf dem Kopf. | The hat sits on the head.
+die Hand, Hände | hand | ✋ | Eine Hand hat fünf Finger. | A hand has five fingers.
+der Fuß, Füße | foot | 🦶 | Der Fuß kommt in den Schuh. | The foot goes into the shoe.
+das Auge, Augen | eye | 👁️ | Mit dem Auge kann ich sehen. | With my eye I can see.
+die Nase, Nasen | nose | 👃 | Die Nase ist mitten im Gesicht. | The nose is in the middle of the face.
+der Mund, Münder | mouth | 👄 | Mit dem Mund esse ich. | I eat with my mouth.
+das Ohr, Ohren | ear | 👂 | Mit dem Ohr kann ich hören. | With my ear I can hear.
+der Bauch, Bäuche | tummy | 🫃 | Ich habe viel gegessen, mein Bauch ist voll. | I have eaten a lot, my tummy is full.
+
+words food | Food
+das Wasser, - | water | 💧 | Wasser kommt aus dem Hahn. | Water comes out of the tap.
+die Milch, - | milk | 🥛 | Die Milch kommt von der Kuh. | Milk comes from the cow.
+das Brot, Brote | bread | 🍞 | Der Bäcker macht das Brot. | The baker makes the bread.
+der Apfel, Äpfel | apple | 🍎 | Der Apfel ist rund und rot. | The apple is round and red.
+die Banane, Bananen | banana | 🍌 | Die Banane ist lang und gelb. | The banana is long and yellow.
+das Ei, Eier | egg | 🥚 | Das Ei kommt vom Huhn. | The egg comes from the hen.
+der Käse, - | cheese | 🧀 | Der Käse hat Löcher. | The cheese has holes.
+die Kartoffel, Kartoffeln | potato | 🥔 | Aus einer Kartoffel macht man Pommes. | Chips are made from a potato.
+
+words home | At home
+der Tisch, Tische | table | | Das Essen steht auf dem Tisch. | The food is on the table.
+der Stuhl, Stühle | chair | 🪑 | Ich sitze auf dem Stuhl. | I am sitting on the chair.
+die Lampe, Lampen | lamp | 💡 | Es ist dunkel. Mach bitte die Lampe an! | It is dark. Please turn on the lamp!
+die Tür, Türen | door | 🚪 | Es klingelt. Papa öffnet die Tür. | The bell rings. Dad opens the door.
+das Fenster, Fenster | window | 🪟 | Ich sehe aus dem Fenster in den Garten. | I look out of the window into the garden.
+der Fernseher, Fernseher | television | 📺 | Opa sieht einen Film im Fernseher. | Grandpa is watching a film on the television.
+der Ball, Bälle | ball | ⚽ | Der Ball ist rund. Wirf ihn zu mir! | The ball is round. Throw it to me!
+das Buch, Bücher | book | 📖 | Oma liest ein Buch vor. | Grandma is reading a book aloud.
+die Blume, Blumen | flower | 🌷 | Die Blume braucht Wasser und Sonne. | The flower needs water and sun.
+die Schuhe, pl | shoes | 👟 | Zieh deine Schuhe an, wir gehen raus! | Put your shoes on, we are going out!
+die Tasse, Tassen | cup | ☕ | Mama trinkt eine Tasse Kaffee. | Mum is drinking a cup of coffee.
+das Bett, Betten | bed | 🛏️ | Das Baby schläft im Bett. | The baby sleeps in the bed.
+die Küche, Küchen | kitchen | 🍳 | Papa kocht in der Küche. | Dad is cooking in the kitchen.
+die Toilette, Toiletten | toilet | 🚽 | Ich muss mal auf die Toilette. | I need to go to the toilet.
+die Badewanne, Badewannen | bathtub | 🛁 | Das Wasser in der Badewanne ist warm. | The water in the bathtub is warm.
+die Bauklötze, pl | building blocks | 🧱 | Aus Bauklötzen baue ich ein Haus. | I build a house out of blocks.
+das Spielzeug, - | toys | 🧸 | Der Teddy ist mein liebstes Spielzeug. | The teddy is my favourite toy.
+
+words animals | Animals
+der Hund, Hunde | dog | 🐶 | Der Hund macht wau wau. | The dog goes woof woof.
+die Katze, Katzen | cat | 🐱 | Die Katze macht miau. | The cat goes meow.
+die Kuh, Kühe | cow | 🐮 | Die Kuh macht muh und gibt uns Milch. | The cow goes moo and gives us milk.
+das Schwein, Schweine | pig | 🐷 | Das Schwein ist rosa und macht oink. | The pig is pink and goes oink.
+das Pferd, Pferde | horse | 🐴 | Auf dem Pferd kann man reiten. | You can ride on the horse.
+der Vogel, Vögel | bird | 🐦 | Der Vogel fliegt und singt. | The bird flies and sings.
+der Fisch, Fische | fish | 🐟 | Der Fisch schwimmt im Wasser. | The fish swims in the water.
+das Huhn, Hühner | hen | 🐔 | Das Huhn legt ein Ei. | The hen lays an egg.
+die Ente, Enten | duck | 🦆 | Die Ente schwimmt auf dem See. | The duck swims on the lake.
+der Hase, Hasen, -n | hare, bunny | 🐰 | Der Hase hat lange Ohren. | The bunny has long ears.
+
+words sky | Outside
+die Sonne, Sonnen | sun | ☀️ | Am Tag scheint die Sonne. | The sun shines by day.
+der Mond, Monde | moon | 🌙 | In der Nacht sieht man den Mond. | At night you can see the moon.
+der Stern, Sterne | star | ⭐ | Ein kleiner Stern leuchtet am Himmel. | A little star is shining in the sky.
+der Regen, - | rain | 🌧️ | Bei Regen werden wir nass. | We get wet in the rain.
+der Schnee, - | snow | ❄️ | Im Winter liegt weißer Schnee. | In winter there is white snow.
+der Baum, Bäume | tree | 🌳 | Der Baum hat grüne Blätter. | The tree has green leaves.
+das Haus, Häuser | house | 🏠 | Wir wohnen in einem Haus. | We live in a house.
+das Auto, Autos | car | 🚗 | Das Auto fährt auf der Straße. | The car drives on the road.
+
+words clothes | Clothes
+die Mütze, Mützen | woolly hat | 🧢 | Es ist kalt. Setz deine Mütze auf! | It is cold. Put your hat on!
+die Hose, Hosen | trousers | 👖 | Die Hose hat zwei Beine. | The trousers have two legs.
+die Socke, Socken | sock | 🧦 | Die Socke ist für den Fuß. | The sock is for the foot.
+die Jacke, Jacken | jacket | 🧥 | Draußen ist es kalt, zieh die Jacke an! | It is cold outside, put the jacket on!
+das Kleid, Kleider | dress | 👗 | Lena trägt ein schönes Kleid. | Lena is wearing a pretty dress.
+der Handschuh, Handschuhe | glove | 🧤 | Ein Handschuh hält die Hand warm. | A glove keeps the hand warm.
+
+words acts | Doing and feeling
+essen | to eat | 🍽️ | Das Baby will einen Apfel essen. | The baby wants to eat an apple.
+trinken | to drink | 🥤 | Das Baby möchte Milch trinken. | The baby would like to drink milk.
+schlafen | to sleep | 😴 | Leise, die Katze schläft! | Quiet, the cat is sleeping!
+spielen | to play | 🤹 | Die Kinder spielen mit dem Ball. | The children play with the ball.
+lachen | to laugh | 😄 | Opa macht Quatsch und alle lachen. | Grandpa fools around and everyone laughs.
+weinen | to cry | 😭 | Das Baby ist traurig und weint. | The baby is sad and is crying.
+groß | big | 🐘 | Ein Elefant ist sehr groß. | An elephant is very big.
+klein | small | 🐁 | Eine Maus ist sehr klein. | A mouse is very small.
+müde | tired | 🥱 | Ich bin müde und will ins Bett. | I am tired and want to go to bed.
+kalt | cold | 🥶 | Das Eis ist kalt. | The ice cream is cold.
+heiß | hot | 🥵 | Vorsicht, die Suppe ist heiß! | Careful, the soup is hot!
+ja | yes | 👍 | Möchtest du ein Eis? Ja, gern! | Would you like an ice cream? Yes, please!
+nein | no | 👎 | Bist du müde? Nein, ich will spielen! | Are you tired? No, I want to play!

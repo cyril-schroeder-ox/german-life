@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lebenslauf</title>
+<meta name="claude:search" content="A life simulation game for learning German from zero. The player starts as a baby at home, goes to school, studies, travels, works, marries and grows old in a German town, reading everything in German and tapping any word for its meaning and forms.">
+<style>
+@@include style.css
+</style></head><body>
+<div id="load"><div class="town"><b>Lebenslauf</b></div></div>
+<canvas id="world" aria-label="Street"></canvas>
+<div id="top"><div id="clock"></div><div id="needs"></div></div>
+<div id="task" hidden></div>
+<div id="dock"><button id="bgm" aria-label="Games"></button><button id="bbk" aria-label="Book"></button></div>
+<div id="scene"><canvas id="art" aria-hidden="true"></canvas><button id="leave" class="ic close" aria-label="Leave"></button><i id="rbar" hidden><u></u></i><div id="body"></div></div>
+<div id="dim"></div><div id="sheet" role="dialog"></div><div id="pop" role="dialog"></div><div id="toasts" role="status"></div>
+<script>{
+const DICT=__DICT__,FORMS=__FORMS__,SEP=__SEP__,DATA=__DATA__,LANGS=__LANGS__;
+@@include js/01-base.js
+@@include js/02-german.js
+@@include js/03-words.js
+@@include js/04-world.js
+@@include js/05-walk.js
+@@include js/06-ui.js
+@@include js/07-life.js
+@@include js/08-games.js
+@@include js/09-baby.js
+@@include js/10-streets.js
+@@include js/11-recall.js
+@@include js/12-book.js
+@@include js/99-boot.js
+}</script>
+</body></html>

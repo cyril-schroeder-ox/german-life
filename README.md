@@ -1,0 +1,34 @@
+# Lebenslauf
+
+A life simulation game for learning German from zero. You start as a baby at home, go to school, study, travel, work, marry, raise children and grow old in a German town. Everything people say and every sign is in German; tap a word for its meaning, gender, forms and an example.
+
+- Ten stages of life with their own street, about 60 words each and 31 kinds of games: der/die/das, cases, word order, separable verbs, compound words, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
+- A stage ends when 85% of its words were read right on two days in the game. Words come back after ten minutes, then one, three, seven, sixteen, thirty-five and ninety days.
+- Works offline once opened. Progress is kept on the device.
+
+## Build and test
+
+    node src/build.mjs        # writes index.html, sw.js, manifest, fonts, icons and dist/claude/
+    node src/build.mjs -v     # also lists forms that belong to two words
+    node tests/run.mjs        # a bot plays a whole life and every game (needs Playwright)
+
+The build works out every form of every word (`src/forms.mjs`) and fails when a word in any text has no entry.
+
+## Content
+
+Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for comments.
+
+| File | Holds |
+|---|---|
+| `01`–`10` | one stage each: `place key \| German \| picture \| word groups \| games \| note`, then `words group \| title` with `noun, plural \| English \| picture \| sentence \| English` |
+| `20-shops` | shops, menus, rubbish |
+| `21-grammar` | gap sentences `Ich sehe [den] Hund. \| English \| right, wrong, wrong \| why`, word order, compounds, du/Sie |
+| `22-texts` | signs, reading texts, chats, replies, songs, recipes (the first answer is the right one) |
+| `23-notes`, `24-guide` | culture notes, grammar pages |
+| `90-glossary` | all other words: `word \| English \| extra forms` |
+
+A form that could be two words is marked: `Wagen{Wagen}`. Separable verbs are written `auf·stehen`. German inside the code goes through `W('…')` so that the build can check it.
+
+Explanations go through `t('English')`; a file `src/lang/es.json` with `{"English": "Español"}` adds a language.
+
+Font: Barlow, SIL Open Font License (`src/assets/OFL.txt`).

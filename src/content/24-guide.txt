@@ -1,0 +1,151 @@
+# Grammar pages of the book. _…_ marks German; a line with | is a row of a table.
+guide gender | der, die, das | der, die or das? | 🔵
+Every noun has a gender: _der_ (masculine), _die_ (feminine) or _das_ (neuter). It belongs to the word, not to the thing: _der Löffel_, _die Gabel_, _das Messer_. Learn each noun together with its article.
+The ending often tells you:
+-ung, -heit, -keit, -schaft, -tät, -ion | _die_ | _die Wohnung_, _die Freundschaft_
+-e (most of them) | _die_ | _die Lampe_, _die Blume_
+-chen, -lein | _das_ | _das Mädchen_
+-um, -ment | _das_ | _das Museum_
+-er for a man or a tool | _der_ | _der Lehrer_, _der Fernseher_
+Days, months, seasons, weather | _der_ | _der Montag_, _der Sommer_, _der Regen_
+A long word takes the gender of its last part: _die Hand_ + _der Schuh_ = _der Handschuh_.
+
+guide plural | eins, zwei, viele | Plurals | 👯
+In the plural every noun has the article _die_. There are five common ways to form it:
+-e, often with dots | _der Tisch_ | _die Tische_
+-er, usually with dots | _das Haus_ | _die Häuser_
+-n or -en, for most _die_ words | _die Lampe_ | _die Lampen_
+-s, for borrowed words | _das Auto_ | _die Autos_
+nothing, for many words in -er and -el | _der Lehrer_ | _die Lehrer_
+Some words only gain the dots: _der Apfel_, _die Äpfel_.
+
+guide object | den Hund, einen Hund | The object | 👀
+The person or thing that something is done to is the object. For _der_ words the article changes, for all others it stays the same:
+_Das ist der Hund._ | _Ich sehe den Hund._
+_Das ist ein Hund._ | _Ich habe einen Hund._
+_Das ist die Katze._ | _Ich sehe die Katze._
+_Das ist das Pferd._ | _Ich sehe das Pferd._
+So _den_ and _einen_ tell you: this one is not acting. _Den Hund sieht die Katze._ means that the cat sees the dog.
+
+guide dative | mit dem Hund | The dative | 🎁
+After _mit_, _von_, _zu_, _bei_, _aus_, _nach_ and _seit_ the articles change:
+_der Hund_ | _mit dem Hund_
+_das Kind_ | _mit dem Kind_
+_die Katze_ | _mit der Katze_
+_die Kinder_ | _mit den Kindern_
+The one who is given something stands in the dative too: _Ich gebe dem Hund Wasser._
+Common short forms: _zu dem_ is _zum_, _zu der_ is _zur_, _in dem_ is _im_, _bei dem_ is _beim_.
+
+guide cases | der, den, dem | The cases | 🎯
+The article shows what a noun does in the sentence. The one who acts stands in the nominative, the one something is done to in the accusative, the one who receives in the dative.
+ | masculine | feminine | neuter | plural
+Nominative | _der_ | _die_ | _das_ | _die_
+Accusative | _den_ | _die_ | _das_ | _die_
+Dative | _dem_ | _der_ | _dem_ | _den_
+_Der Mann gibt dem Kind einen Apfel._ The man acts, the child receives, the apple is given.
+In the accusative only the masculine changes: _der_ becomes _den_, _ein_ becomes _einen_.
+Always accusative: _für_, _ohne_, _durch_, _gegen_, _um_. Always dative: _mit_, _von_, _zu_, _bei_, _nach_, _aus_, _seit_.
+_in_, _an_, _auf_, _unter_, _neben_ take the accusative for a movement (_Ich gehe in den Park._) and the dative for a place (_Ich bin in dem Park._).
+
+guide verbs | ich mache, du machst | Verbs | 🔧
+The ending shows who acts:
+_ich_ | -e | _ich mache_
+_du_ | -st | _du machst_
+_er_, _sie_, _es_ | -t | _er macht_
+_wir_, _sie_, _Sie_ | -en | _wir machen_
+_ihr_ | -t | _ihr macht_
+Many short, common verbs change their vowel for _du_ and _er_: _ich fahre_, _du fährst_. _ich esse_, _du isst_. _ich sehe_, _du siehst_.
+The two you need most are irregular:
+ | _sein_ | _haben_
+_ich_ | _bin_ | _habe_
+_du_ | _bist_ | _hast_
+_er_, _sie_, _es_ | _ist_ | _hat_
+_wir_, _sie_, _Sie_ | _sind_ | _haben_
+_ihr_ | _seid_ | _habt_
+
+guide order | Heute gehe ich | Word order | 🧩
+In a statement the verb always comes second. Something else than the person can come first, and then the person moves behind the verb:
+_Ich_ | _gehe_ | _heute ins Kino._
+_Heute_ | _gehe_ | _ich ins Kino._
+A yes or no question starts with the verb: _Gehst du heute ins Kino?_
+With _können_, _müssen_, _wollen_ and _möchten_ the second verb goes to the very end: _Ich möchte heute ins Kino gehen._
+After _weil_, _dass_ and _wenn_ the verb goes to the end: _Ich bleibe zu Hause, weil ich müde bin._
+When comes before where: _Wir fahren morgen nach Berlin._
+
+guide separable | ich stehe auf | Verbs in two parts | ✂️
+Verbs such as _aufstehen_ come apart. The first part goes to the end of the sentence: _Ich stehe um sieben Uhr auf._
+With _möchten_ or _müssen_ it stays together: _Ich muss um sieben Uhr aufstehen._
+In the past -ge- slips in between: _Ich bin um sieben Uhr aufgestanden._
+Read to the end before you decide what a sentence means: _Ich rufe dich an._ is about a phone call, _Ich höre auf._ about stopping.
+
+guide tenses | gestern, heute, morgen | Yesterday, today, tomorrow | 📅
+There are three patterns to know first:
+_gestern_ | _Ich habe Fußball gespielt._ | I played football.
+_heute_ | _Ich spiele Fußball._ | I am playing football.
+_morgen_ | _Ich werde Fußball spielen._ | I will play football.
+The past takes _haben_ or _sein_ and the future takes _werden_. Each time the second part goes to the very end.
+There is no difference between “I play” and “I am playing”. With a word such as _morgen_ the plain form is enough for the future: _Morgen spiele ich Fußball._
+
+guide past | gestern | The past | ⏪
+People speak about the past with _haben_ or _sein_ and a form that goes to the end:
+_machen_ | _Ich habe das gemacht._
+_essen_ | _Ich habe Brot gegessen._
+_gehen_ | _Ich bin nach Hause gegangen._
+_Sein_ goes with verbs of moving from one place to another (_gehen_, _fahren_, _fliegen_) and with _bleiben_.
+_sein_ and _haben_ themselves use a short form: _ich war_, _ich hatte_.
+Stories and newspapers use such short forms for every verb: _Es war einmal ein König. Er ging in den Wald._
+
+guide dusie | du und Sie | du or Sie? | 🤝
+_du_ is for family, friends, children, students and most people of your own age at a party. _Sie_ is for adults you do not know, at an office, at the doctor's and in shops.
+ | _du_ | _Sie_
+How are you? | _Wie geht es dir?_ | _Wie geht es Ihnen?_
+Can you help me? | _Kannst du mir helfen?_ | _Können Sie mir helfen?_
+_Sie_ always has a capital letter and takes the same verb form as _wir_. When in doubt, begin with _Sie_. The older person offers the _du_: _Wir können gern du sagen._
+
+guide numbers | einundzwanzig | Numbers and time | 🔢
+From 21 on, the ones come before the tens: _einundzwanzig_ is one-and-twenty, _siebenundvierzig_ is 47.
+A comma marks the cents, a point the thousands: 3,50 € is _drei Euro fünfzig_, 1.000 € is _tausend_ Euro.
+The clock looks ahead to the next hour:
+2:30 | _halb drei_ | half way to three
+2:15 | _Viertel nach zwei_ | quarter past two
+2:45 | _Viertel vor drei_ | quarter to three
+2:25 | _fünf vor halb drei_ | five before half three
+Timetables use 24 hours: 14:30 is _vierzehn Uhr dreißig_.
+
+guide sounds | ä, ö, ü und ß | Letters and sounds | 🔊
+ä | as in “bed” | _der Käse_
+ö | say “e” with round lips | _schön_
+ü | say “ee” with round lips | _die Tür_
+ß | a sharp s | _die Straße_
+z | ts | _der Zug_
+w | v | _das Wasser_
+v | usually f | _der Vater_
+j | y | _ja_
+sch | sh | _die Schule_
+st and sp at the start | sht, shp | _der Stuhl_, _spielen_
+ei | as in “eye” | _das Ei_
+ie | as in “see” | _spielen_
+eu and äu | as in “boy” | _neun_, _die Häuser_
+ch | a soft hiss after e, i, ä, ö, ü; at the back of the throat after a, o, u | _ich_, _das Buch_
+Words are stressed on the first syllable, almost always.
+
+guide adjectives | der alte Mann, ein alter Mann | Adjective endings | 🎨
+After _ist_ an adjective has no ending: _Der Mann ist alt._ In front of a noun it has one. Someone has to show the gender: the article, or else the adjective.
+_der alte Mann_ | _ein alter Mann_
+_die alte Stadt_ | _eine alte Stadt_
+_das alte Haus_ | _ein altes Haus_
+_die alten Häuser_ | _alte Häuser_
+After _den_, _dem_, _einem_ and _einer_ it is -en: _mit dem alten Mann_.
+You will be understood without the right ending, so use this page to read, not to worry.
+
+guide because | weil, dass, wenn | Joining sentences | 🔗
+_und_, _oder_ and _aber_ change nothing: _Ich bin müde, aber ich gehe tanzen._
+_weil_ (because), _dass_ (that), _wenn_ (if, when), _ob_ (whether), _obwohl_ (although) and _als_ (when, in the past) send the verb to the end: _Ich bleibe zu Hause, weil ich krank bin._
+_deshalb_ (that is why) is followed by the verb: _Es regnet, deshalb nehme ich den Bus._
+
+guide imperative | Komm! Kommen Sie! | Telling people what to do | ☝️
+_du_ | _Komm!_ | the _du_ form without its ending
+_ihr_ | _Kommt!_ | the _ihr_ form
+_Sie_ | _Kommen Sie!_ | verb and _Sie_
+_bitte_ makes it friendly: _Komm bitte her!_
+_sein_ is irregular: _Sei leise!_, _Seid leise!_, _Seien Sie leise!_

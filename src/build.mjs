@@ -1,0 +1,83 @@
+/* Build the game: node src/build.mjs [-v]
+   Reads src/content/*.txt, works out every form of every word, checks that each word in each text has an entry, and writes the page. */
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
+import {readContent,wordKey} from './content.mjs';import {conjugate,finite,verbForms,usesSein,nounForms,adjForms} from './forms.mjs';
+const SRC=path.dirname(fileURLToPath(import.meta.url)),OUT=path.dirname(SRC),rd=p=>fs.readFileSync(path.join(SRC,p),'utf8'),verbose=process.argv.includes('-v');
+const C=readContent(path.join(SRC,'content')),DICT={},FORMS={},SEP={},soft=[],problems=[];
+
+/* ---------- entries ---------- */
+/* DICT: {en, pic, g gender, pl plural, weak, v: verb forms, ref: reflexive, ex: [sentence, English]} */
+const claim=(form,k)=>{if(FORMS[form]==null)FORMS[form]=k;else if(verbose&&FORMS[form]!=k&&later.used?.has(form))console.log(`form ${form}: ${FORMS[form]}, not ${k}`)};
+const later=[];
+function entry(src,en,pic,ex,forms,where){const k=wordKey(src),[head,pl,weak]=src.split(',').map(x=>x.trim()),noun=/^(der|die|das) (.+)/.exec(head);
+ if(DICT[k]){if(ex)problems.push(`${where}: ${k} is there twice`);return}
+ const e=DICT[k]={en};if(pic)e.pic=pic;if(ex)e.ex=ex;FORMS[k]??=k;
+ if(noun){e.g=noun[1];if(pl=='pl')e.only=1;else{e.pl=pl&&pl!='-'?pl:'';if(weak)e.weak=weak.slice(1)}later.push(()=>nounForms(k,e.only?k:e.pl,e.g,weak).forEach(f=>claim(f,k)))}
+ else if(/^to /.test(en)&&/^(sich )?[\p{Ll}·]+n$/u.test(head)){const [pre,base]=head.replace('sich ','').includes('·')?head.replace('sich ','').split('·'):['',head.replace('sich ','')],v=conjugate(base,pre);if(/^sich /.test(head))e.ref=1;
+  e.v=[v.pre,...v.pres,v.past,v.pp,usesSein(v)?1:0];if(pre)for(const f of finite(v))(SEP[f]??={})[pre]=k;later.push(()=>verbForms(v).forEach(f=>claim(f,k)))}
+ else if(!/[ ]/.test(k))soft.push(k);
+ for(const f of forms||[])FORMS[f]=k}
+/* The glossary comes first: its listed forms win over derived ones. */
+for(const [src,en,...r] of C.gloss){const where=r.pop();entry(src,en,'',null,(r[0]||'').split(' ').filter(Boolean),where)}
+for(const w of Object.values(C.words)){const g=DICT[wordKey(w.src)];if(g){delete DICT[wordKey(w.src)]}entry(w.src,w.en,w.pic,w.ex,null,w.where)}
+for(const [src,en,pic,where] of C.extra)entry(src,en,pic,null,null,where);
+
+
+/* ---------- every German text must be readable ---------- */
+const {parseDe}=new Function('FORMS','SEP',rd('js/02-german.js')+';return {parseDe}')(FORMS,SEP);
+const T=[],de=(s,where)=>T.push([s,where]);
+for(const s of C.stages){de(s.de,s.k);for(const l of Object.values(s.lines))de(l.length>2?l[1]:l[0],s.k);for(const [k,p] of Object.entries({...s.place,mile:s.mile||{}})){if(p.de)de(p.de,s.k);for(const x of ['ask','bye','start'])if(p[x])de(p[x][1],`${s.k} ${k}`);for(const x of ['pass','fail','title'])if(p[x])de(p[x][0],`${s.k} ${k}`);for(const g of p.g||[])if(!s.words[g])problems.push(`${s.k} ${k}: no words ${g}`);if(p.note&&!C.note[p.note])problems.push(`no note ${p.note}`)}
+ const used=new Set(Object.values(s.place).flatMap(p=>p.g));if(Object.keys(s.place).length)for(const g in s.words)if(!used.has(g))problems.push(`${s.k}: words ${g} belong to no place`)}
+for(const w of Object.values(C.words))de(w.ex[0],w.where);
+for(const [k,s] of Object.entries(C.shop)){de(s.hi[0],'shop '+k);for(const i of s.items){de(i.w,'shop '+k);de(i.pl,'shop '+k)}}
+for(const [k,s] of Object.entries(C.menu)){de(s.name,'menu '+k);for(const i of s.items)de(i.de,'menu '+k)}
+for(const t of C.trash)de(t[0],'trash');for(const d of C.dusie){de(d[1],'dusie');de(d[3],'dusie');de(d[4],'dusie')}
+for(const [k,L] of Object.entries(C.cases))for(const c of L)de(c[0].replace(/[[\]]/g,''),k);
+for(const [o,v] of C.tenses){de(o,'tenses');de(v,'tenses');if(!DICT[v]?.v)problems.push('tenses: no verb '+v)}
+for(const [k,L] of Object.entries(C.order))for(const c of L)de(c[0],'order '+k);for(const [k,L] of Object.entries(C.signs))for(const c of L)de(c[0],'signs '+k);
+for(const [k,L] of Object.entries(C.read))for(const r of L){de(r.t,'read '+k);for(const q of r.q){de(q[0],'read '+k);for(const a of q.slice(2))de(a,'read '+k)}}
+for(const o of [C.chat,C.reply])for(const [k,L] of Object.entries(o))for(const l of L){de(l.de,k);if(l.a.length<3)problems.push(`${k}: too few answers`);for(const a of l.a)de(a[0],k)}
+for(const [k,s] of Object.entries(C.song)){de(s.de,'song '+k);for(const l of s.lines)de(l[0],'song '+k)}for(const [k,s] of Object.entries(C.cook)){de(s.de,'cook '+k);for(const l of s.steps)de(l[0],'cook '+k)}for(const [k,n] of Object.entries(C.note)){de(n.de,'note');if(n.text.length<60)problems.push(`note ${k}: no text`);for(const m of n.text.matchAll(/„([^“]+)“/g))de(m[1],'note '+k)}
+for(const g of C.guide){de(g.de,'guide '+g.k);for(const l of g.lines){if((l.match(/_/g)||[]).length%2)problems.push(`guide ${g.k}: _ without its pair: ${l}`);for(const m of l.matchAll(/_([^_]+)_/g))de(m[1],'guide '+g.k)}}
+/* German in the code is written W('…'), its changing parts as ${…}. */
+const js=fs.readdirSync(path.join(SRC,'js')).filter(f=>f.endsWith('.js')).sort().map(f=>rd('js/'+f)).join('\n');
+for(const m of js.matchAll(/\bW\((['`])((?:\\.|(?!\1).)*)\1/g))de(m[2].replace(/\$\{[^}]*\}/g,' '),'code');
+for(const s of C.stages)for(const k of s.meals)if(!DICT[k])problems.push(`${s.k}: no meal ${k}`);
+for(const m of js.matchAll(/\{w:'([^']+)',(?:go|x):/g))if(!DICT[m[1]])problems.push(`home: no entry ${m[1]}`);
+/* Endings of adjectives: only those the texts use. */
+const seen=new Set(T.flatMap(([s])=>s.match(/[\p{L}][\p{L}’'-]*/gu)||[]));for(const t of [...seen])seen.add(t.toLowerCase());
+later.used=seen;for(const f of later)f();for(const k of soft)for(const f of adjForms(k))if(seen.has(f))claim(f,k);
+for(const [k,w] of Object.entries(C.words)){if(!k.includes(' ')&&!parseDe(w.ex[0]).some(x=>x.w==k))problems.push(`${w.where}: “${w.ex[0]}” does not contain ${k}`);if(k.includes(' ')&&!w.ex[0].includes(k))problems.push(`${w.where}: phrase not in its sentence`)}
+for(const s of C.stages)for(const p of Object.values(s.place))for(const x of p.play)if(!new RegExp(`(^|[ {,]|async )${x.split(' ')[0]}[(:]`,'m').test(js))problems.push(`${s.k}: no game ${x}`);
+const miss=new Map();for(const [s,w] of T)for(const x of parseDe(s))if(x.word&&(!x.w||x.w[0]!='#'&&!DICT[x.w]))miss.set(x.t,`${w}: ${s}`);
+if(miss.size){console.error(`No entry for ${miss.size} words:`);for(const [t,s] of miss)console.error(`  ${t}   (${s})`)}
+for(const p of problems)console.error(p);if(miss.size||problems.length)process.exit(1);
+
+/* ---------- the page ---------- */
+const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
+const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
+const DATA={stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
+let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p)).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA)).replace('__LANGS__',()=>lit(langs));
+html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
+const assets=fs.readdirSync(path.join(SRC,'assets')).sort(),put=(d,f,x)=>{fs.mkdirSync(path.dirname(path.join(d,f)),{recursive:true});fs.writeFileSync(path.join(d,f),x)};
+const fonts=assets.filter(f=>f.endsWith('.woff2')),pngs=assets.filter(f=>f.endsWith('.png')),asset=f=>fs.readFileSync(path.join(SRC,'assets',f));
+/* Claude artifact: one file, fonts inside. */
+put(path.join(OUT,'dist/claude'),'index.html',html.replace(/url\(fonts\/([^)]+)\)/g,(m,f)=>`url(data:font/woff2;base64,${asset(f).toString('base64')})`));
+const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#ffcc00">\n<link rel="icon" href="any-192.png">\n<link rel="apple-touch-icon" href="icon-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
+/* A new version is looked for on open and on return, and shown at once when the page was just opened or is hidden. */
+const reg=`<script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{if(Date.now()-(+sessionStorage.up||0)<15000)return;sessionStorage.up=Date.now();location.reload()};
+sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r.update().catch(()=>{});setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
+sw.addEventListener("controllerchange",()=>{if(!had)return;if(Date.now()-t0<20000||document.visibilityState!="visible")go();else pend=true})}</script>\n</body>`;
+put(OUT,'index.html',html.replace('<title>',()=>head+'<title>').replace('</body>',()=>reg));
+for(const f of fonts)put(OUT,'fonts/'+f,asset(f));for(const f of pngs)put(OUT,f,asset(f));
+const ic=(n,s,p)=>({src:n,sizes:s,type:'image/png',purpose:p});
+put(OUT,'manifest.webmanifest',JSON.stringify({id:'/german-life/',name:'Lebenslauf',short_name:'Lebenslauf',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#ffcc00',theme_color:'#ffcc00',icons:[ic('any-192.png','192x192','any'),ic('any-512.png','512x512','any'),ic('icon-192.png','192x192','maskable'),ic('icon-512.png','512x512','maskable')]}));
+const files=['index.html','manifest.webmanifest',...fonts.map(f=>'fonts/'+f),...pngs],h=crypto.createHash('sha1');for(const f of files)h.update(fs.readFileSync(path.join(OUT,f)));const V='leben-'+h.digest('hex').slice(0,10);
+put(OUT,'sw.js',`const V='${V}',CORE=${JSON.stringify(['./',...files])};
+const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));
+self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('leben-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!='GET'||u.origin!=location.origin||!u.href.startsWith(self.registration.scope))return;
+ e.respondWith(caches.open(V).then(async c=>{const hit=await c.match(r,{ignoreSearch:true});if(hit)return hit;const x=await fetch(r);if(x.ok)await c.put(r,x.clone());return x}))});
+`);
+console.log(`built ${V}: ${Object.keys(C.words).length} words to learn, ${Object.keys(DICT).length} entries, ${Object.keys(FORMS).length} forms, ${T.length} texts, ${html.length/1024|0} KB`);

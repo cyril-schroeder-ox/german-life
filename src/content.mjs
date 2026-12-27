@@ -1,0 +1,40 @@
+/* Reads src/content/*.txt into one object. The format is described in README.md. */
+import fs from 'node:fs';import path from 'node:path';
+const cut=l=>l.split('|').map(x=>x.trim());
+export function readContent(dir){
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],gloss:[]},GAPS=['cases','adjectives','past','because','imperative'];
+ let S=null,P=null,add=null;
+ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
+  const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
+  const need=(a,k)=>a.length<k?fail(`${k} columns expected`):a;
+  const m=/^([a-z]+)(?: ([a-z0-9]+))?(?: \|(.*))?$/.exec(l),[,cmd,key,rest]=m||[],R=rest!=null?cut(rest):[];
+  /* section heads */
+  if(cmd=='stage'&&key){S={k:key,de:R[0],en:R[1],pic:R[2],lines:{},meals:[],place:{},mile:null,words:{},group:{}};C.stages.push(S);P=null;add=null;continue}
+  if(S&&add==null||cmd&&S&&['hello','home','eat','sleep','work','few','recall','meal','place','mile'].includes(cmd)&&(rest!=null)){
+   if(cmd=='meal'){S.meals.push(wordKey(R[0]));C.extra.push([...need(R,3),where]);continue}
+   if(cmd=='hello'||cmd=='recall'){S.lines[cmd]=need(R,2);continue}
+   if(['home','eat','sleep','work','few'].includes(cmd)&&key){S.lines[cmd]=[key,...need(R,2)];continue}
+   if(cmd=='place'){need(R,5);P=S.place[key]={de:R[0],pic:R[1],g:R[2].split(','),play:R[3].split(','),note:R[4]};continue}
+   if(cmd=='mile'){P=S.mile={at:key,title:need(R,2)};continue}
+   if(P&&['ask','bye','start'].includes(cmd)){P[cmd]=[key,...need(R,2)];continue}
+   if(P&&['pass','fail'].includes(cmd)&&rest!=null){P[cmd]=need(R,2);continue}}
+  if(cmd=='words'&&key&&S){const L=S.words[key]=[];S.group[key]=R[0];add=a=>{need(a,5);L.push(wordKey(a[0]));C.words[wordKey(a[0])]={src:a[0],en:a[1],pic:a[2],ex:[a[3],a[4]],where}};continue}
+  if(cmd=='shop'&&key){const L=[];C.shop[key]={hi:R.slice(0,2),who:R[2],items:L};add=a=>{need(a,4);const [g,...w]=a[0].split(',')[0].split(' ');L.push({g,w:w.join(' '),pl:a[0].split(',')[1].trim(),en:a[1],pic:a[2],eur:+a[3]});if(w.length==1&&a[0].split(',')[1].trim().split(' ').length==1)C.extra.push([a[0],a[1],a[2],where])};continue}
+  if(cmd=='menu'&&key&&rest!=null){const L=[];C.menu[key]={who:R[0],name:R[1],items:L};add=a=>{need(a,4);L.push({de:a[0],en:a[1],pic:a[2],eur:+a[3],f:a[4]||''})};continue}
+  if(l=='trash'){add=a=>C.trash.push(need(a,4));continue}
+  if(l=='tenses'){add=a=>C.tenses.push(need(a,5));continue}
+  if(l=='dusie'){add=a=>C.dusie.push(need(a,6));continue}
+  if(l=='glossary'){add=a=>C.gloss.push([...need(a,2),where]);continue}
+  if(GAPS.includes(l)){const L=C.cases[l]=[];add=a=>{need(a,4);if(!/\[.+\]/.test(a[0]))fail('no [gap]');L.push([a[0],a[1],a[2].split(',').map(x=>x.trim()),a[3]])};continue}
+  if(['order','compounds','signs'].includes(cmd)&&key&&rest==null&&!l.includes('|')){const L=C[cmd][key]=[],k=cmd=='order'?2:cmd=='signs'?5:4;add=a=>L.push(need(a,k));continue}
+  if(cmd=='read'&&key&&rest==null){const L=C.read[key]=[];add=a=>{if(a[0][0]=='?')L.at(-1).q.push([a[0].slice(1).trim(),...need(a,5).slice(1)]);else L.push({t:a[0].replace(/^- /,''),en:need(a,2)[1],q:[]})};continue}
+  if((cmd=='chat'||cmd=='reply')&&key){const L=C[cmd][key]=[];if(cmd=='chat')C.chat[key].who=R[0];const c=cmd;
+   add=a=>{if(/^[=x] /.test(a[0]))L.at(-1).a.push([a[0].slice(2),need(a,2)[1]]);else L.push(c=='chat'?{who:R[0],de:a[0],en:need(a,2)[1],a:[]}:{who:need(a,3)[0],de:a[1],en:a[2],a:[]})};C[cmd][key]=L;continue}
+  if(cmd=='song'&&key){const L=C.song[key]={de:R[0],en:R[1],lines:[]};add=a=>L.lines.push(need(a,2));continue}
+  if(cmd=='cook'&&key){const L=C.cook[key]={de:R[0],en:R[1],pic:R[2],steps:[]};add=a=>L.steps.push(need(a,5));continue}
+  if(cmd=='note'&&key){const N=C.note[key]={de:R[0],en:R[1],pic:R[2],text:''};add=a=>{N.text+=(N.text?' ':'')+a.join(' | ')};continue}
+  if(cmd=='guide'&&key){const N={k:key,de:R[0],en:R[1],pic:R[2],lines:[]};C.guide.push(N);add=a=>N.lines.push(a.join(' | '));continue}
+  if(!add)fail('not understood');add(cut(l))}
+ return C}
+/* The name of an entry: the word without article, reflexive pronoun, prefix mark and plural. */
+export const wordKey=s=>s.split(',')[0].trim().replace(/^(der|die|das|sich) /,'').replace('·','');

@@ -1,0 +1,103 @@
+stage student | das Studium | University | 🎓
+hello | Du ziehst in eine WG. Dein neues Leben fängt an! | You are moving into a shared flat. Your new life begins!
+home emre | Hey! Willst du auch was essen? | Hey! Do you want something to eat too?
+eat emre | Ich habe gekocht. Komm in die Küche! | I have cooked. Come to the kitchen!
+sleep emre | Es ist zwei Uhr nachts. Geh doch schlafen! | It is two in the morning. Do go to sleep!
+work emre | Wollen wir zusammen lernen? Ich bin zu Hause. | Shall we study together? I am at home.
+few emre | Heute lernen wir nicht. Heute ist Party! | We are not studying today. Today is party time!
+recall | zusammen lernen | study together
+meal | das Müsli, Müslis | muesli | 🥣
+meal | der Döner, Döner | doner kebab | 🥙
+meal | die Currywurst, Currywürste | sausage in curry sauce | 🌭
+meal | die Linsensuppe, Linsensuppen | lentil soup | 🍲
+
+place uni | die Universität | 🏛️ | uni | perfect,read uni,dusie,compounds uni | siezen
+ask prof | Die Vorlesung beginnt um Viertel nach zehn im Hörsaal zwei. | The lecture starts at quarter past ten in lecture hall two.
+place mensa | die Mensa | 🍛 | mensa | dat,menu mensa,order student | mahlzeit
+ask emre | Hast du Hunger? In der Mensa gibt es heute Spätzle. | Are you hungry? There is spaetzle in the canteen today.
+place amt | das Bürgeramt | 🏢 | amt | form,dusie,signs office | anmeldung
+ask krause | Guten Tag. Sie müssen noch Ihre Wohnung anmelden. | Good day. You still have to register your address.
+place super | der Supermarkt | 🛒 | shopping,rubbish | deposit,trash,shop super | pfand
+ask emre | Der Kühlschrank ist leer. Kannst du einkaufen gehen? | The fridge is empty. Can you go shopping?
+place baker | die Bäckerei | 🥨 | baker | cases,shop bakery,pay | brot
+ask baecker | Guten Morgen! Die Brezeln sind noch ganz warm! | Good morning! The pretzels are still quite warm!
+place wash | der Waschsalon | 🧺 | flat | tense,chat wg,sep,prep | putzplan
+ask emre | Wir haben keine sauberen Handtücher mehr. Gehst du waschen? | We have no clean towels left. Will you do the washing?
+mile uni | die Bachelorprüfung | bachelor's exam
+ask prof | Heute ist Ihre letzte Prüfung. Kommen Sie bitte in mein Büro. | Today is your last exam. Please come to my office.
+start prof | Nehmen Sie bitte Platz. Wir beginnen mit der ersten Frage. | Please take a seat. We will begin with the first question.
+pass | Herzlichen Glückwunsch! Sie haben Ihr Studium geschafft. | Congratulations! You have completed your degree.
+fail | Lernen Sie noch etwas und kommen Sie bald wieder. | Study a little more and come back soon.
+
+words uni | At university
+studieren | to study (at university) | 🎓 | Nach dem Abitur will ich in Berlin studieren. | After my final exams I want to study in Berlin.
+die Vorlesung, Vorlesungen | lecture | 👨‍🏫 | In der Vorlesung spricht nur die Professorin. | In the lecture only the professor speaks.
+der Hörsaal, Hörsäle | lecture hall | 🏛️ | Im Hörsaal sitzen dreihundert Studenten. | Three hundred students are sitting in the lecture hall.
+die Bibliothek, Bibliotheken | library | 📚 | In der Bibliothek muss man leise sein. | You have to be quiet in the library.
+das Semester, Semester | semester | 🗓️ | Ein Semester dauert sechs Monate. | A semester lasts six months.
+die Hausarbeit, Hausarbeiten | term paper; housework | 📄 | Bis Freitag muss ich zwanzig Seiten Hausarbeit schreiben. | I have to write a twenty-page paper by Friday.
+sich vor·stellen | to introduce oneself; to imagine | 👋 | Ich stelle mich vor: Ich heiße Emre. | Let me introduce myself: my name is Emre.
+die Frage, Fragen | question | ❓ | Haben Sie noch eine Frage? | Do you have another question?
+fragen | to ask | 🙋 | Wenn du etwas nicht verstehst, musst du fragen. | If you don't understand something, you must ask.
+
+words mensa | In the canteen
+der Hunger, - | hunger | 😋 | Ich habe den ganzen Tag nichts gegessen, ich habe Hunger! | I have not eaten all day, I am hungry!
+der Durst, - | thirst | 🥤 | Ich habe Durst, ich brauche ein Glas Wasser. | I am thirsty, I need a glass of water.
+das Fleisch, - | meat | 🥩 | Vegetarier essen kein Fleisch. | Vegetarians do not eat meat.
+das Gemüse, - | vegetables | 🥦 | Karotten und Brokkoli sind Gemüse. | Carrots and broccoli are vegetables.
+der Reis, - | rice | 🍚 | In Asien isst man viel Reis. | In Asia people eat a lot of rice.
+der Salat, Salate | salad; lettuce | 🥗 | Ein grüner Salat ist gesund. | A green salad is healthy.
+vegetarisch | vegetarian | 🥕 | Ist die Suppe vegetarisch oder ist da Fleisch drin? | Is the soup vegetarian or is there meat in it?
+schmecken | to taste (good) | 😋 | Die Suppe ist sehr gut. Sie schmeckt mir! | The soup is very good. I like it!
+Guten Appetit | enjoy your meal | 🍽️ | Das Essen ist fertig. Guten Appetit! | The food is ready. Enjoy your meal!
+satt | full (after eating) | | Nein danke, ich kann nicht mehr, ich bin satt. | No thanks, I can't eat any more, I am full.
+
+words amt | At the citizens' office
+an·melden | to register | 📝 | Sie müssen Ihre neue Wohnung beim Bürgeramt anmelden. | You have to register your new flat at the citizens' office.
+das Formular, Formulare | form | 📋 | Füllen Sie bitte dieses Formular aus. | Please fill in this form.
+aus·füllen | to fill in | ✍️ | Ich fülle das Formular mit einem schwarzen Stift aus. | I am filling in the form with a black pen.
+der Ausweis, Ausweise | identity card | 🪪 | Zeigen Sie mir bitte Ihren Ausweis. | Please show me your identity card.
+der Termin, Termine | appointment | 📅 | Haben Sie einen Termin? Ja, um neun Uhr. | Do you have an appointment? Yes, at nine.
+warten | to wait | ⏳ | Nummer 87? Oh nein, ich muss noch lange warten. | Number 87? Oh no, I still have to wait a long time.
+die Unterschrift, Unterschriften | signature | 🖋️ | Hier unten fehlt noch Ihre Unterschrift. | Your signature is still missing at the bottom here.
+die Adresse, Adressen | address | 📍 | Meine Adresse ist Gartenstraße 12 in Berlin. | My address is Gartenstraße 12 in Berlin.
+der Nachname, Nachnamen, -n | surname | | Mein Vorname ist Emre, mein Nachname ist Demir. | My first name is Emre, my surname is Demir.
+
+words shopping | At the supermarket
+ein·kaufen | to go shopping | 🛒 | Der Kühlschrank ist leer, wir müssen einkaufen. | The fridge is empty, we have to go shopping.
+der Einkaufswagen, Einkaufswagen | shopping trolley | 🛒 | Für den Einkaufswagen brauche ich einen Euro. | I need a euro for the shopping trolley.
+die Kasse, Kassen | checkout, till | 💳 | An der Kasse muss man bezahlen. | You have to pay at the checkout.
+bezahlen | to pay | 💶 | Möchten Sie bar oder mit Karte bezahlen? | Would you like to pay in cash or by card?
+billig | cheap | 🏷️ | Nur fünfzig Cent? Das ist aber billig! | Only fifty cents? That is cheap!
+teuer | expensive | 💎 | Neunzig Euro für ein T-Shirt? Das ist mir zu teuer! | Ninety euros for a T-shirt? That is too expensive for me!
+das Pfand, - | bottle deposit | ♻️ | Auf dieser Flasche sind 25 Cent Pfand. | There is a 25 cent deposit on this bottle.
+die Flasche, Flaschen | bottle | 🍾 | Ich kaufe eine Flasche Wasser. | I am buying a bottle of water.
+die Tüte, Tüten | bag | 🛍️ | Brauchen Sie eine Tüte für die Äpfel? | Do you need a bag for the apples?
+
+words rubbish | Sorting the rubbish
+der Müll, - | rubbish | 🗑️ | Der Müll stinkt! Bring ihn bitte raus! | The rubbish stinks! Please take it out!
+das Papier, Papiere | paper | 📰 | Alte Zeitungen sind Papier, sie kommen in die blaue Tonne. | Old newspapers are paper, they go in the blue bin.
+das Glas, Gläser | glass | 🫙 | Fenster macht man aus Glas. | Windows are made of glass.
+trennen | to separate | ♻️ | In Deutschland muss man den Müll trennen. | In Germany you have to separate your rubbish.
+weg·werfen | to throw away | 🚮 | Das Brot ist alt, du kannst es wegwerfen. | The bread is old, you can throw it away.
+
+words baker | At the bakery
+das Brötchen, Brötchen | bread roll | 🥯 | Am Sonntag essen wir frische Brötchen zum Frühstück. | On Sundays we eat fresh rolls for breakfast.
+die Brezel, Brezeln | pretzel | 🥨 | Auf der Brezel ist viel Salz. | There is a lot of salt on the pretzel.
+der Kuchen, Kuchen | cake | 🍰 | Oma backt einen Kuchen mit Äpfeln. | Grandma is baking a cake with apples.
+der Kaffee, Kaffees | coffee | ☕ | Morgens trinke ich einen Kaffee mit Milch. | In the morning I drink a coffee with milk.
+das Frühstück, Frühstücke | breakfast | 🍳 | Das Frühstück ist das erste Essen am Tag. | Breakfast is the first meal of the day.
+frisch | fresh | 🌿 | Das Brot kommt gerade aus dem Ofen, es ist ganz frisch. | The bread has just come out of the oven, it is quite fresh.
+noch | still; another | | Möchten Sie noch etwas? Nein, das ist alles. | Would you like anything else? No, that is all.
+
+words flat | In the shared flat
+die Wohnung, Wohnungen | flat | 🏢 | Unsere Wohnung hat drei Zimmer und eine Küche. | Our flat has three rooms and a kitchen.
+das Zimmer, Zimmer | room | 🚪 | Mein Zimmer ist klein, aber es hat ein Bett und einen Tisch. | My room is small, but it has a bed and a table.
+der Mitbewohner, Mitbewohner | flatmate | 🧑‍🤝‍🧑 | Emre wohnt auch hier, er ist mein Mitbewohner. | Emre lives here too, he is my flatmate.
+putzen | to clean | 🧽 | Das Bad ist schmutzig. Wer putzt es heute? | The bathroom is dirty. Who is cleaning it today?
+auf·räumen | to tidy up | 🧹 | Hier liegt alles auf dem Boden! Räum bitte dein Zimmer auf! | Everything is lying on the floor here! Please tidy your room!
+waschen | to wash | 🧺 | Meine Hose ist schmutzig, ich muss sie waschen. | My trousers are dirty, I have to wash them.
+sauber | clean | ✨ | Ich habe geputzt, jetzt ist alles sauber. | I have cleaned, now everything is clean.
+schmutzig | dirty | 💩 | Nach dem Spiel sind die Schuhe schmutzig. | After the match the shoes are dirty.
+der Schlüssel, Schlüssel | key | 🔑 | Ohne Schlüssel komme ich nicht in die Wohnung. | Without a key I cannot get into the flat.
+die Miete, Mieten | rent | 💶 | Jeden Monat bezahle ich 400 Euro Miete. | I pay 400 euros rent every month.
