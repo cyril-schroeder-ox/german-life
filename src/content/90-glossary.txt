@@ -1167,3 +1167,116 @@ der Strand, Strände | beach
 auf·fallen | to stand out, to be noticed | aufgefallen
 älter | older | ältere älteren älterer
 Petra | Petra (name)
+das Bundesland, Bundesländer | federal state
+die Million, Millionen | million
+der Einwohner, Einwohner | inhabitant
+Großglockner | Großglockner (mountain)
+Mozart | Mozart
+Salzburg | Salzburg (city in Austria)
+Matterhorn | Matterhorn (mountain)
+die Aprikose, Aprikosen | apricot
+der Imbiss, Imbisse | snack; snack bar
+der Magister, Magister | holder of a university degree (Austria)
+Huber | Huber (surname)
+das Horn, Hörner | horn
+der Krampus, - | Krampus (companion of Saint Nicholas)
+frieren | to be cold, to freeze
+dünn | thin
+der Schinken, Schinken | ham
+die Marmelade, Marmeladen | jam
+der Kanton, Kantone | canton
+Französisch | French (language)
+Italienisch | Italian (language)
+Rätoromanisch | Romansh (language)
+Bern | Bern
+der Rappen, Rappen | Swiss cent
+der Nationalfeiertag, Nationalfeiertage | national holiday
+Genf | Geneva
+der Dollar, Dollar | dollar
+das Hähnchen, Hähnchen | chicken (to eat)
+der Gehweg, Gehwege | pavement
+der Vormittag, Vormittage | morning (until noon)
+das Fondue, Fondues | fondue
+begrüßen | to greet
+das Küsschen, Küsschen | little kiss
+der Sack, Säcke | sack, big bag
+die Gemeinde, Gemeinden | municipality
+das Getränk, Getränke | drink
+das Häppchen, Häppchen | small bite to eat
+Liechtenstein | Liechtenstein
+vierzigtausend | forty thousand
+Vaduz | Vaduz
+die Armee, Armeen | army
+das Gericht, Gerichte | dish; court
+das Parlament, Parlamente | parliament
+fünfzehnte | fifteenth | fünfzehnten fünfzehnter
+der Staatsfeiertag, Staatsfeiertage | national holiday
+der Stempel, Stempel | stamp
+das Apfelmus, - | apple sauce
+Luxemburg | Luxembourg
+einzig | only, single
+das Großherzogtum, Großherzogtümer | grand duchy
+der Großherzog, Großherzöge | grand duke | Großherzogs
+Luxemburgisch | Luxembourgish (language)
+die Hälfte, Hälften | half
+Polnisch | Polish (language)
+die Insel, Inseln | island
+die Sprache, Sprachen | language
+Paris | Paris
+das Volksfest, Volksfeste | funfair, public festival
+dreiundzwanzigste | twenty-third | dreiundzwanzigsten
+Latein | Latin
+Ostbelgien | East Belgium
+Belgien | Belgium
+Niederländisch | Dutch (language)
+der Osten, - | east
+der Westen, - | west
+achtzigtausend | eighty thousand
+Eupen | Eupen (town in Belgium)
+gehören | to belong
+die Region, Regionen | region
+der Ordner, Ordner | folder, file
+die Zimtschnecke, Zimtschnecken | cinnamon roll
+der Lastwagen, Lastwagen | lorry
+der Kugelschreiber, Kugelschreiber | ballpoint pen
+das Amt, Ämter | public office
+der Samstagabend, Samstagabende | Saturday evening
+die Bude, Buden | stall, stand
+deutschsprachig | German-speaking
+der Belgier, Belgier | Belgian
+sechste | sixth | sechsten
+Südtirol | South Tyrol
+Italien | Italy
+Bozen | Bozen, Bolzano (city)
+Bolzano | Bolzano, Bozen (city)
+der Weltkrieg, Weltkriege | world war
+das Drittel, Drittel | third (1/3)
+Ladinisch | Ladin (language)
+Ötzi | Ötzi (the man from the ice)
+Türkisch | Turkish (language)
+der Klempner, Klempner | plumber
+der Personalausweis, Personalausweise | identity card
+das Autokennzeichen, Autokennzeichen | number plate
+die Kastanie, Kastanien | chestnut
+das Karussell, Karussells | merry-go-round
+das Schild, Schilder | sign
+der Speck, - | bacon
+räuchern | to smoke (food) | geräuchert geräucherter geräucherte
+die Scheibe, Scheiben | slice; pane
+das Fett, - | fat
+die Schürze, Schürzen | apron
+der Bauer, Bauern | farmer
+der Koch, Köche | cook
+Hoi | hi (Switzerland, Liechtenstein)
+Moien | hello (Luxembourgish)
+Griaß | greet (dialect)
+di | you, dich (dialect)
+Schtaa | a word in the dialect of Liechtenstein
+Schtoo | a word in the dialect of Liechtenstein
+Schtei | a word in the dialect of Liechtenstein
+die Palatschinke, Palatschinken | thin pancake (Austria)
+die Gromperekichelcher, pl | potato fritters (Luxembourgish)
+der Apéro, Apéros | drinks with small bites (Switzerland)
+törggelen | to go from farm to farm for chestnuts and new wine
+der Klosmann, Klosmänner | man of sweet dough (East Belgium)
+die Fritten, pl | chips (in Belgium and on the Rhine)
