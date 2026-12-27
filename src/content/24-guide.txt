@@ -47,6 +47,14 @@ In the accusative only the masculine changes: _der_ becomes _den_, _ein_ becomes
 Always accusative: _für_, _ohne_, _durch_, _gegen_, _um_. Always dative: _mit_, _von_, _zu_, _bei_, _nach_, _aus_, _seit_.
 _in_, _an_, _auf_, _unter_, _neben_ take the accusative for a movement (_Ich gehe in den Park._) and the dative for a place (_Ich bin in dem Park._).
 
+guide compounds | die Haustür, der Haustürschlüssel | Long words | 🚃
+German couples nouns into one long word instead of writing them side by side: _das Haus_ + _die Tür_ = _die Haustür_.
+Read a long word from the end. The last part says what it is, the parts before it only say which kind: _der Haustürschlüssel_ is a key, for the door of a house.
+The last part also gives the article and the plural:
+_die Hand_ + _der Schuh_ | _der Handschuh_ | _die Handschuhe_
+_der Apfel_ + _der Kuchen_ | _der Apfelkuchen_ | _die Apfelkuchen_
+Often a letter joins two parts, mostly -s- or -n-: _der Geburtstagskuchen_, _die Sonnenblume_, _die Straßenbahn_.
+
 guide verbs | ich mache, du machst | Verbs | 🔧
 The ending shows who acts:
 _ich_ | -e | _ich mache_

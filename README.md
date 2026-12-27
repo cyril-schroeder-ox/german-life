@@ -2,7 +2,7 @@
 
 A life simulation game for learning German from zero. You start as a baby at home, go to school, study, travel, work, marry, raise children and grow old in a German town. Everything people say and every sign is in German; tap a word for its meaning, gender, forms and an example.
 
-- Ten stages of life with their own street, about 60 words each and 31 kinds of games: der/die/das, cases, word order, separable verbs, compound words, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
+- Ten stages of life with their own street, about 60 words each and 33 kinds of games: der/die/das, cases, word order, separable verbs, compound words, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
 - A stage ends when 85% of its words were read right on two days in the game. Words come back after ten minutes, then one, three, seven, sixteen, thirty-five and ninety days.
 - Works offline once opened. Progress is kept on the device.
 
@@ -33,6 +33,6 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 
 A form that could be two words is marked: `Wagen{Wagen}`. Separable verbs are written `auf·stehen`. German inside the code goes through `W('…')` so that the build can check it.
 
-Explanations go through `t('English')`; a file `src/lang/es.json` with `{"English": "Español"}` adds a language.
+Explanations go through `t('English')`; a file `src/lang/es.json` with `{"English": "Español"}` adds a language; its patterns under `"~"` cover the sentences the games put together, and the build stops when a text has no translation.
 
 Font: Barlow, SIL Open Font License (`src/assets/OFL.txt`).

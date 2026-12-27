@@ -13,7 +13,7 @@ meal | die Linsensuppe, Linsensuppen | lentil soup | 🍲
 
 place uni | die Universität | 🏛️ | uni | perfect,read uni,dusie,compounds uni | siezen
 ask prof | Die Vorlesung beginnt um Viertel nach zehn im Hörsaal zwei. | The lecture starts at quarter past ten in lecture hall two.
-place mensa | die Mensa | 🍛 | mensa | dat,menu mensa,order student | mahlzeit
+place mensa | die Mensa | 🍛 | mensa | dat,domino faelle,menu mensa,order student | mahlzeit
 ask emre | Hast du Hunger? In der Mensa gibt es heute Spätzle. | Are you hungry? There is spaetzle in the canteen today.
 place amt | das Bürgeramt | 🏢 | amt | form,dusie,signs office | anmeldung
 ask krause | Guten Tag. Sie müssen noch Ihre Wohnung anmelden. | Good day. You still have to register your address.

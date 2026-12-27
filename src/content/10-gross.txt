@@ -21,7 +21,7 @@ place school | der Schultag | 🎒 | thentoday | tense,because,plural,sums | sch
 ask emma | Paul kommt heute in die Schule! Kommt ihr zur Feier? | Paul is starting school today! Are you coming to the ceremony?
 place easter | das Ostereiersuchen | 🐣 | easter | prep,memory,read feast | ostern
 ask paul | Der Osterhase war da! Hilfst du mir suchen? | The Easter bunny has been! Will you help me look?
-place photo | das Fotostudio | 📷 | remember | chat enkel,adjectives,compounds all | generation
+place photo | das Fotostudio | 📷 | remember | chat enkel,wagon lang,adjectives,compounds all | generation
 ask emma | Wir machen heute ein Familienfoto. Zieht euch etwas Schönes an! | We are taking a family photo today. Put on something nice!
 mile home | das Fotoalbum | the photo album
 ask alex | Schau mal, unser altes Fotoalbum! Setz dich zu mir. | Look, our old photo album! Sit down with me.
