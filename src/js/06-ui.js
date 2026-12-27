@@ -1,21 +1,21 @@
 /* ---------- long words ---------- */
 /* Words to compare get one size: tiles in a grid, and the words on one page of explanation. German words are long and phones may enlarge the text. Whatever a long word does not fit gets smaller, down to SMALLEST (large print further, it is still easy to read); only then may the word be split, at the seam of a compound or by the browser's German hyphenation. */
-const FIT='.ph>b,.tile,.line,.big1,.ask1,.reveal>b,.reveal p,.cr b,.set b,.row>div,.say p,.say small,.board,.slip,.led,.bub,.bin,table,h2,h3,.idc b,.idc p,.field,.btn,.gast,.pt,.tform,.mean,.song p,.note p,summary,.town b,.cback,.shots,.stock small,.whos small,.rota th,.rota td,.tok,.loose',SMALLEST=.6;
+const FIT='.ph>b,.tile,.line,.big1,.ask1,.reveal>b,.reveal p,.cr b,.set:not(.play) b,.row>div,.say p,.say small,.board,.slip,.led,.bub,.bin,table,h2,h3,.idc b,.idc p,.field,.btn,.gast,.pt,.tform,.mean,.song p,.note p,summary,.town b,.cback,.shots,.stock small,.whos small,.rota th,.rota td,.tok,.loose,.tabs button',SMALLEST=.6;
 const inner=e=>{const b=e.getBoundingClientRect(),c=getComputedStyle(e);return b.right-parseFloat(c.paddingRight)-parseFloat(c.borderRightWidth)};
 const inkWide=e=>{const r=document.createRange(),c=getComputedStyle(e);r.selectNodeContents(e);return r.getBoundingClientRect().width>e.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight)+1};
 const tooWide=e=>e.matches('.tile:not(.stock *)')&&inkWide(e)||e.scrollWidth>e.clientWidth+1&&getComputedStyle(e).display!='inline'||e.getBoundingClientRect().right>inner(e.parentElement)+1;
 function fit(root){if(!root.offsetWidth)return;const E=[...root.querySelectorAll(FIT)].filter(e=>e.offsetWidth);
  for(const e of E){e.classList.remove('split');e.classList.add('whole');e.style.fontSize=''}
- const sets=new Map();for(const e of E){const k=e.matches('.tile,.set b,.bin,.stock small,.whos small')?e.closest('.rows,.sets')||e:e.matches('.reveal>b')?root:e;sets.has(k)?sets.get(k).push(e):sets.set(k,[e])}
+ const sets=new Map();for(const e of E){const k=e.matches('.tile,.set:not(.play) b,.bin,.stock small,.whos small')?e.closest('.rows,.sets')||e:e.matches('.reveal>b')?root:e;sets.has(k)?sets.get(k).push(e):sets.set(k,[e])}
  for(const g of sets.values()){let wide=g.filter(tooWide);if(!wide.length)continue;const S=g.map(e=>parseFloat(getComputedStyle(e).fontSize));
   /* Some phones scale what is set here once more, so read back what a size becomes. */
   g[0].style.fontSize=S[0]+'px';const z=S[0]/parseFloat(getComputedStyle(g[0]).fontSize);
   for(let k=.94;wide.length&&k>=(S[0]>30?.4:SMALLEST);k-=.06){g.forEach((e,i)=>e.style.fontSize=S[i]*k*z+'px');wide=wide.filter(tooWide)}
   for(const e of wide){e.classList.remove('whole');e.classList.add('split')}}}
-/* When a page with a next button is too tall for the screen, its text and emoji get smaller step by step. The drawing keeps its size;
+/* When a page with a next button (or answers marked 'all', to be seen together) is too tall for the screen, its text and emoji get smaller step by step. The drawing keeps its size;
    under a large one there is only room for the word, not for its example. */
 const LOWER=['low','lower','least'];
-function fitBody(){const b=$('body');b.classList.remove(...LOWER);fit(b);if(!b.offsetWidth||!b.querySelector('[data-next]'))return;for(const c of LOWER){if(b.scrollHeight<=b.clientHeight+1)return;b.classList.add(c);fit(b)}}
+function fitBody(){const b=$('body');b.classList.remove(...LOWER);fit(b);if(!b.offsetWidth||!b.querySelector('[data-next],.all'))return;for(const c of LOWER){if(b.scrollHeight<=b.clientHeight+1)return;b.classList.add(c);fit(b)}}
 const FITS={body:fitBody,sheet:()=>fit($('sheet')),pop:()=>fit($('pop')),task:()=>fit($('task'))};
 for(const id in FITS)new MutationObserver(FITS[id]).observe($(id),{childList:true,subtree:true});addEventListener('resize',()=>{for(const id in FITS)FITS[id]()});
 

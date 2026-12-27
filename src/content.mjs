@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],train:{},riddle:{},file:[],fest:[],cv:[],gloss:[]},GAPS=['cases','adjectives','past','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],gloss:[]},GAPS=['cases','adjectives','past','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -31,6 +31,7 @@ export function readContent(dir){
     if(steps.length!=parts.length||en.length!=parts.length)fail('one word and one meaning for each part');
     L.push({pic:a[3],cars:parts.map(([x,j=''],i)=>{w+=i?x.toLowerCase():x;const k=wordKey(steps[i]);if(i&&k!=w)fail(`the parts make ${w}, not ${k}`);w+=j;if(i)C.extra.push([steps[i],en[i],i==parts.length-1?a[3]:'',where]);return {x,j,k,en:en[i]}})})};continue}
   if(l=='cv'){add=a=>C.cv.push(need(a,3));continue}
+  if(cmd=='custom'&&key){const K={k:key,de:R[0],en:R[1],pic:R[2],notes:need(R,4)[3].split(','),L:[]};C.custom.push(K);add=a=>{need(a,7);K.L.push({pic:a[0],de:a[1],en:a[2],a:a.slice(3,6),why:a[6]})};continue}
   if(cmd=='riddle'&&key&&rest==null){const L=C.riddle[key]=[];add=a=>{need(a,9);const [w,pic]=a[0].split(' ');L.push({w,pic,clues:[1,3,5,7].map(i=>[a[i],a[i+1]])})};continue}
   if(cmd=='file'&&key){const F={k:key,de:R[0],en:R[1],pic:R[2],crime:null,who:[],clues:[],end:null};C.file.push(F);
    add=a=>{const [c,n]=a[0].split(' ');if(c=='crime')F.crime=a.slice(1);else if(c=='clue')F.clues.push(need(a,3).slice(1));else if(c=='who')F.who.push([n,...need(a,4).slice(1)]);else if(c=='end')F.end=[n,...need(a,3).slice(1)];else fail('not understood')};continue}

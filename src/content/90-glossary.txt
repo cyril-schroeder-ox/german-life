@@ -204,7 +204,7 @@ lang | long | lange langen langer langes länger
 warm | warm
 nass | wet
 voll | full
-leer | empty
+leer | empty | leere leeren leerer
 offen | open
 frei | free
 leid | sorry (es tut mir leid: I am sorry)
@@ -1125,3 +1125,45 @@ Mia | Mia (name)
 das Klopapier, - | toilet paper
 das Dach, Dächer | roof
 der Stein, Steine | stone
+miteinander | with each other
+das Wartezimmer, Wartezimmer | waiting room
+der Kassierer, Kassierer | cashier
+Schulz | Schulz (surname)
+geht's | is it going (goes + it)
+meinen | to mean, to think
+ehrlich | honest
+der Bekannte, Bekannten | acquaintance | Bekannter
+der Biergarten, Biergärten | beer garden
+der Sprudel, - | fizzy water, bubbles
+umsonst | free of charge; in vain
+lüften | to let in fresh air
+verrückt | crazy
+merken | to notice
+die Pizzaschachtel, Pizzaschachteln | pizza box
+der Restmüll, - | general waste
+der Container, Container | container
+unterwegs | on the way, out and about
+darauf | on it
+die Verabredung, Verabredungen | date, arrangement to meet
+die U-Bahn, U-Bahnen | underground
+kontrollieren | to check
+trotzdem | anyway, nevertheless
+die Sauna, Saunen | sauna
+die Badekleidung, - | swimwear
+hinein | into it
+der Wanderer, Wanderer | hiker
+entgegen | towards
+der Ruhebereich, Ruhebereiche | quiet zone
+die Lilie, Lilien | lily
+gratulieren | to congratulate
+reinfeiern | to celebrate into a birthday
+der Gastgeber, Gastgeber | host
+tja | well…
+der Luftballon, Luftballons | balloon
+der Mittag, Mittage | noon, midday
+husten | to cough
+der Flur, Flure | corridor
+der Strand, Strände | beach
+auf·fallen | to stand out, to be noticed | aufgefallen
+älter | older | ältere älteren älterer
+Petra | Petra (name)
