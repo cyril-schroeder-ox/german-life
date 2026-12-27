@@ -1,6 +1,6 @@
 /* ---------- the book: words, grammar, culture ---------- */
 let tab='w',query='';
-const TABS=()=>[['w',t('Words')],['g',t('Grammar')],['c',t('Culture')]];
+const TABS=()=>[['w',t('Words')],['g',t('Grammar')],['c',t('Customs')]];
 const pips=k=>{const l=G.sk[k]?.lv||0;return `<span class="pips" role="img" aria-label="${l}/${IVL.length-1}">${IVL.slice(1).map((_,i)=>`<b class="${i<l?'on':''}"></b>`).join('')}</span>`};
 const flat=s=>s.toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss');
 const wrow=k=>`<button class="cr" data-peek="${esc(k)}"><b>${wordHTML(k)}</b><i>${esc(mean1(k))}</i>${pips(k)}</button>`;
@@ -10,7 +10,10 @@ const guideHTML=g=>{let h='',tb=[];const end=()=>{if(tb.length)h+=`<table class=
 const lineage=()=>`<div class="life">${DATA.stages.map(s=>{const i=ORDER.indexOf(s.k),n=ORDER.indexOf(G.stage);return `<div class="${i==n?'on':i<n?'was':''}"><b>${s.pic}</b>${esc(t(s.en))}</div>`}).join('')}</div>`;
 function page(){const B=$('bk');if(!B)return;for(const b of $('bt').children)b.setAttribute('aria-pressed',b.dataset.t==tab);$('bq').hidden=tab!='w';
  if(tab=='g')B.innerHTML=DATA.guide.map((g,i)=>`<button class="set" data-g="${i}"><span>${g.pic}</span><b>${esc(t(g.en))}</b></button>`).join('');
- else if(tab=='c'){const L=Object.keys(G.notes).filter(k=>DATA.note[k]).sort((a,b)=>G.notes[b]-G.notes[a]);B.innerHTML=L.map(k=>`<button class="set" data-n="${k}"><span>${DATA.note[k].pic}</span><b>${esc(t(DATA.note[k].en))}</b></button>`).join('')||`<p class="mute">${t('Every place you visit has a story.')}</p>`}
+ else if(tab=='c'){/* Manners and customs by subject: something to practise, then the notes of the stages lived so far. */
+  const now=ORDER.indexOf(G.stage),seen=k=>G.notes[k]||ORDER.slice(0,now).some(s=>Object.values(STAGES[s].place).some(p=>p.note==k)),btn=k=>`<button class="set" data-n="${k}"><span>${DATA.note[k].pic}</span><b>${esc(t(DATA.note[k].en))}</b></button>`,in1=new Set(DATA.custom.flatMap(c=>c.notes)),
+   part=(h,first,L)=>first||L.length?`<h3>${h}</h3>${first}${L.map(btn).join('')}`:'';
+  B.innerHTML=DATA.custom.map(c=>{const id='knigge '+c.k;return part(`${c.pic} ${esc(t(c.en))}`,`<button class="set play" data-p="${id}"><span>${TITLE.knigge[0]}</span><b>${t('What do you do?')}</b>${stars(G.fun[id]?.best||0)}</button>`,c.notes.filter(seen))}).join('')+part('🎆 '+t('Festivals'),'',DATA.fest.map(f=>'fest'+f.k).filter(seen))+part('🧭 '+t('Everyday life'),'',Object.keys(DATA.note).filter(k=>!in1.has(k)&&!/^fest/.test(k)&&seen(k)))}
  else{const q=flat(query.trim());if(q)B.innerHTML=Object.keys(DICT).filter(k=>flat(k).includes(q)||flat(mean(k)).includes(q)||FORMS[query.trim()]==k).sort((a,b)=>(flat(b)==q)-(flat(a)==q)||(flat(b).startsWith(q)-flat(a).startsWith(q))||a.length-b.length).slice(0,60).map(wrow).join('')||`<p class="mute">${t('Nothing found')}</p>`;
   else B.innerHTML=ORDER.slice(0,ORDER.indexOf(G.stage)+1).reverse().map(s=>{const S=STAGES[s],n=stageWords(s).filter(learned).length;return `<details ${s==G.stage?'open':''}><summary>${S.pic} ${qde(S.de)}<span class="pr">${n} / ${stageWords(s).length}</span></summary>${Object.entries(S.words).map(([g,L])=>`<h3>${esc(t(S.group[g]))}</h3>${L.map(wrow).join('')}`).join('')}</details>`}).join('')}
  B.className=tab=='w'?'':'sets'}
@@ -20,7 +23,7 @@ function openBook(){query='';sheet(`${lineage()}${recallable().length>3?`<div cl
  <div class="foot"><button class="btn ghost" id="blook">${t('Appearance')}</button>${langBtn('blang')}<button class="btn ghost" id="bover">${t('Start over')}</button><small>${voiceLeft()} @@VER</small></div>`,'tall');inBook=true;page();{const l=$('sheet').querySelector('.life'),o=l.querySelector('.on');l.scrollLeft=o.offsetLeft-l.offsetLeft-90}
  $('bt').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;page()}};$('bq').oninput=e=>{query=e.target.value;page()};if($('brev'))$('brev').onclick=()=>{closeAll();dayStart(true)};$('blook').onclick=()=>lookSheet().then(()=>openBook());if($('blang'))$('blang').onclick=()=>{otherLang();openBook()};
  $('bover').onclick=e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent=t('Erase this life?')}};
- $('bk').onclick=e=>{const g=e.target.closest('[data-g]'),n=e.target.closest('[data-n]');if(!g&&!n)return;const G1=g&&DATA.guide[g.dataset.g];sub(g?`<div class="note"><span class="pic">${G1.pic}</span><h2>${qde(G1.de)}</h2>${guideHTML(G1)}</div>`:noteHTML(n.dataset.n))}}
+ $('bk').onclick=e=>{const g=e.target.closest('[data-g]'),n=e.target.closest('[data-n]'),pl=e.target.closest('[data-p]');if(pl){closeAll();return playGame(pl.dataset.p)}if(!g&&!n)return;const G1=g&&DATA.guide[g.dataset.g];sub(g?`<div class="note"><span class="pic">${G1.pic}</span><h2>${qde(G1.de)}</h2>${guideHTML(G1)}</div>`:noteHTML(n.dataset.n))}}
 /* A page inside the panel, with a way back. */
 function sub(h){const s=$('sheet'),keep=[...s.childNodes],top=s.scrollTop,back=()=>{sheetUp=null;s.replaceChildren(...keep);s.scrollTop=top};s.replaceChildren();s.innerHTML=`<button class="ic back" aria-label="${t('Back')}">${I.back}</button><button class="ic close" data-close aria-label="${t('Close')}">${I.x}</button>${h}`;s.scrollTop=0;s.querySelector('.back').onclick=back;sheetUp=back}
 $('bbk').onclick=openBook;
