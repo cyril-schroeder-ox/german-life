@@ -1,0 +1,139 @@
+stage kind | die Kindheit | Childhood | 🎒
+hello | Heute ist dein erster Schultag! Hier ist deine Schultüte. | Today is your first day of school! Here is your school cone.
+home mama | Hallo, mein Schatz! Was möchtest du machen? | Hello, my darling! What would you like to do?
+eat mama | Das Mittagessen ist fertig! Komm nach Hause! | Lunch is ready! Come home!
+sleep papa | Es ist spät. Ab ins Bett! | It is late. Off to bed!
+work mama | Hast du Hausaufgaben? Komm nach Hause! | Do you have homework? Come home!
+few mama | Heute gibt es keine Hausaufgaben. Geh spielen! | There is no homework today. Go and play!
+recall | Hausaufgaben machen | do homework
+meal | die Spaghetti, pl | spaghetti | 🍝
+meal | die Pfannkuchen, pl | pancakes | 🥞
+meal | das Schnitzel, Schnitzel | schnitzel | 🍖
+meal | die Suppe, Suppen | soup | 🍲
+
+place school | die Grundschule | 🏫 | things,numbers | clock,sums,order kind | schultuete
+ask lehrerin | Guten Morgen, Kinder! Die Schule fängt an. | Good morning, children! School is starting.
+bye lehrerin | Super gemacht! Bis morgen! | Well done! See you tomorrow!
+place kiosk | der Kiosk | 🍬 | sweets,colours | shop kiosk | taschengeld
+ask freund | Ich habe Taschengeld. Komm, wir gehen zum Kiosk! | I have pocket money. Come on, let's go to the kiosk!
+place play | der Spielplatz | 🛝 | play,where | prep,plural | draussen
+ask freund | Kommst du mit auf den Spielplatz? | Are you coming to the playground?
+place zoo | der Zoo | 🦁 | zoo | memory,plural,compounds tiere | zoo
+ask opa | Wir gehen heute in den Zoo. Die Affen warten schon! | We are going to the zoo today. The monkeys are waiting!
+place pool | das Schwimmbad | 🏊 | sport,week | signs pool,order kind | seepferdchen
+ask papa | Pack deine Badehose ein, wir gehen ins Schwimmbad! | Pack your trunks, we are going to the pool!
+place martin | der Marktplatz | 🏮 | family,seasons | song martin,song entchen,article | laterne
+ask oma | Komm zum Marktplatz! Wir singen heute Lieder. | Come to the market square! We are singing songs today.
+mile school | die Fahrradprüfung | cycling test
+ask lehrerin | Heute ist die Fahrradprüfung. Bring deinen Helm mit! | Today is the cycling test. Bring your helmet!
+start lehrerin | Zeig mir, was du gelernt hast. Viel Glück! | Show me what you have learned. Good luck!
+pass | Bestanden! Du bekommst den Fahrradführerschein. | Passed! You get the cycling licence.
+fail | Das war noch nicht genug. Üb noch ein bisschen! | That was not quite enough. Practise a little more!
+
+words numbers | Numbers
+eins | one | 1️⃣ | Eins und eins ist zwei. | One and one is two.
+zwei | two | 2️⃣ | Ich habe zwei Hände. | I have two hands.
+drei | three | 3️⃣ | Ein Dreieck hat drei Ecken. | A triangle has three corners.
+vier | four | 4️⃣ | Ein Hund hat vier Beine. | A dog has four legs.
+fünf | five | 5️⃣ | Meine Hand hat fünf Finger. | My hand has five fingers.
+sechs | six | 6️⃣ | Mit sechs Jahren kommt man in die Schule. | At six you start school.
+sieben | seven | 7️⃣ | Eine Woche hat sieben Tage. | A week has seven days.
+acht | eight | 8️⃣ | Eine Spinne hat acht Beine. | A spider has eight legs.
+neun | nine | 9️⃣ | Acht plus eins ist neun. | Eight plus one is nine.
+zehn | ten | 🔟 | Ich habe zehn Finger. | I have ten fingers.
+elf | eleven | | Zehn plus eins ist elf. | Ten plus one is eleven.
+zwölf | twelve | 🕛 | Ein Jahr hat zwölf Monate. | A year has twelve months.
+
+words colours | Colours
+rot | red | 🔴 | Die Tomate ist rot. | The tomato is red.
+blau | blue | 🔵 | Der Himmel ist heute blau. | The sky is blue today.
+gelb | yellow | 🟡 | Die Zitrone ist gelb und sauer. | The lemon is yellow and sour.
+grün | green | 🟢 | Im Frühling wird das Gras grün. | In spring the grass turns green.
+schwarz | black | ⚫ | In der Nacht ist der Himmel schwarz. | At night the sky is black.
+weiß | white | ⚪ | Der Schnee ist weiß. | The snow is white.
+bunt | colourful | 🌈 | Der Regenbogen ist bunt. | The rainbow is colourful.
+
+words things | School things
+der Stift, Stifte | pen, pencil | ✏️ | Ich schreibe mit einem Stift. | I write with a pen.
+das Heft, Hefte | exercise book | 📓 | Die Hausaufgaben schreibe ich in mein Heft. | I write the homework in my exercise book.
+der Rucksack, Rucksäcke | rucksack | 🎒 | Ich trage meinen Rucksack auf dem Rücken. | I carry my rucksack on my back.
+die Schere, Scheren | scissors | ✂️ | Mit der Schere schneide ich Papier. | I cut paper with the scissors.
+die Lehrerin, Lehrerinnen | teacher (woman) | 👩‍🏫 | Die Lehrerin erklärt uns die Aufgabe. | The teacher explains the exercise to us.
+die Pause, Pausen | break | 🥪 | In der Pause spielen wir auf dem Schulhof. | During the break we play in the schoolyard.
+schreiben | to write | 📝 | Ich kann schon meinen Namen schreiben. | I can already write my name.
+lesen | to read | 📖 | Abends lese ich ein Buch. | In the evening I read a book.
+rechnen | to do sums | 🧮 | Zwei plus drei? Ich kann gut rechnen! | Two plus three? I am good at sums!
+malen | to paint, to draw | 🎨 | Ich male ein Bild mit einer Sonne. | I am painting a picture with a sun.
+
+words sweets | At the kiosk
+das Eis, - | ice cream; ice | 🍦 | Im Sommer esse ich gern Eis. | I like eating ice cream in summer.
+die Schokolade, Schokoladen | chocolate | 🍫 | Schokolade ist braun und süß. | Chocolate is brown and sweet.
+der Keks, Kekse | biscuit | 🍪 | Ein Keks schmeckt gut zur Milch. | A biscuit tastes good with milk.
+der Saft, Säfte | juice | 🧃 | Aus Äpfeln macht man Saft. | You make juice from apples.
+das Bonbon, Bonbons | sweet, candy | 🍬 | Das Bonbon ist klein und süß. | The sweet is small and sugary.
+das Geld, - | money | 💶 | Ohne Geld kann ich nichts kaufen. | Without money I cannot buy anything.
+kaufen | to buy | 🛍️ | Am Kiosk kaufe ich ein Eis. | At the kiosk I buy an ice cream.
+lecker | tasty | 😋 | Der Kuchen schmeckt gut, er ist lecker. | The cake tastes good, it is delicious.
+
+words play | On the playground
+laufen | to run, to walk | 🏃 | Wer kann schneller laufen, du oder ich? | Who can run faster, you or me?
+springen | to jump | 🤸 | Der Frosch kann weit springen. | The frog can jump far.
+klettern | to climb | 🧗 | Wir klettern auf den Baum. | We climb the tree.
+die Rutsche, Rutschen | slide | 🛝 | Auf der Rutsche geht es schnell nach unten. | On the slide you go down fast.
+die Schaukel, Schaukeln | swing | | Die Schaukel fliegt hin und her. | The swing flies back and forth.
+der Sand, - | sand | 🏖️ | Aus Sand bauen wir eine Burg. | We build a castle out of sand.
+verstecken | to hide | 🙈 | Ich zähle bis zehn und ihr versteckt euch. | I count to ten and you hide.
+der Freund, Freunde | friend (boy) | 👦 | Jonas ist mein bester Freund. | Jonas is my best friend.
+die Freundin, Freundinnen | friend (girl) | 👧 | Lena ist meine beste Freundin. | Lena is my best friend.
+
+words where | Where is it?
+auf | on, on top of | | Die Katze sitzt auf dem Tisch. | The cat is sitting on the table.
+unter | under | | Der Hund liegt unter dem Bett. | The dog is lying under the bed.
+neben | next to | | Mein Freund sitzt neben mir. | My friend is sitting next to me.
+hinter | behind | | Er versteckt sich hinter dem Baum. | He is hiding behind the tree.
+vor | in front of; before | | Das Auto steht vor dem Haus. | The car is in front of the house.
+zwischen | between | | Das Kind sitzt zwischen Mama und Papa. | The child is sitting between Mum and Dad.
+
+words zoo | At the zoo
+der Affe, Affen, -n | monkey | 🐵 | Der Affe isst eine Banane. | The monkey is eating a banana.
+der Bär, Bären, -en | bear | 🐻 | Der Bär schläft im Winter. | The bear sleeps in winter.
+der Elefant, Elefanten, -en | elephant | 🐘 | Der Elefant hat eine lange Nase. | The elephant has a long nose.
+der Löwe, Löwen, -n | lion | 🦁 | Der Löwe ist der König der Tiere. | The lion is the king of the animals.
+die Giraffe, Giraffen | giraffe | 🦒 | Die Giraffe hat einen langen Hals. | The giraffe has a long neck.
+die Schlange, Schlangen | snake; queue | 🐍 | Die Schlange hat keine Beine. | The snake has no legs.
+der Pinguin, Pinguine | penguin | 🐧 | Der Pinguin ist ein Vogel, aber er kann nicht fliegen. | The penguin is a bird, but it cannot fly.
+das Tier, Tiere | animal | 🐾 | Die Kuh ist ein Tier. | The cow is an animal.
+
+words sport | Sport and hobbies
+schwimmen | to swim | 🏊 | Im See kann man schwimmen. | You can swim in the lake.
+tauchen | to dive | 🤿 | Ich tauche bis auf den Boden. | I dive down to the bottom.
+der Fußball, Fußbälle | football | ⚽ | Beim Fußball schießt man ein Tor. | In football you score a goal.
+das Fahrrad, Fahrräder | bicycle | 🚲 | Das Fahrrad hat zwei Räder. | The bicycle has two wheels.
+tanzen | to dance | 💃 | Zur Musik kann man tanzen. | You can dance to music.
+singen | to sing | 🎤 | Wir singen zusammen ein Lied. | We sing a song together.
+das Handtuch, Handtücher | towel | 🧖 | Ich bin nass. Wo ist mein Handtuch? | I am wet. Where is my towel?
+
+words week | Days of the week
+der Montag, Montage | Monday | | Nach dem Sonntag kommt der Montag. | After Sunday comes Monday.
+der Dienstag, Dienstage | Tuesday | | Nach dem Montag kommt der Dienstag. | After Monday comes Tuesday.
+der Mittwoch, Mittwoche | Wednesday | | Die Mitte der Woche heißt Mittwoch. | The middle of the week is called Wednesday.
+der Donnerstag, Donnerstage | Thursday | | Vor dem Freitag kommt der Donnerstag. | Before Friday comes Thursday.
+der Freitag, Freitage | Friday | | Nach dem Freitag beginnt das Wochenende. | After Friday the weekend begins.
+der Samstag, Samstage | Saturday | | Am Samstag ist keine Schule. | There is no school on Saturday.
+der Sonntag, Sonntage | Sunday | | Am Sonntag sind die Geschäfte zu. | On Sunday the shops are closed.
+
+words family | Family
+der Bruder, Brüder | brother | 👦 | Mein Bruder ist der Sohn meiner Eltern. | My brother is my parents' son.
+die Schwester, Schwestern | sister | 👧 | Meine Schwester ist die Tochter meiner Eltern. | My sister is my parents' daughter.
+die Eltern, pl | parents | 👫 | Meine Eltern sind Mama und Papa. | My parents are Mum and Dad.
+die Tante, Tanten | aunt | 👩‍🦱 | Mamas Schwester ist meine Tante. | Mum's sister is my aunt.
+der Onkel, Onkel | uncle | 🧔 | Papas Bruder ist mein Onkel. | Dad's brother is my uncle.
+das Kind, Kinder | child | 🧒 | Das Kind ist fünf Jahre alt. | The child is five years old.
+
+words seasons | Seasons
+der Frühling, Frühlinge | spring | 🌱 | Im Frühling blühen die ersten Blumen. | In spring the first flowers bloom.
+der Sommer, Sommer | summer | 🏖️ | Im Sommer ist es heiß. | It is hot in summer.
+der Herbst, Herbste | autumn | 🍂 | Im Herbst fallen die Blätter vom Baum. | In autumn the leaves fall from the tree.
+der Winter, Winter | winter | ⛄ | Im Winter bauen wir einen Schneemann. | In winter we build a snowman.
+die Laterne, Laternen | lantern | 🏮 | Es ist dunkel, aber meine Laterne leuchtet. | It is dark, but my lantern is glowing.
+das Geschenk, Geschenke | present | 🎁 | Zum Geburtstag bekomme ich ein Geschenk. | I get a present for my birthday.

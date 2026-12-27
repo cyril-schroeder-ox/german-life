@@ -1,0 +1,104 @@
+stage liebe | die Liebe | Love | 💞
+hello | Du hast Alex kennengelernt. Ihr seid verliebt! | You have met Alex. You are in love!
+home alex | Schön, dass du da bist! Was machen wir heute? | Good that you are here! What shall we do today?
+eat alex | Ich habe Hunger. Wollen wir zusammen kochen? | I am hungry. Shall we cook together?
+sleep alex | Komm, wir gehen schlafen. Gute Nacht! | Come on, let's go to sleep. Good night!
+work alex | Es regnet. Wollen wir zu Hause Karten spielen? | It is raining. Shall we play cards at home?
+few alex | Lass uns lieber einen Film schauen. | Let's watch a film instead.
+recall | zu Hause Karten spielen | play cards at home
+meal | die Lasagne, Lasagnen | lasagne | 🍝
+meal | das Raclette, Raclettes | melted cheese dish | 🧀
+meal | die Gemüsepfanne, Gemüsepfannen | stir-fried vegetables | 🥘
+meal | die Rouladen, pl | beef rolls | 🥩
+
+place park | der Park | 🌳 | love,looks | chat love,reply date,conj | kosenamen
+ask alex | Das Wetter ist schön. Gehen wir im Park spazieren? | The weather is lovely. Shall we go for a walk in the park?
+place cook | der Kochkurs | 👩‍🍳 | cooking | cook salad,cook cookies,shop market | spargel
+ask koch | Heute lernen wir, wie man Kartoffelsalat macht! | Today we are learning how to make potato salad!
+place furniture | das Möbelhaus | 🛋️ | furniture | prep,cases,numbers | kueche
+ask alex | Wir ziehen zusammen! Wir brauchen ein Sofa. | We are moving in together! We need a sofa.
+place inlaws | die Schwiegereltern | 🏡 | inlaws,adj | reply inlaws,dusie,article | kaffee
+ask gisela | Kommt ihr am Sonntag zum Kaffee? Ich habe gebacken. | Are you coming for coffee on Sunday? I have been baking.
+place xmas | der Weihnachtsmarkt | 🎄 | xmas | shop xmas,read xmas,song nacht | weihnachten
+ask alex | Der Weihnachtsmarkt ist offen! Möchtest du einen Glühwein? | The Christmas market is open! Would you like a mulled wine?
+place hall | das Standesamt | 💒 | wedding | form,order love,compounds love | polterabend
+ask beamter | Sie möchten heiraten? Dann brauchen wir einige Papiere. | You would like to get married? Then we need some papers.
+mile hall | die Hochzeit | the wedding
+ask alex | Heute ist unser Tag! Alle warten schon vor dem Standesamt. | Today is our day! Everyone is waiting outside the registry office.
+start beamter | Liebe{lieb} Gäste, wir beginnen. Zuerst ein paar Fragen. | Dear guests, let us begin. First a few questions.
+pass | Ja, ich will! Ihr seid jetzt verheiratet. | I do! You are married now.
+fail | Alex ist noch nervös. Wir warten noch einen Tag. | Alex is still nervous. We will wait another day.
+
+words love | Love
+lieben | to love | ❤️ | Du bist mein Leben. Ich liebe dich! | You are my life. I love you!
+küssen | to kiss | 💋 | Zum Abschied küsst sie ihn auf den Mund. | She kisses him on the mouth to say goodbye.
+der Partner, Partner | partner | 💑 | Er wohnt mit seinem Partner zusammen. | He lives together with his partner.
+spazieren gehen | to go for a walk | 🚶 | Am Sonntag wollen wir im Wald spazieren gehen. | On Sunday we want to go for a walk in the forest.
+vermissen | to miss (someone) | 💔 | Du bist so weit weg. Ich vermisse dich! | You are so far away. I miss you!
+gefallen | to please | 👍 | Dieses Bild ist schön, es gefällt mir. | This picture is beautiful, I like it.
+allein | alone | 🧍 | Alle sind weg, ich bin allein zu Hause. | Everyone has gone, I am at home alone.
+glücklich | happy | 🥰 | Wir haben alles, was wir brauchen. Wir sind glücklich. | We have everything we need. We are happy.
+
+words looks | What someone is like
+schön | beautiful | 🌹 | Das Kleid steht dir gut, du siehst schön aus! | The dress suits you, you look beautiful!
+nett | nice, kind | 😊 | Sie hilft allen Leuten, sie ist sehr nett. | She helps everybody, she is very kind.
+klug | clever | 🧠 | Sie weiß auf alles eine Antwort, sie ist klug. | She has an answer to everything, she is clever.
+die Haare, pl | hair | 💇 | Alex hat kurze, braune Haare. | Alex has short, brown hair.
+die Brille, Brillen | glasses | 👓 | Ohne Brille kann ich nichts lesen. | I cannot read anything without glasses.
+aus·sehen | to look, to appear | 🪞 | Du siehst müde aus. Geh doch ins Bett! | You look tired. Do go to bed!
+ähnlich | similar | 👯 | Die Schwestern sehen sich sehr ähnlich. | The sisters look very similar.
+
+words cooking | Cooking
+kochen | to cook; to boil | 🍲 | Das Wasser kocht, jetzt kommen die Nudeln rein. | The water is boiling, now the pasta goes in.
+schneiden | to cut | 🔪 | Zuerst die Zwiebeln in kleine Stücke schneiden. | First cut the onions into small pieces.
+backen | to bake | 🧁 | Den Kuchen eine Stunde im Ofen backen. | Bake the cake in the oven for an hour.
+die Zwiebel, Zwiebeln | onion | 🧅 | Beim Schneiden der Zwiebel muss ich weinen. | I have to cry when I cut the onion.
+das Salz, - | salt | 🧂 | Die Suppe schmeckt nach nichts, da fehlt Salz. | The soup tastes of nothing, it lacks salt.
+der Pfeffer, - | pepper | 🌶️ | Salz und Pfeffer stehen auf dem Tisch. | Salt and pepper are on the table.
+das Öl, Öle | oil | 🫒 | Die Kartoffeln brate ich in Öl. | I fry the potatoes in oil.
+die Butter, - | butter | 🧈 | Aufs Brot kommt erst Butter, dann Käse. | First butter goes on the bread, then cheese.
+das Mehl, - | flour | 🌾 | Für den Kuchen brauchen wir Eier, Zucker und Mehl. | For the cake we need eggs, sugar and flour.
+der Topf, Töpfe | pot | 🥘 | Die Suppe kocht im Topf. | The soup is boiling in the pot.
+
+words furniture | Moving in together
+um·ziehen | to move house | 🚚 | Die Wohnung ist zu klein, wir müssen umziehen. | The flat is too small, we have to move.
+die Möbel, pl | furniture | 🛋️ | Tische, Stühle und Betten sind Möbel. | Tables, chairs and beds are furniture.
+das Sofa, Sofas | sofa | 🛋️ | Abends sitzen wir auf dem Sofa und sehen fern. | In the evening we sit on the sofa and watch TV.
+der Schrank, Schränke | cupboard, wardrobe | 🚪 | Meine Hosen und Jacken hängen im Schrank. | My trousers and jackets are in the wardrobe.
+das Regal, Regale | shelf | 📚 | Die Bücher stehen im Regal. | The books are on the shelf.
+der Teppich, Teppiche | carpet, rug | 🧶 | Auf dem Boden liegt ein weicher Teppich. | There is a soft rug on the floor.
+der Spiegel, Spiegel | mirror | 🪞 | Im Spiegel sehe ich mein Gesicht. | I see my face in the mirror.
+bequem | comfortable | 😌 | Das Sofa ist weich und sehr bequem. | The sofa is soft and very comfortable.
+stellen | to put (upright) | 🫳 | Die Lampe stellen wir neben das Sofa. | We are putting the lamp next to the sofa.
+
+words inlaws | Meeting the parents-in-law
+die Schwiegermutter, Schwiegermütter | mother-in-law | 👵 | Die Mutter von Alex ist meine Schwiegermutter. | Alex's mother is my mother-in-law.
+der Schwiegervater, Schwiegerväter | father-in-law | 👴 | Der Vater von Alex ist mein Schwiegervater. | Alex's father is my father-in-law.
+der Besuch, Besuche | visit; visitors | 🛎️ | Am Sonntag bekommen wir Besuch von meinen Eltern. | On Sunday we are having a visit from my parents.
+mit·bringen | to bring along | 💐 | Wir sind eingeladen. Sollen wir Blumen mitbringen? | We are invited. Should we bring flowers?
+duzen | to say "du" to someone | 🗣️ | Sagen Sie doch „du“ zu mir! Wollen wir uns duzen? | Do call me "du"! Shall we be on first-name terms?
+
+words adj | What people are like
+höflich | polite | 🎩 | Wer „bitte“ und „danke“ sagt, ist höflich. | People who say "please" and "thank you" are polite.
+streng | strict | 🧐 | Mein Vater ist streng, ich darf fast nichts. | My father is strict, I am hardly allowed to do anything.
+neugierig | curious | 👀 | Sie will immer alles wissen, sie ist neugierig. | She always wants to know everything, she is curious.
+fleißig | hard-working | 🐝 | Er arbeitet von früh bis spät, er ist fleißig. | He works from morning till night, he is hard-working.
+faul | lazy | 🦥 | Er liegt den ganzen Tag auf dem Sofa, er ist faul. | He lies on the sofa all day, he is lazy.
+
+words xmas | At the Christmas market
+Weihnachten | Christmas | 🎄 | An Weihnachten gibt es Geschenke. | There are presents at Christmas.
+der Weihnachtsbaum, Weihnachtsbäume | Christmas tree | 🎄 | Unter dem Weihnachtsbaum liegen die Geschenke. | The presents are under the Christmas tree.
+der Glühwein, Glühweine | mulled wine | 🍷 | Der Glühwein ist heiß und macht warm. | The mulled wine is hot and warms you up.
+die Kerze, Kerzen | candle | 🕯️ | Am ersten Advent brennt die erste Kerze. | The first candle burns on the first Sunday of Advent.
+der Lebkuchen, Lebkuchen | gingerbread | 🍪 | Aus Nürnberg kommt der beste Lebkuchen. | The best gingerbread comes from Nuremberg.
+der Engel, Engel | angel | 👼 | Oben auf dem Baum sitzt ein Engel. | An angel sits on top of the tree.
+schenken | to give (as a present) | 🎁 | Was schenkst du deiner Mutter zu Weihnachten? | What are you giving your mother for Christmas?
+
+words wedding | Getting married
+heiraten | to marry | 💍 | Willst du mich heiraten? Ja, ich will! | Will you marry me? Yes, I do!
+der Ring, Ringe | ring | 💍 | Sie trägt einen Ring am Finger. | She wears a ring on her finger.
+das Paar, Paare | couple; pair | 👫 | Alex und ich sind ein Paar. | Alex and I are a couple.
+der Gast, Gäste | guest | 🎩 | Zur Hochzeit kommen achtzig Gäste. | Eighty guests are coming to the wedding.
+der Anzug, Anzüge | suit | 🤵 | Zur Hochzeit trägt er einen schwarzen Anzug. | He wears a black suit to the wedding.
+Herzlichen Glückwunsch | congratulations | 🎊 | Ihr habt geheiratet? Herzlichen Glückwunsch! | You got married? Congratulations!
+die Zukunft, - | future | 🔮 | Wir haben viele Pläne für die Zukunft. | We have many plans for the future.

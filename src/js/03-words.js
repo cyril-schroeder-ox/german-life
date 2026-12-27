@@ -1,0 +1,63 @@
+/* ---------- German on the page ---------- */
+/* Text → tappable words. en is the translation, for screen readers left out and shown by the EN button of talk(). */
+function de(s){return `<span class="de" lang="de">`+parseDe(s).map(x=>{if(!x.word)return esc(x.t);if(!x.w){console.warn('no entry: '+x.t);return esc(x.t)}met(x.w);
+ return `<span class="z ${isNew(x.w)?'new':''}" data-w="${esc(x.w)}" data-f="${esc(x.t)}">${esc(x.t)}</span>`}).join('')+'</span>'}
+/* German shown without counting it as met. */
+const qde=s=>{const q=quiet;quiet=true;try{return de(s)}finally{quiet=q}};
+const plain=s=>`<span class="de" lang="de">${esc(s)}</span>`;
+/* The word with its article in the colour of its gender: der blue, die red, das green, plural yellow. */
+const gen=k=>DICT[k].only?'pl':DICT[k].g;
+const art1=k=>DICT[k].g?`<span class="g-${gen(k)}">${DICT[k].g}</span> `:DICT[k].ref?'sich ':'';
+const wordHTML=k=>`<span class="de" lang="de">${art1(k)}${esc(k)}</span>`;
+const wordTxt=k=>(DICT[k].g?DICT[k].g+' ':DICT[k].ref?'sich ':'')+k;
+const mean=k=>k[0]=='#'?String(NUMBER.get(k.slice(1))):t(DICT[k].en);
+const mean1=k=>mean(k).split('; ')[0].replace(/ \([^)]*\)$/,'');
+/* Forms of a noun with its article. */
+const oblique=k=>DICT[k].weak?k+DICT[k].weak:k;
+const ACC={der:'den',die:'die',das:'das'},DAT={der:'dem',die:'der',das:'dem'};
+const nomOf=k=>`${DICT[k].g} ${k}`,accOf=k=>DICT[k].only?`die ${k}`:`${ACC[DICT[k].g]} ${oblique(k)}`,datOf=k=>DICT[k].only?`den ${/[ns]$/.test(k)?k:k+'n'}`:`${DAT[DICT[k].g]} ${oblique(k)}`;
+const einAcc=k=>DICT[k].only||!DICT[k].pl?k:`${{der:'einen',die:'eine',das:'ein'}[DICT[k].g]} ${oblique(k)}`;
+
+/* ---------- word cards ---------- */
+/* Handschuh → Hand, Schuh: both halves must be entries. */
+const cap=s=>s[0].toUpperCase()+s.slice(1),NOSPLIT=new Set(['Freitag','Urlaub','Partner','Teppich','Garten','Anhang','Termin','Bruder','Besuch','Vertrag']);
+function halves(k){if(!DICT[k]?.g||k.length<7||NOSPLIT.has(k))return null;for(let i=3;i<=k.length-3;i++){const b=cap(k.slice(i));if(!DICT[b]?.g)continue;const h=k.slice(0,i);for(const c of [h,h.replace(/(es|s|en|n|e)$/,''),h+'e',h+'en',h.replace(/s$/,'en')])for(const x of [c,c.toLowerCase()]){const a=c.length>2&&lookup(x);if(a&&a[0]!='#'&&a!=k&&DICT[a])return [a,b]}}return null}
+const rowOf=k=>`<button class="cr" data-peek="${esc(k)}"><b>${wordHTML(k)}</b><i>${esc(mean1(k))}</i></button>`;
+const status=k=>{const s=G.sk[k];return !LEARN.has(k)&&!s?'':!s||!s.n&&!s.ok?t('New'):s.lv>=4?t('Known'):t('Learning')};
+const PRON=['ich','du','er/sie/es','wir','ihr','sie/Sie'];
+let trail=[],onCard=null;
+function cardHTML(k,form){const up=trail.at(-1),back=up?`<button class="cback" data-act="back">‹ ${esc(up)}</button>`:'';
+ if(k[0]=='#')return `<div class="ctop">${back}</div><div class="ph"><b class="de">${esc(k.slice(1))}</b></div><div class="mean">${mean(k)}</div><button class="ic cx" data-act="shut" aria-label="${t('Close')}">${I.x}</button>`;
+ const e=DICT[k],h=halves(k),v=e.v;let forms='';
+ if(e.g&&!e.only)forms=`<table class="ft"><tr><td>${t('Subject')}</td><td>${qde(nomOf(k))}</td></tr><tr><td>${t('Object (accusative)')}</td><td>${qde(accOf(k))}</td></tr><tr><td>${t('Dative, after mit, in …')}</td><td>${qde(datOf(k))}</td></tr>${e.pl?`<tr><td>${t('Plural')}</td><td class="de">die ${esc(e.pl)}</td></tr>`:''}</table>`;
+ else if(v){const [pre,...f]=v,end=pre?` … ${pre}`:'',R=e.ref?['mich','dich','sich','uns','euch','sich'].map(x=>' '+x):['','','','','',''];forms=`<table class="ft">${PRON.map((p,i)=>`<tr><td>${p}</td><td class="de">${esc(f[i]+R[i]+end)}</td></tr>`).join('')}<tr><td>${t('Past')}</td><td class="de">${f[8]?'ist':'hat'}${e.ref?' sich':''} ${esc(f[7])}</td></tr><tr><td>${t('Past in stories')}</td><td class="de">${esc(f[6]+end)}</td></tr></table>`}
+ return `<div class="ctop">${back}<span class="tag">${status(k)}</span></div>
+ <div class="ph ${k.length>13?'long':''}"><b>${wordHTML(k)}</b><button class="ic" data-act="say" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button>${e.pic?`<span class="cpic">${e.pic}</span>`:''}</div>
+ ${form&&form!=k&&form.toLowerCase()!=k.toLowerCase()?`<div class="tform de">${esc(form)}</div>`:''}<div class="mean">${esc(mean(k))}</div>${forms}
+ ${h?`<div class="cs">${h.map(rowOf).join('')}</div>`:''}
+ ${e.ex?`<div class="say"><p>${qde(e.ex[0])}</p>${enBtn(e.ex[1],e.ex[0])}</div>`:''}
+ <div class="cfoot">${LEARN.has(k)||G.sk[k]?`<button class="btn ghost" data-act="again">${t('Practise')}</button><button class="btn ghost" data-act="known">${t('I know this')}</button>`:''}</div><button class="ic cx" data-act="shut" aria-label="${t('Close')}">${I.x}</button>`}
+function drawCard(k,form){onCard=k;$('pop').innerHTML=cardHTML(k,form);$('pop').classList.add('on');$('pop').scrollTop=0}
+/* Only the word tapped in a text counts as looked up; going on from its card does not. */
+function openWord(k,form){trail=[];if(k[0]!='#'&&!quiet&&!inBook){const s=skill(k);s.lk=G.d;s.n=s.n||1;setLv(s,0);save()}drawCard(k,form);hist()}
+function peek(k){if(onCard)trail.push(onCard);drawCard(k);hist()}
+const closeWord=()=>{$('pop').classList.remove('on');onCard=null;trail=[]};
+const cardUp=()=>{if(!trail.length)return closeWord();drawCard(trail.pop())};
+let inBook=false;
+document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),p=e.target.closest('[data-peek]'),z=e.target.closest('.z[data-w]'),stop=()=>{e.stopPropagation();e.preventDefault()};
+ if(p){stop();if(!pop)closeWord();return peek(p.dataset.peek)}
+ if(z){stop();return pop?peek(z.dataset.w):openWord(z.dataset.w,z.dataset.f)}
+ const b=e.target.closest('[data-act],[data-say]'),a=b?.dataset.act;if(b?.dataset.say){stop();return speak(b.dataset.say)}
+ if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else{const s=skill(onCard);if(a=='known')setLv(s,5);else{s.lk=s.lk||G.d;setLv(s,0);s.due=Date.now()}s.n=s.n||1;save();b.classList.add('on');$('pop').querySelector('.tag').textContent=status(onCard)}return}
+ if(!pop&&onCard)closeWord()},true);
+
+/* ---------- speech: the German voice of the device ---------- */
+function speak(s){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.replace(/\{[^}]*\}/g,''));u.lang='de-DE';u.rate=.88;const V=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),v=V.find(v=>/de[-_]DE/i.test(v.lang)&&/natural|neural|google/i.test(v.name))||V.find(v=>/de[-_]DE/i.test(v.lang))||V[0];if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+
+const svg=(p,v=24)=>`<svg viewBox="0 0 ${v} ${v}" aria-hidden="true">${p}</svg>`;
+const I={spk:svg('<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.500 4.500 0 0 0 2.500-4z"/>'),x:svg('<path d="M6 6l12 12M18 6L6 18" class="s"/>'),go:svg('<path d="M9 5l7 7-7 7" class="s"/>'),back:svg('<path d="M15 5l-7 7 7 7" class="s"/>'),
+ book:svg('<path d="M12 6.500C10 4.800 7 4 3 4v14c4 0 7 .8 9 2.500 2-1.700 5-2.500 9-2.500V4c-4 0-7 .8-9 2.500zm0 0V20" class="s"/>'),dice:svg('<path d="M6 7h12a4 4 0 0 1 4 4v3a4 4 0 0 1-7 2.600h-6A4 4 0 0 1 2 14v-3a4 4 0 0 1 4-4zm1 2.500V11H5.500v1.500H7V14h1.500v-1.500H10V11H8.500V9.500H7zm8.500 0a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400zm2 2.500a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/>'),
+ food:svg('<path d="M3 11h18a9 9 0 0 1-6 8.500V21H9v-1.500A9 9 0 0 1 3 11zm5-8l1 6H7.500L6.500 3H8zm4 0l.5 6H11l-.3-6H12z"/>'),bolt:svg('<path d="M13 2L5 14h5l-1 8 9-13h-6l1-7z"/>'),heart:svg('<path d="M12 21C5 15 2 12 2 8a5 5 0 0 1 10-1.500A5 5 0 0 1 22 8c0 4-3 7-10 13z"/>')};
+const enBtn=(en,say)=>`<div class="sbar"><button class="en" data-en="${esc(t(en))}">${esc(G.lang.toUpperCase())}</button>${say?`<button class="en" data-say="${esc(say)}" aria-label="${t('Listen')}">${I.spk}</button>`:''}</div>`;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=document.createElement('span');s.className='ens';s.textContent=b.dataset.en;b.parentNode.before(s);b.remove()}
+ if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});

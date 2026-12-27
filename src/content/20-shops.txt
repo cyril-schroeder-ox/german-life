@@ -1,0 +1,104 @@
+shop kiosk | Hallo! Was möchtest du? | Hi! What would you like? | freund
+das Eis, - | ice cream | 🍦 | 1.50
+der Keks, Kekse | biscuit | 🍪 | 0.50
+der Saft, Säfte | juice | 🧃 | 1.20
+das Bonbon, Bonbons | sweet | 🍬 | 0.10
+die Banane, Bananen | banana | 🍌 | 0.60
+die Brezel, Brezeln | pretzel | 🥨 | 0.90
+
+shop ice | Hallo! Was darf es sein? | Hello! What will it be? | eismann
+die Kugel Vanille, Kugeln Vanille | scoop of vanilla | 🍨 | 1.80
+die Kugel Erdbeere, Kugeln Erdbeere | scoop of strawberry | 🍓 | 1.80
+die Kugel Zitrone, Kugeln Zitrone | scoop of lemon | 🍋 | 1.80
+die Kugel Schokolade, Kugeln Schokolade | scoop of chocolate | 🍫 | 1.80
+die Kugel Kirsche, Kugeln Kirsche | scoop of cherry | 🍒 | 1.80
+die Waffel, Waffeln | waffle | 🧇 | 3.50
+
+shop super | Was steht auf dem Einkaufszettel? | What is on the shopping list? | emre
+die Milch, Packungen Milch | milk | 🥛 | 1.20
+der Käse, Stück Käse | cheese | 🧀 | 2.90
+die Gurke, Gurken | cucumber | 🥒 | 0.80
+die Tomate, Tomaten | tomato | 🍅 | 0.40
+das Brot, Brote | bread | 🍞 | 2.60
+die Zwiebel, Zwiebeln | onion | 🧅 | 0.30
+der Salat, Salate | lettuce | 🥬 | 1.30
+die Zitrone, Zitronen | lemon | 🍋 | 0.40
+
+shop bakery | Guten Morgen! Was darf es sein? | Good morning! What can I get you? | baecker
+das Brötchen, Brötchen | bread roll | 🥯 | 0.45
+die Brezel, Brezeln | pretzel | 🥨 | 0.95
+das Brot, Brote | loaf of bread | 🍞 | 3.80
+der Kaffee, Kaffees | coffee | ☕ | 2.20
+das Croissant, Croissants | croissant | 🥐 | 1.70
+der Berliner, Berliner | doughnut with jam | 🍩 | 1.50
+das Stück Kuchen, Stück Kuchen | piece of cake | 🍰 | 2.90
+
+shop market | Schönen guten Morgen! Was hätten Sie gern? | A very good morning! What would you like? | verkaeuferin
+die Gurke, Gurken | cucumber | 🥒 | 0.90
+der Apfel, Äpfel | apple | 🍎 | 0.50
+die Zwiebel, Zwiebeln | onion | 🧅 | 0.30
+die Möhre, Möhren | carrot | 🥕 | 0.20
+das Ei, Eier | egg | 🥚 | 0.40
+der Kürbis, Kürbisse | pumpkin | 🎃 | 3.00
+das Glas Honig, Gläser Honig | jar of honey | 🍯 | 6.50
+die Birne, Birnen | pear | 🍐 | 0.60
+
+shop drugstore | Guten Tag! Kann ich Ihnen helfen? | Good day! Can I help you? | verkaeuferin
+die Zahnbürste, Zahnbürsten | toothbrush | 🪥 | 1.95
+die Seife, Seifen | soap | 🧼 | 0.95
+die Sonnencreme, Sonnencremes | sun cream | 🧴 | 4.45
+das Pflaster, Pflaster | plaster | 🩹 | 1.75
+der Schwamm, Schwämme | sponge | 🧽 | 0.85
+die Rolle Papier, Rollen Papier | roll of paper | 🧻 | 0.55
+
+shop xmas | Frohe Weihnachten! Was möchten Sie? | Merry Christmas! What would you like? | koch
+der Glühwein, Glühweine | mulled wine | 🍷 | 4.50
+der Lebkuchen, Lebkuchen | gingerbread | 🍪 | 3.00
+die Bratwurst, Bratwürste | grilled sausage | 🌭 | 4.00
+die Kerze, Kerzen | candle | 🕯️ | 5.00
+der Engel, Engel | angel | 👼 | 7.50
+die Waffel, Waffeln | waffle | 🧇 | 3.50
+
+shop cafe | Guten Tag! Was darf ich Ihnen bringen? | Good day! What may I bring you? | kellner
+der Kaffee, Kaffees | coffee | ☕ | 2.80
+der Tee, Tees | tea | 🍵 | 2.60
+das Stück Torte, Stück Torte | piece of gateau | 🍰 | 4.20
+das Eis, - | ice cream | 🍨 | 5.50
+die Waffel, Waffeln | waffle | 🧇 | 4.80
+der Kakao, Kakaos | hot chocolate | 🥛 | 3.20
+
+menu mensa | emre | Mensa
+Spätzle mit Käse | noodles with cheese | 🧀 | 3.20 | v
+Gulasch mit Nudeln | goulash with pasta | 🥩 | 4.10 |
+Fisch mit Kartoffeln | fish with potatoes | 🐟 | 4.40 | f
+Linsensuppe mit Brot | lentil soup with bread | 🍲 | 2.10 | v g
+Schnitzel mit Pommes | schnitzel with chips | 🍖 | 4.80 |
+Salat mit Tomaten | salad with tomatoes | 🥗 | 2.50 | v g
+Milchreis mit Kirschen | rice pudding with cherries | 🍒 | 2.30 | v
+
+menu inn | freundin | Gasthaus zum Löwen
+Schweinebraten mit Knödeln | roast pork with dumplings | 🍖 | 14.90 |
+Käsespätzle mit Salat | noodles with cheese and salad | 🧀 | 11.50 | v
+Forelle mit Kartoffeln | trout with potatoes | 🐟 | 17.80 | f
+Bratwurst mit Sauerkraut | sausage with sauerkraut | 🌭 | 9.80 |
+Kartoffelsuppe mit Brot | potato soup with bread | 🥣 | 6.90 | v g
+Apfelstrudel mit Sahne | apple strudel with cream | 🍎 | 6.50 | v
+Gemüsesuppe | vegetable soup | 🍲 | 6.20 | v g
+
+trash
+die Zeitung | newspaper | 📰 | papier
+der Karton | cardboard box | 📦 | papier
+der Brief | letter | ✉️ | papier
+die Bananenschale | banana skin | 🍌 | bio
+der Kaffeesatz | coffee grounds | ☕ | bio
+die Eierschale | eggshell | 🥚 | bio
+die Milchpackung | milk carton | 🥛 | gelb
+die Dose | tin, can | 🥫 | gelb
+der Joghurtbecher | yoghurt pot | 🍶 | gelb
+die Weinflasche | wine bottle | 🍷 | glas
+das Marmeladenglas | jam jar | 🫙 | glas
+die Windel | nappy | 🧷 | rest
+die alte Zahnbürste | old toothbrush | 🪥 | rest
+der Staubsaugerbeutel | vacuum cleaner bag | 🧹 | rest
+die Pfandflasche | deposit bottle | 🍾 | pfand
+die alte Batterie | old battery | 🔋 | laden

@@ -1,0 +1,43 @@
+/* ---------- basics and saved state ---------- */
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),rnd=n=>Math.random()*n|0,any=a=>a[rnd(a.length)];
+const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
+/* sk[word]: n times seen, ok read right without help, od last day read, lk day of the last look-up, in: introduced, lv and due for spaced recall.
+   d is the day in the game; days holds the real days with something learned. */
+const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},newd:[],fresh:0,todo:null,req:null,fun:{},notes:{},album:{},days:{},rev:null,revN:20,seenIntro:false,hi:null});
+let G=fresh();
+try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
+function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='visible')save()});
+
+/* ---------- explanations ----------
+   Everything that is not German goes through t(). src/lang/xx.json maps the English text to another language; English is the fallback. */
+const t=(s,...a)=>{let r=LANGS[G.lang]?.[s]||s;a.forEach((x,i)=>{r=r.replaceAll(`%${i+1}`,x)});return r};
+/* Marks German written in the code, so that the build can check its words. */
+const W=s=>s;
+
+/* ---------- what the player knows ---------- */
+const LEARN=new Set(Object.keys(DICT).filter(k=>DICT[k].ex));
+const IVL=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
+const isNew=k=>LEARN.has(k)&&(G.sk[k]?.ok||0)<3&&(G.sk[k]?.lv||0)<3;
+const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
+const isDue=s=>(s.due||0)<=Date.now();
+/* Words the player has worked with: learned in a stage, or looked up. */
+const recallable=()=>Object.keys(G.sk).filter(k=>DICT[k]&&(G.sk[k].in||G.sk[k].ok||G.sk[k].lk));
+const dueNow=()=>recallable().filter(k=>isDue(G.sk[k]));
+const skill=k=>G.sk[k]=G.sk[k]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};
+function graded(k,right){const s=skill(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
+let quiet=false;   // the book shows words without counting them as met
+function met(k){if(quiet||!LEARN.has(k))return;const s=skill(k);if(!s.n++&&isNew(k)&&!G.newd.includes(k))G.newd.push(k)}
+/* Credit for a word read right, once a day and only when it was not looked up that day. */
+function credit(k){if(!DICT[k])return;const s=skill(k);if(s.lk==G.d||s.od==G.d)return;dayMark();s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv+1)}
+/* Credit for acting on a text correctly: every word in it that has been introduced. */
+function used(text){for(const k of new Set(parseDe(text).map(x=>x.w)))if(k&&G.sk[k]?.in)credit(k)}
+function miss(k){if(!DICT[k])return;graded(k,false);G.sk[k].lk=G.d}
+
+/* ---------- real days ---------- */
+const dkey=off=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+function streak(){let n=0,off=G.days[dkey(0)]?0:1;while(G.days[dkey(off)]){n++;off++}return n}
+function dayMark(){const k=dkey(0),first=!G.days[k];G.days[k]=(G.days[k]||0)+1;if(first&&streak()>1)toast(`🔥 ${t('%1-day streak',streak())}`)}

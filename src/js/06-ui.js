@@ -1,0 +1,59 @@
+/* ---------- status bar, sheets, scenes ---------- */
+function toast(s){const e=document.createElement('div');e.className='toast';e.innerHTML=s;$('toasts').append(e);setTimeout(()=>e.remove(),3600)}
+let hudKey='';
+function hud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.de,G.lang].join();if(k==hudKey)return;hudKey=k;
+ $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${qde(stage().de)}<i role="img" aria-label="${t('%1 of %2 words',p.n,p.all)}"><u style="width:${p.part*100}%"></u></i></div>`;
+ $('needs').innerHTML=[['food',G.food,t('Food')],['bolt',G.energy,t('Energy')],['heart',G.mood,t('Mood')]].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0}/100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
+ $('task').hidden=!r;if(r)$('task').innerHTML=`${WHO[r.who]?`<small>${esc(WHO[r.who])}</small>`:''}<div>${de(r.de)}</div>${enBtn(r.en,r.de)}`}
+const need=(k,v)=>{G[k]=clamp(G[k]+v,0,100)};
+function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
+
+let sheetDone=null,sheetUp=null;
+function sheet(h,cls=''){closeAll();paused++;path=[];arrive=null;$('sheet').className='on '+cls;$('sheet').innerHTML=`<button class="ic close" data-close aria-label="${t('Close')}">${I.x}</button>${h}`;$('sheet').scrollTop=0;hist();return new Promise(r=>{sheetDone=r})}
+function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').className='';paused=Math.max(0,paused-1);const d=sheetDone;sheetDone=null;sheetUp=null;inBook=false;quiet=false;hud();save();d&&d()}
+function closeAll(){closeWord();closeSheet()}
+
+/* A place: a picture, someone speaking and answers to choose from. Words can be looked up everywhere. */
+const LEFT=Symbol('left');let askRes=null,curArt=null;
+/* true when the scene ran to its end, false when the player left early */
+async function scene(fn){closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist();$('body').innerHTML='';let whole=true;try{await fn()}catch(e){if(e!==LEFT)throw e;whole=false}
+ $('scene').className='';askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud();return whole}
+function art(...a){curArt=a;paintArt()}
+function talk(who,s,en){const n=WHO[who];return `<div class="say">${n?`<small>${esc(n)}</small>`:''}<p>${de(s)}</p>${en?enBtn(en,s):''}</div>`}
+/* rows: [html, value, 'tile' or nothing]. Resolves with the value. */
+function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`</div>`+bar;$('body').scrollTop=0;hud();
+ return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
+const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
+function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
+$('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-next]'))answer('next')});
+$('leave').addEventListener('click',()=>answer('leave'));
+/* A picture to tap: hit(x,y,W,H) gives the name of what is there. */
+let artHit=null;
+function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
+const ac=$('art'),A=ac.getContext('2d');
+ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k)artHit.res(k)});
+const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
+
+/* Android back closes the word, then the panel, then leaves the place. */
+function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
+addEventListener('popstate',()=>{if($('pop').classList.contains('on')){cardUp();return hist()}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();return hist()}closeAll();if($('scene').classList.contains('on'))hist();return}
+ if($('scene').classList.contains('on')){if(!$('leave').hidden)$('leave').click();else hist()}});
+
+/* ---------- scene pictures ---------- */
+function bust(c,x,y,s,L){c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=L.top;c.beginPath();c.moveTo(-46,60);c.quadraticCurveTo(-44,18,-14,14);c.lineTo(14,14);c.quadraticCurveTo(44,18,46,60);c.fill();if(L.apron){c.fillStyle=L.apron;c.beginPath();c.moveTo(-20,60);c.lineTo(-15,26);c.lineTo(15,26);c.lineTo(20,60);c.fill()}
+ c.fillStyle=L.skin;c.fillRect(-9,2,18,18);c.fillStyle='rgba(120,60,30,.18)';c.fillRect(-9,8,18,6);if(L.lang){c.fillStyle=L.hair;c.beginPath();c.roundRect(-33,-34,66,58,18);c.fill();c.fillStyle=L.skin;c.fillRect(-9,2,18,18)}if(L.bun){c.fillStyle=L.hair;c.beginPath();c.arc(-2,-52,12,0,7);c.fill()}c.fillStyle=L.skin;c.beginPath();c.ellipse(0,-16,25,27,0,0,7);c.fill();c.beginPath();c.arc(-25,-13,5,0,7);c.arc(25,-13,5,0,7);c.fill();
+ c.fillStyle=L.hair;c.beginPath();c.moveTo(-27,-12);c.quadraticCurveTo(-32,-48,0,-48);c.quadraticCurveTo(32,-48,27,-12);c.quadraticCurveTo(22,-30,8,-32);c.quadraticCurveTo(-14,-30,-22,-24);c.fill();if(L.cap){c.fillStyle=L.cap;c.beginPath();c.moveTo(-28,-28);c.quadraticCurveTo(-26,-58,0,-56);c.quadraticCurveTo(26,-58,28,-28);c.fill();c.fillStyle='rgba(0,0,0,.12)';c.fillRect(-28,-32,56,5)}
+ c.fillStyle='#2a1d18';c.beginPath();c.ellipse(-9,-13,2.6,3.6,0,0,7);c.ellipse(9,-13,2.6,3.6,0,0,7);c.fill();c.strokeStyle='#8c4a35';c.lineWidth=2.2;c.lineCap='round';c.beginPath();c.arc(0,-5,8,.35,Math.PI-.35);c.stroke();c.fillStyle='rgba(225,95,75,.28)';c.beginPath();c.arc(-16,-5,5,0,7);c.arc(16,-5,5,0,7);c.fill();c.restore()}
+const big=(c,e,x,y,s)=>{c.font=`${s}px sans-serif`;c.textAlign='center';c.textBaseline='alphabetic';c.fillStyle='#000';c.fillText(e,x,y)};
+const ARTS={
+ out(c,W,H,e){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#86c3da');g.addColorStop(1,'#dcefe6');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='#a9cbb9';c.beginPath();c.moveTo(0,H-46);c.lineTo(W*.18,H-96);c.lineTo(W*.36,H-54);c.lineTo(W*.60,H-112);c.lineTo(W*.86,H-52);c.lineTo(W,H-80);c.lineTo(W,H);c.lineTo(0,H);c.fill();c.fillStyle='#6fa25a';c.beginPath();c.ellipse(W*.25,H,W*.5,50,0,0,7);c.fill();c.fillStyle='#85b86a';c.beginPath();c.ellipse(W*.8,H+6,W*.5,54,0,0,7);c.fill();if(e)[].concat(e).forEach((s,i)=>big(c,s,W*[.84,.14,.68,.3][i],H-18,i?44:62))},
+ room(c,W,H,{w='#f0dfc0',f='#b98552',e=[]}={}){c.fillStyle=w;c.fillRect(0,0,W,H);c.fillStyle='rgba(0,0,0,.04)';for(let i=0;i*32<W;i+=2)c.fillRect(i*32,0,32,H);c.fillStyle=f;c.fillRect(0,H-26,W,26);e.forEach((s,i)=>big(c,s,W*[.13,.87,.30,.70][i],i<2?H-20:H*.42,i<2?48:38))},
+ night(c,W,H){c.fillStyle='#26304f';c.fillRect(0,0,W,H);c.fillStyle='#ffe9a0';c.beginPath();c.arc(W*.78,54,26,0,7);c.fill();c.fillStyle='#26304f';c.beginPath();c.arc(W*.78-11,47,22,0,7);c.fill();c.fillStyle='#fff';for(let i=0;i<26;i++)c.fillRect((i*83+17)%W,(i*47+9)%(H*.7),2,2);rr(c,W*.12,H-64,W*.76,64,12,'#5f97b6');rr(c,W*.16,H-86,96,40,14,'#fff');c.save();c.translate(W*.16+46,H-70);c.scale(1.200,1.200);const L=myLook();c.fillStyle=L.skin;c.beginPath();c.arc(0,0,19,0,7);c.fill();c.fillStyle=L.hair;c.beginPath();c.arc(0,-3,20,Math.PI,0);c.fill();c.strokeStyle='#2a1d18';c.lineWidth=2;c.beginPath();c.arc(-7,3,4,.2,2.900);c.arc(7,3,4,.2,2.900);c.stroke();c.restore()},
+ phone(c,W,H){c.fillStyle='#38617a';c.fillRect(0,0,W,H);c.fillStyle='rgba(255,255,255,.12)';for(let i=0;i<14;i++){c.beginPath();c.arc((i*67)%W,(i*41)%H,8+i%4*7,0,7);c.fill()}rr(c,W/2-46,18,92,H+30,14,'#20262b');rr(c,W/2-39,28,78,H,6,'#f4f1ea');for(let i=0;i<4;i++)rr(c,i%2?W/2-8:W/2-32,42+i*26,40,18,8,i%2?'#ffe27a':'#fff')},
+ cards(c,W,H,n=0){c.fillStyle='#2f6b4f';c.fillRect(0,0,W,H);c.fillStyle='rgba(255,255,255,.05)';for(let i=0;i<W;i+=22)c.fillRect(i,0,11,H);const S=[['♣','#1d1d1b'],['♠','#1d1d1b'],['♥','#d0342c'],['♦','#d0342c']];for(let i=0;i<8;i++){c.save();c.translate(W/2+(i-3.500)*Math.min(38,W/10),H*.62+Math.abs(i-3.500)*5);c.rotate((i-3.500)*.07);rr(c,-24,-38,48,76,6,i<n?'#fffdf6':'#c9553f');if(i<n)txt(c,S[i%4][0],0,2,34,S[i%4][1]);else{c.strokeStyle='#f2c6b8';c.lineWidth=2;c.strokeRect(-18,-32,36,64)}c.restore()}},
+ blocks(c,W,H,n=0){ARTS.room(c,W,H,{e:['🧸']});const K=['#e2574c','#f2b632','#4f86c6','#7dbb42','#b8478a','#f08a3c','#2f9e8f','#c98f55'],s=Math.min(24,(H-40)/8);c.save();c.translate(W*.34,H-10);c.scale(2,2);person(c,0,0,LOOKS.baby,{dir:1});c.restore();for(let i=0;i<n;i++)rr(c,W*.62+((i*7)%5-2)*2,H-26-(i+1)*s,s*2.300,s-1,3,K[i%8])},
+ /* The sign at the edge of a town: the stage that ends is crossed out, the next one is ahead. */
+ town(c,W,H){ARTS.out(c,W,H);c.fillStyle='#8d9296';c.beginPath();c.moveTo(W*.1,H);c.lineTo(W*.46,H-52);c.lineTo(W*.54,H-52);c.lineTo(W*.9,H);c.fill();c.fillStyle='#fff';for(let i=0;i<3;i++)c.fillRect(W/2-2,H-12-i*17,4,9-i*2);c.save();c.translate(W/2,H-10);c.scale(1.700,1.700);person(c,0,0,myLook(),{dir:1,back:1});c.restore()}};
+function paintArt(){if(!curArt)return;const d=Math.min(devicePixelRatio||1,3),W=ac.clientWidth,H=ac.clientHeight;if(!W)return;ac.width=W*d;ac.height=H*d;A.setTransform(d,0,0,d,0,0);const [p,w,x]=curArt;ARTS[p](A,W,H,x);if(w&&LOOKS[w])bust(A,W/2,H-64,1.250,LOOKS[w])}
+addEventListener('resize',paintArt);
+const townSign=(a,crossed)=>`<div class="town ${crossed?'gone':''}"><b class="de">${esc(a)}</b></div>`;

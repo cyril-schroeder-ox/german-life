@@ -1,0 +1,381 @@
+signs pool
+Nicht vom Beckenrand springen! | Do not jump from the edge of the pool! | 🚫 Jumping in from the side | 🚫 Swimming | 🚫 Eating ice cream
+Bitte vor dem Schwimmen duschen | Please shower before swimming | 🚿 Shower first | 🏊 Swim first | 🚪 The showers are closed
+Nichtschwimmer | non-swimmers | Shallow water, for people who cannot swim | Swimming is forbidden | Only for good swimmers
+Umkleide Damen | women's changing room | Women change here | Men change here | Lockers for bags
+Ruhezone | quiet zone | Be quiet here | Play here | Run here
+signs road
+Einbahnstraße | one-way street | Cars may only go one way | A dead end | A road for bikes
+Vorfahrt gewähren | give way | Let the others go first | You go first | No parking
+Umleitung | diversion | The normal road is closed, follow this way | Motorway | Car park
+Sackgasse | dead end | The road goes nowhere | One-way street | Fast road
+Halteverbot | no stopping | You may not stop here | Bus stop | You have to stop here
+Rechts vor links | right before left | Cars from the right go first | Turn right | Drive on the left
+Ausfahrt | exit | You can leave the motorway here | A town called Ausfahrt | A place to have a break
+Kinder auf der Fahrbahn | children on the road | Drive slowly | Drive faster | A school bus stop
+signs office
+Bitte Nummer ziehen | please take a number | Take a ticket and wait | Pull the door | Pay at the machine
+Ziehen | pull | 🚪 Pull the door | 🚪 Push the door | 🎨 Draw something
+Drücken | push | 🚪 Push the door | 🚪 Pull the door | 🖨️ Print something
+Notausgang | emergency exit | The way out when there is a fire | The normal entrance | The toilets
+Außer Betrieb | out of order | It does not work | It is free | It costs nothing
+Zutritt verboten | no entry | You may not go in | Come in | Smoking is forbidden
+Nur mit Termin | by appointment only | You need an appointment | Open all day | The last date has passed
+Herren | gentlemen | 🚹 Men's toilet | 🚺 Women's toilet | 🍽️ Restaurant
+signs rail
+Zurückbleiben, bitte! | Stand back, please! | The doors are closing | Get on quickly | The train is late
+Fällt aus | cancelled | The train is not running | The train is late | The train is falling apart
+Raucherbereich | smoking area | You may smoke here | No smoking | First class
+Fahrscheine bitte entwerten | please stamp your tickets | Stamp your ticket before you get on | Buy your ticket on the train | Throw your ticket away
+Schließfächer | lockers | You can leave your suitcase here | The station is closed | Lost property
+Bahnsteig wechseln | change platform | Go to another platform | Change money here | Change your clothes
+Abfahrt | departures | When the trains leave | When the trains arrive | The waiting room
+signs nature
+Betreten des Rasens verboten | Keep off the grass | Do not walk on the grass | Do not smoke | You may play here
+Bitte auf dem Weg bleiben | please stay on the path | Do not leave the path | The path is closed | Stay at home
+Kein Trinkwasser | not drinking water | Do not drink this water | There is no water here | Free drinks
+Vorsicht, bissiger Hund! | Beware of the dog! | The dog bites | Dogs are welcome | A dog is lost
+Hunde an die Leine! | Keep dogs on a lead! | Dogs must be on a lead | No dogs | Dogs may run free
+Privatweg | private path | This path belongs to someone | A path for bikes | A dangerous path
+Lawinengefahr | danger of avalanches | ❄️ Snow could come down | 🐻 Bears live here | 🌊 Deep water
+signs car
+Nur für Anwohner | residents only | Only people who live here may park | Free for everyone | Only for lorries
+Einfahrt freihalten! | Keep the driveway clear! | Do not park in front of it | Drive in here | Free parking
+Parken nur mit Parkscheibe | parking with a disc only | Put a disc with your arrival time in the car | Pay with coins | Parking is forbidden
+Bitte Motor abstellen | please switch off the engine | Turn the engine off | Start the engine | Buy a new engine
+Umweltzone | low-emission zone | Only clean cars may enter | A park | Fuel is cheap here
+Tempo 30 | 30 km/h zone | Drive slowly here | Drive at least 30 | 30 car parks
+
+read teen
+Der Zauberlehrling ist ein Gedicht von Goethe. Der Meister ist nicht da. Sein Schüler macht einen Besen lebendig, der Wasser holt. Aber dann vergisst er das Wort, das den Besen stoppt. Bald steht das ganze Haus unter Wasser. | The Sorcerer's Apprentice is a poem by Goethe. The master is away. His pupil brings a broom to life to fetch water. But then he forgets the word that stops the broom. Soon the whole house is under water.
+? Wer hat das Gedicht geschrieben? | Who wrote the poem? | Goethe | der Meister | der Schüler
+? Was holt der Besen? | What does the broom fetch? | Wasser | Brot | ein Buch
+? Was ist das Problem? | What is the problem? | Der Schüler hat das Wort vergessen. | Das Haus brennt. | Der Meister ist krank.
+- Um 1450 hat Johannes Gutenberg in Mainz den Buchdruck erfunden. Vorher musste man jedes Buch mit der Hand schreiben. Danach wurden Bücher billiger, und mehr Menschen lernten lesen. | Around 1450 Johannes Gutenberg invented printing in Mainz. Before that every book had to be written by hand. Afterwards books became cheaper and more people learned to read.
+? Wo lebte Gutenberg? | Where did Gutenberg live? | in Mainz | in Berlin | in Wien
+? Was war vorher so schwierig? | What was so difficult before? | Man schrieb Bücher mit der Hand. | Niemand hatte Zeit. | Es gab kein Papier.
+read film
+Heute im Kino: Der Schuh des Manitu, eine Komödie von 2001. Beginn: 20 Uhr 15. Der Film ist ab sechs Jahren. Am Dienstag kosten alle Karten nur sechs Euro. | Today at the cinema: Manitou's Shoe, a comedy from 2001. Starts at 8.15 pm. The film is for age six and over. On Tuesdays all tickets cost only six euros.
+? Wann ist die Karte billig? | When is the ticket cheap? | am Dienstag | am Sonntag | um 20 Uhr
+? Was für ein Film ist das? | What kind of film is it? | eine Komödie | ein Krimi | ein Horrorfilm
+read uni
+Liebe{lieb} Studierende, die Vorlesung am Donnerstag fällt leider aus, weil ich krank bin. Wir sehen uns nächste Woche. Bitte lesen Sie bis dahin Kapitel drei. Mit freundlichen Grüßen, Prof. Weiß | Dear students, Thursday's lecture is unfortunately cancelled because I am ill. See you next week. Please read chapter three by then. Kind regards, Prof. Weiß
+? Warum gibt es keine Vorlesung? | Why is there no lecture? | Die Professorin ist krank. | Es sind Ferien. | Der Hörsaal ist zu klein.
+? Was sollen die Studenten tun? | What should the students do? | Kapitel drei lesen | eine E-Mail schreiben | am Donnerstag kommen
+- WG-Zimmer frei! 14 Quadratmeter, 420 Euro warm, ab ersten April. Wir sind zwei Frauen und ein Mann und kochen gern zusammen. Keine Haustiere. Ruf uns an! | Room in a shared flat! 14 square metres, 420 euros including heating, from the first of April. We are two women and a man and like cooking together. No pets. Call us!
+? Wie viele Leute wohnen dort schon? | How many people live there already? | drei | zwei | vier
+? Wer darf nicht einziehen? | Who may not move in? | ein Hund | eine Frau | ein Student
+read towns
+Berlin ist die Hauptstadt von Deutschland. Von 1961 bis 1989 stand eine Mauer mitten in der Stadt. Heute kommen Menschen aus der ganzen Welt zum Brandenburger Tor. | Berlin is the capital of Germany. From 1961 to 1989 a wall stood in the middle of the city. Today people from all over the world come to the Brandenburg Gate.
+? Was stand früher mitten in Berlin? | What used to stand in the middle of Berlin? | eine Mauer | ein Berg | ein König
+? Wohin gehen viele Touristen? | Where do many tourists go? | zum Brandenburger Tor | zum Meer | nach Hause
+- Hamburg liegt an der Elbe und hat einen riesigen Hafen. Am Sonntagmorgen gehen viele Leute um fünf Uhr auf den Fischmarkt. Hier sagt man den ganzen Tag „Moin“, nicht nur am Morgen. | Hamburg lies on the Elbe and has a huge harbour. On Sunday mornings many people go to the fish market at five. Here they say "Moin" all day, not only in the morning.
+? Was sagt man in Hamburg? | What do people say in Hamburg? | Moin | Servus | Grüezi
+? Wann ist der Fischmarkt? | When is the fish market? | am Sonntagmorgen | am Montagabend | jeden Tag
+- In Wien sitzt man gern stundenlang im Kaffeehaus. Zum Kaffee bekommt man immer ein Glas Wasser. Wer eine Melange bestellt, bekommt einen Kaffee mit viel Milch. | In Vienna people like to sit in the coffee house for hours. You always get a glass of water with your coffee. If you order a Melange, you get a coffee with a lot of milk.
+? Was ist eine Melange? | What is a Melange? | ein Kaffee mit Milch | ein Kuchen | ein Glas Wein
+? Was bekommt man zum Kaffee? | What do you get with your coffee? | ein Glas Wasser | eine Zeitung | ein Stück Torte
+- In Zürich spricht man Schweizerdeutsch. „Grüezi“ heißt guten Tag, und das Fahrrad ist ein „Velo“. Geschrieben wird auf Hochdeutsch, aber ohne ß. Man bezahlt mit Franken, nicht mit Euro. | In Zurich they speak Swiss German. "Grüezi" means good day, and a bicycle is a "Velo". Writing is in standard German, but without ß. You pay in francs, not in euros.
+? Was ist ein Velo? | What is a Velo? | ein Fahrrad | ein Brot | ein Zug
+? Womit bezahlt man? | What do you pay with? | mit Franken | mit Euro | mit Brot
+- In München beginnt das Oktoberfest schon im September. Viele tragen Dirndl oder Lederhosen. Ein Liter Bier heißt dort „eine Maß“. | In Munich the Oktoberfest already begins in September. Many people wear dirndls or lederhosen. A litre of beer is called "eine Maß" there.
+? Wann beginnt das Oktoberfest? | When does the Oktoberfest begin? | im September | im Oktober | im Mai
+? Was ist eine Maß? | What is a Maß? | ein Liter Bier | eine Hose | ein Tanz
+read sights
+Schloss Neuschwanstein. Geöffnet täglich von 9 bis 18 Uhr. Eintritt nur mit Führung. Im Schloss ist Fotografieren verboten. Hunde müssen leider draußen bleiben. | Neuschwanstein Castle. Open daily from 9 am to 6 pm. Entry only with a guided tour. Photography is forbidden inside. Dogs must unfortunately stay outside.
+? Was darf man im Schloss nicht? | What is not allowed in the castle? | Fotos machen | eine Führung machen | reden
+? Wer muss draußen bleiben? | Who has to stay outside? | Hunde | Kinder | Touristen
+- König Ludwig der Zweite baute Schloss Neuschwanstein für sich allein. Er liebte die Musik von Richard Wagner. 1886 starb er im See, und bis heute weiß{wissen} niemand genau, warum. Sechs Wochen später öffnete man das Schloss für Touristen. | King Ludwig II built Neuschwanstein Castle for himself alone. He loved the music of Richard Wagner. In 1886 he died in the lake, and to this day nobody knows exactly why. Six weeks later the castle was opened to tourists.
+? Was liebte der König? | What did the king love? | Musik | Hunde | Touristen
+? Wo starb er? | Where did he die? | im See | im Schloss | in den Bergen
+read mail
+Sehr geehrte Frau Sommer, vielen Dank für Ihre E-Mail. Leider kann ich am Mittwoch nicht. Passt es Ihnen am Donnerstag um zehn Uhr? Mit freundlichen Grüßen, Peter Becker | Dear Ms Sommer, thank you for your e-mail. Unfortunately I cannot make Wednesday. Would Thursday at ten suit you? Kind regards, Peter Becker
+? Wann hat Herr Becker Zeit? | When is Mr Becker free? | am Donnerstag | am Mittwoch | am Freitag
+? Wie beginnt eine höfliche E-Mail? | How does a polite e-mail begin? | Sehr geehrte Frau … | Hey du! | Na?
+- Liebe{lieb} Kolleginnen und Kollegen, der Kaffeeautomat ist schon wieder kaputt. Bis Montag gibt es Kaffee im Büro von Frau Krause. Bitte bringt eure eigene Tasse mit! Viele Grüße, Tim | Dear colleagues, the coffee machine is broken yet again. Until Monday there is coffee in Ms Krause's office. Please bring your own cup! Best wishes, Tim
+? Was ist kaputt? | What is broken? | der Kaffeeautomat | die Tasse | der Computer
+? Was soll man mitbringen? | What should you bring? | eine Tasse | Kaffee | Geld
+read post
+Liebe{lieb} Empfängerin, lieber Empfänger, wir haben Sie heute leider nicht angetroffen. Ihr Paket liegt bei Ihrer Nachbarin Frau Wolf im zweiten Stock. | Dear recipient, unfortunately we did not find you at home today. Your parcel is with your neighbour Ms Wolf on the second floor.
+? Wo ist das Paket? | Where is the parcel? | bei Frau Wolf | bei der Post | vor der Tür
+? Warum? | Why? | Niemand war zu Hause. | Es war zu groß. | Es ist kaputt.
+- Ihr Paket kann ab morgen, 10 Uhr, in der Filiale Bahnhofstraße 5 abgeholt werden. Bitte bringen Sie Ihren Ausweis mit. Nach sieben Tagen geht das Paket zurück. | Your parcel can be collected from the branch at Bahnhofstraße 5 from 10 am tomorrow. Please bring your identity card. After seven days the parcel goes back.
+? Was brauchen Sie? | What do you need? | den Ausweis | Geld | eine Briefmarke
+? Wie lange liegt das Paket dort? | How long is the parcel kept there? | sieben Tage | zehn Tage | fünf Tage
+read xmas
+Am Abend des fünften Dezember putzen die Kinder ihre Schuhe und stellen sie vor die Tür. In der Nacht kommt der Nikolaus. Am Morgen sind Nüsse, Mandarinen und Schokolade in den Schuhen. | On the evening of the fifth of December the children clean their shoes and put them outside the door. In the night Saint Nicholas comes. In the morning there are nuts, mandarins and chocolate in the shoes.
+? Was stellen die Kinder vor die Tür? | What do the children put outside the door? | ihre Schuhe | einen Teller | den Weihnachtsbaum
+? Wer kommt in der Nacht? | Who comes in the night? | der Nikolaus | der Osterhase | der Nachbar
+- In Deutschland gibt es die Geschenke schon am 24. Dezember, am Heiligen Abend. Viele Familien essen dann Würstchen mit Kartoffelsalat. In Bayern bringt das Christkind die Geschenke, im Norden der Weihnachtsmann. | In Germany presents are given on 24 December, Christmas Eve. Many families then eat sausages with potato salad. In Bavaria the Christ Child brings the presents, in the north it is Father Christmas.
+? Wann gibt es Geschenke? | When are presents given? | am 24. Dezember | am 25. Dezember | am 1. Januar
+? Was essen viele Familien? | What do many families eat? | Würstchen mit Kartoffelsalat | Pizza | Fisch mit Reis
+read notes
+Emma soll dreimal am Tag nach dem Essen fünf Tropfen nehmen. Bitte viel trinken und im Bett bleiben. Wenn das Fieber nach drei Tagen nicht weg ist, kommen Sie bitte wieder. | Emma should take five drops three times a day after meals. Please drink a lot and stay in bed. If the temperature has not gone after three days, please come back.
+? Wann nimmt Emma die Tropfen? | When does Emma take the drops? | nach dem Essen | vor dem Essen | in der Nacht
+? Wann soll sie wiederkommen? | When should she come back? | wenn sie noch Fieber hat | morgen | nie
+read letter
+Liebe{lieb} Eltern, am Freitag macht die Klasse 2b einen Ausflug in den Wald. Bitte geben Sie Ihrem Kind Gummistiefel, eine Regenjacke und ein Pausenbrot mit. Wir sind um 13 Uhr zurück. | Dear parents, on Friday class 2b is going on a trip to the forest. Please give your child wellington boots, a rain jacket and a packed lunch. We will be back at 1 pm.
+? Wohin fährt die Klasse? | Where is the class going? | in den Wald | in den Zoo | ans Meer
+? Was braucht Emma? | What does Emma need? | Gummistiefel | Geld | ein Heft
+read garden
+Regeln im Kleingartenverein Sonnenschein: Von 13 bis 15 Uhr ist Mittagsruhe. Der Rasen darf am Sonntag nicht gemäht werden. Die Hecke darf nicht höher als 1,25 Meter sein. | Rules of the Sunshine allotment club: quiet time is from 1 to 3 pm. The lawn may not be mowed on Sundays. The hedge may not be higher than 1.25 metres.
+? Wann muss es ruhig sein? | When must it be quiet? | von 13 bis 15 Uhr | am Montag | in der Nacht
+? Was ist am Sonntag verboten? | What is forbidden on Sundays? | den Rasen mähen | grillen | Kaffee trinken
+read woods
+Wir haben im Wald Steinpilze gefunden! Aber Vorsicht: Der Fliegenpilz ist schön rot, aber giftig. Wer sich nicht sicher ist, fragt einen Pilzberater. Den gibt es in fast jeder Stadt. | We found porcini in the forest! But careful: the fly agaric is a lovely red, but poisonous. If you are not sure, ask a mushroom adviser. Almost every town has one.
+? Welcher Pilz ist giftig? | Which mushroom is poisonous? | der Fliegenpilz | der Steinpilz | keiner
+? Wen kann man fragen? | Whom can you ask? | einen Pilzberater | den Förster | die Polizei
+read news
+Am 9. November 1989 öffnete die DDR ihre Grenze. In der Nacht tanzten die Menschen auf der Berliner Mauer. Fremde Leute umarmten sich. Ein Jahr später war Deutschland wieder ein Land. | On 9 November 1989 the GDR opened its border. That night people danced on the Berlin Wall. Strangers hugged each other. A year later Germany was one country again.
+? Was machten die Menschen in der Nacht? | What did the people do that night? | Sie tanzten auf der Mauer. | Sie schliefen. | Sie bauten eine Mauer.
+? Wann war Deutschland wieder ein Land? | When was Germany one country again? | ein Jahr später | 1989 | zehn Jahre später
+- Das Wetter für morgen: Im Norden regnet es, und es wird windig. Im Süden scheint die Sonne bei 24 Grad. In den Alpen gibt es am Abend Gewitter. | Tomorrow's weather: in the north it will rain and become windy. In the south the sun will shine at 24 degrees. There will be thunderstorms in the Alps in the evening.
+? Wo scheint die Sonne? | Where will the sun shine? | im Süden | im Norden | nirgends
+? Was gibt es in den Alpen? | What will there be in the Alps? | Gewitter | Schnee | Nebel
+read tales
+Es war einmal ein kleines Mädchen, das trug immer eine rote Kappe. Es brachte der kranken Großmutter Kuchen und Wein. Im Wald traf es den Wolf. Der Wolf lief schnell zum Haus der Großmutter und fraß sie. Dann legte er sich in ihr Bett. | Once upon a time there was a little girl who always wore a red cap. She took cake and wine to her ill grandmother. In the forest she met the wolf. The wolf ran quickly to the grandmother's house and ate her. Then he lay down in her bed.
+? Wen traf das Mädchen im Wald? | Whom did the girl meet in the forest? | den Wolf | die Großmutter | den Jäger
+? Wer lag dann im Bett? | Who was lying in the bed then? | der Wolf | das Mädchen | niemand
+- Ein alter Esel, ein Hund, eine Katze und ein Hahn sollten sterben, weil sie nicht mehr arbeiten konnten. „Komm mit nach Bremen“, sagte der Esel, „etwas Besseres als den Tod findest du überall.“ In einem Haus im Wald saßen Räuber. Die Tiere machten so viel Lärm, dass die Räuber wegliefen. | An old donkey, a dog, a cat and a rooster were to die because they could no longer work. "Come with us to Bremen," said the donkey, "you can find something better than death anywhere." In a house in the forest sat robbers. The animals made so much noise that the robbers ran away.
+? Wohin wollten die Tiere? | Where did the animals want to go? | nach Bremen | nach Berlin | nach Hause
+? Warum liefen die Räuber weg? | Why did the robbers run away? | wegen des Lärms | weil es regnete | wegen der Polizei
+- Hänsel und Gretel gingen durch den dunklen Wald. Sie kamen an ein Haus aus Brot und Kuchen. Da wohnte eine Hexe. Sie sperrte Hänsel ein und wollte ihn essen. Aber Gretel stieß die Hexe in den Ofen, und die Kinder liefen nach Hause. | Hansel and Gretel walked through the dark forest. They came to a house made of bread and cake. A witch lived there. She locked Hansel up and wanted to eat him. But Gretel pushed the witch into the oven, and the children ran home.
+? Woraus war das Haus? | What was the house made of? | aus Brot und Kuchen | aus Holz | aus Eis
+? Wer war am Ende im Ofen? | Who was in the oven in the end? | die Hexe | Hänsel | der Kuchen
+- Eine Müllerstochter sollte Stroh zu Gold machen. Ein kleiner Mann half ihr, aber er wollte dafür ihr erstes Kind. „Nur wenn du meinen Namen weißt, darfst du dein Kind behalten“, sagte er. In der Nacht tanzte er um das Feuer und sang: „Ach, wie gut, dass niemand weiß{wissen}, dass ich Rumpelstilzchen heiß!“ | A miller's daughter was supposed to turn straw into gold. A little man helped her, but in return he wanted her first child. "Only if you know my name may you keep your child," he said. At night he danced around the fire and sang: "Oh, how good that nobody knows that my name is Rumpelstiltskin!"
+? Wie heißt der kleine Mann? | What is the little man called? | Rumpelstilzchen | Hänsel | Müller
+? Was wollte er haben? | What did he want? | das Kind | Gold | Stroh
+read farewell
+Wir trauern um unsere liebe Mutter und Großmutter Helga Sommer. Sie starb nach einem langen und glücklichen Leben. Statt Blumen wünschte sie sich eine Spende für das Tierheim. | We mourn our dear mother and grandmother Helga Sommer. She died after a long and happy life. Instead of flowers she wished for a donation to the animal shelter.
+? Was wünschte sich Helga? | What did Helga wish for? | eine Spende | Blumen | ein Tier
+? Wie war ihr Leben? | What was her life like? | lang und glücklich | kurz | langweilig
+read feast
+Am Ostersonntag verstecken die Eltern bunte Eier und Schokolade im Garten. Die Kinder nehmen einen Korb und suchen. Manchmal findet man noch im Juni ein altes Ei hinter dem Busch. | On Easter Sunday parents hide coloured eggs and chocolate in the garden. The children take a basket and look for them. Sometimes you still find an old egg behind the bush in June.
+? Wer versteckt die Eier wirklich? | Who really hides the eggs? | die Eltern | der Hase | die Kinder
+? Wo ist manchmal noch ein altes Ei? | Where is there sometimes still an old egg? | hinter dem Busch | im Kühlschrank | im Korb
+
+chat lena | freundin
+Hey! Was machst du heute? | Hey! What are you doing today?
+= Nichts Besonderes. Und du? | Nothing special. And you?
+x Ich bin 1,70 Meter groß. | I am 1.70 metres tall.
+x Danke, gleichfalls! | Thanks, same to you!
+Mir ist langweilig. Kommst du vorbei? | I am bored. Are you coming over?
+= Klar, ich bin in einer halben Stunde da! | Sure, I will be there in half an hour!
+x Nein, der Bus ist gelb. | No, the bus is yellow.
+x Gute Besserung! | Get well soon!
+Super! Bringst du Chips mit? | Great! Will you bring crisps?
+= Mach ich. Bis gleich! | Will do. See you in a moment!
+x Ich habe keine Schwester. | I don't have a sister.
+x Es ist Dienstag. | It is Tuesday.
+chat wg | emre
+Wer hat meinen Käse gegessen?! | Who ate my cheese?!
+= Oh, das war ich. Tut mir leid! | Oh, that was me. I'm sorry!
+x Der Käse ist gelb. | The cheese is yellow.
+x Herzlichen Glückwunsch! | Congratulations!
+Schon wieder! Du bist diese Woche übrigens mit Putzen dran. | Again! By the way, it is your turn to clean this week.
+= Okay, ich putze heute Abend das Bad. | OK, I will clean the bathroom tonight.
+x Ich fahre gern Zug. | I like going by train.
+x Das Bad kostet drei Euro. | The bathroom costs three euros.
+Danke! Und kaufst du mir neuen Käse? | Thanks! And will you buy me new cheese?
+= Versprochen! | Promise!
+x Guten Appetit! | Enjoy your meal!
+x Nein, ich heiße nicht Käse. | No, my name is not Cheese.
+chat alex | alex
+Hallo, hier ist Alex von der Party! | Hi, this is Alex from the party!
+= Hallo Alex! Schön, dass du schreibst! | Hi Alex! Nice of you to write!
+x Sehr geehrter Herr Alex! | Dear Mr Alex!
+x Ich kenne keine Partys. | I don't know any parties.
+Hast du am Freitag schon etwas vor? | Do you already have plans for Friday?
+= Noch nicht. Was schlägst du vor? | Not yet. What do you suggest?
+x Freitag ist nach Donnerstag. | Friday is after Thursday.
+x Ich war gestern krank. | I was ill yesterday.
+Wollen wir zusammen essen gehen? Um sieben? | Shall we go out for dinner? At seven?
+= Sehr gern! Ich freue mich. | I'd love to! I'm looking forward to it.
+x Sieben ist eine Zahl. | Seven is a number.
+x Ich esse nie. | I never eat.
+chat love | alex
+Guten Morgen, mein Schatz! Hast du gut geschlafen? | Good morning, my darling! Did you sleep well?
+= Ja, aber ich habe dich vermisst. | Yes, but I missed you.
+x Ja, das Bett ist aus Holz. | Yes, the bed is made of wood.
+x Um sechzehn Uhr. | At four in the afternoon.
+Ich dich auch! Ich hole dich nach der Arbeit ab, ja? | I missed you too! I'll pick you up after work, OK?
+= Das ist lieb von dir! Ich bin um fünf fertig. | That's sweet of you! I finish at five.
+x Die Arbeit ist im Büro. | Work is in the office.
+x Prost! | Cheers!
+Dann habe ich eine Überraschung für dich … | Then I have a surprise for you …
+= Jetzt bin ich aber neugierig! | Now I'm curious!
+x Ich mag keine Überraschungen, danke. Tschüss für immer. | I don't like surprises, thanks. Goodbye forever.
+x Das Wetter ist morgen gut. | The weather will be good tomorrow.
+chat enkel | paul
+Oma, Opa, seid ihr da? 🙂 | Grandma, Grandpa, are you there? 🙂
+= Ja, mein Schatz! Wie war die Schule? | Yes, darling! How was school?
+x Wir sind im Jahr 1970. | We are in the year 1970.
+x Mit freundlichen Grüßen | Kind regards
+Gut! Ich habe eine Eins in Mathe! | Good! I got a one in maths!
+= Wir sind so stolz auf dich! | We are so proud of you!
+x Das tut mir leid, vielleicht nächstes Mal. | I am sorry, maybe next time.
+x Eins ist eine kleine Zahl. | One is a small number.
+Darf ich am Wochenende bei euch schlafen? | May I sleep at your place at the weekend?
+= Natürlich! Es gibt Pfannkuchen. | Of course! There will be pancakes.
+x Das Bett schläft schon. | The bed is already asleep.
+x Am Wochenende ist Montag. | At the weekend it is Monday.
+
+reply coach
+trainer | Wir liegen null zu eins zurück! | We are nil one down!
+= Kein Problem, wir schaffen das! | No problem, we can do it!
+x Null ist meine Lieblingszahl. | Zero is my favourite number.
+x Ich habe schon gegessen. | I have already eaten.
+trainer | Warum kommst du so spät? | Why are you so late?
+= Tut mir leid, der Bus hatte Verspätung. | Sorry, the bus was late.
+x Ja, um vier Uhr. | Yes, at four.
+x Vielen Dank! | Thank you very much!
+trainer | Hast du dir wehgetan? | Did you hurt yourself?
+= Ja, mein Fuß tut weh. | Yes, my foot hurts.
+x Nein, das Tor ist weiß. | No, the goal is white.
+x Bis morgen! | See you tomorrow!
+reply teen
+freund | Ich habe die Prüfung nicht geschafft. | I didn't pass the exam.
+= Oh nein, das tut mir leid! | Oh no, I'm sorry!
+x Herzlichen Glückwunsch! | Congratulations!
+x Guten Appetit! | Enjoy your meal!
+freundin | Ich habe heute Geburtstag! | It's my birthday today!
+= Alles Gute zum Geburtstag! | Happy birthday!
+x Gute Besserung! | Get well soon!
+x Bis gestern! | Until yesterday!
+freund | Kommst du mit in die Stadt? | Are you coming into town?
+= Ja, gern! Wann treffen wir uns? | Yes, I'd like to! When shall we meet?
+x Die Stadt ist alt. | The town is old.
+x Ich heiße Stadt. | My name is Town.
+reply help
+apotheker | Was fehlt Ihnen? | What is wrong with you?
+= Ich habe seit gestern Kopfschmerzen. | I have had a headache since yesterday.
+x Mir fehlen zehn Euro. | I am ten euros short.
+x Danke, nichts mehr. | Thanks, nothing more.
+apotheker | Nehmen Sie schon andere Medikamente? | Are you already taking other medicines?
+= Nein, im Moment nicht. | No, not at the moment.
+x Ja, ein Brötchen, bitte. | Yes, a bread roll, please.
+x Ich nehme den Bus. | I am taking the bus.
+apotheker | Haben Sie ein Rezept vom Arzt? | Do you have a prescription from the doctor?
+= Ja, hier bitte. | Yes, here you are.
+x Ja, für Pfannkuchen. | Yes, for pancakes.
+x Der Arzt ist nett. | The doctor is nice.
+reply doctor
+arzt | Wo tut es weh? | Where does it hurt?
+= Hier, im Rücken. | Here, in my back.
+x Dort, im Supermarkt. | There, in the supermarket.
+x Um neun Uhr. | At nine.
+arzt | Seit wann haben Sie Schmerzen? | How long have you been in pain?
+= Seit drei Tagen. | For three days.
+x In drei Tagen. | In three days.
+x Drei Euro. | Three euros.
+arzt | Machen Sie bitte den Mund auf und sagen Sie „Ah“! | Please open your mouth and say "ah"!
+= Ah! | Ah!
+x Oh, vielen Dank! | Oh, thank you very much!
+x Ich möchte zahlen. | I would like to pay.
+arzt | Ich schreibe Sie bis Freitag krank. | I am signing you off sick until Friday.
+= Danke, dann bleibe ich zu Hause. | Thank you, then I will stay at home.
+x Schreiben Sie bitte schöner. | Please write more neatly.
+x Freitag ist mein Hund. | Friday is my dog.
+reply smalltalk
+kellner | Zusammen oder getrennt? | Together or separately?
+= Getrennt, bitte. | Separately, please.
+x Wir sind seit einem Jahr zusammen. | We have been together for a year.
+x Mit Milch, bitte. | With milk, please.
+kellner | Das macht 18 Euro 50. | That is 18 euros 50.
+= Zwanzig, stimmt so. | Twenty, keep the change.
+x Das macht nichts. | That doesn't matter.
+x Ich bin vierzig. | I am forty.
+emre | Und, wie läuft's im neuen Job? | So, how's the new job going?
+= Ganz gut, aber viel Arbeit. | Quite well, but a lot of work.
+x Er läuft nach Hause. | He is walking home.
+x Zu Fuß. | On foot.
+reply date
+alex | Du siehst heute toll aus! | You look great today!
+= Danke, du auch! | Thank you, so do you!
+x Ich sehe nichts. | I can't see anything.
+x Ja, die Ampel ist rot. | Yes, the light is red.
+alex | Wollen wir uns wiedersehen? | Shall we see each other again?
+= Ja, sehr gern! | Yes, I'd love to!
+x Auf Wiedersehen für immer. | Goodbye forever.
+x Ich trage eine Brille. | I wear glasses.
+alex | Was machst du gern in deiner Freizeit? | What do you like doing in your free time?
+= Ich lese gern und gehe wandern. | I like reading and I go hiking.
+x Ich habe keine Uhr. | I don't have a watch.
+x Das macht zehn Euro. | That is ten euros.
+reply inlaws
+gisela | Schmeckt es Ihnen nicht? | Don't you like it?
+= Doch, es schmeckt sehr gut! | Yes I do, it tastes very good!
+x Ja, es schmeckt nicht. | Yes, it does not taste good.
+x Nein, danke für die Blumen. | No, thanks for the flowers.
+gisela | Möchten Sie noch ein Stück Kuchen? | Would you like another piece of cake?
+= Sehr gern, er ist wirklich lecker. | I'd love to, it is really delicious.
+x Der Kuchen ist mein Stück. | The cake is my piece.
+x Um Gottes willen, nein! | For heaven's sake, no!
+gisela | Wollen wir nicht „du“ sagen? Ich bin die Gisela. | Shouldn't we say "du"? I'm Gisela.
+= Gern! Ich freue mich, Gisela! | I'd like that! I'm pleased, Gisela!
+x Nein, Sie sind Frau Sommer. | No, you are Ms Sommer.
+x Du, Gisela, wie alt bist du? | Hey Gisela, how old are you?
+reply kita
+erzieherin | Emma hat heute nicht geschlafen. | Emma didn't have a nap today.
+= Dann geht sie heute früh ins Bett. | Then she will go to bed early tonight.
+x Ich habe gut geschlafen, danke. | I slept well, thanks.
+x Guten Morgen! | Good morning!
+erzieherin | Wer holt Emma heute ab? | Who is picking Emma up today?
+= Heute kommt ihre Oma. | Her grandma is coming today.
+x Emma holt den Ball. | Emma is fetching the ball.
+x Sie ist drei Jahre alt. | She is three years old.
+erzieherin | Emma braucht noch Hausschuhe. | Emma still needs slippers.
+= Ich bringe morgen welche mit. | I will bring some tomorrow.
+x Unser Haus ist klein. | Our house is small.
+x Schuhe sind teuer. Tschüss! | Shoes are expensive. Bye!
+reply paed
+aerztin | Hat Emma etwas gegessen? | Has Emma eaten anything?
+= Nein, seit gestern nichts. | No, nothing since yesterday.
+x Ja, ich habe Hunger. | Yes, I am hungry.
+x Emma ist im Kindergarten. | Emma is at nursery.
+aerztin | Wie hoch ist das Fieber? | How high is her temperature?
+= 38,5 Grad. | 38.5 degrees.
+x Zwei Meter hoch. | Two metres high.
+x Es ist Juni. | It is June.
+aerztin | Sie braucht jetzt viel Ruhe. | She needs a lot of rest now.
+= Gut, wir bleiben zu Hause. | Good, we will stay at home.
+x Wir gehen ins Schwimmbad. | We are going to the pool.
+x Ich bin ruhig. | I am calm.
+
+song martin | Laterne, Laterne | Lantern, lantern
+Laterne, Laterne, Sonne, Mond und Sterne! | Lantern, lantern, sun, moon and stars!
+Brenne auf, mein Licht, aber nur meine liebe Laterne nicht! | Burn bright, my light, but not my dear lantern!
+song entchen | Alle meine Entchen | All my ducklings
+Alle meine Entchen schwimmen auf dem See. | All my ducklings are swimming on the lake.
+Köpfchen in das Wasser, Schwänzchen in die Höh. | Little heads in the water, little tails up high.
+song freude | An die Freude | Ode to Joy
+Freude, schöner Götterfunken, Tochter aus Elysium! | Joy, beautiful spark of the gods, daughter of Elysium!
+Alle Menschen werden Brüder, wo dein sanfter Flügel weilt. | All people become brothers where your gentle wing rests.
+song nacht | Stille Nacht | Silent Night
+Stille Nacht, heilige Nacht! | Silent night, holy night!
+Alles schläft, einsam wacht. | All is asleep, one keeps lonely watch.
+Schlaf in himmlischer Ruh! | Sleep in heavenly peace!
+song kamelle | Karneval in Köln | Carnival in Cologne
+Kamelle! Kamelle! Wirf die Bonbons zu mir! | Sweets! Sweets! Throw the sweets to me!
+Kölle Alaaf! Heute tanzen und lachen wir! | Long live Cologne! Today we dance and laugh!
+
+cook salad | der Kartoffelsalat | potato salad | 🥔
+Die Kartoffeln kochen. | Boil the potatoes. | 🥔 | 🍝 | 🍚
+Die Zwiebel klein schneiden. | Chop the onion finely. | 🧅 | 🥕 | 🍎
+Essig und Öl dazugeben. | Add vinegar and oil. | 🫒 | 🥛 | 🍯
+Mit Salz und Pfeffer würzen. | Season with salt and pepper. | 🧂 | 🍬 | 🧈
+Eine Stunde warten. | Wait for an hour. | ⏳ | 🔥 | 🏃
+Dazu gibt es Würstchen. | Serve with sausages. | 🌭 | 🐟 | 🥚
+cook cookies | die Plätzchen | Christmas biscuits | 🍪
+Mehl und Zucker mischen. | Mix flour and sugar. | 🌾 | 🥩 | 🥦
+Ein Ei und Butter dazugeben. | Add an egg and butter. | 🥚 | 🧅 | 🍺
+Den Teig eine Stunde in den Kühlschrank stellen. | Put the dough in the fridge for an hour. | 🧊 | 🔥 | 🗑️
+Sterne und Herzen ausstechen. | Cut out stars and hearts. | ⭐ | 🚗 | 🐘
+Zehn Minuten im Ofen backen. | Bake in the oven for ten minutes. | 🔥 | 🧊 | 🚿
+Mit Schokolade verzieren. | Decorate with chocolate. | 🍫 | 🧂 | 🧀
+cook kirsch | die Schwarzwälder Kirschtorte | Black Forest gateau | 🎂
+Einen dunklen Kuchen mit Schokolade backen. | Bake a dark cake with chocolate. | 🍫 | 🧀 | 🥕
+Den Kuchen in drei Teile schneiden. | Cut the cake into three layers. | 🔪 | 🥄 | 🔨
+Viel Sahne schlagen. | Whip a lot of cream. | 🥛 | 🫒 | 🍷
+Die Kirschen auf den Kuchen legen. | Put the cherries on the cake. | 🍒 | 🍋 | 🍌
+Kirschwasser nicht vergessen! | Don't forget the cherry brandy! | 🥃 | 💧 | ☕
