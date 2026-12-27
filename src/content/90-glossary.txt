@@ -1294,3 +1294,5 @@ gesperrt | closed (road)
 mittlere | middle | mittleren mittlerer mittleres
 die Baustelle, Baustellen | roadworks, building site
 Achtung | look out, attention
+die Garage, Garagen | garage
+weg·fliegen | to fly away

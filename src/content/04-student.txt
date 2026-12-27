@@ -11,7 +11,7 @@ meal | der Döner, Döner | doner kebab | 🥙
 meal | die Currywurst, Currywürste | sausage in curry sauce | 🌭
 meal | die Linsensuppe, Linsensuppen | lentil soup | 🍲
 
-place uni | die Universität | 🏛️ | uni | perfect,dictation,read uni,dusie,compounds uni | siezen
+place uni | die Universität | 🏛️ | uni | perfect,dictation,stamm,read uni,dusie,compounds uni | siezen
 ask prof | Die Vorlesung beginnt um Viertel nach zehn im Hörsaal zwei. | The lecture starts at quarter past ten in lecture hall two.
 place mensa | die Mensa | 🍛 | mensa | dat,knigge tisch,domino faelle,menu mensa,order student | mahlzeit
 ask emre | Hast du Hunger? In der Mensa gibt es heute Spätzle. | Are you hungry? There is spaetzle in the canteen today.

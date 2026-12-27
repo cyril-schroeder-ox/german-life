@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[]},GAPS=['cases','adjectives','past','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[]},GAPS=['cases','adjectives','past','aux','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -23,6 +23,7 @@ export function readContent(dir){
   if(cmd=='menu'&&key&&rest!=null){const L=[];C.menu[key]={who:R[0],name:R[1],items:L};add=a=>{need(a,4);L.push({de:a[0],en:a[1],pic:a[2],eur:+a[3],f:a[4]||''})};continue}
   if(l=='trash'){add=a=>C.trash.push(need(a,4));continue}
   if(l=='tenses'){add=a=>C.tenses.push(need(a,5));continue}
+  if(l=='families'){add=a=>C.families.push({p:need(a,2)[0],v:a[1].split(',').map(x=>x.trim())});continue}
   if(l=='dusie'){add=a=>C.dusie.push(need(a,6));continue}
   if(l=='glossary'){add=a=>C.gloss.push([...need(a,2),where]);continue}
   if(GAPS.includes(l)){const L=C.cases[l]=[];add=a=>{need(a,4);if(!/\[.+\]/.test(a[0]))fail('no [gap]');L.push([a[0],a[1],a[2].split(',').map(x=>x.trim()),a[3]])};continue}
