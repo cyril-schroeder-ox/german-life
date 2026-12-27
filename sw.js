@@ -1,4 +1,4 @@
-const V='leben-ebdb2ffb65',CORE=["./","index.html","manifest.webmanifest","fonts/barlow-500.woff2","fonts/barlow-700.woff2","any-192.png","any-512.png","icon-192.png","icon-512.png"];
+const V='leben-a25278fa0f',CORE=["./","index.html","manifest.webmanifest","fonts/barlow-500.woff2","fonts/barlow-700.woff2","any-192.png","any-512.png","icon-192.png","icon-512.png"];
 const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));
 self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('leben-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

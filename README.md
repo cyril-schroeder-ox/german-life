@@ -2,7 +2,7 @@
 
 A life simulation game for learning German from zero. You start as a baby at home, go to school, study, travel, work, marry, raise children and grow old in a German town. Everything people say and every sign is in German; tap a word for its meaning, gender, forms and an example.
 
-- Eleven stages of life with their own street, about 60 words each and 49 kinds of games: der/die/das, cases, sentences to build, separable verbs to catch, dictation, riddles, crime cases, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
+- Eleven stages of life with their own street, about 60 words each and 50 kinds of games: der/die/das, cases, sentences to build, separable verbs to catch, dictation, riddles, crime cases, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
 - The calendar of the game skips ahead: every few game days brings the next festival, from Three Kings to New Year's Eve.
 - A stage ends when 85% of its words were read right on two days in the game. Words come back after ten minutes, then one, three, seven, sixteen, thirty-five and ninety days.
 - Works offline once opened. Progress is kept on the device.
@@ -34,6 +34,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `28-year` | festivals: date, who says what, words, questions, note |
 | `29-cv` | lines of a CV and their headings |
 | `30-knigge` | manners and customs: a subject with its culture notes, then situations with one right and two wrong answers and the reason |
+| `32-autobahn` | the motorway: what the passenger says and the sign to follow; warnings and the lanes that are free |
 | `31-touren` | tours of the countries and regions where German is spoken: facts, local words (written, or only spoken), situations, questions |
 | `23-notes`, `24-guide` | culture notes, grammar pages |
 | `90-glossary` | all other words: `word \| English \| extra forms` |
