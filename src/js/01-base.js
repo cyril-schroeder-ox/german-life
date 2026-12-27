@@ -14,7 +14,17 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='
 
 /* ---------- explanations ----------
    Everything that is not German goes through t(). src/lang/xx.json maps the English text to another language; English is the fallback. */
-const t=(s,...a)=>{let r=LANGS[G.lang]?.[s]||s;a.forEach((x,i)=>{r=r.replaceAll(`%${i+1}`,x)});return r};
+const t=(s,...a)=>{const L=LANGS[G.lang];let r=L?L[s]||composed(L,s):s;a.forEach((x,i)=>{r=r.replaceAll(`%${i+1}`,x)});return r};
+/* Sentences the games put together ("Where is the …?") have patterns under "~" in the language file. A noun arrives there with its Spanish article:
+   {1} the noun, {1:bare} without the article, {1:to} with "a" before a person; {está|están} by its number, {frío/fría} by its gender. */
+const bare=s=>s.replace(/^(el|la|los|las) /i,''),UNTOLD=new Set();
+function composed(L,s){if(/\d ×/.test(s))return s;
+ L.rules=L.rules||Object.entries(L['~']).map(([k,v])=>[new RegExp('^'+k.replace(/[?.]/g,'\\$&').replace(/\{\d\}/g,'(.+)')+'$'),v]);
+ for(const [re,v] of L.rules){const m=re.exec(s);if(!m)continue;
+  const A=m.slice(1).map(x=>{if(L[x])x=L[x];const a=/^an? /.test(x);x=x.replace(/^(the|an?) /i,'').replace(/^(El|La|Los|Las) /,y=>y.toLowerCase());if(/^(la mamá|el papá)$/.test(x))x=cap(bare(x));return a?x.replace(/^(el|la|los|las) /,(y,z)=>({el:'un ',la:'una ',los:'unos ',las:'unas '}[z])):x}),n=A[0]||'',pl=/^(l|un)[oa]s /.test(n),f=/^(las?|unas?|Mamá)( |$)/.test(n),who=/^the /.test(m[1]||'')?'':'a ';
+  const r=v.replace(/\{(\d)(:\w+)?\}/g,(y,i,o)=>o==':bare'?bare(A[i-1]):o==':to'?who+A[i-1]:A[i-1]).replace(/\{([^{}|]+)\|([^{}|]+)\}/g,(y,a,b)=>pl?b.includes('/')?`{${b}}`:b:a.includes('/')?`{${a}}`:a).replace(/\{([^{}/]+)\/([^{}/]+)\}/g,(y,a,b)=>f?b:a);
+  return cap(r.replace(/ de el /g,' del ').replace(/(^| )a el /g,'$1al '))}
+ UNTOLD.add(s);return s}
 /* Marks German written in the code, so that the build can check its words. */
 const W=s=>s;
 

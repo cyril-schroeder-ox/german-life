@@ -1,5 +1,6 @@
 /* Build the game: node src/build.mjs [-v]
    Reads src/content/*.txt, works out every form of every word, checks that each word in each text has an entry, and writes the page. */
+import {english} from './lang.mjs';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
 import {readContent,wordKey} from './content.mjs';import {conjugate,finite,verbForms,usesSein,nounForms,adjForms} from './forms.mjs';
 const SRC=path.dirname(fileURLToPath(import.meta.url)),OUT=path.dirname(SRC),rd=p=>fs.readFileSync(path.join(SRC,p),'utf8'),verbose=process.argv.includes('-v');
@@ -35,6 +36,7 @@ for(const t of C.trash)de(t[0],'trash');for(const d of C.dusie){de(d[1],'dusie')
 for(const [k,L] of Object.entries(C.cases))for(const c of L)de(c[0].replace(/[[\]]/g,''),k);
 for(const [o,v] of C.tenses){de(o,'tenses');de(v,'tenses');if(!DICT[v]?.v)problems.push('tenses: no verb '+v)}
 for(const [k,L] of Object.entries(C.order))for(const c of L)de(c[0],'order '+k);for(const [k,L] of Object.entries(C.signs))for(const c of L)de(c[0],'signs '+k);
+for(const L of Object.values(C.train))for(const x of L)for(const c of x.cars)de(c.k,'train');
 for(const [k,L] of Object.entries(C.read))for(const r of L){de(r.t,'read '+k);for(const q of r.q){de(q[0],'read '+k);for(const a of q.slice(2))de(a,'read '+k)}}
 for(const o of [C.chat,C.reply])for(const [k,L] of Object.entries(o))for(const l of L){de(l.de,k);if(l.a.length<3)problems.push(`${k}: too few answers`);for(const a of l.a)de(a[0],k)}
 for(const [k,s] of Object.entries(C.song)){de(s.de,'song '+k);for(const l of s.lines)de(l[0],'song '+k)}for(const [k,s] of Object.entries(C.cook)){de(s.de,'cook '+k);for(const l of s.steps)de(l[0],'cook '+k)}for(const [k,n] of Object.entries(C.note)){de(n.de,'note');if(n.text.length<60)problems.push(`note ${k}: no text`);for(const m of n.text.matchAll(/„([^“]+)“/g))de(m[1],'note '+k)}
@@ -56,7 +58,8 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
+const DATA={train:C.train,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
+for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js)].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
 let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p)).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA)).replace('__LANGS__',()=>lit(langs));
 html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
 const assets=fs.readdirSync(path.join(SRC,'assets')).sort(),put=(d,f,x)=>{fs.mkdirSync(path.dirname(path.join(d,f)),{recursive:true});fs.writeFileSync(path.join(d,f),x)};

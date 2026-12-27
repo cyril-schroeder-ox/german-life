@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],gloss:[]},GAPS=['cases','adjectives','past','because','imperative'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],train:{},gloss:[]},GAPS=['cases','adjectives','past','because','imperative'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -27,6 +27,9 @@ export function readContent(dir){
   if(l=='glossary'){add=a=>C.gloss.push([...need(a,2),where]);continue}
   if(GAPS.includes(l)){const L=C.cases[l]=[];add=a=>{need(a,4);if(!/\[.+\]/.test(a[0]))fail('no [gap]');L.push([a[0],a[1],a[2].split(',').map(x=>x.trim()),a[3]])};continue}
   if(['order','compounds','signs'].includes(cmd)&&key&&rest==null&&!l.includes('|')){const L=C[cmd][key]=[],k=cmd=='order'?2:cmd=='signs'?5:4;add=a=>L.push(need(a,k));continue}
+  if(cmd=='train'&&key&&rest==null){const L=C.train[key]=[];add=a=>{need(a,4);const parts=a[0].split(' ').map(x=>x.split('·')),steps=a[1].split(';').map(x=>x.trim()),en=a[2].split(';').map(x=>x.trim());let w='';
+    if(steps.length!=parts.length||en.length!=parts.length)fail('one word and one meaning for each part');
+    L.push({pic:a[3],cars:parts.map(([x,j=''],i)=>{w+=i?x.toLowerCase():x;const k=wordKey(steps[i]);if(i&&k!=w)fail(`the parts make ${w}, not ${k}`);w+=j;if(i)C.extra.push([steps[i],en[i],i==parts.length-1?a[3]:'',where]);return {x,j,k,en:en[i]}})})};continue}
   if(cmd=='read'&&key&&rest==null){const L=C.read[key]=[];add=a=>{if(a[0][0]=='?')L.at(-1).q.push([a[0].slice(1).trim(),...need(a,5).slice(1)]);else L.push({t:a[0].replace(/^- /,''),en:need(a,2)[1],q:[]})};continue}
   if((cmd=='chat'||cmd=='reply')&&key){const L=C[cmd][key]=[];if(cmd=='chat')C.chat[key].who=R[0];const c=cmd;
    add=a=>{if(/^[=x] /.test(a[0]))L.at(-1).a.push([a[0].slice(2),need(a,2)[1]]);else L.push(c=='chat'?{who:R[0],de:a[0],en:need(a,2)[1],a:[]}:{who:need(a,3)[0],de:a[1],en:a[2],a:[]})};C[cmd][key]=L;continue}

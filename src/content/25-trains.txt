@@ -1,0 +1,44 @@
+# Word trains: nouns coupled into one long word. The parts, a letter between two of them after a dot; the words that grow, with plural;
+# what they mean, one after the other; a picture. The build checks that the parts make the words.
+train kind
+Geburt·s Tag·s Kuchen | die Geburt; der Geburtstag, Geburtstage; der Geburtstagskuchen, Geburtstagskuchen | birth; birthday; birthday cake | 🎂
+Schnee Ball Schlacht | der Schnee; der Schneeball, Schneebälle; die Schneeballschlacht, Schneeballschlachten | snow; snowball; snowball fight | ❄️
+Fuß Ball Platz | der Fuß; der Fußball, Fußbälle; der Fußballplatz, Fußballplätze | foot; football; football pitch | ⚽
+Zahn Bürste·n Becher | der Zahn; die Zahnbürste, Zahnbürsten; der Zahnbürstenbecher, Zahnbürstenbecher | tooth; toothbrush; toothbrush mug | 🪥
+Klasse·n Zimmer Tür | die Klasse; das Klassenzimmer, Klassenzimmer; die Klassenzimmertür, Klassenzimmertüren | class; classroom; classroom door | 🚪
+Kinder Garten Kind | die Kinder; der Kindergarten, Kindergärten; das Kindergartenkind, Kindergartenkinder | children; nursery school; child at nursery school | 🧒
+Apfel Kuchen Rezept | der Apfel; der Apfelkuchen, Apfelkuchen; das Apfelkuchenrezept, Apfelkuchenrezepte | apple; apple cake; recipe for apple cake | 🥧
+
+train teen
+Führer Schein Prüfung | der Führer; der Führerschein, Führerscheine; die Führerscheinprüfung, Führerscheinprüfungen | guide, driver; driving licence; driving test | 🚗
+Tisch Tennis Schläger | der Tisch; das Tischtennis; der Tischtennisschläger, Tischtennisschläger | table; table tennis; table tennis bat | 🏓
+Fahr Rad Helm | fahren; das Fahrrad, Fahrräder; der Fahrradhelm, Fahrradhelme | to ride; bicycle; bicycle helmet | 🚲
+Hand Ball Spiel | die Hand; der Handball, Handbälle; das Handballspiel, Handballspiele | hand; handball; handball match | 🤾
+Apfel Saft Schorle | der Apfel; der Apfelsaft, Apfelsäfte; die Apfelsaftschorle, Apfelsaftschorlen | apple; apple juice; apple juice with sparkling water | 🧃
+Tasche·n Lampe·n Licht | die Tasche; die Taschenlampe, Taschenlampen; das Taschenlampenlicht | pocket, bag; torch; light of a torch | 🔦
+
+train reise
+Auto Bahn Ausfahrt | das Auto; die Autobahn, Autobahnen; die Autobahnausfahrt, Autobahnausfahrten | car; motorway; motorway exit | 🛣️
+Straße·n Bahn Haltestelle | die Straße; die Straßenbahn, Straßenbahnen; die Straßenbahnhaltestelle, Straßenbahnhaltestellen | street; tram; tram stop | 🚋
+Bahn Hof·s Uhr | die Bahn; der Bahnhof, Bahnhöfe; die Bahnhofsuhr, Bahnhofsuhren | railway; station; station clock | 🕰️
+Flug Hafen Bus | der Flug; der Flughafen, Flughäfen; der Flughafenbus, Flughafenbusse | flight; airport; airport bus | 🚌
+Eisen Bahn Brücke | das Eisen; die Eisenbahn, Eisenbahnen; die Eisenbahnbrücke, Eisenbahnbrücken | iron; railway; railway bridge | 🌉
+Park Platz Suche | der Park; der Parkplatz, Parkplätze; die Parkplatzsuche | park; parking space; hunt for a parking space | 🅿️
+Regen Schirm Ständer | der Regen; der Regenschirm, Regenschirme; der Regenschirmständer, Regenschirmständer | rain; umbrella; umbrella stand | ☂️
+
+train zuhause
+Haus Tür Schlüssel | das Haus; die Haustür, Haustüren; der Haustürschlüssel, Haustürschlüssel | house; front door; front-door key | 🔑
+Hand Schuh Fach | die Hand; der Handschuh, Handschuhe; das Handschuhfach, Handschuhfächer | hand; glove; glove compartment | 🧤
+Kühl Schrank Tür | kühl; der Kühlschrank, Kühlschränke; die Kühlschranktür, Kühlschranktüren | cool; fridge; fridge door | 🧊
+Staub Sauger Beutel | der Staub; der Staubsauger, Staubsauger; der Staubsaugerbeutel, Staubsaugerbeutel | dust; vacuum cleaner; vacuum cleaner bag | 🧹
+Sonne·n Blume·n Öl | die Sonne; die Sonnenblume, Sonnenblumen; das Sonnenblumenöl, Sonnenblumenöle | sun; sunflower; sunflower oil | 🌻
+Kartoffel Salat Schüssel | die Kartoffel; der Kartoffelsalat, Kartoffelsalate; die Kartoffelsalatschüssel, Kartoffelsalatschüsseln | potato; potato salad; bowl for potato salad | 🥗
+Kinder Spiel Platz | die Kinder; das Kinderspiel, Kinderspiele; der Kinderspielplatz, Kinderspielplätze | children; children's game; children's playground | 🛝
+
+train lang
+Arm Band Uhr | der Arm; das Armband, Armbänder; die Armbanduhr, Armbanduhren | arm; bracelet; wristwatch | ⌚
+Hoch Zeit·s Torte | hoch; die Hochzeit, Hochzeiten; die Hochzeitstorte, Hochzeitstorten | high; wedding; wedding cake | 💒
+Weihnacht·s Baum Kugel | die Weihnacht; der Weihnachtsbaum, Weihnachtsbäume; die Weihnachtsbaumkugel, Weihnachtsbaumkugeln | Christmas; Christmas tree; Christmas tree bauble | 🎄
+Kranken Haus Bett | krank; das Krankenhaus, Krankenhäuser; das Krankenhausbett, Krankenhausbetten | ill; hospital; hospital bed | 🏥
+Rente·n Versicherung·s Nummer | die Rente; die Rentenversicherung, Rentenversicherungen; die Rentenversicherungsnummer, Rentenversicherungsnummern | pension; pension insurance; pension insurance number | 🔢
+Donau Dampf Schiff Fahrt·s Gesellschaft·s Kapitän | die Donau; der Donaudampf; das Donaudampfschiff, Donaudampfschiffe; die Donaudampfschifffahrt; die Donaudampfschifffahrtsgesellschaft, Donaudampfschifffahrtsgesellschaften; der Donaudampfschifffahrtsgesellschaftskapitän, Donaudampfschifffahrtsgesellschaftskapitäne | the Danube; steam on the Danube; Danube steamship; Danube steam navigation; Danube steam navigation company; captain of the Danube steam navigation company | 🚢
