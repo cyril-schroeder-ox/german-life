@@ -53,8 +53,6 @@ Object.assign(PLAY,{
    if(m==0){const s=`${W('Wer')} ${ask1.replace('@',Q[w][0])}?`;return pick(table+EN(s,`Who is ${doing} ${Q[w][1]}?`),n,N.filter(x=>x!=n),{html:plain,cls:'pics words',text:s,why:table+EX(s,`Who is ${doing} ${Q[w][1]}?`)+line(n,'sm')})}
    if(m==1){const s=`${W('Was macht')} ${n} ${Q[w][0]}?`;return pick(table+EN(s,`What is ${n} doing ${Q[w][1]}?`),does,C.map(x=>x[2]).filter(x=>x!=does),{html:plain,cls:'opts',text:s,why:table+EX(s,`What is ${n} doing ${Q[w][1]}?`)+line(de(`${n} ${does}.`),'sm')})}
    const s=`${W('Wann')} ${ask1.replace(/^(\S+) @ /,`$1 ${n} `)}?`;return pick(table+EN(s,`When is ${n} ${doing}?`),w,[0,1,2].filter(x=>x!=w),{html:x=>plain(Q[x][0]),cls:'opts',text:s,why:table+EX(s,`When is ${n} ${doing}?`)+line(de(Q[w][0]),'sm')})})},
- /* Manners: what do you do? The reason follows every answer. */
- async knigge(k){const C=DATA.custom.find(c=>c.k==k);return series(shuffle(C.L).slice(0,5),async x=>{art('manners',null,x.pic);ANS=x.a[0];const a=await ask(talk('',x.de,x.en),shuffle(x.a).map(s=>[de(s),s]),{cls:'all'}),ok=a==x.a[0];if(ok){used(x.de);used(a)}await mark(ok);await tell(`<div class="say on"><p>${ok?'✓':'✗'} ${de(x.a[0])}</p></div><p class="why">${mixed(t(x.why))}</p>`,t('Next'));return ok})},
  polite:()=>PLAY.cases('polite'),
  /* Every line of a CV under its heading. */
  async cv(){const H=[...new Set(DATA.cv.map(c=>c[2]))],L=shuffle(DATA.cv).slice(0,7),done=[],sheet1=()=>`<div class="slip cv"><h3 class="mid">${de(W('Lebenslauf'))}</h3>${H.map(h=>{const R=done.filter(c=>c[2]==h);return R.length?`<b class="de">${esc(h)}</b>${R.map(c=>`<p>${de(c[0])}</p>`).join('')}`:''}).join('')}</div>`;
@@ -109,7 +107,7 @@ Object.assign(ARTS,{
 });
 Object.assign(TITLE,{order:['🧩','Wohin mit dem Verb?','Sentence builder'],sep:['🧺','Fang das Verb!','Split verbs'],kamelle:['🍬','Kamelle!','Catch the sweets'],eggs:['🥚','Eier suchen','The egg hunt'],dictation:['👂','Diktat','Dictation'],who:['🎭','Wer bin ich?','Who am I?'],tatort:['🔎','Tatort','Crime scene'],rota:['🧽','Der Putzplan','The cleaning rota'],polite:['🎩','Könnten Sie …?','Being polite'],cv:['📃','Der Lebenslauf','The CV'],knigge:['🎩','Was macht man da?','Manners']});
 Object.assign(TEACH,{polite:'polite',kamelle:'gender'});
-const titleOf=id=>{const [g,a]=id.split(' ');if(g!='fest')return TITLE[g];const f=DATA.fest.find(f=>f.k==a);return f&&[f.pic,f.de,f.en]};
+const titleOf=id=>{const [g,a]=id.split(' ');if(g!='fest'&&g!='tour')return TITLE[g];const f=DATA[g].find(f=>f.k==a);return f&&[f.pic,f.de,f.en]};
 /* Every game there is, by the id it is started with. */
 const GAMES=()=>[...new Set(ORDER.flatMap(s=>Object.values(STAGES[s].place).flatMap(p=>p.play))),...DATA.fest.map(f=>'fest '+f.k)];
 

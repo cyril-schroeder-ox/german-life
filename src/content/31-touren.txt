@@ -1,0 +1,152 @@
+# Tours: tour key | German | English | picture | flag (h or v, colours) | pictures for the view
+# say speaker's line | English
+# + fact | English                                  (read on arrival, asked at the end)
+# ? question | English | right | wrong | wrong
+# w local word, plural | German in Germany | English | picture   written and said there
+# d local word | German in Germany | English | picture            only spoken: dialect, or in Luxembourg a language of its own
+# picture | situation | English | right | wrong | wrong | why      as in 30-knigge
+tour at | Österreich | Austria | 🎻 | h #c8102e #ffffff #c8102e | 🎻 ☕ ⛷️ 🎡
+say | Grüß Gott und willkommen in Österreich! | Hello and welcome to Austria!
++ Österreich hat neun Bundesländer und rund neun Millionen Einwohner. | Austria has nine states and about nine million inhabitants.
++ Die Hauptstadt ist Wien. | The capital is Vienna.
++ Der höchste Berg heißt Großglockner. | The highest mountain is called Großglockner.
++ Mozart wurde 1756 in Salzburg geboren. | Mozart was born in Salzburg in 1756.
+? Wie viele Bundesländer hat Österreich? | How many states does Austria have? | neun | sechzehn | drei
+? Wo wurde Mozart geboren? | Where was Mozart born? | in Salzburg | in Wien | in Berlin
+? Wie heißt der höchste Berg? | What is the highest mountain called? | Großglockner | Zugspitze | Matterhorn
+w die Marille, Marillen | die Aprikose | apricot | 🍑
+w der Erdapfel, Erdäpfel | die Kartoffel | potato | 🥔
+w das Sackerl, Sackerln | die Tüte | bag | 🛍️
+w die Jause, Jausen | der Imbiss | snack | 🥪
+w der Jänner, - | der Januar | January | 🗓️
+w der Kasten, Kästen | der Schrank | cupboard | 🚪
+w die Matura, - | das Abitur | school-leaving exam | 🎓
+w heuer | dieses Jahr | this year | 📅
+d Servus! | Hallo! | hello (or goodbye), to people you call du | 👋
+d Baba! | Tschüss! | bye | 🚶
+☕ | Im Wiener Kaffeehaus sitzt du seit zwei Stunden bei einem Kaffee. | You have been sitting over one coffee in a Viennese coffee house for two hours. | Ich lese in Ruhe weiter. | Ich muss schnell gehen. | Ich muss noch fünf Kaffee bestellen. | One coffee, served with a glass of water, buys you the table for as long as you like, and the newspapers with it.
+🎓 | An der Tür im Büro steht „Magister Huber“. | The office door says "Magister Huber". | Guten Tag, Herr Magister Huber! | Hallo, Huber! | Guten Tag, Tür! | Titles count for more in Austria than in Germany. A Magister is someone with a university degree. Younger people care less, but using the title is always polite.
+👋 | Im Geschäft sagt die Verkäuferin: „Grüß Gott!“ | In a shop the assistant says: „Grüß Gott!“ | Ich sage auch: „Grüß Gott!“ | Ich sage: „Wo ist er denn?“ | Ich sage nichts. | It is the everyday „Guten Tag“ of Austria and Bavaria, for believers and everyone else. Jokes about it are as old as the hills.
+👹 | Am fünften Dezember kommt ein Mann mit Hörnern und Fell auf dich zu. | On the fifth of December a man with horns and fur comes towards you. | Das ist der Krampus. Er macht den Leuten nur Angst. | Das ist der Osterhase. | Das ist mein Nachbar, er friert. | Krampus is the dark companion of Saint Nicholas. In the Alps groups of them run through the villages with bells and torches.
+🥞 | Auf der Speisekarte steht: „Palatschinken mit Marmelade“. | The menu says: „Palatschinken mit Marmelade“. | Das sind dünne Pfannkuchen. | Das ist Schinken mit Marmelade. | Das ist eine Suppe. | The word has nothing to do with Schinken, ham. It came to Vienna from Hungarian.
+⏱️ | Der Zug fährt in zehn Minuten. Deine Freundin sagt: „Das geht sich aus!“ | The train leaves in ten minutes. Your friend says: „Das geht sich aus!“ | Die Zeit reicht noch. | Der Zug ist weg. | Wir gehen heute aus. | It will just fit: time, money or the last piece of cake. Germans understand it but have no word as short for it.
+
+tour ch | Die Schweiz | Switzerland | 🫕 | cross #da291c #ffffff | 🫕 ⛰️ 🐄 🚞
+say | Grüezi und willkommen in der Schweiz! | Hello and welcome to Switzerland!
++ Die Schweiz hat sechsundzwanzig Kantone und vier Sprachen: Deutsch, Französisch, Italienisch und Rätoromanisch. | Switzerland has twenty-six cantons and four languages: German, French, Italian and Romansh.
++ Die Regierung sitzt in Bern, aber die größte Stadt ist Zürich. | The government is in Bern, but the largest city is Zurich.
++ Man bezahlt mit Franken und Rappen. | You pay in francs and rappen.
++ Am ersten August ist Nationalfeiertag. Dann brennen auf den Bergen große Feuer. | The first of August is the national holiday. Big fires burn on the mountains then.
+? Wie viele Sprachen hat die Schweiz? | How many languages does Switzerland have? | vier | zwei | eine
+? Wo sitzt die Regierung? | Where is the government? | in Bern | in Zürich | in Genf
+? Womit bezahlt man? | What do you pay with? | mit Franken | mit Euro | mit Dollar
+? Wann ist Nationalfeiertag? | When is the national holiday? | am ersten August | am ersten Mai | an Weihnachten
+w das Velo, Velos | das Fahrrad | bicycle | 🚲
+w das Billett, Billette | die Fahrkarte | ticket | 🎫
+w das Rüebli, Rüebli | die Karotte | carrot | 🥕
+w die Glace, Glaces | das Eis | ice cream | 🍨
+w das Poulet, Poulets | das Hähnchen | chicken | 🍗
+w das Trottoir, Trottoirs | der Gehweg | pavement | 🚶
+w das Spital, Spitäler | das Krankenhaus | hospital | 🏥
+w das Morgenessen, Morgenessen | das Frühstück | breakfast | 🥐
+w das Znüni, Znüni | die Pause am Vormittag | snack at about nine in the morning | 🍎
+d Grüezi! | Guten Tag! | hello, to people you call Sie | 👋
+d Merci vilmal! | Vielen Dank! | thank you very much | 💐
+👋 | In Zürich gehst du in ein kleines Geschäft. | In Zurich you walk into a small shop. | Ich sage: „Grüezi!“ | Ich sage: „Na, du?“ | Ich sage nichts und gehe gleich zur Kasse. | You greet when you come in and again when you leave. „Grüezi“ goes with Sie, „Hoi“ only with du. In Bern people say „Grüessech“.
+🫕 | Beim Fondue fällt dein Brot in den Käse. | At the fondue your bread falls into the cheese. | Ich bezahle eine Runde für alle. | Ich suche es mit der Hand. | Ich hole mir ein neues Fondue. | That is the old rule of the table, or you sing a song. And fondue belongs to the winter.
+😘 | Eine Freundin begrüßt dich mit Küsschen. Wie viele sind es? | A friend greets you with kisses on the cheek. How many are there? | drei | eins | sieben | Three, usually starting with the right cheek, among friends and family. At work a handshake is enough.
+🗑️ | Du stellst deinen Müll in einer Tüte vom Supermarkt auf die Straße. | You put your rubbish out on the street in a supermarket bag. | Das ist falsch. Man braucht den Sack der Gemeinde. | Das ist richtig. | Das ist nur am Sonntag richtig. | In most places you buy official bags, and the price pays for the disposal. That is why everyone sorts so carefully.
+🧺 | Im Keller steht eine Waschmaschine für das ganze Haus. | In the cellar there is one washing machine for the whole building. | Ich sehe auf den Plan. Jeder hat seinen Tag. | Ich wasche jede Nacht. | Ich lege meine Wäsche auf die Wäsche der Nachbarin. | The plan for the laundry room is sacred. Leave the room clean, and never wash on a Sunday.
+🥂 | Du bist zum „Apéro“ eingeladen. | You are invited to an „Apéro“. | Es gibt Getränke und kleine Häppchen. | Es gibt drei Stunden lang Essen. | Es gibt eine Prüfung. | Drinks and small bites, standing up, after work, a wedding or a school play. It is not dinner, unless the invitation says „Apéro riche“.
+
+tour li | Liechtenstein | Liechtenstein | 🏰 | h #002b7f #ce1126 | 🏰 ⛰️ 🍇 👑
+say | Hoi und willkommen in Liechtenstein! | Hi and welcome to Liechtenstein!
++ Liechtenstein liegt zwischen Österreich und der Schweiz. | Liechtenstein lies between Austria and Switzerland.
++ Es hat rund vierzigtausend Einwohner. Die Hauptstadt ist Vaduz. | It has about forty thousand inhabitants. The capital is Vaduz.
++ Im Schloss über der Stadt wohnt die Familie des Fürsten. | The prince's family lives in the castle above the town.
++ Das Land hat keinen Flughafen und seit 1868 keine Armee. | The country has no airport, and no army since 1868.
+? Wer wohnt im Schloss? | Who lives in the castle? | die Familie des Fürsten | ein König | niemand
+? Was hat Liechtenstein nicht? | What does Liechtenstein not have? | einen Flughafen | Berge | eine Hauptstadt
+? Wo liegt Liechtenstein? | Where is Liechtenstein? | zwischen Österreich und der Schweiz | zwischen Berlin und Hamburg | am Meer
+w die Käsknöpfle, pl | die Käsespätzle | small dumplings with cheese | 🧀
+w der Ribel, - | ein Gericht aus Mais | dish made of maize flour | 🌽
+w der Landtag, Landtage | das Parlament | parliament | 🏛️
+w das Znüni, Znüni | die Pause am Vormittag | snack at about nine in the morning | 🍎
+d Hoi! | Hallo! | hi | 👋
+d Hoi zemma! | Hallo zusammen! | hi everyone | 👥
+👋 | In Vaduz sagt ein Mann auf der Straße zu dir: „Hoi!“ Du kennst ihn nicht. | A man in the street in Vaduz says „Hoi!“ to you. You don't know him. | Ich sage auch: „Hoi!“ | Ich rufe die Polizei. | Ich sage: „Wir sagen Sie!“ | Nearly everybody says du here. In a country of forty thousand you are bound to meet again.
+🪨 | Drei Leute sagen: „Schtaa“, „Schtoo“ und „Schtei“. | Three people say: „Schtaa“, „Schtoo“ and „Schtei“. | Alle drei sagen „Stein“. | Das sind drei Städte. | Sie zählen bis drei. | The south, the north and the mountain village of Triesenberg each have their own dialect, in a country you can cross in half an hour. In writing everyone uses standard German.
+🎆 | Am fünfzehnten August gehen alle zum Schloss. | On the fifteenth of August everyone goes to the castle. | Es ist Staatsfeiertag. Am Abend gibt es ein Feuerwerk. | Der Fürst verkauft sein Schloss. | Es ist Karneval. | The celebration begins on the meadow by the castle and ends in the streets of Vaduz, with fireworks over the castle.
+🛂 | Du möchtest einen Stempel in deinen Pass. | You would like a stamp in your passport. | Ich kaufe ihn in der Touristeninformation. | Ich warte an der Grenze. | Ich frage den Fürsten. | Nobody checks passports at the border with Switzerland. The stamp is a souvenir and costs a few francs.
+🚌 | Wie kommst du nach Vaduz? | How do you get to Vaduz? | mit dem Bus | mit dem Flugzeug | mit der U-Bahn | The capital has no railway station. Buses run there from the stations in Switzerland and Austria.
+🧀 | Du bestellst Käsknöpfle. Was isst man dazu? | You order Käsknöpfle. What do you eat with it? | Apfelmus | Schokolade | Fisch | Cheese, fried onions and sweet apple sauce on one plate: it sounds odd and works very well.
+
+tour lu | Luxemburg | Luxembourg | 🚋 | h #ef3340 #ffffff #00a3e0 | 🚋 🏰 🥔 🌉
+say | Moien und willkommen in Luxemburg! | Hello and welcome to Luxembourg!
++ Luxemburg ist das einzige Großherzogtum der Welt. | Luxembourg is the only grand duchy in the world.
++ Man spricht dort Luxemburgisch, Französisch und Deutsch. | Luxembourgish, French and German are spoken there.
++ Busse und Bahnen sind seit 2020 umsonst. | Buses and trains have been free since 2020.
++ Fast die Hälfte der Einwohner kommt aus anderen Ländern. | Almost half of the inhabitants come from other countries.
+? Was kostet eine Fahrt mit dem Bus? | What does a bus ride cost? | nichts | zwei Euro | zehn Euro
+? Welche Sprachen spricht man dort? | Which languages are spoken there? | Luxemburgisch, Französisch und Deutsch | nur Englisch | Italienisch und Polnisch
+? Was ist Luxemburg? | What is Luxembourg? | ein Großherzogtum | ein Bundesland | eine Insel
+d Moien! | Hallo! | hello, at any time of day | 👋
+d Äddi! | Tschüss! | bye | 🚶
+d Wéi geet et? | Wie geht's? | how are you? | 🙂
+d Wann ech gelift! | Bitte! | please | 🙏
+d d'Waasser | das Wasser | water | 💧
+d d'Kand | das Kind | child | 🧒
+d d'Gromperen | die Kartoffeln | potatoes | 🥔
+👋 | Um fünf Uhr am Nachmittag sagt jemand: „Moien!“ | At five in the afternoon somebody says: „Moien!“ | Das sagt man den ganzen Tag. | Es ist noch Morgen. | Seine Uhr ist kaputt. | It is related to „Morgen“ but works from breakfast to midnight, like „Moin“ in Hamburg.
+🥖 | In der Bäckerei spricht die Verkäuferin Französisch. | The assistant in the bakery speaks French. | Das ist normal. Viele wechseln schnell die Sprache. | Sie mag mich nicht. | Ich bin in Paris. | Many people who work here come over from France, Belgium and Germany every day. Most Luxembourgers switch between three or four languages without noticing.
+🚋 | Du steigst in die Straßenbahn und suchst den Automaten für Fahrkarten. | You get on the tram and look for the ticket machine. | Es gibt keinen. Alle fahren umsonst. | Er ist kaputt. | Ich steige wieder aus. | It was the first country in the world to do this. Only first class on the train still costs money.
+🥔 | Auf dem Volksfest kaufst du „Gromperekichelcher“. | At the fair you buy „Gromperekichelcher“. | Das sind Kartoffelpuffer. | Das ist ein Kuchen mit Äpfeln. | Das ist ein kleiner Hund. | Literally little potato cakes, crisp and eaten with apple sauce. They belong to the Schueberfouer, the big fair at the end of the summer.
+🎆 | Am dreiundzwanzigsten Juni feiert das Land den Geburtstag des Großherzogs. | On the twenty-third of June the country celebrates the Grand Duke's birthday. | Er ist aber an einem anderen Tag geboren. | Er wird jedes Jahr zwanzig. | Er feiert allein zu Hause. | Grand Duchess Charlotte was born in January, too cold for a party outdoors, so it was moved to June. The day has stayed the same for everyone after her.
+🗣️ | Zu Hause spricht das Kind Luxemburgisch. Wie lernt es in der Schule lesen? | At home the child speaks Luxembourgish. How does it learn to read at school? | auf Deutsch oder auf Französisch | auf Latein | gar nicht | For generations every child learned to read in German. Now there are classes that begin with French. That is why nearly everyone here can read a German newspaper.
+
+tour be | Ostbelgien | East Belgium | 🍟 | v #000000 #fdda24 #ef3340 | 🍟 🌲 🤡 🧇
+say | Guten Tag und willkommen in Eupen! | Hello and welcome to Eupen!
++ In Belgien spricht man Niederländisch, Französisch und im Osten Deutsch. | In Belgium people speak Dutch, French and, in the east, German.
++ In Ostbelgien wohnen rund achtzigtausend Menschen in neun Gemeinden. | About eighty thousand people live in nine municipalities in East Belgium.
++ Sie haben ein eigenes Parlament in Eupen. | They have a parliament of their own in Eupen.
++ Bis 1920 gehörte die Region zu Deutschland. | The region belonged to Germany until 1920.
+? Wo spricht man in Belgien Deutsch? | Where in Belgium is German spoken? | im Osten | im Westen | am Meer
+? Wo ist das Parlament der Region? | Where is the region's parliament? | in Eupen | in Berlin | in Wien
+? Bis wann gehörte die Region zu Deutschland? | Until when did the region belong to Germany? | bis 1920 | bis 1989 | bis 2020
+w die Farde, Farden | der Ordner | folder, ring binder | 📁
+w der Rollkuchen, Rollkuchen | die Zimtschnecke | cinnamon roll | 🥐
+d der Camion | der Lastwagen | lorry | 🚚
+d der Bic | der Kugelschreiber | ballpoint pen | 🖊️
+d der Frigo | der Kühlschrank | fridge | 🧊
+d plattes Wasser | stilles Wasser | water without bubbles | 💧
+d das Klümpchen | das Bonbon | sweet | 🍬
+🤡 | Am Donnerstag vor Karneval laufen in Eupen viele Frauen zum Rathaus. | On the Thursday before carnival many women in Eupen march to the town hall. | Der Bürgermeister gibt ihnen den Schlüssel der Stadt. | Sie suchen eine Toilette. | Sie heiraten alle. | On „Altweiber“ the women rule the town for a day, as in Cologne. The call here is „Alaaf!“ too.
+🧑‍💼 | Du gehst in Eupen zum Amt. Welche Sprache sprichst du? | You go to an office in Eupen. Which language do you speak? | Deutsch | nur Niederländisch | nur Latein | German is one of the three official languages of Belgium. Offices, schools and courts in the region work in it.
+☕ | Am Samstagabend sagt ein Freund: „Wir gehen ins Café.“ | On Saturday evening a friend says: „Wir gehen ins Café.“ | Er meint eine Kneipe. | Er möchte Kuchen essen. | Er muss arbeiten. | As in French, a „Café“ here is often a pub. For cake people go to the bakery.
+🍟 | Du möchtest Pommes. An der Bude steht aber „Fritten“. | You want chips, but the stand says „Fritten“. | Das ist das Gleiche. | Das ist Fisch. | Das ist geschlossen. | Belgians will tell you that they invented them. They are fried twice and come with one of a dozen sauces.
+🏛️ | Am fünfzehnten November sind die Ämter in Eupen zu. | On the fifteenth of November the offices in Eupen are closed. | Es ist der Feiertag der deutschsprachigen Belgier. | Alle sind krank. | Es ist Ostern. | It is the Day of the German-speaking Community. The rest of Belgium celebrates its king on the same day.
+🎅 | Am sechsten Dezember schenkt dir die Nachbarin einen „Klosmann“. | On the sixth of December your neighbour gives you a „Klosmann“. | Das ist ein Mann aus süßem Teig. | Das ist ein Buch. | Das ist ihr Bruder. | A man of sweet dough with a pipe, baked for Saint Nicholas. Elsewhere he is called „Weckmann“ or „Stutenkerl“.
+
+tour st | Südtirol | South Tyrol | 🌰 | h #ffffff #c8102e | 🌰 🏔️ 🍇 🥾
+say | Griaß di und willkommen in Südtirol! | Hi and welcome to South Tyrol!
++ Südtirol liegt im Norden von Italien. Die größte Stadt ist Bozen. | South Tyrol is in the north of Italy. The largest city is Bozen.
++ Bis nach dem Ersten Weltkrieg gehörte es zu Österreich. | It belonged to Austria until after the First World War.
++ Rund zwei Drittel der Menschen sprechen Deutsch, die anderen Italienisch oder Ladinisch. | About two thirds of the people speak German, the others Italian or Ladin.
++ Im Museum in Bozen liegt Ötzi, der Mann aus dem Eis. Er ist über fünftausend Jahre alt. | In the museum in Bozen lies Ötzi, the man from the ice. He is over five thousand years old.
+? In welchem Land liegt Südtirol? | Which country is South Tyrol in? | in Italien | in Österreich | in der Schweiz
+? Wer ist Ötzi? | Who is Ötzi? | ein Mann aus dem Eis | der Bürgermeister von Bozen | ein Hund
+? Welche drei Sprachen hört man? | Which three languages do you hear? | Deutsch, Italienisch und Ladinisch | Deutsch, Polnisch und Türkisch | nur Deutsch
+w der Hydrauliker, Hydrauliker | der Klempner | plumber | 🔧
+w die Identitätskarte, Identitätskarten | der Personalausweis | identity card | 🪪
+w das Kondominium, Kondominien | das Haus mit vielen Wohnungen | block of flats | 🏢
+w die Marende, Marenden | der Imbiss am Nachmittag | snack in the afternoon | 🥓
+d Griaß di! | Hallo! | hi, to people you call du | 👋
+d Pfiat di! | Tschüss! | bye | 🚶
+d magari | vielleicht | maybe, from Italian | 🤔
+d die Targa | das Autokennzeichen | number plate, from Italian | 🚗
+🌰 | Im Oktober sagen deine Freunde: „Wir gehen törggelen!“ | In October your friends say: „Wir gehen törggelen!“ | Wir essen Kastanien und trinken neuen Wein. | Wir lernen Türkisch. | Wir fahren Karussell. | You walk from farm to farm and end up at a long table. The word comes from „Torggl“, the wine press, not from staggering home.
+🪧 | Auf dem Schild steht: „Bozen – Bolzano“. | The sign says: „Bozen – Bolzano“. | Das ist eine Stadt mit zwei Namen. | Das sind zwei Städte. | Bozen heißt links, Bolzano heißt rechts. | Every place has a German and an Italian name, and in the Ladin valleys even a third.
+🗣️ | Du musst auf dem Amt etwas fragen. | You have to ask something at a public office. | Ich darf Deutsch oder Italienisch sprechen. | Ich muss Italienisch sprechen. | Ich muss einen Brief auf Latein schreiben. | It is a right that was fought for. Whoever works there has to pass an exam in both languages.
+🕐 | Um ein Uhr möchtest du im Dorf ein Geschenk kaufen. | At one o'clock you want to buy a present in the village. | Viele Geschäfte machen jetzt eine lange Pause. | Jetzt ist es am besten. | Um ein Uhr ist alles umsonst. | The long lunch break is Italian, the rest is Alpine: hot food early, and the shops open again at about three.
+🥓 | Zur Marende gibt es Speck. | There is „Speck“ for the afternoon snack. | Das ist geräucherter Schinken in dünnen Scheiben. | Das ist nur Fett. | Das ist ein süßer Kuchen. | In Germany „Speck“ is fatty bacon. Here it is ham, salted, lightly smoked and dried in the mountain air for months.
+🧑‍🌾 | Im Dorf tragen viele Männer eine blaue Schürze. | Many men in the village wear a blue apron. | So arbeiten die Bauern hier. | Sie sind alle Köche. | Sie spielen Fußball. | The blue apron, „Schurz“ in dialect, is worn in the vineyard, in the barn and at the bar afterwards.

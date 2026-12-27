@@ -15,6 +15,7 @@ export function english(DICT,D,js){
  for(const f of D.fest)add(f.en,f.say[2],...f.q.map(q=>q[1]));
  for(const c of D.cv)add(c[1]);
  for(const c of D.custom){add(c.en);for(const x of c.L)add(x.en,x.why)}
+ for(const f of D.tour){add(f.en,f.say[1],...f.facts.map(x=>x[1]),...f.q.map(x=>x[1]),...f.w.map(x=>x[2]));for(const x of f.L)add(x.en,x.why)}
  for(const x of D.tenses)add(...x.slice(2));
  for(const d of D.dusie)add(d[2],d[5]);
  for(const c of Object.values(D.signs).flat())add(...c.slice(1));

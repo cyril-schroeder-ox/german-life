@@ -11,15 +11,15 @@ meal | die Käsespätzle, pl | noodles with cheese | 🧀
 meal | die Rösti, - | fried grated potatoes | 🥔
 meal | der Kaiserschmarrn, - | shredded pancake | 🥞
 
-place rail | der Bahnhof | 🚉 | rail | train,knigge unterwegs,wagon reise,clock,signs rail | bahn
+place rail | der Bahnhof | 🚉 | rail | train,knigge unterwegs,tour be,tour li,wagon reise,clock,signs rail | bahn
 ask schaffner | Ihr Zug fährt heute von einem anderen Gleis. Kommen Sie schnell! | Your train leaves from a different platform today. Come quickly!
-place info | die Touristeninformation | ℹ️ | town | way,read towns,dusie | dialekt
+place info | die Touristeninformation | ℹ️ | town | way,read towns,tour at,tour lu,dusie | dialekt
 ask info | Suchen Sie etwas? Ich habe einen Stadtplan für Sie! | Are you looking for something? I have a map of the town for you!
 place inn | das Wirtshaus | 🍺 | menu,polite | menu inn,pay,domino artikel | trinkgeld
 ask kellner | Hier ist noch ein Tisch frei. Kommen Sie rein! | There is a free table here. Come in!
 place castle | das Schloss | 🏰 | sights | story,read sights,order travel,compounds town | schloesser
 ask info | Die Führung durch das Schloss beginnt in zehn Minuten! | The tour of the castle starts in ten minutes!
-place alps | die Berge | 🏔️ | nature | perfect,signs nature,conj,prep | huette
+place alps | die Berge | 🏔️ | nature | perfect,tour ch,tour st,signs nature,conj,prep | huette
 ask wanderer | Grüß Gott! Heute ist gutes Wetter für die Berge. | Hello! The weather is good for the mountains today.
 place chemist | die Apotheke | 💊 | help | reply help,dat,dusie | apotheke
 ask apotheker | Geht es Ihnen nicht gut? Kommen Sie zu mir in die Apotheke. | Are you not well? Come and see me at the pharmacy.

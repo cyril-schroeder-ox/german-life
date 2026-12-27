@@ -121,7 +121,7 @@ const TITLE={domino:['🎲','Domino','Dominoes'],wagon:['🚃','Wörterzug','Wor
 /* Runs a game inside a scene and keeps the best result. */
 async function playIn(id){const [g,a]=id.split(' ');inPlay=true;try{await teach(id=='domino faelle'?'cases':g=='domino'?'gender':TEACH[g]);const s=await PLAY[g](a),f=G.fun[id]=G.fun[id]||{n:0,best:0};f.n++;f.last=Date.now();f.best=Math.max(f.best,s>=.95?3:s>=.7?2:1)}finally{inPlay=false}save()}
 /* The place where the game was met. */
-const gameArt=id=>{if(/^fest /.test(id))return ['fest',null,DATA.fest.find(f=>f.k==id.slice(5))];for(const s of [G.stage,...ORDER])for(const [k,p] of Object.entries(STAGES[s].place))if(p.play.includes(id))return PLACEART[s+'.'+k];return ['room',null,{e:[titleOf(id)[0]]}]};
+const gameArt=id=>{if(/^tour /.test(id))return ['tour',null,TOUR(id.slice(5))];if(/^fest /.test(id))return ['fest',null,DATA.fest.find(f=>f.k==id.slice(5))];for(const s of [G.stage,...ORDER])for(const [k,p] of Object.entries(STAGES[s].place))if(p.play.includes(id))return PLACEART[s+'.'+k];return ['room',null,{e:[titleOf(id)[0]]}]};
 /* From the games button: takes no time in the game. */
 const playGame=id=>scene(async()=>{art(...gameArt(id));await playIn(id);need('mood',6);const b=G.fun[id].best;await tell(`<div class="reveal"><b>${stars(b)}</b><p>${plain(titleOf(id)[1])}</p></div>`)});
 const stars=n=>`<span class="stars">${'★'.repeat(n)}<s>${'★'.repeat(3-n)}</s></span>`;

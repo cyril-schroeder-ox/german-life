@@ -96,3 +96,6 @@ summary{font-size:20px;font-weight:600;padding:12px 0;cursor:pointer;border-bott
 mark{background:none;color:inherit;font-weight:700;border-bottom:3px solid var(--new)}
 .say.on{box-shadow:inset 0 0 0 2.5px var(--new)}.note h2 .de,.note h2{line-height:1.25}
 .intro .ghost{margin-top:14px}
+.loc{display:flex;gap:14px;align-items:center;padding:9px 4px;border-bottom:1.5px solid var(--line)}.loc>span{font-size:38px;width:48px;text-align:center}.loc>div{flex:1;min-width:0}.loc b{font-size:22px;display:block}.loc i{float:right;font-style:normal;font-size:14px;color:var(--mute);margin-left:8px}.loc p{font-size:19px;color:var(--mute);margin:0}
+.stamp{width:210px;height:210px;margin:26px auto;border:5px double #1f5fa8;border-radius:50%;color:#1f5fa8;display:grid;place-content:center;justify-items:center;gap:4px;rotate:-9deg;text-align:center}.stamp i{font-style:normal;font-size:60px;line-height:1.1}.stamp b{font-size:23px;text-transform:uppercase;letter-spacing:.04em}.stamp small{font-size:16px}
+@media(prefers-color-scheme:dark){.stamp{border-color:#8ab8ee;color:#8ab8ee}}
