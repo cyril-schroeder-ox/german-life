@@ -6,7 +6,7 @@
 Voices: Supertonic 3 (sherpa-onnx-supertonic-3-tts-int8, https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models), a woman for
 words, a woman and a man in turn for sentences. Each clip is checked by speech recognition (sherpa-onnx-whisper-small, release
 asr-models) and spoken again when it was not understood. Needs pip sherpa-onnx numpy, ffmpeg with libopus.
-Output: ../german-life-audio/audio/index.json {packs:[{f,n}], c:{fnv1a(text):[pack,offset,length]}} and pNN-hash.bin, WebM/Opus clips.
+Output: ../german-life-audio/audio/index.json {packs:[{f,n}], c:{fnv1a(text):[pack,offset,length]}} and pNN-hash.webm, WebM/Opus clips.
 Clips in the work folder are kept, so a rerun only records new texts.
 """
 import difflib, json, os, re, subprocess, sys
@@ -145,7 +145,7 @@ def pack(texts, work):
 
     def flush():
         if cur:
-            f = 'p%02d-%s.bin' % (len(packs), fnv(cur.hex()))
+            f = 'p%02d-%s.webm' % (len(packs), fnv(cur.hex()))
             open(os.path.join(OUT, f), 'wb').write(cur)
             packs.append({'f': f, 'n': len(cur)})
             cur.clear()
