@@ -77,6 +77,12 @@ const later1=(w,P)=>DICT[w].g&&!DICT[w].only&&G.sk[w].ok>1&&Math.random()<.5?ask
 
 /* Bath: touch the part of the body that is named. */
 const BODY=[['Kopf',0,-122],['Auge',-24,-78],['Auge',24,-78],['Nase',0,-58],['Mund',0,-34],['Ohr',-66,-70],['Ohr',66,-70],['Bauch',0,38],['Hand',-88,8],['Hand',88,8],['Fuß',-34,128],['Fuß',34,128]];
+/* What is touched: small parts first, then the whole head, tummy, arms and legs. The part that is asked for gets a wider margin,
+   and all of the face is the head when the head is asked for. */
+const oval=(x,y,a,b,p,q)=>((x-a)/p)**2+((y-b)/q)**2<=1,sides=f=>(x,y)=>f(-Math.abs(x),y);
+const PARTS=[['Auge',sides((x,y)=>oval(x,y,-24,-78,15,17)),sides((x,y)=>oval(x,y,-24,-78,24,24))],['Nase',(x,y)=>oval(x,y,0,-57,12,11),(x,y)=>oval(x,y,0,-57,18,18)],['Mund',(x,y)=>oval(x,y,0,-34,24,13),(x,y)=>oval(x,y,0,-32,32,20)],['Ohr',sides((x,y)=>oval(x,y,-72,-70,14,22)),sides((x,y)=>oval(x,y,-72,-70,26,32))],
+ ['Kopf',(x,y)=>oval(x,y,0,-78,70,72),(x,y)=>oval(x,y,0,-80,88,80)],['Hand',sides((x,y)=>x<-46&&oval(x,y,-76,10,42,30)),sides((x,y)=>x<-44&&oval(x,y,-80,10,50,38))],['Fuß',sides((x,y)=>y>98&&oval(x,y,-36,118,36,42)),sides((x,y)=>y>84&&oval(x,y,-36,118,46,52))],['Bauch',(x,y)=>oval(x,y,0,46,54,58),(x,y)=>oval(x,y,0,46,64,62)]];
+const partAt=(x,y,w)=>(PARTS.find(p=>p[0]==w&&p[2](x,y))||PARTS.find(p=>p[1](x,y))||[null])[0];
 const bodyAt=(W,H)=>[W/2,H*.52,Math.min(W/250,H/310)];
 ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle='#bfdde4';c.lineWidth=1.5;for(let x=0;x<W;x+=34){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}for(let y=0;y<H;y+=34){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
  const [x,y,s]=bodyAt(W,H);c.save();c.translate(x,y);c.scale(s,s);const S='#f6cfab',D='#e5b48c',e=(a,b,p,q,k,r=0)=>{c.fillStyle=k;c.beginPath();c.ellipse(a,b,p,q,r,0,7);c.fill()};
@@ -86,7 +92,7 @@ ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle=
  for(const d of [-24,24]){e(d,-78,8,10,'#2a1d18');e(d+3,-82,3,3,'#fff')}e(0,-57,7,5,D);e(-44,-52,10,7,'rgba(230,100,80,.35)');e(44,-52,10,7,'rgba(230,100,80,.35)');c.strokeStyle='#b0503c';c.lineWidth=4;c.beginPath();c.arc(0,-46,17,.4,Math.PI-.4);c.stroke();
  for(const p of BODY)if(p[0]==wet)for(let i=0;i<7;i++){c.strokeStyle='#7fc4d6';c.lineWidth=1.5;c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(p[1]+Math.cos(i*2.4)*i*3.4,p[2]+Math.sin(i*2.4)*i*3.4,7+i%3*2,0,7);c.fill();c.stroke()}c.restore()};
 const bath=()=>play1('bath',async()=>{$('scene').classList.add('close-up');art('bath');
- await drill(pickWords(BABY.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`${W('Wo ist')} ${MY[DICT[w].g]} ${w}?`,`Where is your ${mean1(w)}?`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return nearest(BODY,(x-cx)/s,(y-cy)/s,46)});if(a==w){art('bath',null,w);await wait(650);return true}await tell(card(w));return false});
+ await drill(pickWords(BABY.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`${W('Wo ist')} ${MY[DICT[w].g]} ${w}?`,`Where is your ${mean1(w)}?`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return partAt((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);await wait(650);return true}await tell(card(w));return false});
  need('mood',6);spend(9)});
 
 /* The toy animals, the window and the wardrobe. */
