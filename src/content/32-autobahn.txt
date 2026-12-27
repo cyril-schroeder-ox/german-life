@@ -1,0 +1,35 @@
+# Autobahn: what the passenger says | English | the sign to follow | signs that would also do (never shown beside it)
+autobahn
+Ich muss auf die Toilette! | I need the toilet! | Toiletten | Tankstelle,Raststätte,Hotel,Bahnhof,Flughafen,Zoo,Museum,Stadion
+Wir haben fast kein Benzin mehr. | We have hardly any petrol left. | Tankstelle | Raststätte,Werkstatt
+Wir haben Hunger! | We are hungry! | Raststätte | Tankstelle,Hotel,Bahnhof
+Mir ist schlecht, ich brauche einen Arzt. | I feel sick, I need a doctor. | Krankenhaus | Toiletten
+Unser Flugzeug fliegt in einer Stunde! | Our plane leaves in an hour! | Flughafen |
+Das Auto macht komische Geräusche. | The car is making strange noises. | Werkstatt | Tankstelle
+Ich bin müde. Wo schlafen wir heute? | I am tired. Where are we sleeping tonight? | Hotel | Raststätte
+Das Spiel fängt gleich an! Hast du die Karten? | The match is about to start! Have you got the tickets? | Stadion | Museum,Zoo
+Oma kommt mit dem Zug. Wir holen sie ab. | Grandma is coming by train. We are picking her up. | Bahnhof |
+Die Kinder möchten Elefanten sehen. | The children want to see elephants. | Zoo |
+Heute sehen wir alte Bilder an. | Today we are looking at old paintings. | Museum |
+Das Schiff nach Schweden wartet nicht. | The ship to Sweden won't wait. | Hafen | Ostsee,Hamburg
+Wir fahren in die Hauptstadt. | We are driving to the capital. | Berlin | Wien
+Zum Oktoberfest, bitte! | To the Oktoberfest, please! | München | Alpen
+Wir fahren nach Österreich, in die Hauptstadt. | We are driving to Austria, to the capital. | Wien | Alpen,Berlin
+Wir besuchen Freunde in der Schweiz. | We are visiting friends in Switzerland. | Zürich | Alpen
+Ich möchte im Meer schwimmen. | I want to swim in the sea. | Ostsee | Hamburg,Hafen
+Im Kofferraum liegen die Ski. | The skis are in the boot. | Alpen | München,Wien,Zürich
+Morgen ist Rosenmontag. Wo ist mein Kostüm? | Tomorrow is Carnival Monday. Where is my costume? | Köln |
+
+# Signs over the road: text | English | lanes that are free: l m r
+spuren
+Linke Spur gesperrt! | Left lane closed! | mr
+Rechte Spur gesperrt! | Right lane closed! | lm
+Mittlere Spur gesperrt! | Middle lane closed! | lr
+Unfall! Bitte rechts fahren! | Accident! Please keep right! | r
+Baustelle! Bitte links fahren! | Roadworks! Please keep left! | l
+Nur die mittlere Spur ist frei. | Only the middle lane is open. | m
+Stau auf der rechten Spur | Traffic jam in the right lane | lm
+Links steht ein Auto. | There is a car standing on the left. | mr
+Eis auf der mittleren Spur! | Ice in the middle lane! | lr
+Links und in der Mitte gesperrt! | Closed on the left and in the middle! | r
+Achtung, Tiere auf der linken Spur! | Look out, animals in the left lane! | mr
