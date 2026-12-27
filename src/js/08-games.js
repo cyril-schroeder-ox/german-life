@@ -5,7 +5,7 @@ const eur=n=>n.toFixed(2).replace('.',',')+' €';
 /* 3.45 → drei Euro fünfundvierzig */
 const eurDe=n=>{const c=Math.round(n*100),e=c/100|0,r=c%100;return e?`${numDe(e,false)} Euro${r?' '+numDe(r):''}`:`${numDe(r,false)} Cent`};
 /* One question with four answers; the text counts as read when it was right. */
-async function pick(top,right,wrong,{html=x=>esc(x),cls='opts',why='',text}={}){ANS=right;const a=await ask(top,tiles(shuffle([right,...wrong]),html),{cls});if(a==right&&text)used(text);return mark(a==right,why)}
+async function pick(top,right,wrong,{html=x=>esc(x),cls='opts',why='',text,bar}={}){ANS=right;const a=await ask(top,tiles(shuffle([right,...wrong]),html),{cls,bar});if(a==right&&text)used(text);return mark(a==right,why)}
 async function series(L,f){let n=0;for(const x of L){if(await f(x))n++;need('mood',1);save()}return n/L.length}
 /* Tap the words in order; the extra ones do not belong. */
 async function sequence(top,words,end,key=x=>x,extra=[]){const mix=shuffle([...words,...extra].map(w=>({w})));let i=0,bad=0;const got=()=>line(`<span class="de">${words.slice(0,i).map(esc).join(' ')}${i<words.length?' <span class="blank sm"></span>':''}</span>`,'sm left');
