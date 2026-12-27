@@ -14,6 +14,10 @@ A life simulation game for learning German from zero. You start as a baby at hom
 
 The build works out every form of every word (`src/forms.mjs`) and fails when a word in any text has no entry.
 
+## Recordings
+
+`src/audio/strings.mjs` lists every text the game reads aloud, `src/audio/gen.py` records what is new and writes the packs to the repository german-life-audio beside this one, served on its own Pages site. Its header says which voices and tools it needs. Texts without a recording are read by the device.
+
 ## Content
 
 Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for comments.

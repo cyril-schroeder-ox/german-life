@@ -51,8 +51,6 @@ document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),p=e.tar
  if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else{const s=skill(onCard);if(a=='known')setLv(s,5);else{s.lk=s.lk||G.d;setLv(s,0);s.due=Date.now()}s.n=s.n||1;save();b.classList.add('on');$('pop').querySelector('.tag').textContent=status(onCard)}return}
  if(!pop&&onCard)closeWord()},true);
 
-/* ---------- speech: the German voice of the device ---------- */
-function speak(s){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.replace(/\{[^}]*\}/g,''));u.lang='de-DE';u.rate=.88;const V=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),v=V.find(v=>/de[-_]DE/i.test(v.lang)&&/natural|neural|google/i.test(v.name))||V.find(v=>/de[-_]DE/i.test(v.lang))||V[0];if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
 
 const svg=(p,v=24)=>`<svg viewBox="0 0 ${v} ${v}" aria-hidden="true">${p}</svg>`;
 const I={spk:svg('<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.500 4.500 0 0 0 2.500-4z"/>'),x:svg('<path d="M6 6l12 12M18 6L6 18" class="s"/>'),go:svg('<path d="M9 5l7 7-7 7" class="s"/>'),back:svg('<path d="M15 5l-7 7 7 7" class="s"/>'),
