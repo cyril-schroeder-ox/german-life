@@ -35,6 +35,7 @@ for(const [k,s] of Object.entries(C.menu)){de(s.name,'menu '+k);for(const i of s
 for(const t of C.trash)de(t[0],'trash');for(const d of C.dusie){de(d[1],'dusie');de(d[3],'dusie');de(d[4],'dusie')}
 for(const [k,L] of Object.entries(C.cases))for(const c of L)de(c[0].replace(/[[\]]/g,''),k);
 for(const [o,v] of C.tenses){de(o,'tenses');de(v,'tenses');if(!DICT[v]?.v)problems.push('tenses: no verb '+v)}
+for(const f of C.families)for(const v of f.v)if(!DICT[v]?.v)problems.push('families: no verb '+v);
 for(const [k,L] of Object.entries(C.order))for(const c of L)de(c[0].replace(/\*/g,''),'order '+k);for(const [k,L] of Object.entries(C.signs))for(const c of L)de(c[0],'signs '+k);
 for(const L of Object.values(C.train))for(const x of L)for(const c of x.cars)de(c.k,'train');
 for(const [k,L] of Object.entries(C.read))for(const r of L){de(r.t,'read '+k);for(const q of r.q){de(q[0],'read '+k);for(const a of q.slice(2))de(a,'read '+k)}}
@@ -67,7 +68,7 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
+const DATA={families:C.families,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
 for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js)].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
 let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p)).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA)).replace('__LANGS__',()=>lit(langs));
 html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));

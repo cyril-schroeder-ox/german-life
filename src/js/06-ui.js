@@ -42,7 +42,7 @@ async function scene(fn){closeAll();paused++;path=[];arrive=null;$('scene').clas
 function art(...a){curArt=a;paintArt()}
 function talk(who,s,en){const n=WHO[who];return `<div class="say">${n?`<small>${esc(n)}</small>`:''}<p>${de(s)}</p>${en?enBtn(en,s):''}</div>`}
 /* rows: [html, value, 'tile' or nothing]. Resolves with the value. */
-function ask(top,rows,{bar='',cls='',tail='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=0;hud();
+function ask(top,rows,{bar='',cls='',tail='',leave=true}={}){if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=0;hud();
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}

@@ -21,8 +21,8 @@ const fire=()=>streak()?`<p class="fire">🔥 ${streak()>1?t('%1-day streak',str
 /* force: from the book, without the greeting. */
 function dayStart(force){if(!force&&(G.hi==dkey(0)||!G.seenIntro||paused||recallable().length<4))return;G.hi=dkey(0);save();const h=new Date().getHours(),hi=h<11?W('Guten Morgen!'):h<18?W('Guten Tag!'):W('Guten Abend!');
  return scene(async()=>{art('out',null,['🌻','🌳']);let more=true;while(more){ANS=undefined;await ask(`<div class="reveal"><b>${qde(hi)}</b>${fire()}</div>${weekRow()}${revForm()}`,[],{bar:`<button class="btn main wide" data-next>${t('Start')}</button>`});more=await revise()}})}
-async function revise(){const m=revMax(),L=ranked().slice(0,Math.min(G.revN||m,m)),bar=n=>{const b=$('rbar');b.hidden=false;b.firstElementChild.style.width=n/L.length*100+'%'};let n=0,first=0;bar(0);let bad;
- try{bad=await recallRound(L,{right:(k,f)=>{bar(++n);first+=f}})}finally{$('rbar').hidden=true}
+async function revise(){const m=revMax(),L=ranked().slice(0,Math.min(G.revN||m,m));const V=missedVerbs().slice(0,4),bar=n=>{const b=$('rbar');b.hidden=false;b.firstElementChild.style.width=n/(L.length+V.length)*100+'%'};let n=0,first=0;bar(0);let bad;
+ try{bad=await recallRound(L,{right:(k,f)=>{bar(++n);first+=f}});for(const x of V){enOpen='';await verbForm(...x);bar(++n);save()}}finally{$('rbar').hidden=true}
  G.rev=dkey(0);need('mood',12);save();const left=dueNow().length;ANS=0;
  return ask(`<div class="reveal"><b>${first} / ${L.length}</b>${fire()}</div>${weekRow()}${bad.size?`<h3>${t('To remember')}</h3>${wordList([...bad])}`:''}`,left>=4?[[`${t('Once more')}<span class="pr">${left}</span>`,1]]:[],{bar:`<button class="btn main wide" data-next>${t('Done')}</button>`,leave:false})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')dayStart()});

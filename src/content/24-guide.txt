@@ -103,6 +103,34 @@ _Sein_ goes with verbs of moving from one place to another (_gehen_, _fahren_, _
 _sein_ and _haben_ themselves use a short form: _ich war_, _ich hatte_.
 Stories and newspapers use such short forms for every verb: _Es war einmal ein König. Er ging in den Wald._
 
+guide aux | Ich bin gegangen, ich habe gegessen | haben or sein? | 🏃
+Most verbs form the past with _haben_: _Ich habe gegessen._ _Ich habe geschlafen._
+_sein_ is for verbs that take you to another place or into another state:
+Another place | _gehen, fahren, fliegen, kommen, laufen, fallen_
+Another state | _aufstehen, einschlafen, wachsen, werden, sterben_
+Three to learn by heart | _sein, bleiben, passieren_
+As soon as you do it to something, it is _haben_: _Ich bin nach Berlin gefahren._ But: _Ich habe das Auto gefahren._
+Verbs with _mich_ or _sich_ always take _haben_: _Ich habe mich gewaschen._
+
+guide irregular | trinken, trank, getrunken | Irregular verbs | 🧬
+Regular verbs add endings: _machen, machte, gemacht_.
+Irregular verbs change their vowel instead, and the last form ends in -en. They come in families, so one verb helps you with the next:
+ei – ie – ie | _bleiben, blieb, geblieben_
+ei – i – i | _reiten, ritt, geritten_
+i – a – u | _trinken, trank, getrunken_
+i – a – o | _schwimmen, schwamm, geschwommen_
+e – a – o | _sprechen, sprach, gesprochen_
+e – a – e | _geben, gab, gegeben_
+ie – o – o | _fliegen, flog, geflogen_
+a – u – a | _fahren, fuhr, gefahren_
+a – ie – a | _schlafen, schlief, geschlafen_
+A few change their vowel and still take the endings -te and -t: _denken, dachte, gedacht_. _bringen, brachte, gebracht_. _kennen, kannte, gekannt_.
+Four common ones go their own way:
+_gehen_ | _ging_ | _gegangen_
+_stehen_ | _stand_ | _gestanden_
+_kommen_ | _kam_ | _gekommen_
+_tun_ | _tat_ | _getan_
+
 guide dusie | du und Sie | du or Sie? | 🤝
 _du_ is for family, friends, children, students and most people of your own age at a party. _Sie_ is for adults you do not know, at an office, at the doctor's and in shops.
  | _du_ | _Sie_

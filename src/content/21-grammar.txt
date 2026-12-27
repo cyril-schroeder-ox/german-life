@@ -266,3 +266,47 @@ das Zimmer | aufräumen | tidied the room | am tidying the room | tidy the room
 viel | arbeiten | worked a lot | am working a lot | work a lot
 mit dem Hund | laufen | ran with the dog | am running with the dog | run with the dog
 in den Urlaub | fliegen | flew off on holiday | am flying off on holiday | fly off on holiday
+
+aux
+Ich [bin] nach Hause gegangen. | I went home. | bin, habe | You go from one place to another: sein.
+Ich [habe] ein Brot gegessen. | I ate a sandwich. | habe, bin | Eating does not take you anywhere: haben, like most verbs.
+Wir [sind] nach Berlin gefahren. | We went to Berlin. | sind, haben | You travel from one place to another: sein.
+Der Vogel [ist] weggeflogen. | The bird flew away. | ist, hat | Flying takes you somewhere: sein.
+Ich [habe] lange geschlafen. | I slept for a long time. | habe, bin | Sleeping is not a change: haben.
+Das Baby [ist] eingeschlafen. | The baby fell asleep. | ist, hat | From awake to asleep is a change: sein.
+Ich [bin] früh aufgestanden. | I got up early. | bin, habe | From lying to standing is a change: sein.
+Wir [haben] lange im Park gesessen. | We sat in the park for a long time. | haben, sind | Sitting is neither a journey nor a change: haben.
+Er [ist] zu Hause geblieben. | He stayed at home. | ist, hat | Bleiben does not move, but it takes sein all the same. Learn it by heart.
+Ich [bin] in Wien gewesen. | I have been to Vienna. | bin, habe | Sein forms its past with itself: ich bin gewesen.
+Was [ist] passiert? | What happened? | ist, hat | Passieren takes sein.
+Lena [ist] Ärztin geworden. | Lena became a doctor. | ist, hat | Becoming something is a change: sein.
+Die Blumen [sind] gewachsen. | The flowers have grown. | sind, haben | Growing is a change: sein.
+Der Zug [ist] angekommen. | The train has arrived. | ist, hat | Arriving takes you from one place to another: sein.
+Ich [habe] den Zug genommen. | I took the train. | habe, bin | You take something, the train: haben.
+Papa [hat] das Auto in die Garage gefahren. | Dad drove the car into the garage. | hat, ist | You drive something, the car: verbs with an object take haben, even verbs of moving.
+Ich [habe] Lena angerufen. | I called Lena. | habe, bin | You call somebody: haben.
+Wir [haben] Fußball gespielt. | We played football. | haben, sind | You play a game and end up where you began: haben.
+Sie [ist] ins Wasser gesprungen. | She jumped into the water. | ist, hat | She ends up somewhere else: sein.
+Das Glas [ist] auf den Boden gefallen. | The glass fell on the floor. | ist, hat | Falling takes you from up to down: sein.
+Es [hat] den ganzen Tag geregnet. | It rained all day. | hat, ist | Rain only happens, nobody goes anywhere: haben.
+Wir [haben] uns im Café getroffen. | We met at the café. | haben, sind | Verbs with sich, mich, uns always take haben.
+Ich [habe] mich gewaschen. | I washed. | habe, bin | Verbs with sich, mich, uns always take haben.
+[Hast] du den Schlüssel gefunden? | Did you find the key? | Hast, Bist | You find something, the key: haben.
+[Bist] du mit dem Bus gekommen? | Did you come by bus? | Bist, Hast | Coming takes you from one place to another: sein.
+Mein Opa [ist] 1998 gestorben. | My grandpa died in 1998. | ist, hat | From life to death is a change: sein.
+Wir [sind] in die Stadt gezogen. | We moved to the city. | sind, haben | You move to another place: sein.
+Ich [habe] die Schuhe ausgezogen. | I took off my shoes. | habe, bin | You take something off, the shoes: haben. Moving out of a flat takes sein.
+Sie [ist] schnell nach Hause gelaufen. | She ran home quickly. | ist, hat | She ends up somewhere else: sein.
+Er [hat] im Garten gearbeitet. | He worked in the garden. | hat, ist | Working does not take you anywhere: haben.
+
+families
+ei – ie – ie | bleiben, schreiben, steigen, scheinen
+ei – i – i | reiten, schneiden, streiten, beißen
+i – a – u | trinken, singen, finden, springen, stinken
+i – a – o | schwimmen, beginnen, gewinnen
+e – a – o | sprechen, nehmen, helfen, treffen, werfen, sterben, brechen, stehlen
+e – a – e | geben, essen, lesen, sehen, vergessen, fressen
+ie – o – o | fliegen, verlieren, ziehen, schließen, schießen, gießen, genießen
+a – u – a | fahren, tragen, waschen, wachsen, schlagen
+a – ie – a | schlafen, lassen, fallen, halten, braten
+e – a – a | kennen, nennen, brennen, denken

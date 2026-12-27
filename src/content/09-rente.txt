@@ -15,7 +15,7 @@ place garden | der Schrebergarten | 🌻 | garden | story,order retired,prep,rea
 ask heinz | Die Tomaten sind reif! Komm in den Garten! | The tomatoes are ripe! Come to the garden!
 place market | der Wochenmarkt | 🥕 | market | adjectives,shop market,pay,numbers | markt
 ask verkaeuferin | Frische Erdbeeren! Heute besonders günstig! | Fresh strawberries! Especially good value today!
-place vhs | die Volkshochschule | 🖥️ | computer,learning | dictation,signs office,wagon lang,compounds all,conj | vhs
+place vhs | die Volkshochschule | 🖥️ | computer,learning | dictation,stamm,signs office,wagon lang,compounds all,conj | vhs
 ask kursleiter | Der Computerkurs fängt gleich an. Wir warten auf Sie! | The computer course is about to start. We are waiting for you!
 place woods | der Wald | 🌲 | woods | dat,signs nature,domino faelle,article,read woods | pilze
 ask alex | Im Wald gibt es Pilze. Nimmst du den Korb mit? | There are mushrooms in the forest. Will you bring the basket?

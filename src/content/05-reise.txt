@@ -17,7 +17,7 @@ place info | die Touristeninformation | ℹ️ | town | way,read towns,tour at,t
 ask info | Suchen Sie etwas? Ich habe einen Stadtplan für Sie! | Are you looking for something? I have a map of the town for you!
 place inn | das Wirtshaus | 🍺 | menu,polite | menu inn,pay,domino artikel | trinkgeld
 ask kellner | Hier ist noch ein Tisch frei. Kommen Sie rein! | There is a free table here. Come in!
-place castle | das Schloss | 🏰 | sights | story,read sights,order travel,compounds town | schloesser
+place castle | das Schloss | 🏰 | sights | story,stamm,read sights,order travel,compounds town | schloesser
 ask info | Die Führung durch das Schloss beginnt in zehn Minuten! | The tour of the castle starts in ten minutes!
 place alps | die Berge | 🏔️ | nature | perfect,tour ch,tour st,signs nature,conj,prep | huette
 ask wanderer | Grüß Gott! Heute ist gutes Wetter für die Berge. | Hello! The weather is good for the mountains today.
