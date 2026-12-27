@@ -49,7 +49,7 @@ let inBook=false;
 document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),p=e.target.closest('[data-peek]'),z=e.target.closest('.z[data-w]'),stop=()=>{e.stopPropagation();e.preventDefault()};
  if(p){stop();if(!pop)closeWord();return peek(p.dataset.peek)}
  if(z){stop();return pop?peek(z.dataset.w):openWord(z.dataset.w,z.dataset.f)}
- const b=e.target.closest('[data-act],[data-say]'),a=b?.dataset.act;if(b?.dataset.say){stop();return speak(b.dataset.say)}
+ const b=e.target.closest('[data-act],[data-say]'),a=b?.dataset.act;if(b?.dataset.say){stop();return speak(b.dataset.say,b.dataset.slow?.7:1)}
  if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else{const s=skill(onCard);if(a=='known')setLv(s,5);else{s.lk=s.lk||G.d;setLv(s,0);s.due=Date.now()}s.n=s.n||1;save();b.classList.add('on');$('pop').querySelector('.tag').textContent=status(onCard)}return}
  if(!pop&&onCard)closeWord()},true);
 
@@ -58,6 +58,6 @@ const svg=(p,v=24)=>`<svg viewBox="0 0 ${v} ${v}" aria-hidden="true">${p}</svg>`
 const I={spk:svg('<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.500 4.500 0 0 0 2.500-4z"/>'),x:svg('<path d="M6 6l12 12M18 6L6 18" class="s"/>'),go:svg('<path d="M9 5l7 7-7 7" class="s"/>'),back:svg('<path d="M15 5l-7 7 7 7" class="s"/>'),
  book:svg('<path d="M12 6.500C10 4.800 7 4 3 4v14c4 0 7 .8 9 2.500 2-1.700 5-2.500 9-2.500V4c-4 0-7 .8-9 2.500zm0 0V20" class="s"/>'),dice:svg('<path d="M6 7h12a4 4 0 0 1 4 4v3a4 4 0 0 1-7 2.600h-6A4 4 0 0 1 2 14v-3a4 4 0 0 1 4-4zm1 2.500V11H5.500v1.500H7V14h1.500v-1.500H10V11H8.500V9.500H7zm8.500 0a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400zm2 2.500a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/>'),
  food:svg('<path d="M3 11h18a9 9 0 0 1-6 8.500V21H9v-1.500A9 9 0 0 1 3 11zm5-8l1 6H7.500L6.500 3H8zm4 0l.5 6H11l-.3-6H12z"/>'),bolt:svg('<path d="M13 2L5 14h5l-1 8 9-13h-6l1-7z"/>'),heart:svg('<path d="M12 21C5 15 2 12 2 8a5 5 0 0 1 10-1.500A5 5 0 0 1 22 8c0 4-3 7-10 13z"/>')};
-const enBtn=(en,say)=>`<div class="sbar"><button class="en" data-en="${esc(t(en))}">${esc(G.lang.toUpperCase())}</button>${say?`<button class="en" data-say="${esc(say)}" aria-label="${t('Listen')}">${I.spk}</button>`:''}</div>`;
+const enBtn=(en,say,done)=>`<div class="sbar"><button class="en" data-en="${esc(done?en:t(en))}">${esc(G.lang.toUpperCase())}</button>${say?`<button class="en" data-say="${esc(say)}" aria-label="${t('Listen')}">${I.spk}</button>`:''}</div>`;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=document.createElement('span');s.className='ens';s.textContent=b.dataset.en;b.parentNode.before(s);b.remove()}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});

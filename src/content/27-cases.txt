@@ -1,0 +1,44 @@
+# file key | title | English | picture. crime | text; who name | picture | statement; clue | text; end name | solution
+file kuchen | Wer hat den Kuchen gegessen? | Who ate the cake? | 🍰
+crime | Um drei Uhr stand der Kuchen noch auf dem Tisch. Um vier Uhr war er weg. | At three o'clock the cake was still on the table. At four o'clock it was gone.
+who Emre | 🧔🏽 | Ich habe von zwei bis fünf Uhr geschlafen. | I slept from two until five.
+who Lena | 👩🏽 | Ich war mit dem Hund im Park. Um halb fünf bin ich zurückgekommen. | I was in the park with the dog. I came back at half past four.
+who Jonas | 👱 | Ich habe den ganzen Nachmittag im Garten gearbeitet. | I worked in the garden all afternoon.
+clue | Emres Tür war den ganzen Tag zu. Man hat ihn laut schnarchen gehört. | Emre's door was closed all day. He was heard snoring loudly.
+clue | Der Hund war nass, denn im Park hat es geregnet. | The dog was wet because it rained in the park.
+clue | Im Garten war alles nass vom Regen, aber die Schuhe von Jonas sind sauber und trocken. | Everything in the garden was wet from the rain, but Jonas's shoes are clean and dry.
+clue | Auf dem Hemd von Jonas ist Schokolade. | There is chocolate on Jonas's shirt.
+end Jonas | Jonas war nicht im Garten. Er hat den Kuchen gegessen. | Jonas was not in the garden. He ate the cake.
+
+file fahrrad | Das Fahrrad ist weg | The bicycle is gone | 🚲
+crime | Frau Wolfs Fahrrad stand am Abend vor dem Haus. Zwischen neun und zehn Uhr hat es jemand gestohlen. | Mrs Wolf's bicycle was outside the house in the evening. Between nine and ten somebody stole it.
+who Herr Kaya | 👨🏽‍🦱 | Ich habe bis Viertel nach neun gearbeitet. Dann bin ich mit dem Bus nach Hause gefahren. | I worked until quarter past nine. Then I went home by bus.
+who Frau Krause | 👩‍🦳 | Ich war im Kino. Der Film hat um acht Uhr angefangen und zwei Stunden gedauert. | I was at the cinema. The film started at eight and lasted two hours.
+who Heinz | 👴 | Ich habe zu Hause ferngesehen. Um neun kam ein Fußballspiel. | I watched TV at home. There was a football match at nine.
+clue | Herr Kayas Fahrkarte ist von einundzwanzig Uhr zwanzig. | Mr Kaya's ticket is from 21:20.
+clue | Das Kino war an diesem Abend geschlossen. | The cinema was closed that evening.
+clue | Das Spiel hat wirklich um neun begonnen. Heinz weiß, wer die Tore geschossen hat. | The match really started at nine. Heinz knows who scored the goals.
+clue | Der Dieb hatte einen Schlüssel für das Tor. Den hat nur, wer im Haus wohnt. | The thief had a key to the gate. Only people who live in the house have one.
+end Frau Krause | Das Kino war zu. Frau Krause hat nicht die Wahrheit gesagt. | The cinema was closed. Mrs Krause did not tell the truth.
+
+file ring | Der Ring der Großmutter | Grandmother's ring | 💍
+crime | Auf der Hochzeit hat Oma um sechs Uhr ihren Ring auf den Tisch gelegt. Um sieben war er nicht mehr da. | At the wedding Grandma put her ring on the table at six o'clock. At seven it was no longer there.
+who der Kellner | 🤵 | Ich habe von sechs bis sieben das Essen gebracht. Alle haben mich gesehen. | I served the food from six to seven. Everybody saw me.
+who der Fotograf | 📸 | Ich habe bis acht Uhr im Garten Fotos gemacht. | I took photos in the garden until eight.
+who die Sängerin | 👩‍🎤 | Ich habe von halb sieben bis halb acht gesungen. Vorher habe ich etwas gegessen. | I sang from half past six to half past seven. Before that I ate something.
+clue | Alle Gäste haben um halb sieben Suppe bekommen. | All the guests got soup at half past six.
+clue | Auf den Fotos aus dem Garten scheint die Sonne. Um fünf hat es angefangen zu regnen. | On the photos from the garden the sun is shining. At five it started to rain.
+clue | Um Viertel nach sechs saß die Sängerin neben Opa und hat Kuchen gegessen. | At quarter past six the singer was sitting next to Grandpa eating cake.
+clue | Oma hat jemanden mit einer großen, schwarzen Tasche gesehen. | Grandma saw somebody with a big black bag.
+end der Fotograf | Nach fünf Uhr hat der Fotograf keine Fotos mehr im Garten gemacht. In seiner Tasche lag der Ring. | After five o'clock the photographer took no more photos in the garden. The ring was in his bag.
+
+file schnee | Spuren im Schnee | Tracks in the snow | ❄️
+crime | In der Nacht hat jemand die Bäckerei ausgeraubt. Es hat bis Mitternacht geschneit. Vor der Tür sind frische Spuren. | In the night somebody robbed the bakery. It snowed until midnight. There are fresh tracks outside the door.
+who der Bäcker | 👨‍🍳 | Ich bin um vier Uhr aufgestanden und zur Arbeit gegangen. Da war die Tür schon offen. | I got up at four and went to work. The door was already open then.
+who die Postbotin | 📮 | Ich bin um zehn Uhr abends an der Bäckerei vorbeigegangen und war um elf im Bett. | I walked past the bakery at ten in the evening and was in bed by eleven.
+who der Student | 🧑‍🎓 | Ich bin nach der Party um neun Uhr nach Hause gegangen und nicht mehr rausgegangen. | I went home at nine after the party and did not go out again.
+clue | Die Spuren kommen nicht vom Bäcker: Seine Schuhe sind viel größer. | The tracks are not the baker's: his shoes are much bigger.
+clue | Nach Mitternacht hat es nicht mehr geschneit. | After midnight it did not snow any more.
+clue | Die Schuhe der Postbotin waren am Morgen ganz trocken. | The postwoman's shoes were quite dry in the morning.
+clue | Die Partygäste sagen, dass das Fest erst um ein Uhr zu Ende war und alle bis zum Schluss geblieben sind. | The party guests say that the party only ended at one and that everybody stayed until the end.
+end der Student | Der Student ist nicht um neun, sondern nach ein Uhr gegangen. Die frischen Spuren sind von ihm. | The student did not leave at nine but after one. The fresh tracks are his.

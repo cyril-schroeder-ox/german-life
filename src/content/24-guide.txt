@@ -157,3 +157,14 @@ _ihr_ | _Kommt!_ | the _ihr_ form
 _Sie_ | _Kommen Sie!_ | verb and _Sie_
 _bitte_ makes it friendly: _Komm bitte her!_
 _sein_ is irregular: _Sei leise!_, _Seid leise!_, _Seien Sie leise!_
+
+guide polite | könnte, würde, hätte | Being polite, imagining | 🎩
+Three forms with two dots turn an order into a polite request, and a fact into something you only imagine:
+können | _ich könnte_, _Sie könnten_ | could
+haben | _ich hätte_, _Sie hätten_ | would have
+sein | _ich wäre_, _Sie wären_ | would be
+werden | _ich würde_, _Sie würden_ | would
+A request: _Könnten Sie mir helfen?_ A wish: _Ich hätte gern einen Kaffee._
+For all other verbs take _würde_ and put the verb at the end: _Ich würde gern mitkommen._
+Something that is not true has the form in both halves: _Wenn ich Zeit hätte, würde ich kommen._
+The dots matter: _ich hatte_ means I had, _ich hätte_ means I would have.

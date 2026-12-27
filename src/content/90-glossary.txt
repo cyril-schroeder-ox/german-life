@@ -535,7 +535,7 @@ die Großeltern, pl | grandparents
 die Familie, Familien | family
 der Schatz, Schätze | darling; treasure
 das Mädchen, Mädchen | girl
-der Name, Namen, -n | name
+der Name, Namen, -n | name | Namens
 der Vorname, Vornamen, -n | first name
 der Schüler, Schüler | pupil
 der Student, Studenten, -en | student
@@ -977,3 +977,151 @@ die Suche, Suchen | search
 der Sauger, Sauger | thing that sucks
 das Band, Bänder | band, ribbon
 der Dampf, - | steam
+das Treppenhaus, Treppenhäuser | stairwell
+die Hausordnung, Hausordnungen | house rules
+die Karriere, Karrieren | career
+das Team, Teams | team
+überhaupt | at all, anyway
+das Vorstellungsgespräch, Vorstellungsgespräche | job interview
+die Kaffeeküche, Kaffeeküchen | coffee kitchen, tea kitchen
+die Neuigkeit, Neuigkeiten | piece of news
+das Finanzamt, Finanzämter | tax office
+enden | to end
+der Juli, - | July
+der Betriebsausflug, Betriebsausflüge | works outing
+das Fitnessstudio, Fitnessstudios | gym
+der Sport, - | sport
+das Prozent, Prozente | per cent
+nächste | next | nächstem nächsten nächstes nächster
+die Gehaltsverhandlung, Gehaltsverhandlungen | salary talk
+größte | biggest, greatest | größter größtes größten
+größer | bigger | größere größeren größerer
+zu·hören | to listen
+der Mitarbeiter, Mitarbeiter | employee, member of staff
+also | so, therefore
+die Sache, Sachen | thing
+sofort | at once, immediately
+die Chefin, Chefinnen | boss (woman)
+nennen | to call, to name | genannt nannte
+zweimal | twice
+weniger | less, fewer
+würde | would | würden würdest
+wäre | would be | wären wärst
+hätte | would have | hätten hättest
+könnte | could, might | könnten könntest
+dürfte | might, may | dürften
+stören | to disturb, to bother
+die Ruhezeit, Ruhezeiten | quiet hours
+ein·werfen | to put in, to post
+ab·schließen | to lock
+benutzen | to use
+streichen | to paint | gestrichen strich
+verschenken | to give away
+die Sprechzeit, Sprechzeiten | office hours
+die Vereinbarung, Vereinbarungen | appointment, agreement
+die Kartenzahlung, Kartenzahlungen | card payment
+der Fahrraddieb, Fahrraddiebe | bicycle thief
+der Dieb, Diebe | thief
+drauf | on it
+haha | ha ha
+mit·feiern | to join the party
+der Papiermüll, - | waste paper
+die Biotonne, Biotonnen | bin for organic waste
+die Hausgemeinschaft, Hausgemeinschaften | residents of a building
+der Nachmittag, Nachmittage | afternoon
+Kaya | Kaya (surname) | Kayas
+beißen | to bite | gebissen biss
+genauso | just as
+der Kilometer, Kilometer | kilometre
+Julia | Julia (name)
+die Einladung, Einladungen | invitation
+das Restaurant, Restaurants | restaurant
+der Bademantel, Bademäntel | bathrobe
+verpassen | to miss
+prüfen | to check
+privat | private
+geboren | born
+stressig | stressful
+daran | on it, at it
+verdienen | to earn, to deserve
+der Respekt, - | respect
+normal | normal
+echt | real, really
+eben | just, simply
+MfG | kind regards (short form)
+an·bieten | to offer | angeboten
+die Vier-Tage-Woche, Vier-Tage-Wochen | four-day week
+der Sternsinger, Sternsinger | star singer
+der Valentinstag, Valentinstage | Valentine's Day
+der Muttertag, Muttertage | Mother's Day
+Pfingsten | Pentecost
+geschmückt | decorated
+der Pfingstochse, Pfingstochsen | Pentecost ox
+die Wiesn, - | Oktoberfest (in Munich)
+o'zapft | tapped (Bavarian)
+is | is (dialect)
+die Einheit, - | unity
+Halloween | Halloween
+Allerheiligen | All Saints' Day
+das Lichtlein, Lichtlein | little light
+die Bescherung, Bescherungen | giving of presents
+Silvester | New Year's Eve
+der Rutsch, - | slide
+Dinner for One | a British comedy sketch
+Dinner | dinner (English)
+for | for (English)
+One | one (English)
+grau | grey
+runter | down
+manche | some | mancher manches
+das Metall, Metalle | metal
+außen | on the outside
+lügen | to lie, to tell lies | lüge
+meistens | mostly, usually
+die Schrift, Schriften | handwriting, writing
+selten | rarely
+zurück·kommen | to come back
+schnarchen | to snore
+trocken | dry
+das Fußballspiel, Fußballspiele | football match
+der Fotograf, Fotografen, -en | photographer
+die Sängerin, Sängerinnen | singer (woman)
+die Spur, Spuren | track, trace
+aus·rauben | to rob
+schneien | to snow
+vorbei·gehen | to go past
+die Postbotin, Postbotinnen | postwoman
+der Partygast, Partygäste | party guest
+der Schluss, Schlüsse | end
+wofür | what for
+arm | poor | arme armen armer
+C | the letter C
+M | the letter M
+der Februar, - | February
+das Dorf, Dörfer | village
+das Flugzeug, Flugzeuge | plane
+davor | before it
+das Hotel, Hotels | hotel
+gar | at all
+trotz | in spite of
+die Gesundheit, - | health; bless you!
+der Münchner, Münchner | person from Munich
+der Feiertag, Feiertage | public holiday
+der Ost, - | east
+der West, - | west
+an·zünden | to light
+das Türchen, Türchen | little door
+das Glöckchen, Glöckchen | little bell
+das Wohnzimmer, Wohnzimmer | living room
+die Sekunde, Sekunden | second
+die Berufserfahrung, Berufserfahrungen | work experience
+die Kenntnis, Kenntnisse | knowledge, skill
+die Tabelle, Tabellen | table, spreadsheet
+persönlich | personal
+die Daten, pl | data, details
+das Hobby, Hobbys | hobby
+Heinz | Heinz (name)
+Mia | Mia (name)
+das Klopapier, - | toilet paper
+das Dach, Dächer | roof
+der Stein, Steine | stone

@@ -64,8 +64,8 @@ note kueche | die Küche | The kitchen | 🍳
 A rented flat often comes without a kitchen: no sink, no cooker, sometimes not even lamps. People take their kitchen with them when they move.
 note kaffee | Kaffee und Kuchen | Coffee and cake | ☕
 At about three on Sunday afternoon families sit down for coffee and cake. Guests arrive on time, not early, and often bring flowers.
-note weihnachten | der Heilige Abend | Christmas Eve | 🎄
-Presents are opened on the evening of 24 December. The tree is often only decorated that day, and in some families it still has real candles.
+note weihnachten | der Weihnachtsmarkt | The Christmas market | 🎄
+From late November to 23 December almost every town has one, with wooden stalls, a merry-go-round and brass bands. You pay a deposit for the mug of „Glühwein“, and many people keep the mug: it has a new picture every year.
 note polterabend | der Polterabend | The noisy evening | 🍽️
 Before the wedding friends smash old plates outside the door, because „Scherben bringen Glück“, shards bring luck. The couple has to sweep them up together.
 note elternzeit | die Elternzeit | Parental leave | 🍼
@@ -104,3 +104,24 @@ note generation | die Generationen | Generations | 👨‍👩‍👧‍👦
 Paul may call his grandparents Oma and Opa, but which ones? Many families add the town: „Oma Köln“ and „Oma Berlin“.
 note zoo | zwei Wörter, ein Tier | Two words, one animal | 🐢
 German builds new words out of old ones. A tortoise is a „Schildkröte“, a shield toad, a raccoon is a „Waschbär“, a wash bear, and a sloth is a „Faultier“, a lazy animal.
+
+note hausordnung | die Hausordnung | The house rules | 🪜
+Every apartment building has its rules on the wall: when to be quiet, who sweeps the stairs, where the bikes go. The „Mittagsruhe“ at midday and the „Nachtruhe“ from ten at night are taken seriously, and on Sundays nobody drills. If something is wrong, neighbours rarely ring the bell. They write a note.
+
+note lebenslauf | der Lebenslauf | The CV | 📃
+A German CV is a table on one or two pages with the newest job first. A photo is no longer required, but many still add one. At the bottom you put place, date and your signature. The word means the course of a life, and that is why this game has its name.
+
+note mail | die E-Mail im Büro | Office e-mails | 📧
+You begin with „Sehr geehrte Frau Sommer“ to people you do not know and „Liebe Frau Sommer“ when you know each other a little. You end with „Mit freundlichen Grüßen“, shortened by hurried people to „MfG“. After the greeting comes a comma, and the next line begins with a small letter.
+
+note duzen | das Du anbieten | Offering the du | 🤝
+At work you say „Sie“ until the older or higher person suggests „Wollen wir uns duzen?“. Once offered, it stays for life. In start-ups everybody is „du“ from the first day, and some offices use a mixture: first name with „Sie“.
+
+note steuer | die Steuererklärung | The tax return | 🧾
+Most employees do not have to hand in a tax return, but nine out of ten get money back when they do, about a thousand euros on average. You can claim the way to work, work clothes and a desk at home. The unloved word „Finanzamt“ makes everybody sigh, so you will have a topic of conversation at once.
+
+note ausflug | der Betriebsausflug | The works outing | 🚣
+Once a year the whole office goes on a trip: by boat, by bike or into a climbing forest, and always to a restaurant afterwards. Nobody has to come, everybody notices who does not. What happens at the works outing is the subject in the coffee kitchen until the next one.
+
+note stress | die Vier-Tage-Woche | Work and life | ⚖️
+Germans work fewer hours than nearly everyone else in Europe, with at least four weeks of holiday, usually six. Whoever is ill on holiday gets those days back. Writing e-mails at night does not count as hard work but as bad planning.

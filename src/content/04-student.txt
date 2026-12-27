@@ -11,7 +11,7 @@ meal | der Döner, Döner | doner kebab | 🥙
 meal | die Currywurst, Currywürste | sausage in curry sauce | 🌭
 meal | die Linsensuppe, Linsensuppen | lentil soup | 🍲
 
-place uni | die Universität | 🏛️ | uni | perfect,read uni,dusie,compounds uni | siezen
+place uni | die Universität | 🏛️ | uni | perfect,dictation,read uni,dusie,compounds uni | siezen
 ask prof | Die Vorlesung beginnt um Viertel nach zehn im Hörsaal zwei. | The lecture starts at quarter past ten in lecture hall two.
 place mensa | die Mensa | 🍛 | mensa | dat,domino faelle,menu mensa,order student | mahlzeit
 ask emre | Hast du Hunger? In der Mensa gibt es heute Spätzle. | Are you hungry? There is spaetzle in the canteen today.
@@ -23,6 +23,8 @@ place baker | die Bäckerei | 🥨 | baker | cases,shop bakery,pay | brot
 ask baecker | Guten Morgen! Die Brezeln sind noch ganz warm! | Good morning! The pretzels are still quite warm!
 place wash | der Waschsalon | 🧺 | flat | tense,chat wg,sep,prep | putzplan
 ask emre | Wir haben keine sauberen Handtücher mehr. Gehst du waschen? | We have no clean towels left. Will you do the washing?
+place stairs | das Treppenhaus | 🪜 | stairs | rota,read stairs,signs house | hausordnung
+ask krause | Haben Sie die Hausordnung gelesen? Da hängt schon wieder ein Zettel im Treppenhaus! | Have you read the house rules? There is a note in the stairwell again!
 mile uni | die Bachelorprüfung | bachelor's exam
 ask prof | Heute ist Ihre letzte Prüfung. Kommen Sie bitte in mein Büro. | Today is your last exam. Please come to my office.
 start prof | Nehmen Sie bitte Platz. Wir beginnen mit der ersten Frage. | Please take a seat. We will begin with the first question.
@@ -101,3 +103,13 @@ sauber | clean | ✨ | Ich habe geputzt, jetzt ist alles sauber. | I have cleane
 schmutzig | dirty | 💩 | Nach dem Spiel sind die Schuhe schmutzig. | After the match the shoes are dirty.
 der Schlüssel, Schlüssel | key | 🔑 | Ohne Schlüssel komme ich nicht in die Wohnung. | Without a key I cannot get into the flat.
 die Miete, Mieten | rent | 💶 | Jeden Monat bezahle ich 400 Euro Miete. | I pay 400 euros rent every month.
+
+words stairs | In the stairwell
+die Treppe, Treppen | stairs | 🪜 | Ohne Aufzug muss ich die Treppe nehmen. | Without a lift I have to take the stairs.
+der Zettel, Zettel | note, slip of paper | 🗒️ | An der Tür hängt ein Zettel von der Nachbarin. | There is a note from the neighbour on the door.
+der Briefkasten, Briefkästen | letterbox | 📬 | Im Briefkasten liegt ein Brief für dich. | There is a letter for you in the letterbox.
+der Keller, Keller | cellar | 🔦 | Unten im Keller stehen die Fahrräder. | The bicycles are down in the cellar.
+der Lärm, - | noise | 📢 | Bei dem Lärm kann keiner schlafen! | Nobody can sleep with this noise!
+kehren | to sweep | 🧹 | Mit dem Besen kehre ich die Treppe. | I sweep the stairs with the broom.
+der Aufzug, Aufzüge | lift | 🛗 | Der Aufzug ist kaputt, und ich wohne im fünften Stock. | The lift is broken, and I live on the fifth floor.
+die Klingel, Klingeln | doorbell | 🔔 | Drück auf die Klingel, dann mache ich auf. | Press the doorbell, then I'll open the door.

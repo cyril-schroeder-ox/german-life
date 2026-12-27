@@ -11,7 +11,7 @@ const C=readContent(path.join(SRC,'content')),DICT={},FORMS={},SEP={},soft=[],pr
 const claim=(form,k)=>{if(FORMS[form]==null)FORMS[form]=k;else if(verbose&&FORMS[form]!=k&&later.used?.has(form))console.log(`form ${form}: ${FORMS[form]}, not ${k}`)};
 const later=[];
 function entry(src,en,pic,ex,forms,where){const k=wordKey(src),[head,pl,weak]=src.split(',').map(x=>x.trim()),noun=/^(der|die|das) (.+)/.exec(head);
- if(DICT[k]){if(ex)problems.push(`${where}: ${k} is there twice`);return}
+ if(DICT[k]){if(ex)problems.push(`${where}: ${k} is there twice`);if(pic)DICT[k].pic??=pic;return}
  const e=DICT[k]={en};if(pic)e.pic=pic;if(ex)e.ex=ex;FORMS[k]??=k;
  if(noun){e.g=noun[1];if(pl=='pl')e.only=1;else{e.pl=pl&&pl!='-'?pl:'';if(weak)e.weak=weak.slice(1)}later.push(()=>nounForms(k,e.only?k:e.pl,e.g,weak).forEach(f=>claim(f,k)))}
  else if(/^to /.test(en)&&/^(sich )?[\p{Ll}·]+n$/u.test(head)){const [pre,base]=head.replace('sich ','').includes('·')?head.replace('sich ','').split('·'):['',head.replace('sich ','')],v=conjugate(base,pre);if(/^sich /.test(head))e.ref=1;
@@ -35,12 +35,16 @@ for(const [k,s] of Object.entries(C.menu)){de(s.name,'menu '+k);for(const i of s
 for(const t of C.trash)de(t[0],'trash');for(const d of C.dusie){de(d[1],'dusie');de(d[3],'dusie');de(d[4],'dusie')}
 for(const [k,L] of Object.entries(C.cases))for(const c of L)de(c[0].replace(/[[\]]/g,''),k);
 for(const [o,v] of C.tenses){de(o,'tenses');de(v,'tenses');if(!DICT[v]?.v)problems.push('tenses: no verb '+v)}
-for(const [k,L] of Object.entries(C.order))for(const c of L)de(c[0],'order '+k);for(const [k,L] of Object.entries(C.signs))for(const c of L)de(c[0],'signs '+k);
+for(const [k,L] of Object.entries(C.order))for(const c of L)de(c[0].replace(/\*/g,''),'order '+k);for(const [k,L] of Object.entries(C.signs))for(const c of L)de(c[0],'signs '+k);
 for(const L of Object.values(C.train))for(const x of L)for(const c of x.cars)de(c.k,'train');
 for(const [k,L] of Object.entries(C.read))for(const r of L){de(r.t,'read '+k);for(const q of r.q){de(q[0],'read '+k);for(const a of q.slice(2))de(a,'read '+k)}}
 for(const o of [C.chat,C.reply])for(const [k,L] of Object.entries(o))for(const l of L){de(l.de,k);if(l.a.length<3)problems.push(`${k}: too few answers`);for(const a of l.a)de(a[0],k)}
 for(const [k,s] of Object.entries(C.song)){de(s.de,'song '+k);for(const l of s.lines)de(l[0],'song '+k)}for(const [k,s] of Object.entries(C.cook)){de(s.de,'cook '+k);for(const l of s.steps)de(l[0],'cook '+k)}for(const [k,n] of Object.entries(C.note)){de(n.de,'note');if(n.text.length<60)problems.push(`note ${k}: no text`);for(const m of n.text.matchAll(/„([^“]+)“/g))de(m[1],'note '+k)}
 for(const g of C.guide){de(g.de,'guide '+g.k);for(const l of g.lines){if((l.match(/_/g)||[]).length%2)problems.push(`guide ${g.k}: _ without its pair: ${l}`);for(const m of l.matchAll(/_([^_]+)_/g))de(m[1],'guide '+g.k)}}
+for(const [k,L] of Object.entries(C.riddle))for(const r of L){if(r.pic&&DICT[r.w])DICT[r.w].pic??=r.pic;delete r.pic;if(!DICT[r.w]?.pic)problems.push(`riddle ${k}: no picture for ${r.w}`);for(const c of r.clues)de(c[0],'riddle '+r.w)}
+for(const f of C.file){de(f.de,'file');de(f.crime[0],'file '+f.k);de(f.end[1],'file '+f.k);for(const w of f.who)de(w[2],'file '+f.k);for(const c of f.clues)de(c[0],'file '+f.k);if(!f.who.some(w=>w[0]==f.end[0]))problems.push(`file ${f.k}: ${f.end[0]} is no suspect`)}
+for(const f of C.fest){de(f.de,'fest');de(f.date,'fest '+f.k);de(f.say[1],'fest '+f.k);for(const k of f.words)if(!DICT[k])problems.push(`fest ${f.k}: no word ${k}`);for(const q of f.q)for(const a of [q[0],...q.slice(2)])de(a,'fest '+f.k)}
+for(const c of C.cv){de(c[0],'cv');de(c[2],'cv')}
 /* German in the code is written W('…'), its changing parts as ${…}. */
 const js=fs.readdirSync(path.join(SRC,'js')).filter(f=>f.endsWith('.js')).sort().map(f=>rd('js/'+f)).join('\n');
 for(const m of js.matchAll(/\bW\((['`])((?:\\.|(?!\1).)*)\1/g))de(m[2].replace(/\$\{[^}]*\}/g,' '),'code');
@@ -58,7 +62,7 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={train:C.train,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
+const DATA={train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
 for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js)].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
 let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p)).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA)).replace('__LANGS__',()=>lit(langs));
 html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));

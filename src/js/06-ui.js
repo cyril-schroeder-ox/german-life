@@ -1,12 +1,12 @@
 /* ---------- long words ---------- */
 /* Words to compare get one size: tiles in a grid, and the words on one page of explanation. German words are long and phones may enlarge the text. Whatever a long word does not fit gets smaller, down to SMALLEST (large print further, it is still easy to read); only then may the word be split, at the seam of a compound or by the browser's German hyphenation. */
-const FIT='.ph>b,.tile,.line,.big1,.ask1,.reveal>b,.reveal p,.cr b,.set b,.row>div,.say p,.say small,.board,.slip,.led,.bub,.bin,table,h2,h3,.idc b,.idc p,.field,.btn,.gast,.pt,.tform,.mean,.song p,.note p,summary,.town b,.cback,.shots,.stock small',SMALLEST=.6;
+const FIT='.ph>b,.tile,.line,.big1,.ask1,.reveal>b,.reveal p,.cr b,.set b,.row>div,.say p,.say small,.board,.slip,.led,.bub,.bin,table,h2,h3,.idc b,.idc p,.field,.btn,.gast,.pt,.tform,.mean,.song p,.note p,summary,.town b,.cback,.shots,.stock small,.whos small,.rota th,.rota td,.tok,.loose',SMALLEST=.6;
 const inner=e=>{const b=e.getBoundingClientRect(),c=getComputedStyle(e);return b.right-parseFloat(c.paddingRight)-parseFloat(c.borderRightWidth)};
 const inkWide=e=>{const r=document.createRange(),c=getComputedStyle(e);r.selectNodeContents(e);return r.getBoundingClientRect().width>e.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight)+1};
 const tooWide=e=>e.matches('.tile:not(.stock *)')&&inkWide(e)||e.scrollWidth>e.clientWidth+1&&getComputedStyle(e).display!='inline'||e.getBoundingClientRect().right>inner(e.parentElement)+1;
 function fit(root){if(!root.offsetWidth)return;const E=[...root.querySelectorAll(FIT)].filter(e=>e.offsetWidth);
  for(const e of E){e.classList.remove('split');e.classList.add('whole');e.style.fontSize=''}
- const sets=new Map();for(const e of E){const k=e.matches('.tile,.set b,.bin,.stock small')?e.closest('.rows,.sets')||e:e.matches('.reveal>b')?root:e;sets.has(k)?sets.get(k).push(e):sets.set(k,[e])}
+ const sets=new Map();for(const e of E){const k=e.matches('.tile,.set b,.bin,.stock small,.whos small')?e.closest('.rows,.sets')||e:e.matches('.reveal>b')?root:e;sets.has(k)?sets.get(k).push(e):sets.set(k,[e])}
  for(const g of sets.values()){let wide=g.filter(tooWide);if(!wide.length)continue;const S=g.map(e=>parseFloat(getComputedStyle(e).fontSize));
   /* Some phones scale what is set here once more, so read back what a size becomes. */
   g[0].style.fontSize=S[0]+'px';const z=S[0]/parseFloat(getComputedStyle(g[0]).fontSize);
@@ -42,7 +42,7 @@ async function scene(fn){closeAll();paused++;path=[];arrive=null;$('scene').clas
 function art(...a){curArt=a;paintArt()}
 function talk(who,s,en){const n=WHO[who];return `<div class="say">${n?`<small>${esc(n)}</small>`:''}<p>${de(s)}</p>${en?enBtn(en,s):''}</div>`}
 /* rows: [html, value, 'tile' or nothing]. Resolves with the value. */
-function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`</div>`+bar;$('body').scrollTop=0;hud();
+function ask(top,rows,{bar='',cls='',tail='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=0;hud();
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
@@ -86,6 +86,6 @@ const ARTS={
  blocks(c,W,H,n=0){ARTS.room(c,W,H,{e:['🧸']});const K=['#e2574c','#f2b632','#4f86c6','#7dbb42','#b8478a','#f08a3c','#2f9e8f','#c98f55'],s=Math.min(24,(H-40)/8);c.save();c.translate(W*.34,H-10);c.scale(2,2);person(c,0,0,LOOKS.baby,{dir:1});c.restore();for(let i=0;i<n;i++)rr(c,W*.62+((i*7)%5-2)*2,H-26-(i+1)*s,s*2.300,s-1,3,K[i%8])},
  /* The sign at the edge of a town: the stage that ends is crossed out, the next one is ahead. */
  town(c,W,H){ARTS.out(c,W,H);c.fillStyle='#8d9296';c.beginPath();c.moveTo(W*.1,H);c.lineTo(W*.46,H-52);c.lineTo(W*.54,H-52);c.lineTo(W*.9,H);c.fill();c.fillStyle='#fff';for(let i=0;i<3;i++)c.fillRect(W/2-2,H-12-i*17,4,9-i*2);c.save();c.translate(W/2,H-10);c.scale(1.700,1.700);person(c,0,0,myLook(),{dir:1,back:1});c.restore()}};
-function paintArt(){if(!curArt)return;const d=Math.min(devicePixelRatio||1,3),W=ac.clientWidth,H=ac.clientHeight;if(!W)return;ac.width=W*d;ac.height=H*d;A.setTransform(d,0,0,d,0,0);const [p,w,x]=curArt;ARTS[p](A,W,H,x);if(w&&LOOKS[w])bust(A,W/2,H-64,1.250,LOOKS[w])}
+function paintArt(){if(!curArt)return;const d=Math.min(devicePixelRatio||1,3),W=ac.clientWidth,H=ac.clientHeight;if(!W)return;const w1=Math.round(W*d),h1=Math.round(H*d);if(ac.width!=w1||ac.height!=h1){ac.width=w1;ac.height=h1}A.setTransform(d,0,0,d,0,0);const [p,w,x]=curArt;ARTS[p](A,W,H,x);if(w&&LOOKS[w])bust(A,W/2,H-64,1.250,LOOKS[w])}
 addEventListener('resize',paintArt);
 const townSign=(a,crossed)=>`<div class="town ${crossed?'gone':''}"><b class="de">${esc(a)}</b></div>`;

@@ -12,11 +12,11 @@ await Promise.all([...Array(PAGES).keys()].map(async w=>{const c=await browser.n
   L.push(...T.streetSays());
   return [...L.map(T.spoken),...T.pieces('Ich hätte gern zwei Eier, bitte.')]}));
  add(await p.evaluate(async([w,PAGES,ROUNDS])=>{const got=new Set;new MutationObserver(M=>{for(const m of M)for(const n of m.addedNodes)if(n.querySelectorAll)for(const e of [n,...n.querySelectorAll('[data-say]')])if(e.dataset?.say)got.add(T.spoken(e.dataset.say))}).observe(document.body,{childList:true,subtree:true});
-  T.closeAll();T.pace=0;SKILL=1;const ids=[...Object.keys(T.baby),...new Set(T.ORDER.flatMap(s=>Object.values(T.STAGES[s].place).flatMap(x=>x.play)))].filter((x,i)=>i%PAGES==w);
+  T.closeAll();T.pace=0;SKILL=1;const ids=[...Object.keys(T.baby),...T.GAMES()].filter((x,i)=>i%PAGES==w);
   for(let r=0;r<ROUNDS;r++){T.G.stage=r%3?'gross':'teen';for(const k of T.ORDER.flatMap(s=>T.stageWords(s)))T.G.sk[k]={n:r%2,ok:r%2,lk:0,in:1,lv:r%2,due:0,f:1};
    for(const id of ids){let end=0;const t0=Date.now();(T.baby[id]?T.baby[id]():T.playGame(id)).then(()=>end=1);while(!end&&Date.now()-t0<8000){if(!bot())await new Promise(r=>setTimeout(r,1));else await 0}if(!end){document.querySelector('#leave').click();await new Promise(r=>setTimeout(r,20))}}}
   /* And one life each, for what is said on the way. */
-  T.closeAll();const end=Date.now()+4e4;let n=0;while(T.G.age.length<9&&Date.now()<end){if(bot())n++;else await new Promise(r=>setTimeout(r,2));if(n%50==0)await new Promise(r=>setTimeout(r))}
+  T.closeAll();const end=Date.now()+4e4;let n=0;while(T.G.age.length<10&&Date.now()<end){if(bot())n++;else await new Promise(r=>setTimeout(r,2));if(n%50==0)await new Promise(r=>setTimeout(r))}
   return [...got]},[w,PAGES,ROUNDS]));await c.close()}));
 await browser.close();S.close();
 const L=[...all].filter(s=>s&&!s.startsWith('Ich hätte gern ')).sort();console.log(JSON.stringify(L));console.error(L.length+' texts, '+L.join('').length+' characters');
