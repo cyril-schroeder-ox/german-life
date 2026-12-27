@@ -31,8 +31,8 @@ function cardHTML(k,form){const up=trail.at(-1),back=up?`<button class="cback" d
  const e=DICT[k],h=halves(k),v=e.v;let forms='';
  if(e.g&&!e.only)forms=`<table class="ft"><tr><td>${t('Subject')}</td><td>${qde(nomOf(k))}</td></tr><tr><td>${t('Object (accusative)')}</td><td>${qde(accOf(k))}</td></tr><tr><td>${t('Dative, after mit, in …')}</td><td>${qde(datOf(k))}</td></tr>${e.pl?`<tr><td>${t('Plural')}</td><td class="de">die ${esc(e.pl)}</td></tr>`:''}</table>`;
  else if(v){const [pre,...f]=v,end=pre?` … ${pre}`:'',R=e.ref?['mich','dich','sich','uns','euch','sich'].map(x=>' '+x):['','','','','',''];forms=`<table class="ft">${PRON.map((p,i)=>`<tr><td>${p}</td><td class="de">${esc(f[i]+R[i]+end)}</td></tr>`).join('')}<tr><td>${t('Past')}</td><td class="de">${f[8]?'ist':'hat'}${e.ref?' sich':''} ${esc(f[7])}</td></tr><tr><td>${t('Past in stories')}</td><td class="de">${esc(f[6]+end)}</td></tr></table>`}
- return `<div class="ctop">${back}<span class="tag">${status(k)}</span></div>
- <div class="ph ${k.length>13?'long':''}"><b>${wordHTML(k)}</b><button class="ic" data-act="say" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button>${e.pic?`<span class="cpic">${e.pic}</span>`:''}</div>
+ return `<div class="ctop">${back}<span class="tag">${status(k)}</span><button class="ic" data-act="say" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button>${e.pic?`<span class="cpic">${e.pic}</span>`:''}</div>
+ <div class="ph"><b>${wordHTML(k)}</b></div>
  ${form&&form!=k&&form.toLowerCase()!=k.toLowerCase()?`<div class="tform de">${esc(form)}</div>`:''}<div class="mean">${esc(mean(k))}</div>${forms}
  ${h?`<div class="cs">${h.map(rowOf).join('')}</div>`:''}
  ${e.ex?`<div class="say"><p>${qde(e.ex[0])}</p>${enBtn(e.ex[1],e.ex[0])}</div>`:''}
