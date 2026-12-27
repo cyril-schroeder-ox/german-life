@@ -71,6 +71,8 @@ Object.assign(PLAY,{
 });
 const CHORES=[['🛁',W('putzt @ das Bad'),W('putzt das Bad'),'cleaning the bathroom'],['🍳',W('putzt @ die Küche'),W('putzt die Küche'),'cleaning the kitchen'],['🗑️',W('bringt @ den Müll raus'),W('bringt den Müll raus'),'taking out the rubbish'],['🧹',W('kehrt @ die Treppe'),W('kehrt die Treppe'),'sweeping the stairs'],['🛒',W('kauft @ das Klopapier'),W('kauft das Klopapier'),'buying the toilet paper']];
 
+const ROTA=()=>CHORES.flatMap(([,a])=>[...['diese Woche','nächste Woche','in zwei Wochen'].map(w=>`Wer ${a.replace('@',w)}?`),...['Emre','Lena','Jonas','Mia'].map(n=>`Wann ${a.replace(/^(\S+) @ /,`$1 ${n} `)}?`)]);
+
 /* ---------- things that fall ----------
    S: {x of the basket, P pieces, hearts, n of N done, v speed, next(need) a new piece, good(text), fx the last catch}. Resolves with the text caught. */
 function catchOne(S,top){art('fall',null,S);const p=askArt(top,()=>null),res=artHit.res;ANS=S.next(true).s;let on=PACE>0,last1=performance.now();

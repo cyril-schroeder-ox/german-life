@@ -7,7 +7,8 @@ Voices: Supertonic 3 (sherpa-onnx-supertonic-3-tts-int8, https://github.com/k2-f
 words, a woman and a man in turn for sentences. Each clip is checked by speech recognition (sherpa-onnx-whisper-small, release
 asr-models) and spoken again when it was not understood. Needs pip sherpa-onnx numpy, ffmpeg with libopus.
 Output: ../german-life-audio/audio/index.json {packs:[{f,n}], c:{fnv1a(text):[pack,offset,length]}} and pNN-hash.webm, WebM/Opus clips.
-Clips in the work folder are kept, so a rerun only records new texts.
+Clips in the work folder are kept, so a rerun only records new texts. Packs that exist are kept too and new ones are added, so that phones
+only download what is new; FULL=1 packs everything afresh and drops texts that are gone.
 """
 import difflib, json, os, re, subprocess, sys
 from multiprocessing import Pool
@@ -48,7 +49,7 @@ def ordinal(n, end):
 
 
 MONTH = 'Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
-LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'PIN': 'Pin', 'LKW': 'El-Ka-We', 'PKW': 'Pe-Ka-We', 'TÜV': 'Tüff', 'CD': 'Ce-De',
+LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'PIN': 'Pin', 'LKW': 'El-Ka-We', 'PKW': 'Pe-Ka-We', 'TÜV': 'Tüff', 'MfG': 'Em-Eff-Geh', '20*C+M+B*27': 'zwanzig, Ce, Em, Be, siebenundzwanzig', "O'zapft": 'Ozapft', 'CD': 'Ce-De',
            'km/h': 'Kilometer pro Stunde', 'km': 'Kilometer', 'kg': 'Kilo', 'z. B.': 'zum Beispiel', 'Nr.': 'Nummer', 'Str.': 'Straße', 'ca.': 'circa', '€': 'Euro', '%': 'Prozent', '&': 'und', 'EU': 'E-U', 'VHS': 'Vau-Ha-Ess', 'OV': 'O-Vau',
            'Ärztin': 'Ährztin', 'Igel': 'Iegel', 'mähen': 'mä-en', 'dauern': 'dau-ern'}  # the last ones are unclear as they are written
 
@@ -56,7 +57,9 @@ LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'P
 def aloud(s):
     for a, b in LETTERS.items():
         s = re.sub(r'(?<!\w)' + re.escape(a) + r'(?!\w)', b, s)
+    s = re.sub(r'(?<=\d)–(?=\d)', ' bis ', re.sub(r'(?<=\d) (?=\d{3}\b)', '', s))
     s = re.sub(r'(\d+)\. (?=' + MONTH + ')', lambda m: ordinal(int(m[1]), 'en' if re.search(r'\b(am|vom|zum|bis|den|dem)\s$', s[:m.start()], re.I) else 'e') + ' ', s)
+    s = re.sub(r'(?<!\d)(0\d+|\d{5})(?!\d)', lambda m: ' '.join(ONES[int(c)] for c in m[1]), s)
     s = re.sub(r'(\d+),(\d+)', lambda m: num(int(m[1])) + ' Komma ' + ' '.join(ONES[int(c)] for c in m[2]), s)
     s = re.sub(r'(\d+)([a-z])\b', lambda m: num(int(m[1])) + ' ' + {'a': 'Ah', 'b': 'Be', 'c': 'Ce'}.get(m[2], m[2]), s)
     s = re.sub(r'(\d+)(?= Uhr| Euro)', lambda m: num(int(m[1]), False), s)
@@ -139,9 +142,13 @@ def record(job):
 
 def pack(texts, work):
     os.makedirs(OUT, exist_ok=True)
-    for f in os.listdir(OUT):
-        os.remove(os.path.join(OUT, f))
-    packs, c, cur = [], {}, bytearray()
+    packs, c, cur, old = [], {}, bytearray(), os.path.join(OUT, 'index.json')
+    if os.path.exists(old) and not os.environ.get('FULL'):
+        was = json.load(open(old))
+        packs, c = was['packs'], was['c']
+    else:
+        for f in os.listdir(OUT):
+            os.remove(os.path.join(OUT, f))
 
     def flush():
         if cur:
@@ -149,11 +156,10 @@ def pack(texts, work):
             open(os.path.join(OUT, f), 'wb').write(cur)
             packs.append({'f': f, 'n': len(cur)})
             cur.clear()
-    for t in texts:
+    for t in [t for t in texts if fnv(t) not in c]:
         b = open(os.path.join(work, fnv(t) + '.webm'), 'rb').read()
         if len(cur) + len(b) > PACK:
             flush()
-        assert fnv(t) not in c, 'two texts with one hash: ' + t
         c[fnv(t)] = [len(packs), len(cur), len(b)]
         cur += b
     flush()
@@ -164,6 +170,7 @@ def pack(texts, work):
 def main():
     texts, (tts, asr, work) = json.load(open(sys.argv[1])), sys.argv[2:5]
     os.makedirs(work, exist_ok=True)
+    assert len(set(map(fnv, texts))) == len(texts), 'two texts with one hash'
     todo = [t for t in texts if not os.path.exists(os.path.join(work, fnv(t) + '.webm'))]
     print(len(texts), 'texts,', len(todo), 'to record', flush=True)
     if todo:
