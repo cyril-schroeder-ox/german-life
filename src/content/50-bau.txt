@@ -1,0 +1,194 @@
+# The architect: eight episodes around an old factory. Format in 41-cafe.txt. The plans are put together in 13f-bau.js.
+
+satz wahl_bau | Häuser planen | design buildings
+satz wahl_bau | zuhören, zeichnen, bauen | listening, drawing, building
+satz wahl_bau | Das Büro Sommer sucht jemanden, der gut zuhört. Zeichnen lernst du dort. | The Sommer office is looking for somebody who listens well. You'll learn to draw there.
+satz auf_bau | Im Architekturbüro liegt ein neuer Plan auf deinem Tisch. | There is a new plan on your desk at the architects' office.
+
+folge bau1 | ✏️ | Der erste Strich | The first line
+bild room 📐 ☕ | sommer
+sommer: Willkommen! Wer Häuser plant, zeichnet zuerst nicht, sondern hört zu. | Welcome! People who design houses don't draw first, they listen.
+? Was macht man zuerst? | What do you do first? | Man hört zu. | Man hört auf. | Man zeichnet.
+sommer: Dein erster Auftrag ist klein. Sehr klein. Der Kunde kann nicht einmal sprechen. | Your first job is small. Very small. The client can't even speak.
+bild out 🐕 🌳 | gisela
+gisela: Mein Bello braucht ein Haus! Es soll warm sein, trocken, und er will die Straße sehen. | My Bello needs a house! It should be warm, dry, and he wants to see the street.
+? Wohin kommt die Tür? | Where does the door go? | zur Straße | zum Garten | auf das Dach
+! Wie soll das Hundehaus werden? | What will the dog house be like?
+- klein und warm, nur für Bello | small and warm, just for Bello | klein ruf+3 | Er liegt schon drin! Und er will nicht mehr heraus. | He's lying in it already! And he doesn't want to come out again.
+- groß genug für Bello und Gisela | big enough for Bello and Gisela | gross ruf+3 | Woher wussten Sie, dass ich bei Gewitter zu ihm gehe? | How did you know that I go to him when there's a thunderstorm?
+bild room 📐 🖊️ | deniz
+deniz: Ich bin Deniz, mein Tisch ist neben deinem. Jetzt kommt eine Wohnung für Menschen. | I'm Deniz, my desk is next to yours. Now comes a flat for people.
+= plan 4 3
+
+folge bau2 | 👨‍👩‍👧 | Vier Leute, fünf Wünsche | Four people, five wishes
+bild room 🏡 📝 | vater
+vater: Wir bauen endlich! Ich hätte gern eine große Küche und sonst nichts. | We're building at last! I'd like a big kitchen and nothing else.
+bild room 🏡 📝 | miamama
+miamama: Und ich hätte gern ein Zimmer, in das niemand hineinkommt. | And I'd like a room that nobody can come into.
+bild room 🏡 📝 | mia
+mia: Ich will eine Rutsche vom Bett bis in die Küche! | I want a slide from my bed to the kitchen!
+bild room 🏡 📝 | opa
+opa: Ich brauche keine Treppe mehr. Eine Bank vor der Tür reicht mir. | I don't need stairs any more. A bench outside the door is enough for me.
+? Wer möchte im Erdgeschoss wohnen? | Who would like to live on the ground floor? | der Großvater | die Mutter | das Kind
+? Was wünscht sich die Mutter? | What does the mother wish for? | einen Raum nur für sich | einen Raum für alle | eine Küche nur für sich
+! Das Geld reicht nicht für alles. Was sagst du? | There isn't enough money for everything. What do you say?
+- Die Rutsche kostet weniger als eine Treppe. | The slide costs less than a staircase. | rutsche ruf+4 | Dann nehmen wir beides! Und mein Zimmer wird eben kleiner. | Then we'll have both! And my room will just be smaller.
+- Jeder bekommt einen Wunsch, keiner bekommt zwei. | Everybody gets one wish, nobody gets two. | gerecht ruf+4 | Das ist gerecht. Mein Mann schmollt, aber das geht vorbei. | That's fair. My husband is sulking, but that will pass.
+= plan 6 4
+
+folge bau3 | 🏭 | Die alte Fabrik | The old factory
+bild out 🏭 🐦 | sommer
+sommer: Hier wurden früher Schuhe gemacht. Seit dreißig Jahren steht die Fabrik leer. | They used to make shoes here. The factory has been empty for thirty years.
+> Gesucht: eine Idee für die alte Schuhfabrik! | Wanted: an idea for the old shoe factory!
+> 40 Wohnungen, ein Kindergarten, höchstens 9 Millionen Euro | 40 flats, a nursery school, 9 million euros at most
+> Pläne bitte bis zum 1. März | Plans by 1 March, please
+? Was darf nicht passieren? | What must not happen? | dass es mehr als 9 Millionen kostet | dass es weniger als 9 Millionen kostet | dass es vor dem 1. März fertig ist
+bild out 🏭 🧓 | heinz
+heinz: Mein Vater hat hier gearbeitet, und meine Frau habe ich an diesem Tor kennengelernt. Reißen Sie das bloß nicht ab! | My father worked here, and I met my wife at this gate. Don't you dare pull it down!
+bild out 🏭 🧑‍💼 | becker
+becker: Alte Mauern kosten nur Geld. Weg damit, dann geht es schneller. | Old walls only cost money. Get rid of them, then it'll go faster.
+? Warum möchte Heinz die Fabrik behalten? | Why does Heinz want to keep the factory? | Sie gehört zu seinem Leben. | Sie gehört seinem Vater. | Sie gehört zu seiner Arbeit.
+! Was schlägst du vor? | What do you suggest?
+- Die Mauern bleiben, innen wird alles neu. | The walls stay, inside everything will be new. | mauern | Das wird schwieriger. Aber es wird schöner. | That will be harder. But it will be more beautiful.
+- Wir bauen neu, aber das alte Tor bleibt stehen. | We'll build new, but the old gate stays. | tor | Ein Tor, das bleibt. Das ist klug. | A gate that stays. That's clever.
+= plan 6 4
+
+folge bau4 | 🌳 | Der Baum | The tree
+bild out 🌳 🚗 | deniz
+deniz: Wir haben gewonnen! Sie bauen unseren Plan! Es gibt nur ein Problem. Es ist zweihundert Jahre alt. | We've won! They're building our plan! There's only one problem. It is two hundred years old.
+*: Genau dort, wo die Garage hinkommen soll, steht eine Linde. | Exactly where the garage is supposed to go, there is a lime tree.
+? Wo steht der Baum? | Where is the tree? | an der Stelle für die Garage | hinter der Stelle für die Garage | neben der alten Garage
+bild out 🌳 🪧 | lehrerin
+lehrerin: Unter diesem Baum haben schon meine Großeltern getanzt. Wir gehen hier nicht weg! | My grandparents danced under this tree. We're not leaving!
+! Was machst du mit dem Plan? | What do you do with the plan?
+- Die Garage kommt unter das Haus. | The garage goes under the building. | baum ruf+8 geld-300 | Das kostet dreihunderttausend Euro mehr. Aber es ist richtig. | That costs three hundred thousand euros more. But it's right.
+- Der Baum muss leider weg. Wir pflanzen zehn neue. | Unfortunately the tree has to go. We'll plant ten new ones. | keinbaum ruf-8 | Zehn kleine Bäume geben zusammen nicht so viel Schatten wie dieser eine. | Ten little trees together don't give as much shade as this one.
+bild room 📐 📞 | sommer
+sommer: Und jetzt kommen die Änderungen. Es kommen immer Änderungen. | And now come the changes. There are always changes.
+= aendern 3
+
+folge bau5 | 📑 | Drei Angebote | Three offers
+bild room 📑 🧮 | sommer
+sommer: Drei Firmen wollen bauen. Lies alles, auch das Kleine ganz unten. | Three companies want to build it. Read everything, including the small print at the bottom.
+> Firma Blitz: 7,9 Millionen, fertig in zwölf Monaten. Reparaturen werden extra berechnet. | Company Blitz: 7.9 million, finished in twelve months. Repairs are charged extra.
+> Firma Lang & Söhne: 8,6 Millionen, fertig in achtzehn Monaten. Fünf Jahre Garantie. | Company Lang & Sons: 8.6 million, finished in eighteen months. Five-year guarantee.
+> Firma Gold: 9,8 Millionen, fertig in fünfzehn Monaten. Zehn Jahre Garantie. | Company Gold: 9.8 million, finished in fifteen months. Ten-year guarantee.
+? Welche Firma ist zu teuer? | Which company is too expensive? | Firma Gold | Firma Blitz | Firma Lang & Söhne
+? Was ist der Haken bei Firma Blitz? | What is the catch with Blitz? | Wenn etwas kaputtgeht, zahlt man selbst. | Wenn etwas kaputtgeht, zahlt die Firma. | Wenn nichts kaputtgeht, zahlt man selbst.
+! Wen nimmst du? | Whom do you choose?
+- Firma Lang & Söhne: langsamer, aber mit Garantie | Lang & Sons: slower, but with a guarantee | garantie geld-700 ruf+3 | Mit den Langs habe ich noch nie gestritten. Gute Wahl. | I've never argued with the Langs. Good choice.
+- Firma Blitz: schneller und billiger | Blitz: faster and cheaper | blitz ruf-1 | Ich hoffe, du behältst recht. Unterschreib bitte hier. | I hope you'll be proved right. Please sign here.
+= plan 6 5
+
+folge bau6 | 📏 | Zwei Zentimeter | Two centimetres
+bild out 🏗️ 📏 | polier
+polier: Chef, kommen Sie mal! Die Türen im Kindergarten sind alle zu schmal. | Boss, come here a minute! The doors in the nursery school are all too narrow.
+> Plan vom 3. Mai: Türen 78 cm | Plan of 3 May: doors 78 cm
+> Regel: Eine Tür für Rollstühle muss mindestens 80 cm breit sein. | Rule: a door for wheelchairs must be at least 80 cm wide.
+? Wie viel fehlt? | How much is missing? | zwei Zentimeter | acht Zentimeter | zwei Meter
+*: Es ist deine Zeichnung. Die Zahl hast du selbst geschrieben. | It is your drawing. You wrote the number yourself.
+! Was sagst du? | What do you say?
+- Das war ich. Bitte bauen Sie alle Türen neu ein. | That was me. Please put in all the doors again. | ehrlich ruf+6 geld-40 | Gut. Lieber jetzt als nach der Eröffnung. | Good. Better now than after the opening.
+- Zwei Zentimeter merkt doch niemand. | Nobody will notice two centimetres. | schmal ruf-3 | Wie Sie meinen. Ich schreibe es aber auf. | As you wish. But I'm writing it down.
+( blitz
+polier: Und noch etwas: Im Keller ist die Wand nass. Firma Blitz sagt, das sei normal. | And another thing: the wall in the cellar is wet. Blitz says that's normal.
+? Was behauptet die Firma? | What does the company claim? | Eine nasse Wand sei normal. | Eine nasse Wand sei teuer. | Eine trockene Wand sei normal.
+! Was machst du mit der nassen Wand? | What do you do about the wet wall?
+- Ich lasse sie sofort reparieren. | I'll have it repaired at once. | geld-250 trocken | Das wird teuer, aber dann ist Ruhe. | That will be expensive, but then it's sorted.
+- Ich warte erst einmal ab. | I'll wait and see for now. | nass | Wasser wartet nicht, Chef. | Water doesn't wait, boss.
+)
+= aendern 3
+
+folge bau7 | 🎋 | Das Richtfest | The topping-out ceremony
+bild out 🏗️ 🎋 | polier
+polier: Das Dach steht! Jetzt wird gefeiert. Kommen Sie hoch, aber halten Sie sich fest! | The roof is up! Now we celebrate. Come up, but hold on tight!
+*: Oben auf dem Dach hängt ein großer Kranz mit bunten Bändern. Der Zimmermann hält eine Rede, die sich reimt. | At the top of the roof hangs a big wreath with coloured ribbons. The carpenter gives a speech that rhymes.
+polier: Dann trinkt er sein Glas aus und wirft es vom Dach. Wenn es zerbricht, bringt es Glück! | Then he drinks up and throws his glass off the roof. If it breaks, it brings good luck!
+? Wann bringt das Glas Glück? | When does the glass bring luck? | wenn es kaputtgeht | wenn es ganz bleibt | wenn es voll ist
+! Du sollst auch etwas sagen. Was sagst du? | You're supposed to say something, too. What do you say?
+- Ich danke allen, die hier jeden Tag gearbeitet haben. | I thank everybody who has worked here every day. | dank ruf+4 | So eine Rede haben wir noch nie gehört. Meistens dankt man nur dem Chef. | We've never heard a speech like that. Mostly people only thank the boss.
+- Ein Haus ist erst fertig, wenn jemand darin lacht. | A building is only finished when somebody laughs in it. | lacht ruf+4 | Dann ist es heute fertig. Hören Sie mal nach unten! | Then it's finished today. Just listen down there!
+( baum
+bild out 🌳 🎶 | lehrerin
+lehrerin: Heute tanzen wir wieder unter der Linde. Kommen Sie, Sie auch! | Today we're dancing under the lime tree again. Come on, you too!
+)
+( keinbaum
+*: Zehn kleine Bäume stehen in einer Reihe. Einer hat schon ein Blatt. | Ten little trees stand in a row. One of them already has a leaf.
+)
+
+folge bau8 | 🌿 | Zehn Jahre später | Ten years later
+bild out 🏘️ 🌿 | deniz
+deniz: Frau Sommer hat uns das Büro übergeben. Das Schild ist zu klein für zwei Namen. Wir brauchen einen Plan! | Frau Sommer has handed the office over to us. The sign is too small for two names. We need a plan!
+( schmal
+bild out 🏘️ 🧑‍🦽 | karim
+karim: Meine Freundin kommt mit ihrem Rollstuhl nicht in den Kindergarten. Wer hat das denn geplant? | My friend can't get into the nursery school with her wheelchair. Who designed that?
+! Was antwortest du? | What do you answer?
+- Ich. Morgen fangen wir an und bauen sie um. | I did. We'll start tomorrow and rebuild them. | wieder ruf+6 geld-90 | Echt? Dann sage ich ihr, dass sie morgen kommen kann! | Really? Then I'll tell her she can come tomorrow!
+- Das war damals ein Fehler auf dem Plan. | That was a mistake on the plan back then. | ruf-4 | Und warum ist er dann immer noch da? | Then why is it still there?
+)
+( nass
+*: Im Keller riecht es nach Pilzen. Die Reparatur kostet jetzt dreimal so viel wie damals. | The cellar smells of mushrooms. The repair now costs three times as much as back then.
+? Was wäre billiger gewesen? | What would have been cheaper? | sofort zu reparieren | später zu reparieren | länger zu warten
+)
+( baum
+*: Unter der Linde steht eine Bank. Darauf sitzen Heinz und seine Frau und essen Eis. | There is a bench under the lime tree. Heinz and his wife are sitting on it eating ice cream.
+)
+( tor
+*: Das alte Tor steht noch. Jeden Morgen laufen hundert Kinder hindurch. | The old gate is still standing. Every morning a hundred children run through it.
+)
+( mauern
+*: In den alten Mauern sind jetzt vierzig Wohnungen. An einer Tür hängt ein Paar Schuhe aus der Fabrik. | There are now forty flats inside the old walls. A pair of shoes from the factory hangs on one of the doors.
+)
+! Was planst du als Nächstes? | What do you design next?
+- ein Haus, in dem Alt und Jung zusammen wohnen | a building in which old and young live together | altjung | Ich hole das große Papier. | I'll get the big sheet of paper.
+- endlich ein Haus für mich selbst | a house for myself at last | selbst | Mit einer Rutsche, hoffe ich! | With a slide, I hope!
+
+folge besuch_bau | 📐 | Der alte Plan | The old plan
+bild room 📐 ☕ | deniz
+deniz: Schau mal, was ich gefunden habe: deinen allerersten Plan. Das Haus für Bello! | Look what I've found: your very first plan. The house for Bello!
+? Für wen war der erste Plan? | Who was the first plan for? | für einen Hund | für einen Kunden mit Hund | für eine Familie
+( klein
+deniz: Es steht immer noch. Jetzt wohnt dort ein Igel. | It's still standing. A hedgehog lives there now.
+)
+( gross
+deniz: Es steht immer noch. Bei Gewitter sitzen dort heute drei Kinder. | It's still standing. When there's a thunderstorm, three children sit in it these days.
+)
+bild room 📐 🛝 | miagross
+miagross: Ich bin Mia, die mit der Rutsche! Ich studiere jetzt Architektur. Raten Sie mal, warum. | I'm Mia, the one with the slide! I'm studying architecture now. Guess why.
+! Was rätst du ihr? | What do you advise her?
+- Hör den Leuten zu, bevor du zeichnest. | Listen to people before you draw. | froh | Das steht schon auf meinem Stift! | That's already written on my pencil!
+- Miss jede Tür zweimal. | Measure every door twice. | froh | Zweimal? Ich messe dreimal! | Twice? I measure three times!
+
+glossary
+der Auftrag, Aufträge | job, order
+die Fabrik, Fabriken | factory
+das Hundehaus, Hundehäuser | dog house
+die Linde, Linden | lime tree
+das Richtfest, Richtfeste | topping-out ceremony, held when the roof is up
+der Schatten, Schatten | shade, shadow
+die Schuhfabrik, Schuhfabriken | shoe factory
+der Wunsch, Wünsche | wish
+die Zeichnung, Zeichnungen | drawing
+der Zimmermann, Zimmermänner | carpenter
+die Änderung, Änderungen | change
+allererste | very first | allerersten
+berechnen | to charge, to calculate
+bloß | only, don't you dare
+breit | wide | breiter
+cm | centimetre
+dreihunderttausend | three hundred thousand
+gerecht | fair
+hindurch | through
+hinein·kommen | to get in
+innen | inside
+kaputt·gehen | to break
+reimen | to rhyme
+schmal | narrow
+schmollen | to sulk
+übergeben | to hand over
+Deniz | a name | Deniz'
+Langs | the Langs, a family
+das Arbeitszimmer, Arbeitszimmer | study
+das Esszimmer, Esszimmer | dining room
+das Gästezimmer, Gästezimmer | guest room
+das Kinderzimmer, Kinderzimmer | children's room

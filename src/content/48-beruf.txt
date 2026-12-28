@@ -568,12 +568,6 @@ Es hat geklingelt, aber die Tafel ist noch voll. | The bell has rung, but the bo
 Ein Kind rennt durch den Flur. | A child is running through the corridor. | Nicht rennen, bitte geh langsam! | No running, please walk slowly! | Nicht gehen, bitte renn langsam! | Nicht rennen, bitte steh langsam!
 Ein Kind weint in der Ecke. | A child is crying in the corner. | Was ist passiert? Kann ich dir helfen? | What happened? Can I help you? | Was ist passiert? Kannst du mir helfen? | Wer ist passiert? Kann ich dir helfen?
 
-satz wahl_zeitung | für eine Zeitung schreiben | write for a newspaper
-satz wahl_zeitung | Fragen stellen, Spuren folgen, schreiben | asking questions, following leads, writing
-satz wahl_zeitung | Frau Wolf leitet jetzt das Stadtblatt. Sie erinnert sich noch an deine Schulkatze! | Ms Wolf runs the Stadtblatt now. She still remembers your school cat!
-satz wahl_bau | Häuser planen | design buildings
-satz wahl_bau | zeichnen, rechnen, mit Kunden reden | drawing, doing sums, talking to clients
-satz wahl_bau | Professorin Weiß hat ein eigenes Büro. Dort fehlt noch jemand mit guten Augen. | Professor Weiß has an office of her own. Somebody with good eyes is still missing there.
 satz fach_cafe | Hotel und Gastronomie | hotel and catering
 satz fach_arzt | Medizin | medicine
 satz fach_schule | Lehramt | teacher training

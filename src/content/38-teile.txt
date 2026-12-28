@@ -15,6 +15,7 @@ affix
 
 prefix
 unter | under, down
+kaputt | broken
 leid | sorry
 ein | in, into
 los | off, setting out
