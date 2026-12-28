@@ -11,7 +11,7 @@ Ich möchte [ein] Eis. | I would like an ice cream. | ein, einen, eine | Eis is 
 Das Geschenk ist für [den] Vater. | The present is for the father. | den, dem, der | Für always takes the accusative.
 Ich wohne bei [meiner] Oma. | I live at my grandma's. | meiner, meine, meinen | Bei always takes the dative: feminine words get -er.
 Der Ball liegt unter [dem] Tisch. | The ball is lying under the table. | dem, den, der | Lying somewhere means no movement to a new place: dative.
-Der Ball rollt unter [den] Tisch. | The ball rolls under the table. | den, dem, der | Rolling to a new place takes the accusative after unter.
+Ich lege den Ball unter [den] Tisch. | I put the ball under the table. | den, dem, der | Rolling to a new place takes the accusative after unter.
 Ich hänge das Bild an [die] Wand. | I hang the picture on the wall. | die, der, dem | Hanging it up is a movement: accusative, and die stays die.
 Das Bild hängt an [der] Wand. | The picture is hanging on the wall. | der, die, den | It already hangs there: dative, and die becomes der.
 Nach [dem] Essen trinken wir Kaffee. | After the meal we drink coffee. | dem, das, den | Nach always takes the dative: das becomes dem.
@@ -50,7 +50,7 @@ Der Wolf [ging] in den Wald. | The wolf went into the forest. | ging, gegangen, 
 Früher [hatte] ich lange Haare. | I used to have long hair. | hatte, habe, hätte | Haben, sein and the modal verbs are mostly used in the simple past.
 Wir haben die Wohnung [verkauft]. | We sold the flat. | verkauft, geverkauft, verkaufen | Verbs with ver- take no ge-.
 Ich habe lange [telefoniert]. | I was on the phone for a long time. | telefoniert, getelefoniert, telefonieren | Verbs in -ieren take no ge-.
-Die Oma [erzählte] eine Geschichte. | Grandma told a story. | erzählte, erzählt, erzählen | The regular simple past ends in -te.
+Die Oma [erzählte] eine Geschichte. | Grandma told a story. | erzählte, erzählten, erzählen | The regular simple past ends in -te.
 
 because
 Ich bleibe zu Hause, weil ich krank [bin]. | I am staying at home because I am ill. | bin, ist, sein | After weil the verb goes to the end.
@@ -58,10 +58,10 @@ Er lernt viel, [weil] er eine Prüfung hat. | He studies a lot because he has an
 Es regnet, [deshalb] nehme ich den Bus. | It is raining, that is why I take the bus. | deshalb, weil, obwohl | The second part is the result: deshalb, followed by the verb.
 Sie geht schwimmen, [obwohl] es kalt ist. | She goes swimming although it is cold. | obwohl, weil, deshalb | You would not expect it: obwohl.
 Ich glaube, [dass] er recht hat. | I think that he is right. | dass, das, was | Dass introduces a clause and sends the verb to the end.
-[Wenn] es regnet, bleiben wir zu Hause. | If it rains, we stay at home. | Wenn, Wann, Weil | Wenn means if or whenever. Wann is only for questions.
+[Wenn] es regnet, bleiben wir zu Hause. | If it rains, we stay at home. | Wenn, Wann, Ob | Wenn means if or whenever. Wann is only for questions.
 Ich bin müde, [aber] ich gehe tanzen. | I am tired, but I am going dancing. | aber, oder, denn | A contrast: aber. It does not change the word order.
 [Als] ich klein war, wohnten wir auf dem Land. | When I was little, we lived in the country. | Als, Wenn, Wann | Once in the past: als.
-Möchtest du Tee [oder] Kaffee? | Would you like tea or coffee? | oder, und, aber | A choice: oder.
+Möchtest du Tee [oder] Kaffee? | Would you like tea or coffee? | oder, denn, aber | A choice: oder.
 Ich weiß{wissen} nicht, [ob] er kommt. | I don't know whether he is coming. | ob, wenn, dass | Whether is ob.
 
 imperative
@@ -76,16 +76,16 @@ imperative
 
 
 polite
-[Könnten] Sie mir bitte helfen? | Could you help me, please? | Könnten, Können, Konnten | Könnten is the polite form of können. The two dots make the difference: konnten is the past.
+[Könnten] Sie mir bitte helfen? | Could you help me, please? | Könnten, Könntet, Konnten | Könnten is the polite form of können. The two dots make the difference: konnten is the past.
 Ich [hätte] gern einen Termin. | I would like an appointment. | hätte, habe, hatte | Hätte gern is the polite way to say what you would like. Without the dots it is the past: hatte.
 [Würden] Sie bitte das Fenster schließen? | Would you close the window, please? | Würden, Werden, Wollen | Würden with the verb at the end makes a request polite.
 Wenn ich mehr Zeit [hätte], würde ich Klavier lernen. | If I had more time, I would learn the piano. | hätte, habe, hatte | It is not real, only imagined: hätte.
 Wenn ich Sie [wäre], würde ich warten. | If I were you, I would wait. | wäre, bin, war | It is not real, only imagined: wäre.
 An deiner Stelle [würde] ich mehr schlafen. | In your place I would sleep more. | würde, werde, wurde | Advice sounds friendlier with würde.
-[Dürfte] ich kurz stören? | Might I interrupt for a moment? | Dürfte, Darf, Durfte | Dürfte is even more polite than darf.
-Es [wäre] schön, wenn Sie heute antworten. | It would be nice if you replied today. | wäre, ist, war | A wish instead of an order: es wäre schön.
-Das [könnte] ein Problem werden. | That could become a problem. | könnte, kann, konnte | You are not sure: könnte.
-Ich [würde] lieber zu Hause arbeiten. | I would rather work from home. | würde, werde, wurde | A wish: würde lieber with the verb at the end.
+[Dürfte] ich kurz stören? | Might I interrupt for a moment? | Dürfte, Dürften, Durfte | Dürfte is even more polite than darf.
+Es [wäre] schön, wenn Sie heute antworten. | It would be nice if you replied today. | wäre, wären, war | A wish instead of an order: es wäre schön.
+Das [könnte] ein Problem werden. | That could become a problem. | könnte, könnten, könntest | You are not sure: könnte.
+Ich [würde] lieber zu Hause arbeiten. | I would rather work from home. | würde, würdest, wurde | A wish: würde lieber with the verb at the end.
 
 order kind
 Ich *gehe* heute in die Schule. | I am going to school today.

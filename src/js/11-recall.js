@@ -12,7 +12,6 @@ const recallScene=()=>scene(async()=>{const a=G.stage=='baby'?'blocks':'cards',L
 
 /* ---------- more revision ----------
    From the book: as many words as the player likes out of those that are due. */
-const revDone=()=>G.rev==dkey(0);
 const revMax=()=>{const d=dueNow().length;return d>=4?d:recallable().length};
 const revForm=()=>{const m=revMax(),n=Math.min(G.revN||m,m);return `<div class="step"><button data-by="-5" aria-label="${t('Less')}">−</button><b>${n}</b><button data-by="5" aria-label="${t('More')}">+</button><span class="mute">${t('of %1 words',m)}</span></div>`};
 $('body').addEventListener('click',e=>{const b=e.target.closest('.step button');if(!b)return;const m=revMax(),n=Math.min(G.revN||m,m)+ +b.dataset.by;G.revN=n>=m?0:Math.max(5,n);save();b.closest('.step').outerHTML=revForm()});

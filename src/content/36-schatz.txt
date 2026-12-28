@@ -65,7 +65,7 @@ Ich brauche etwas gegen Husten. | I need something for a cough.
 Hier bekommt man die Medizin, die der Arzt aufschreibt. | Here you get the medicine the doctor prescribes.
 ort Bibliothek | 📚
 Hier darf man nicht laut sprechen. | You are not allowed to talk loudly here.
-Bitte geben Sie das Buch bis zum Freitag zurück! | Please return the book by Friday!
+Bitte geben Sie das Buch bis Freitag zurück! | Please return the book by Friday!
 ort Rathaus | 🏛️
 Hier arbeitet die Bürgermeisterin. | The mayor works here.
 Hier holt man seinen neuen Ausweis ab. | You collect your new identity card here.
