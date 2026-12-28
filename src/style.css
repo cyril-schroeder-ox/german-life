@@ -158,3 +158,4 @@ body:not(.stickr) #stick{right:auto;left:14px}body.stickr #dock{bottom:calc(92px
 .kasse9{width:100%;border-collapse:collapse;font-size:18px;margin:4px 0 10px}.kasse9 td{padding:7px 10px;border-bottom:1px solid var(--line)}.kasse9 td:last-child{text-align:right;font-variant-numeric:tabular-nums}.kasse9 .sum td{font-weight:700;border-bottom:0;border-top:2px solid var(--ink)}
 .set small{color:var(--mute)}
 .dim9{opacity:.45}
+.by4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.by4 .tile{text-align:center}

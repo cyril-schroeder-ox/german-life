@@ -48,6 +48,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `30-knigge` | manners and customs: a subject with its culture notes, then situations with one right and two wrong answers and the reason |
 | `32-autobahn` | the motorway: what the passenger says and the sign to follow; warnings and the lanes that are free |
 | `41-cafe` | a career in episodes: said lines, papers (`>`), questions (`?`), free choices (`!`, `-`) with consequences, special parts (`=`), conditions (`(`…`)`); the start of the file lists them all. The player is `13-folgen.js`, the rules of the café `13b-cafe-modell.js`. |
+| `42-tier` | the pet: animals in the shelter, needs, commands, hiding places (each heading has a comment with its columns) and its story in episodes; `{n}` is the name of the pet. Code: `14-tier-bild.js` (drawing, following, needs; shared with 人生), `14b-tier.js`. |
 | `40-spiele` | games shared with 人生: group chats (`gruppe`), announcements (`ansage`, `{}` stands for the part that changes), textbook and spoken German (`umgang`), the flea market, phone apps (`app`), errands (`ausflug`), love letters (`brief`), a day alone (`tag`); each heading has a comment with its columns |
 | `31-touren` | tours of the countries and regions where German is spoken: facts, local words (written, or only spoken), situations, questions |
 | `23-notes`, `24-guide` | culture notes, grammar pages |

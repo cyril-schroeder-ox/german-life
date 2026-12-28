@@ -77,14 +77,14 @@ const planSoon=(ms=500)=>setTimeout(plan,ms*PACE);
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req?.k==k){used(G.req.de);G.req=null}hud();planSoon()}
 const wordList=L=>`<div class="wl">${L.map(k=>rowOf(k)).join('')}</div>`;
 async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.rec.includes(k)),p=prog();art('night');await tell(`<h2>${qde(W('Gute Nacht!'))}</h2><div class="prog"><b>${p.n}</b> ${t('of %1 words read without help',p.all)}<i><u style="width:${p.part*100}%"></u></i></div>${L.length?`<h3>${t('New today')}</h3>${wordList(L)}`:''}`,t('Sleep'));
- Object.assign(G,{newd:[],fresh:0,d:G.d+1,energy:100,food:clamp(G.food,45,100),t:480,todo:null,req:null,wx:Math.random()<.2?'rain':'sun'});save();planSoon()}
+ if(lebt(G.pet))petDay(G.pet);Object.assign(G,{newd:[],fresh:0,d:G.d+1,energy:100,food:clamp(G.food,45,100),t:480,todo:null,req:null,wx:Math.random()<.2?'rain':'sun'});save();planSoon()}
 /* The share of a place's games not played yet: errands lead there first. */
 const unplayed=p=>p.play.filter(g=>!G.fun[g]).length/p.play.length;
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.filter(learned).length/w.length};
 function grownReq(k){const S=stage(),a=S.lines[k]&&k!='home'?S.lines[k]:k=='mile'?S.mile.ask:S.place[k].ask;return {k,at:k=='mile'?S.mile.at:S.place[k]?k:'home',who:a[0],de:a[1],en:a[2]}}
-function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();if(jobDue())return jobReq();
+function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();if(petNext())return petReq();if(jobDue())return jobReq();
  if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-unplayed(S.place[k]),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
-function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='job')return jobTuer();if(k=='home'&&G.req?.k=='job')return G.job?jobTuer():berufWahl();if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
+function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='job')return jobTuer();if(k=='home'&&G.req?.k=='pet')return petFolge();if(k=='home'&&G.req?.k=='job')return G.job?jobTuer():berufWahl();if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
 
 /* A visit: some words of the place, one of its games, then something about life there. */
 async function visit(k){const S=stage(),p=S.place[k],show=()=>{$('scene').className='on full';art(...(PLACEART[S.k+'.'+k]||['room',p.ask[0]]))};
@@ -110,4 +110,4 @@ function enterStage(){useStreet();useMap(MAPS[G.stage]);bake();path=[];arrive=nu
 /* The end of a life: a page for every stage, then a new one. What was learned stays. */
 async function albumScene(){for(const s of DATA.stages){const a=G.album[s.k]||{};art('town');await tell(`${townSign(s.de)}<div class="shots">${(s.k=='baby'?['🛁','📖','🎂']:Object.keys(s.place).filter(k=>a[k]).map(k=>s.place[k].pic)).map((p,i)=>`<span style="rotate:${[-4,3,-2,5,-5,2][i%6]}deg">${p}</span>`).join('')}</div>`)}
  const n=Object.keys(G.sk).filter(learned).length,days=Object.keys(G.days).length;ANS='new';art('night');const a=await ask(`<div class="reveal"><b>${de(W('Es war ein schönes Leben.'))}</b><p>${t('%1 words, %2 days',n,days)}</p></div>`,[[de(W('Ein neues Leben beginnen')),'new'],[de(W('Hier bleiben')),'stay']],{leave:false});
- if(a=='stay'){G.over=true;G.req=null;return}for(const s of Object.values(G.sk))if(s.ok>1)s.ok=1,s.lv=Math.min(s.lv,1);G.over=false;G.album={};await grow('baby')}
+ if(a=='stay'){G.over=true;G.req=null;return}for(const s of Object.values(G.sk))if(s.ok>1)s.ok=1,s.lv=Math.min(s.lv,1);G.over=false;G.album={};G.pet=G.job=null;G.jobs={};await grow('baby')}

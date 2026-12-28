@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],satz:{},gast:[],antwort:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],satz:{},gast:[],antwort:[],tier:[],bedarf:[],befehl:[],versteck:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -48,6 +48,7 @@ export function readContent(dir){
   if(l.startsWith('brief ')){const [at,de,en]=need(cut(l.slice(6)),3),O={at,de,en,L:[],Q:[]};C.brief.push(O);add=a=>{const m=a[0][0],x=a[0].slice(1).trim();if(m=='>')O.L.push([x,...need(a,3).slice(1)]);else if(m=='?')O.Q.push([x,...need(a,5).slice(1)]);else if(m=='!')O.A=[x,...need(a,5).slice(1)];else fail('>, ? or ! expected')};continue}
   if(cmd=='tag'&&key){const O={h:+key,pic:R[0],de:need(R,2)[1],L:[]};C.tag.push(O);add=a=>{if(a[0][0]=='?')O.Q=[a[0].slice(1).trim(),...need(a,5).slice(1)];else O.L.push(need(a,2))};continue}
   if(l.startsWith('satz ')){const m2=/^satz (\S+) \| (.*)$/.exec(l);if(!m2)fail('satz key | German | English');(C.satz[m2[1]]=C.satz[m2[1]]||[]).push(need(cut(m2[2]),2));continue}
+  if(/^(tier|bedarf|befehl|versteck)$/.test(l)){const k=l,n={tier:9,bedarf:8,befehl:5,versteck:3}[l];add=a=>C[k].push(need(a,n));continue}
   if(l=='gast'||l=='antwort'){const k=l;add=a=>C[k].push(need(a,5));continue}
   if(cmd=='folge'&&key){const O={k:key,pic:R[0],de:R[1],en:need(R,3)[2],L:[]};C.folge.push(O);let ch=null;add=a=>{const r=a.join(' | '),h=r[0];
     if(r.startsWith('bild ')){const [e,...x]=a[0].slice(5).split(' '),who=a[1]||'';O.L.push(e=='room'?{k:'bild',art:e,e:x,who}:{k:'bild',art:e,e:x,who});return}
@@ -58,7 +59,7 @@ export function readContent(dir){
     if(h=='?'){need(a,5);O.L.push({k:'?',de:c[0],en:c[1],A:c.slice(2)});return}
     if(h=='!'){need(a,2);ch={k:'!',de:c[0],en:c[1],O:[]};O.L.push(ch);return}
     if(h=='-'){need(a,3);ch.O.push({de:c[0],en:c[1],fx:c[2],...(c[3]?{re:c[3],ren:c[4]||fail('English of the reaction')}:{})});return}
-    const m=/^(\*|[a-z]+): (.*)$/.exec(a[0]);if(!m)fail('not understood');need(a,2);O.L.push({k:'say',who:m[1],de:m[2],en:a[1]})};continue}
+    const m=/^(\*|[a-z]+): (.*)$/.exec(a[0]);if(!m)fail('not understood');need(a,2);O.L.push({k:'say',who:m[1],de:m[2],en:a[1],...(a[2]?{fx:a[2]}:{})})};continue}
   if(l=='umgang'){add=a=>C.umgang.push(need(a,6));continue}
   if(l=='flohmarkt'){add=a=>{need(a,11);C.flohmarkt.push({w:wordKey(a[0]),pic:a[1],eur:+a[2],de:a[3],en:a[4],a:[a.slice(5,7),a.slice(7,9),a.slice(9,11)]})};continue}
   if(l=='cv'){add=a=>C.cv.push(need(a,3));continue}
