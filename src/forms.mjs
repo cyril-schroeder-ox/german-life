@@ -62,4 +62,4 @@ export function nounForms(sg,pl,g,weak){const out=new Set([sg]);
  return [...out]}
 export function adjForms(a){const s=/el$/.test(a)?a.replace(/el$/,'l'):/[eu]er$/.test(a)&&a!='schwer'?a.replace(/er$/,'r'):a.replace(/e$/,''),out=new Set([a]);
  for(const e of ['e','en','er','es','em'])out.add(s+e);const st=/[tdsßz]$/.test(a)?a+'est':a+'st';for(const c of [s+'er',st])for(const e of ['','e','en','er','es','em'])out.add(c+e);return [...out]}
-export const PREFIXES='ab an auf aus bei ein fest fern fort her hin los mit nach statt teil vor weg weiter zu zurück zusammen um vorbei kennen weh herunter herein rein raus rum wieder hoch'.split(' ');
+export const PREFIXES='ab an auf aus bei ein fest fern fort her hin los mit nach statt teil vor weg weiter zu zurück zusammen um vorbei kennen weh herunter herein rein raus rum wieder hoch heraus stecken'.split(' ');

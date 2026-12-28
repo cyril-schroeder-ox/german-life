@@ -1,7 +1,7 @@
 /* ---------- German text: from the words in a sentence to their dictionary entries ----------
    Used by the page and by the build, which stops when a word in any text has no entry.
    FORMS: form → entry. SEP: verb form → {prefix: entry} for separable verbs. */
-const PREFIX=new Set('ab an auf aus bei ein fest fern fort her hin los mit nach statt teil vor weg weiter zu zurück zusammen um vorbei kennen weh herunter herein rein raus rum wieder hoch'.split(' '));
+const PREFIX=new Set('ab an auf aus bei ein fest fern fort her hin los mit nach statt teil vor weg weiter zu zurück zusammen um vorbei kennen weh herunter herein rein raus rum wieder hoch heraus stecken'.split(' '));
 const UNITS=['null','ein','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf','dreizehn','vierzehn','fünfzehn','sechzehn','siebzehn','achtzehn','neunzehn'],TENS=['','','zwanzig','dreißig','vierzig','fünfzig','sechzig','siebzig','achtzig','neunzig'];
 /* 47 → siebenundvierzig */
 const numDe=(n,end=true)=>n==1&&end?'eins':n<20?UNITS[n]:n<100?(n%10?UNITS[n%10]+'und':'')+TENS[n/10|0]:n<1000?UNITS[n/100|0]+'hundert'+(n%100?numDe(n%100):''):UNITS[n/1000|0]+'tausend'+(n%1000?numDe(n%1000):'');
