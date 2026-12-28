@@ -85,8 +85,10 @@ const day=()=>scene(async()=>{if(G.five.d!=dkey(0)&&G.five.on!=dkey(0))G.five={o
   step(async()=>{bar(.5);const S=stage(),g=Object.values(S.words).map(L=>L.filter(unmet)).find(L=>L.length)||[];if(g.length)await drill(shuffle(g).slice(0,3),wordGame)}),
   step(async()=>{bar(.75);const id=dayGame();if(id){art(...gameArt(id));await playIn(id)}else for(const k of ranked().slice(0,4))graded(k,await hearWord(k));bar(1)})].slice(G.five.n))await f()}finally{b.hidden=true}
  if(recapDue())await recap();await dayEnd()}).then(()=>planSoon());
-/* The start of a real day. */
-function dayStart(){if(G.hi==dkey(0)||!G.seenIntro||paused||recallable().length<4)return;G.hi=dkey(0);coverDays();save();if(dayDone())return;return dayOpen()}
-const dayOpen=()=>scene(async()=>{const h=new Date().getHours(),hi=h<11?W('Guten Morgen!'):h<18?W('Guten Tag!'):W('Guten Abend!');art('out',null,['🌻','🌳']);ANS=undefined;
- await ask(`<div class="reveal"><b>${qde(hi)}</b>${fire()}</div>${iced()}${weekRow()}`,[],{bar:`<button class="btn main wide" data-next>${t('Start')}</button>`})}).then(ok=>ok?day():planSoon());
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')dayStart()});
+/* A greeting: the start of a real day with the whole week, and a short one after an hour away. G.weg is when the player last did something; the first touch counts too, for a window that was never closed. */
+const gruss=()=>{const h=new Date().getHours();return h>4&&h<11?W('Guten Morgen!'):h>4&&h<18?W('Guten Tag!'):W('Guten Abend!')};
+function dayStart(){const now=Date.now(),lang=now-G.weg>36e5;G.weg=now;if(!G.seenIntro||paused)return;const words=recallable().length>3,neu=words&&G.hi!=dkey(0);if(neu){G.hi=dkey(0);coverDays()}if(!neu&&!lang)return;save();const los=words&&!dayDone();if(los||lang)return hallo(neu&&los,los)}
+const hallo=(neu,los)=>scene(async()=>{art('out',null,['🌻','🌳']);ANS=undefined;
+ await ask(`<div class="reveal"><b id="gruss">${qde(gruss())}</b>${fire()}</div>${neu?iced()+weekRow():''}`,[],{leave:los,bar:`<button class="btn main wide" data-next>${t(neu?'Start':!los?'Play':G.five.on==dkey(0)&&G.five.n?'Carry on':'Five minutes for today')}</button>`})}).then(ok=>ok&&los?day():planSoon());
+{let seen=0;const da=()=>{const now=Date.now();if(now-seen<1e3||document.visibilityState!='visible')return;seen=now;if($('gruss'))$('gruss').innerHTML=qde(gruss());dayStart()};
+ document.addEventListener('visibilitychange',()=>{seen=0;da()});addEventListener('focus',da);for(const e of ['pointerdown','pointermove','keydown'])addEventListener(e,da,{passive:true})}

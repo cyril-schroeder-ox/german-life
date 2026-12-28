@@ -84,7 +84,7 @@ const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.filter(learne
 function grownReq(k){const S=stage(),a=S.lines[k]&&k!='home'?S.lines[k]:k=='mile'?S.mile.ask:S.place[k].ask;return {k,at:k=='mile'?S.mile.at:S.place[k]?k:'home',who:a[0],de:a[1],en:a[2]}}
 function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();if(petNext())return petReq();if(jobDue())return jobReq();
  if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-unplayed(S.place[k]),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
-function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='job')return jobTuer();if(k=='home'&&G.req?.k=='pet')return petFolge();if(k=='home'&&G.req?.k=='job')return G.job?jobTuer():berufWahl();if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
+function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='job')return jobTuer();if(k=='home'&&G.req?.k=='pet')return petFolge();if(k=='home'&&G.req?.k=='job')return jobGo(G.req.ev);if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
 
 /* A visit: some words of the place, one of its games, then something about life there. */
 async function visit(k){const S=stage(),p=S.place[k],show=()=>{$('scene').className='on full';art(...(PLACEART[S.k+'.'+k]||['room',p.ask[0]]))};
