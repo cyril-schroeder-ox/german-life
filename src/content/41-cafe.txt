@@ -9,11 +9,7 @@ satz beruf_frage | Du arbeitest viel. Aber macht dich das auch glücklich? Du ka
 satz wahl_cafe | ein eigenes Café aufmachen | open a café of my own
 satz wahl_cafe | Speisekarte, Personal, Rechnungen, Gäste | menu, staff, bills, guests
 satz wahl_cafe | Endlich! Davon träumst du doch schon seit dem Studium. | At last! You have been dreaming of that since you were a student.
-satz wahl_buero | im Büro bleiben | stay in the office
-satz wahl_buero | Projekte, Besprechungen, Kollegen | projects, meetings, colleagues
-satz wahl_buero | Auch gut. Dort kennst du jeden, und der Kaffee ist umsonst. | Fine too. You know everybody there, and the coffee is free.
 satz auf_cafe | In deinem Café wartet Arbeit auf dich. | There is work waiting for you in your café.
-satz auf_buero | Im Büro wartet Arbeit auf dich. | There is work waiting for you in the office.
 satz morgen | Für heute ist alles fertig. Morgen geht es weiter. | Everything is done for today. We'll go on tomorrow.
 
 satz wetter_heiss | Diese Woche wird es richtig heiß, über dreißig Grad. | It's going to be really hot this week, over thirty degrees.

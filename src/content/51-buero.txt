@@ -1,0 +1,227 @@
+# The office: eight episodes in a small company that makes umbrellas. Format in 41-cafe.txt. The e-mails are below; the times for a meeting are made up in 13g-buero.js.
+
+satz wahl_buero | in einer Firma arbeiten | work for a company
+satz wahl_buero | E-Mails, Termine, Kunden, Kollegen | e-mails, appointments, customers, colleagues
+satz wahl_buero | Die Firma Wolke macht Regenschirme und sucht jemanden, der gut schreiben kann. | The Wolke company makes umbrellas and is looking for somebody who writes well.
+satz auf_buero | Im Büro wartet Arbeit auf dich. | There is work waiting for you in the office.
+
+folge buero1 | 🪪 | Der erste Arbeitstag | The first day at work
+bild room 📎 🖥️ | wolke
+wolke: Willkommen bei Schirm Wolke! Wir machen Regenschirme, seit hundert Jahren, und zwar gute. | Welcome to Schirm Wolke! We make umbrellas, have done for a hundred years, and good ones.
+wolke: Ihre Abteilung ist klein, aber es gibt immer etwas zu tun. | Your department is small, but there is always something to do.
+> Herr Petersen: seit dreißig Jahren hier, weiß alles, sagt wenig | Herr Petersen: here for thirty years, knows everything, says little
+> Svea: zeichnet unsere Schirme, viele Ideen, unordentlicher Tisch | Svea: draws our umbrellas, lots of ideas, untidy desk
+> Jannis: macht eine Ausbildung, will alles lernen und hat vor allem Angst | Jannis: a trainee, wants to learn everything and is afraid of everything
+? Du willst wissen, wie es früher war. Wen fragst du? | You want to know what things used to be like. Whom do you ask? | Herrn Petersen | Svea | Jannis
+bild room 📎 🫖 | petersen
+petersen: Moin. Das ist Ihr Platz. Das Fenster geht nicht zu, und der Drucker macht, was er will. | Morning. This is your place. The window won't close, and the printer does as it likes.
+! Was antwortest du Herrn Petersen? | What do you answer Herr Petersen?
+- Darf ich mir den Drucker einmal ansehen? | May I have a look at the printer? | pet+2 ruf+3 | Oh. Er druckt! Zum ersten Mal seit zwei Jahren. | Oh. It's printing! For the first time in two years.
+- Dann ziehe ich eben eine Jacke an. Haben Sie noch Tee? | Then I'll just put a jacket on. Is there any tea left? | pet+2 ruf+2 | Ja. Leute, die Tee trinken, sind mir gleich sympathisch. | Yes. I like people who drink tea straight away.
+= mail 2
+
+folge buero2 | 🕒 | Die Besprechung | The meeting
+bild room 📎 🕒 | wolke
+wolke: Jeden Morgen eine Stunde Besprechung. Das machen wir schon immer so. Oder sieht das jemand anders? | A one-hour meeting every morning. We've always done it like that. Or does anybody see it differently?
+*: Niemand sagt etwas. Svea zeichnet Schirme, und Jannis schaut dich an. | Nobody says anything. Svea is drawing umbrellas, and Jannis is looking at you.
+> Montag: Wir haben über das Wetter vom Sonntag gesprochen. | Monday: we talked about Sunday's weather.
+> Dienstag: Wir haben über die Besprechung vom Montag gesprochen. | Tuesday: we talked about Monday's meeting.
+> Mittwoch: Wir haben beschlossen, uns am Donnerstag zu treffen. | Wednesday: we decided to meet on Thursday.
+? Was ist das Problem mit diesen Besprechungen? | What is the problem with these meetings? | Es wird nichts Wichtiges entschieden. | Es wird etwas Wichtiges vergessen. | Es kommen zu wenige Leute.
+? Du siehst das anders. Wie sagst du es höflich? | You see it differently. How do you say so politely? | Ich verstehe Sie, aber vielleicht reicht einmal pro Woche. | Ich verstehe Sie nicht, aber einmal pro Woche reicht. | Ich verstehe Sie, aber vielleicht ist zweimal am Tag besser.
+wolke: Einmal pro Woche? Hm. Gut, das probieren wir einen Monat lang. Dann sind wir für heute fertig! | Once a week? Hm. All right, we'll try that for a month. Then we're finished for today!
+bild room 📎 🖥️ | svea
+svea: Du hast uns gerettet! Das sind vier Stunden mehr pro Woche. Übrigens, wir duzen uns hier alle. Nur Herrn Petersen nicht. | You've saved us! That's four more hours a week. By the way, we all say du here. Except to Herr Petersen.
+? Zu wem sagst du weiter Sie? | To whom do you keep saying Sie? | zu Herrn Petersen | zu Svea | zu Jannis
+= termin 2
+
+folge buero3 | 🔢 | Eine Null zu viel | One zero too many
+bild room 📎 📦 | jannis
+jannis: Oh nein! Der Kunde hat hundert Schirme bestellt, und ich habe tausend geschrieben. Der Lkw ist schon weg! | Oh no! The customer ordered a hundred umbrellas and I wrote a thousand. The lorry has already gone!
+> Bestellung: 100 Regenschirme, schwarz | Order: 100 umbrellas, black
+> Lieferschein: 1000 Regenschirme, schwarz | Delivery note: 1000 umbrellas, black
+? Wie viele Schirme sind zu viel? | How many umbrellas are too many? | neunhundert | tausend | neunzig
+? Was machst du zuerst? | What do you do first? | Ich rufe den Fahrer an. | Ich schreibe dem Fahrer einen Brief. | Ich schicke noch einen Fahrer los.
+bild out 🚚 ☎️ | taxi
+taxi: Zu spät, ich habe schon alles ausgeladen. Aber der Kunde lacht! Am Wochenende ist hier ein Festival, und es soll regnen. | Too late, I've already unloaded everything. But the customer is laughing! There's a festival here at the weekend, and rain is forecast.
+bild room 📎 📦 | wolke
+wolke: Tausend Schirme an einem Tag? Wessen Idee war das? | A thousand umbrellas in one day? Whose idea was that?
+! Was antwortest du? | What do you answer?
+- Das war ein Fehler von Jannis. Und ein Glück für uns. | It was a mistake of Jannis's. And lucky for us. | jan+1 ruf+3 gesagt | Ha! Beim nächsten Mal bitte erst nachsehen und dann Glück haben. | Ha! Next time please check first and be lucky afterwards.
+- Das waren wir alle zusammen. | That was all of us together. | jan+3 ruf+3 | Nicht schlecht. Machen Sie das doch jeden Monat! | Not bad. Why don't you do that every month!
+bild room 📎 📦 | jannis
+( gesagt
+jannis: Du hast ihr gesagt, dass ich es war. Aber es stimmt ja. Ab heute lese ich jede Zahl dreimal. | You told her that it was me. But it's true. From today I'll read every number three times.
+)
+( !gesagt
+jannis: Danke, dass du nichts gesagt hast. Ab heute lese ich jede Zahl dreimal. | Thank you for not saying anything. From today I'll read every number three times.
+)
+= mail 2
+
+folge buero4 | 🎤 | Vor allen Leuten | In front of everybody
+bild room 📊 🎤 | svea
+svea: Morgen stellst du unseren neuen Schirm vor. Bist du nervös? Komm, wir üben. | Tomorrow you're presenting our new umbrella. Are you nervous? Come on, let's practise.
+> Er ist leichter als ein Handy und passt in jede Tasche. | It is lighter than a phone and fits into any bag.
+> Kein Wind ist so stark, dass er kaputtgeht. | No wind is so strong that it breaks.
+> Wenn man ihn im Bus vergisst, schickt er eine Nachricht. | If you leave it on the bus, it sends a message.
+? Was passiert, wenn man den Schirm vergisst? | What happens if you forget the umbrella? | Man bekommt eine Nachricht. | Man bekommt eine Rechnung. | Man bekommt einen neuen Schirm.
+? Womit fängst du an? | What do you begin with? | Guten Tag und danke, dass Sie gekommen sind. | Guten Tag und danke, dass Sie gegangen sind. | Guten Tag und schade, dass Sie gekommen sind.
+bild room 📊 🎤 | kunde
+kunde: Fünfzig Euro? Bei der Konkurrenz kostet ein Schirm zwanzig. | Fifty euros? The competition sells an umbrella for twenty.
+? Was antwortest du? | What do you answer? | Er ist zwar teurer, aber er hält zehn Jahre. | Er ist zwar billiger, aber er hält nur ein Jahr. | Er ist zwar teurer, aber er hält nur ein Jahr.
+kunde: Zehn Jahre, das sind ja nur fünf Euro im Jahr. Gut, ich nehme erst einmal fünfhundert. | Ten years, that's only five euros a year. All right, I'll take five hundred to begin with.
+! Alle klatschen. Was sagst du? | Everybody claps. What do you say?
+- Das Beste daran war Sveas Idee. | The best part was Svea's idea. | svea+3 ruf+4 | Das hätte sonst keiner laut gesagt. Danke. | Nobody else would have said that out loud. Thank you.
+- Ich habe gestern zehnmal vor der Katze geübt. | I practised ten times in front of the cat yesterday. | svea+1 ruf+4 | Und? Wie viele Schirme hat die Katze gekauft? | And? How many umbrellas did the cat buy?
+
+folge buero5 | 🌩️ | Dicke Luft | Trouble in the air
+bild room 📎 🌩️ | jannis
+jannis: Herr Petersen und Svea reden seit drei Tagen nicht miteinander. Ich muss alles hin und her tragen. Ich kann nicht mehr! | Herr Petersen and Svea haven't been talking to each other for three days. I have to carry everything back and forth. I can't go on!
+bild room 📎 🫖 | petersen
+petersen: Sie hat meine alten Zeichnungen weggeworfen. Dreißig Jahre Arbeit! | She threw my old drawings away. Thirty years of work!
+bild room 📎 🎨 | svea
+svea: Weggeworfen? Sie liegen im blauen Schrank, damit sie nicht schmutzig werden! Er hat mich nicht einmal gefragt. | Thrown away? They're in the blue cupboard so that they don't get dirty! He never even asked me.
+? Wo sind die Zeichnungen? | Where are the drawings? | im blauen Schrank | im blauen Papierkorb | auf dem blauen Schrank
+? Wie ist es zu dem Streit gekommen? | How did the quarrel come about? | Keiner hat den anderen gefragt. | Keiner hat dem anderen geantwortet. | Jeder hat den anderen gefragt.
+! Was machst du? | What do you do?
+- Ich lade beide zum Tee ein. | I invite them both to tea. | pet+2 svea+2 ruf+5 | Ich hätte Sie zuerst fragen sollen. Das tut mir leid. | I should have asked you first. I'm sorry.
+- Ich mache den blauen Schrank auf und sage nichts. | I open the blue cupboard and say nothing. | pet+1 svea+1 ruf+3 | Das sind ja meine Zeichnungen! Ach je, ich werde alt. | Those are my drawings! Oh dear, I'm getting old.
+- Ich halte mich da lieber heraus. | I'd rather stay out of it. | pet-2 svea-2 ruf-6 raus | Dann trage ich eben weiter Zettel hin und her. | Then I'll just go on carrying notes back and forth.
+( !raus
+bild room 📎 🎨 | svea
+svea: Diese hier ist wunderschön, Herr Petersen. Wollen wir daraus zusammen einen neuen Schirm machen? | This one is beautiful, Herr Petersen. Shall we make a new umbrella out of it together?
+)
+( raus
+*: Eine Woche später findet Herr Petersen die Zeichnungen selbst. Er entschuldigt sich, aber leise. | A week later Herr Petersen finds the drawings himself. He apologises, but quietly.
+)
+= termin 2
+
+folge buero6 | 🎂 | Überstunden oder Geburtstag | Overtime or a birthday
+bild room 📎 🌆 | wolke
+wolke: Könnten Sie heute länger bleiben? Der Kunde braucht den Bericht morgen früh. | Could you stay longer today? The customer needs the report tomorrow morning.
+*: Aber heute hat jemand in deiner Familie Geburtstag. Du hast versprochen, um sieben zu Hause zu sein. | But today is somebody's birthday in your family. You promised to be home at seven.
+> Was noch fehlt: | What is still missing:
+> die Zahlen prüfen: eine Stunde | check the figures: one hour
+> neue Bilder einsetzen: eine halbe Stunde | put in new pictures: half an hour
+> die letzte Seite schreiben: eine halbe Stunde | write the last page: half an hour
+? Wie lange brauchst du allein? | How long do you need on your own? | zwei Stunden | eine Stunde | drei Stunden
+? Es ist fünf Uhr. Wann seid ihr fertig, wenn drei Leute gleichzeitig arbeiten? | It is five o'clock. When will you be finished if three people work at the same time? | um sechs | um sieben | um halb sieben
+! Was sagst du zu Frau Wolke? | What do you say to Frau Wolke?
+- Ich muss heute pünktlich gehen, aber der Bericht wird fertig. | I have to leave on time today, but the report will be finished. | ruf+3 heim | Ich verlasse mich auf Sie. Und grüßen Sie das Geburtstagskind! | I'm relying on you. And say hello to the birthday child!
+- Ich bleibe, aber dafür komme ich morgen später. | I'll stay, but then I'll come in later tomorrow. | ruf+4 spaet | Einverstanden. Danke, das vergesse ich Ihnen nicht. | Agreed. Thank you, I won't forget that.
+( heim
+bild room 📎 🌆 | jannis
+jannis: Ich prüfe die Zahlen, und zwar dreimal! Geh schon, der Kuchen wartet nicht. | I'll check the figures, three times! Off you go, the cake won't wait.
+)
+( spaet
+*: Um neun kommst du nach Hause. Alle schlafen schon. Auf dem Tisch steht ein Stück Kuchen mit einer Kerze. | You get home at nine. Everybody is asleep already. There is a piece of cake with a candle on the table.
+)
+= mail 2
+
+folge buero7 | 📉 | Es regnet nicht | It isn't raining
+bild room 📉 ☀️ | wolke
+wolke: Ich will ehrlich sein. Es hat seit Monaten nicht geregnet, und niemand kauft Schirme. | I want to be honest. It hasn't rained for months, and nobody is buying umbrellas.
+> Liebe Kolleginnen und Kollegen, | Dear colleagues,
+> wir haben in diesem Jahr nur halb so viele Schirme verkauft wie im letzten. Wenn sich bis Dezember nichts ändert, müssen wir eine Abteilung schließen. | this year we have sold only half as many umbrellas as last year. If nothing changes by December, we will have to close a department.
+> Ich weiß, dass Sie sich Sorgen machen. Ich mir auch. Deshalb bitte ich jede Abteilung bis Ende des Monats um eine neue Idee. Sie muss nicht perfekt sein, aber wir müssen sie wirklich bauen können. | I know that you are worried. So am I. That is why I am asking every department for a new idea by the end of the month. It doesn't have to be perfect, but we must really be able to build it.
+> Egal, wie es ausgeht: Ich danke Ihnen allen. Ihre Hanna Wolke | However it turns out, I thank you all. Yours, Hanna Wolke
+? Warum werden keine Schirme verkauft? | Why aren't any umbrellas being sold? | weil es zu trocken ist | weil es zu nass ist | weil sie zu schwer sind
+? Wie soll die Idee sein? | What should the idea be like? | Man muss sie bauen können. | Man muss sie bezahlen können. | Sie muss perfekt sein.
+bild room 📉 ☀️ | svea
+svea: Wenn es nicht regnet, scheint die Sonne. Kann ein Schirm nicht auch Schatten machen? | If it isn't raining, the sun is shining. Can't an umbrella make shade as well?
+bild room 📉 ☀️ | petersen
+petersen: So einen habe ich vor dreißig Jahren gezeichnet. Damals wollte ihn keiner. | I drew one like that thirty years ago. Nobody wanted it back then.
+! Was baut ihr? | What do you build?
+- Petersens Sonnenschirm in Sveas Farben | Petersen's parasol in Svea's colours | sonne pet+3 svea+3 ruf+6 | Dreißig Jahre. Und jetzt will ihn doch jemand. | Thirty years. And now somebody wants it after all.
+- einen Schirm gegen Regen und gegen Sonne | an umbrella against rain and against sun | beides pet+2 svea+2 ruf+6 | Ein Schirm, zwei Wetter. Das gefällt mir. | One umbrella, two kinds of weather. I like that.
+= termin 2
+
+folge buero8 | 🌂 | Bunte Straßen | Colourful streets
+bild out 🌂 🏙️ | jannis
+jannis: Schau mal hinunter! Eins, zwei, drei, ich kann sie gar nicht mehr zählen! | Look down there! One, two, three, I can't even count them any more!
+( sonne
+*: Überall auf der Straße sind Sonnenschirme, rot, gelb und blau wie Blumen. | There are parasols all over the street, red, yellow and blue like flowers.
+)
+( beides
+*: Eben schien noch die Sonne, jetzt regnet es. Niemand muss seinen Schirm wechseln. | The sun was shining just now, and now it's raining. Nobody has to change umbrellas.
+)
+bild room 🌂 🖥️ | wolke
+wolke: Die Firma ist gerettet. Nächstes Jahr gehe ich in Rente. | The company is saved. Next year I'm going to retire.
+( ruf>69
+wolke: Und ich möchte, dass Sie die Firma leiten. | And I would like you to run the company.
+! Was antwortest du? | What do you answer?
+- Danke, das versuche ich gern. | Thank you, I'd like to try that. | chef ruf+4 | Gut! Dann lassen Sie als Erstes das Fenster reparieren. | Good! Then have the window repaired first of all.
+- Danke, aber ich arbeite lieber im Team. Fragen Sie Svea! | Thank you, but I prefer working in the team. Ask Svea! | team svea+3 | Svea? Daran habe ich noch gar nicht gedacht. Erzählen Sie! | Svea? I hadn't even thought of that. Tell me more!
+)
+( ruf<70
+wolke: Svea übernimmt die Firma. Ich weiß, dass Sie auch gern gefragt worden wären. | Svea is taking over the company. I know that you would have liked to be asked, too.
+)
+( team
+? Wie empfiehlst du Svea? | How do you recommend Svea? | Sie hat nicht nur Ideen, sondern hört auch zu. | Sie hat zwar Ideen, aber sie hört nicht zu. | Sie hat weder Ideen, noch hört sie zu.
+)
+bild room 🌂 🫖 | petersen
+petersen: Egal, wer hier der Chef ist: Den Tee mache ich. Und wir beide sollten endlich du sagen. Ich bin Uwe. | It doesn't matter who's the boss here: I make the tea. And the two of us should finally say du. I'm Uwe.
+
+folge besuch_buero | 🌂 | Die alten Kollegen | The old colleagues
+bild room 🌂 🫖 | jannis
+jannis: Lange nicht gesehen! Ich leite jetzt die Abteilung. Und ich lese immer noch jede Zahl dreimal. | Long time no see! I run the department now. And I still read every number three times.
+bild room 🌂 🎨 | svea
+svea: Uwes Zeichnungen hängen jetzt im Museum. Gleich am Eingang, die erste links. | Uwe's drawings are in the museum now. Right at the entrance, the first on the left.
+? Wessen Zeichnungen hängen im Museum? | Whose drawings are in the museum? | die Zeichnungen von Uwe | die Zeichnungen von Svea | die Zeichnungen von Jannis
+*: Ihr geht zusammen hinaus. Der Himmel ist blau, aber alle vier haben einen Schirm dabei. | You go out together. The sky is blue, but all four of you have an umbrella with you.
+! Was fragst du? | What do you ask?
+- Geht das Fenster im Büro inzwischen zu? | Does the window in the office close by now? | | Nein. Und jetzt darf es auch keiner mehr reparieren. | No. And now nobody is allowed to repair it any more.
+- Wer hat Lust auf einen Tee? | Who fancies a cup of tea? | | Leute, die Tee trinken, sind mir gleich sympathisch. Das hat Uwe immer gesagt. | I like people who drink tea straight away. That's what Uwe always said.
+
+# who | message | English | what it is about: right | wrong | wrong | the answer: right | wrong | wrong
+mail
+kunde | Guten Tag, unsere Schirme sind leider noch nicht angekommen. Könnten Sie bitte nachsehen? | Hello, I'm afraid our umbrellas haven't arrived yet. Could you please check? | Die Schirme sind noch nicht da. | Die Schirme sind nicht schön genug. | Die Schirme sind schon wieder weg. | Das tut mir leid. Ich sehe sofort nach und melde mich heute noch. | Das tut mir leid. Ich sehe nächstes Jahr nach und melde mich dann. | Hi, wird schon noch kommen, keine Panik!
+svea | Können wir die Besprechung auf Freitag verschieben? Ich muss morgen zum Zahnarzt. | Can we move the meeting to Friday? I have to go to the dentist tomorrow. | Sie braucht einen anderen Termin. | Sie braucht einen anderen Raum. | Sie braucht einen anderen Zahnarzt. | Klar, dann am Freitag. Alles Gute beim Zahnarzt! | Klar, dann am Freitag. Viel Spaß beim Zahnarzt! | Sehr geehrte Frau Svea, wir haben Ihre Nachricht erhalten.
+wolke | Ihr Bericht ist sehr klar. Nur das Bild auf Seite drei ist zu klein. Bitte machen Sie es größer. | Your report is very clear. Only the picture on page three is too small. Please make it bigger. | Ein Bild soll größer werden. | Ein Bild soll kleiner werden. | Ein Bild soll weg. | Gern, ich ändere es und schicke Ihnen den Bericht noch einmal. | Gern, ich lasse es so und schicke Ihnen den Bericht noch einmal. | Nö, mach das doch selbst!
+jannis | Entschuldige die Störung: Der Drucker ist wieder kaputt, und ich traue mich nicht, ihn anzufassen. | Sorry to bother you: the printer is broken again, and I don't dare touch it. | Er braucht Hilfe mit dem Drucker. | Er braucht einen neuen Drucker. | Er hat den Drucker schon repariert. | Kein Problem, ich komme in fünf Minuten zu dir. | Kein Problem, ich komme in fünf Monaten zu dir. | Sehr geehrter Herr Jannis, bitte füllen Sie ein Formular aus.
+kunde | Wir waren mit den Schirmen sehr zufrieden und möchten noch einmal 300 kaufen. Können Sie uns beim Preis entgegenkommen? | We were very happy with the umbrellas and would like to buy another 300. Could you meet us halfway on the price? | Der Kunde möchte weniger bezahlen. | Der Kunde möchte weniger Schirme. | Der Kunde möchte sein Geld zurück. | Vielen Dank! Bei 300 Stück bekommen Sie zehn Prozent Rabatt. | Vielen Dank! Bei 300 Stück bezahlen Sie zehn Prozent mehr. | Nein, und fragen Sie bitte nicht noch einmal.
+petersen | Haben Sie den Schlüssel zum blauen Schrank? Ich suche ihn schon den ganzen Vormittag. | Do you have the key to the blue cupboard? I've been looking for it all morning. | Er sucht einen Schlüssel. | Er sucht einen Schrank. | Er hat einen Schlüssel gefunden. | Entschuldigung, der ist bei mir. Ich bringe ihn Ihnen sofort. | Entschuldigung, der ist bei mir. Ich behalte ihn noch. | Hey Uwe, rate mal, wer ihn hat!
+wolke | Nächste Woche bin ich auf Geschäftsreise. Fragen Sie bitte Svea, wenn etwas ist. In dringenden Fällen können Sie mich anrufen. | I'm away on business next week. Please ask Svea if there is anything. In urgent cases you can phone me. | Nächste Woche ist sie nicht im Büro. | Nächste Woche ist sie wieder im Büro. | Nächste Woche ist Svea nicht im Büro. | Vielen Dank für die Information. Gute Reise! | Vielen Dank für die Information. Gute Besserung! | Alles klar, bring mir was mit!
+svea | Mahlzeit! Unten hat ein neues Lokal aufgemacht. Kommst du mit? | Enjoy your lunch break! A new place has opened downstairs. Are you coming? | Sie möchte mit dir essen gehen. | Sie möchte ein Lokal aufmachen. | Sie möchte allein essen gehen. | Gern! Um zwölf unten an der Tür? | Gern! Ich habe schon gegessen. | Sehr geehrte Damen und Herren, vielen Dank für Ihre Einladung.
+kunde | Fünf der gelieferten Schirme lassen sich nicht öffnen. Wir sind enttäuscht. | Five of the umbrellas you delivered won't open. We are disappointed. | Einige Schirme sind kaputt. | Einige Schirme fehlen. | Alle Schirme sind kaputt. | Das tut uns sehr leid. Sie bekommen kostenlos fünf neue. | Das tut uns sehr leid. Bitte kaufen Sie fünf neue. | Fünf sind doch nicht viel. Seien Sie froh!
+jannis | Meine Ausbildung ist im Juli zu Ende. Würdest du mir eine Empfehlung schreiben? | My training ends in July. Would you write me a reference? | Er bittet dich um einen Text. | Er bittet dich um Geld. | Er bittet dich um eine Ausbildung. | Sehr gern! Du hast gut gearbeitet. Du bekommst sie am Freitag. | Sehr gern! Du hast schlecht gearbeitet. Du bekommst sie am Freitag. | Sehr geehrter Bewerber, leider ist die Stelle schon besetzt.
+petersen | Die Kaffeekasse ist leer, aber die Kanne auch. Da stimmt etwas nicht. Wissen Sie mehr? | The coffee kitty is empty, but so is the pot. Something isn't right there. Do you know more? | Jemand hat Kaffee getrunken und nicht bezahlt. | Jemand hat Kaffee gekocht und nicht getrunken. | Jemand hat bezahlt und keinen Kaffee bekommen. | Das war ich, Entschuldigung! Ich lege gleich zwei Euro hinein. | Das war ich, Entschuldigung! Ich nehme gleich zwei Euro heraus. | Sorry, Uwe, keine Ahnung, frag jemand anderen!
+wolke | Am Freitag wird die Kollegin aus dem Lager fünfzig. Sammeln Sie bitte für ein Geschenk, aber so, dass sie nichts merkt. | On Friday our colleague from the warehouse turns fifty. Please collect for a present, but so that she doesn't notice. | Das Geschenk soll eine Überraschung sein. | Das Geschenk soll fünfzig Euro kosten. | Das Geschenk soll im Lager stehen. | Mache ich gern. Ich gebe allen heimlich Bescheid. | Mache ich gern. Ich frage sie gleich, was sie möchte. | Echt? Schon so alt?
+
+glossary
+der Arbeitstag, Arbeitstage | day at work
+der Bewerber, Bewerber | applicant
+die Empfehlung, Empfehlungen | recommendation, reference
+das Festival, Festivals | festival
+der Fall, Fälle | case
+das Geburtstagskind, Geburtstagskinder | birthday boy or girl
+die Geschäftsreise, Geschäftsreisen | business trip
+Hi | hi
+Jannis | a name
+Svea | a name | Sveas
+Uwe | a name | Uwes
+Petersens | Petersen's
+die Kaffeekasse, Kaffeekassen | coffee kitty
+die Kanne, Kannen | pot, jug
+die Konkurrenz | competition, the competitors
+das Lager, Lager | warehouse, store
+der Lieferschein, Lieferscheine | delivery note
+der Lkw, Lkws | lorry, truck
+Nö | nope
+die Panik | panic
+der Rabatt, Rabatte | discount
+der Sonnenschirm, Sonnenschirme | parasol
+Sorry | sorry
+die Störung, Störungen | disturbance, interruption
+wessen | whose
+aus·laden | to unload
+beschließen | to decide | beschließt, beschloss, beschlossen
+ein·setzen | to put in, to insert
+entgegen·kommen | to meet halfway, to come towards | kommt entgegen, kam entgegen, entgegengekommen
+erhalten | to receive | erhält, erhielt, erhalten
+geliefert | delivered
+nach·sehen | to check, to look up | sieht nach, sah nach, nachgesehen
+sympathisch | likeable
+trauen | to trust; sich trauen: to dare
+unordentlich | untidy
+vormittags | in the mornings
