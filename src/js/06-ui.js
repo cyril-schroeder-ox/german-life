@@ -60,7 +60,7 @@ $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(a
 $('leave').addEventListener('click',()=>answer('leave'));
 /* After a right answer its line is heard, and the scene goes on when it has been said. With the sound off it stays for a moment if something new
    can be read, otherwise it goes on at once. A tap anywhere but on a word, EN or a speaker goes on, as do space, enter and the right arrow. */
-const after=s=>{VOICE.after=1;if(!PACE||G.mute||!s)return;VOICE.soon=1;setTimeout(()=>{if(!VOICE.soon)return;VOICE.soon=0;speak(s)},150)};
+const after=s=>{VOICE.after=1;if(s)window.HEARD?.(s);if(!PACE||G.mute||!s)return;VOICE.soon=1;setTimeout(()=>{if(!VOICE.soon)return;VOICE.soon=0;speak(s)},150)};
 const stay=(least=0)=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{let left=Math.max(least,350)*PACE,more=0;const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),
  id=setInterval(()=>{if($('pop').classList.contains('on'))return;if((VOICE.soon||VOICE.on)&&VOICE.after&&more++<300){left=Math.max(left,250*PACE);return}if((left-=50)<=0)go()},50);
  askRes={rows:[],pick:go,next:go,write:go,hold:()=>{VOICE.after=1;more=0;left=Math.max(left,1500*PACE)},tap:performance.now()+250,leave:()=>end(rej)(LEFT)}});

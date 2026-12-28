@@ -173,3 +173,4 @@ body:not(.stickr) #stick{right:auto;left:14px}body.stickr #dock{bottom:calc(92px
 .stem td{padding-right:4px}.stem .blank.sm{min-width:0;width:44px}
 .sbar .ens{margin:0;flex:1}.mid>.sbar .ens{flex:0 1 auto}.ohr{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--mute)}.ohr svg{width:22px;height:22px}.pics:not(.words) .tile:has(.ohr){position:relative}.pics:not(.words) .ohr{position:absolute;right:9px;bottom:7px}.ohr{padding:6px 10px;margin:-6px -10px;min-width:44px}.opts .tile:has(.ohr){display:flex;align-items:center;justify-content:space-between;gap:10px}.ohr small{font-size:15px}.chosen{display:flex;align-items:center;gap:8px;color:var(--bad);border-top:1px solid var(--line);padding-top:8px}.chosen .cr{flex:1;border:0}.close-up .low .chosen{display:none}
 .hears{margin-top:8px}#task small+.hears{margin-top:9px}
+.eng9 .tile{padding:7px 14px;min-height:0}

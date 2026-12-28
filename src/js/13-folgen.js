@@ -7,7 +7,7 @@ const satz=k=>any(DATA.satz[k]);   // [German, English]
 const BERUF={cafe:{pic:'☕',de:W('Mein Café'),en:'My café',new:()=>({...CAFE.neu(),name:''}),wall:'#f3dcb0',roof:'#8a4030',col:'#2f5d3a'},
  arzt:{pic:'🩺',de:W('Die Arztpraxis'),en:'The practice',new:()=>({ruf:50,meryem:0,mia:0,fiete:0,name:'Praxis'}),wall:'#dfeaec',roof:'#7a5140',col:'#4f8a93'},
  schule:{pic:'🍎',de:W('Die Schule'),en:'The school',new:()=>({ruf:50,ben:0,lotte:0,karim:0,name:'Schule'}),wall:'#e8dcae',roof:'#a5502c',col:'#5d7a3a'},
- zeitung:{pic:'📰',de:W('Die Zeitung'),en:'The newspaper'},bau:{pic:'📐',de:W('Das Architekturbüro'),en:'The architects'},buero:{pic:'🏢',de:W('Das Büro'),en:'The office'}};
+ zeitung:{pic:'📰',de:W('Die Zeitung'),en:'The newspaper',new:()=>({ruf:50,wand:[],urteil:'',name:'Zeitung'}),wall:'#e6e2d6',roof:'#4a5560',col:'#2b5d6b'},bau:{pic:'📐',de:W('Das Architekturbüro'),en:'The architects'},buero:{pic:'🏢',de:W('Das Büro'),en:'The office'}};
 /* Jobs one can take: those with a story, and the office. Best liked in the taster days first, the subject studied at the top. */
 const berufe=()=>Object.keys(BERUF).filter(k=>k=='buero'||serie(k).length),beliebt=L=>L.map((k,i)=>[(G.fach==k?-9:0)-(G.mag?.[k]||0)+i/10,k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),herzen=k=>G.mag?.[k]>0?` <s>${'♥'.repeat(G.mag[k])}</s>`:'';
 const JOBSTAGES=['karriere','liebe','eltern'],jobStory=()=>G.job&&serie(G.job.k);
@@ -28,7 +28,7 @@ async function spieleFolge(F,S){tierN=S.n!=null&&S.coat?S.n:'';let good=0,of=0,d
  }await flush();return of?good/of:1}
 /* As a game of its own an episode changes nothing in the story. */
 PLAY.folge=async k=>{const F=FOLGE[k],c=k.replace(/\d+$/,''),S=c=='tier'?structuredClone(G.pet?.coat?G.pet:PROBETIER()):G.job?.k==c?structuredClone(G.job):{k:c,f:{},...(BERUF[c]?.new?.()||{}),...SPIELPROBE[c]};if(S.k=='cafe'&&!S.karte.length)Object.assign(S,SPIELPROBE.cafe);art('room',null,{e:[F.pic]});return spieleFolge(F,S)};
-const SPIELPROBE={probe:{mag:0},cafe:{karte:['kaffee','kuchen','limo','suppe','brot'],team:['clara'],name:'Kaffeeklatsch'}};
+const SPIELPROBE={zeitung:{wand:['konto','unterschrift','auto','bruder','licht','schulden','papierkorb','hotel','fahrkarte'],urteil:'beweis'},besuch_zeitung:{f:{},urteil:'beweis'},probe:{mag:0},cafe:{karte:['kaffee','kuchen','limo','suppe','brot'],team:['clara'],name:'Kaffeeklatsch'}};
 /* The next episode in the story itself. */
 async function jobFolge(){const L=jobStory(),F=L[G.job.n];if(!F)return;const S=structuredClone(G.job),whole=await kapitel(F,`${G.job.n+1} / ${L.length}`,S,()=>Object.assign(G.job,S,{n:S.n+1,d:G.d}));if(whole){useStreet();if(G.req?.k=='job'){G.req=null;hud()}}planSoon();return whole}
 /* One episode as a scene; what it changes is kept only when it was played to its end. */

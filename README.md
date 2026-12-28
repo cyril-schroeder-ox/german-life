@@ -53,6 +53,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `44-lesen`, `45-klemme`, `46-eigen` | longer texts with questions on the whole, conversations when something goes wrong, things to say in one's own words; the format stands at the top of each. Code: `16-lesen.js` |
 | `47-wendung` | everyday expressions, sayings and phrases that help when nothing was understood, by stage: sentence with a [gap], meaning, three answers, a situation and its English, a note, the group. Code: `17-wendung.js` |
 | `48-beruf` | careers: six taster days for teenagers, the direction at university, the choice of a job, doctor and teacher (eight episodes and a visit in retirement each), patients, exercise books and lessons; format in `13-folgen.js`, the reusable parts in `13d-beruf.js` |
+| `49-zeitung` | the journalist: ten episodes with one big case, clues, letters to compare, headlines and rumours; its parts in `13e-zeitung.js` |
 | (no text file) | hands-free review of words and expressions, by ear only: `18-frei.js`. Its English questions and meanings are recorded too, as `E:` texts. |
 | `40-spiele` | games shared with 人生: group chats (`gruppe`), announcements (`ansage`, `{}` stands for the part that changes), textbook and spoken German (`umgang`), the flea market, phone apps (`app`), errands (`ausflug`), love letters (`brief`), a day alone (`tag`); each heading has a comment with its columns |
 | `31-touren` | tours of the countries and regions where German is spoken: facts, local words (written, or only spoken), situations, questions |

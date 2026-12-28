@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],krank:[],heft:[],erklaer:[],klasse:[],satz:{},gast:[],antwort:[],muster:[],wendung:[],text:[],klemme:[],eigen:[],tier:[],bedarf:[],befehl:[],versteck:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],krank:[],heft:[],erklaer:[],klasse:[],hinweis:[],zettel:[],meldung:[],geruecht:[],satz:{},gast:[],antwort:[],muster:[],wendung:[],text:[],klemme:[],eigen:[],tier:[],bedarf:[],befehl:[],versteck:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -71,6 +71,10 @@ export function readContent(dir){
   /* The doctor's and the teacher's work, 48-beruf.txt. */
   if(l.startsWith('krankheit ')){const [n,en,m,z,h]=need(cut(l.slice(10)),5),O={w:wordKey(n),de:n,en,m,n:+z,h,a:{}};C.krank.push(O);add=a=>{need(a,3);O.a[a[0]]=a.slice(1)};continue}
   if(l=='heft'){add=a=>{const m=/\[(.+)>(.+)\]/.exec(a[0]);need(a,2);C.heft.push({s:a[0].replace(/\[(.+)>(.+)\]/,'$2'),bad:m?m[1]:'',i:m?a[0].slice(0,m.index).split(' ').length-1:-1,en:a[1],why:a[2]||''})};continue}
+  if(cmd=='hinweis'){need(R,3);C.hinweis.push({k:key,de:R[0],en:R[1],who:R[2],art:R[3]||'',stark:R[4]=='stark'?1:0});add=null;continue}
+  if(cmd=='zettel'){C.zettel.push([key,...need(R,2)]);add=null;continue}
+  if(l=='meldung'){add=a=>C.meldung.push(need(a,5));continue}
+  if(l=='geruecht'){add=a=>C.geruecht.push(need(a,4));continue}
   if(l=='erklaer'){add=a=>C.erklaer.push(need(a,3));continue}
   if(l=='klasse'){add=a=>C.klasse.push(need(a,6));continue}
   if(l=='umgang'){add=a=>C.umgang.push(need(a,6));continue}
