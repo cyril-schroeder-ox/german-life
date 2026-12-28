@@ -2,7 +2,7 @@
    A country where German is spoken: arrival, the local words beside those of Germany, what people do there, and questions about it. */
 const TOUR=k=>DATA.tour.find(x=>x.k==k);
 /* A situation: what do you do? The reason follows every answer. */
-async function manner(x){art('manners',null,x.pic);ANS=x.a[0];const a=await ask(talk('',x.de,x.en),shuffle(x.a).map(s=>[de(s),s]),{cls:'all'}),ok=a==x.a[0];if(ok){used(x.de);used(a)}await mark(ok);await tell(`<div class="say on"><p>${ok?'✓':'✗'} ${de(x.a[0])}</p></div><p class="why">${mixed(t(x.why))}</p>`,t('Next'));return ok}
+async function manner(x){art('manners',null,x.pic);ANS=x.a[0];const a=await ask(talk('',x.de,x.en),shuffle(x.a).map(s=>[de(s),s]),{cls:'all'}),ok=a==x.a[0];if(ok){used(x.de);used(a)}await mark(ok,'',500);await tell(`<div class="say on"><p>${ok?'✓':'✗'} ${de(x.a[0])}</p></div><p class="why">${mixed(t(x.why))}</p>`,t('Next'));return ok}
 Object.assign(PLAY,{
  knigge:k=>series(shuffle(DATA.custom.find(c=>c.k==k).L).slice(0,5),manner),
  async tour(k){const T=TOUR(k),show=()=>art('tour',null,T),W1=shuffle(T.w).slice(0,T.w.length>8?9:6);show();

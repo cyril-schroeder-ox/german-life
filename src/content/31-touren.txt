@@ -65,9 +65,9 @@ say | Hoi und willkommen in Liechtenstein! | Hi and welcome to Liechtenstein!
 + Es hat rund vierzigtausend Einwohner. Die Hauptstadt ist Vaduz. | It has about forty thousand inhabitants. The capital is Vaduz.
 + Im Schloss über der Stadt wohnt die Familie des Fürsten. | The prince's family lives in the castle above the town.
 + Das Land hat keinen Flughafen und seit 1868 keine Armee. | The country has no airport, and no army since 1868.
-? Wer wohnt im Schloss? | Who lives in the castle? | die Familie des Fürsten | ein König | niemand
+? Wer wohnt im Schloss? | Who lives in the castle? | die Familie des Fürsten | die Familie des Königs | die Gäste des Fürsten
 ? Was hat Liechtenstein nicht? | What does Liechtenstein not have? | einen Flughafen | Berge | eine Hauptstadt
-? Wo liegt Liechtenstein? | Where is Liechtenstein? | zwischen Österreich und der Schweiz | zwischen Berlin und Hamburg | am Meer
+? Wo liegt Liechtenstein? | Where is Liechtenstein? | zwischen Österreich und der Schweiz | zwischen Österreich und Italien | zwischen Deutschland und der Schweiz
 w die Käsknöpfle, pl | die Käsespätzle | small dumplings with cheese | 🧀
 w der Ribel, - | ein Gericht aus Mais | dish made of maize flour | 🌽
 w der Landtag, Landtage | das Parlament | parliament | 🏛️
@@ -88,7 +88,7 @@ say | Moien und willkommen in Luxemburg! | Hello and welcome to Luxembourg!
 + Busse und Bahnen sind seit 2020 umsonst. | Buses and trains have been free since 2020.
 + Fast die Hälfte der Einwohner kommt aus anderen Ländern. | Almost half of the inhabitants come from other countries.
 ? Was kostet eine Fahrt mit dem Bus? | What does a bus ride cost? | nichts | zwei Euro | zehn Euro
-? Welche Sprachen spricht man dort? | Which languages are spoken there? | Luxemburgisch, Französisch und Deutsch | nur Englisch | Italienisch und Polnisch
+? Welche Sprachen spricht man dort? | Which languages are spoken there? | Luxemburgisch, Französisch und Deutsch | Luxemburgisch, Italienisch und Deutsch | Luxemburgisch, Französisch und Polnisch
 ? Was ist Luxemburg? | What is Luxembourg? | ein Großherzogtum | ein Bundesland | eine Insel
 d Moien! | Hallo! | hello, at any time of day | 👋
 d Äddi! | Tschüss! | bye | 🚶
@@ -134,7 +134,7 @@ say | Griaß di und willkommen in Südtirol! | Hi and welcome to South Tyrol!
 + Rund zwei Drittel der Menschen sprechen Deutsch, die anderen Italienisch oder Ladinisch. | About two thirds of the people speak German, the others Italian or Ladin.
 + Im Museum in Bozen liegt Ötzi, der Mann aus dem Eis. Er ist über fünftausend Jahre alt. | In the museum in Bozen lies Ötzi, the man from the ice. He is over five thousand years old.
 ? In welchem Land liegt Südtirol? | Which country is South Tyrol in? | in Italien | in Österreich | in der Schweiz
-? Wer ist Ötzi? | Who is Ötzi? | ein Mann aus dem Eis | der Bürgermeister von Bozen | ein Hund
+? Wer ist Ötzi? | Who is Ötzi? | ein Mann aus dem Eis | ein Mann aus dem Schnee | ein Hund aus dem Eis
 ? Welche drei Sprachen hört man? | Which three languages do you hear? | Deutsch, Italienisch und Ladinisch | Deutsch, Polnisch und Türkisch | nur Deutsch
 w der Hydrauliker, Hydrauliker | der Klempner | plumber | 🔧
 w die Identitätskarte, Identitätskarten | der Personalausweis | identity card | 🪪

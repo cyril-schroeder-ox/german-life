@@ -22,7 +22,7 @@ async function write(top,right,{also=[],why='',strict,first='',text}={}){const F
  let v;try{v=await new Promise((res,rej)=>{askRes={rows:[],write:res,pick(){},next(){},leave:()=>rej(LEFT)}})}catch(e){F.hidden=true;roomForKeys();throw e}
  if(v===null){F.hidden=true;roomForKeys();return null}
  const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];
- if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);await wait(n<2?1500:550);return true}
+ if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);await stay(readTime(B.innerText)+(n<2?900:0));return true}
  F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
 /* Written when it is time for that, otherwise tapped. */
 async function writeOr(k,f,w,tap){if(canWrite(k)&&writes(f)){const r=await w();if(r!==null)return r;enOpen=''}return tap()}
@@ -51,4 +51,4 @@ async function verbForm(k,f){const [pre,...v]=DICT[k].v,b=k.slice(pre.length),st
   why=line(one('er',`<b>${right}</b>`),'sm')+rowOf(k)+(s?`<p class="hint">${rich((/^(sein|bleiben|zurückbleiben|passieren)$/.test(k)?'This one takes _sein_: learn it by heart.':'Another place or another state: _sein_.'))}</p>`:'')}
  else if(f=='s'){right=v[6];L=three(right,[st+'te',v[2],v[7],st+'t','ge'+st+'t',b]);top=line(one('er','<span class="blank sm"></span>'+end),'sm')+`<p class="hint mid">${wordHTML(k)} · ${t('in a story')}</p><div class="mid">${enBtn(mean1(k),'',1)}</div>`;why=line(one('er',`<b>${esc(right)}</b>${end}`),'sm')+rowOf(k)}
  else{const i=+f[1],s=v[3].replace(/e?n$/,'');right=v[i];L=three(right,[...v.slice(0,5),s+'t',s+'st',s+'e',b]);top=line(one(WEN[i],'<span class="blank sm"></span>'+end),'sm')+verbCue(k);why=line(one(WEN[i],`<b>${esc(right)}</b>${end}`),'sm')+`<div class="cs">${rowOf(k)}</div>`}
- return verbDone(k,f,await writeOr(k,1.2,()=>write(top,right,{why,strict:1,also}),()=>pick(top,right,L,{...opt,why})))}
+ return verbDone(k,f,await writeOr(k,1.2,()=>write(top,right,{why,strict:1,also}),()=>pick(top,right,L,{...opt,why,met:1})))}

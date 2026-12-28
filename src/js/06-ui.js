@@ -42,12 +42,21 @@ async function scene(fn){closeAll();paused++;path=[];arrive=null;$('scene').clas
 function art(...a){curArt=a;paintArt()}
 function talk(who,s,en){const n=WHO[who];return `<div class="say">${n?`<small>${esc(n)}</small>`:''}<p>${de(s)}</p>${en?enBtn(en,s):''}</div>`}
 /* rows: [html, value, 'tile' or nothing]. Resolves with the value. */
-function ask(top,rows,{bar='',cls='',tail='',leave=true}={}){if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=0;hud();
+let testing=false;   // the level check asks for words on purpose that may be new
+/* Answers hold only words that were seen before: new ones are shown first, with what they mean. */
+const meet=L=>{for(const k of L){if(!LEARN.has(k))G.seen[k]=1;met(k)}return L.length?tell(`<h2 class="mid">${t('New words')}</h2>${wordList(L)}`,t('Next')):Promise.resolve()};
+function ask(top,rows,o={}){const {bar='',cls='',tail='',leave=true}=o,fresh=testing||o.met?[]:unseenIn(rows);if(fresh.length){const en=enOpen;return meet(fresh).then(()=>{enOpen=en;return ask(top,rows,{...o,met:1})})}
+ if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=o.end?1e5:0;hud();
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
-$('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-next]'))answer('next')});
+$('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(askRes?.tap)return;if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
+/* A right answer stays for as long as it takes to read, longer for a longer text, and as long as a word is open. A tap goes on at once, but not the one that gave the answer. */
+const readTime=(s='')=>clamp(1100+42*s.trim().length,1300,4200);
+const answered=()=>[...document.querySelectorAll('#body .say p,#body .line,#body .hit')].map(e=>e.innerText).join(' ').replace(/\s+/g,' ');
+const stay=(ms=readTime(answered()))=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{let left=ms*PACE;const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),id=setInterval(()=>{if(!$('pop').classList.contains('on')&&(left-=50)<=0)go()},50);askRes={rows:[],pick:go,next:go,write:go,tap:performance.now()+250,leave:()=>end(rej)(LEFT)}});
+for(const id of ['body','art'])$(id).addEventListener('click',e=>{if(askRes?.tap<performance.now()&&!e.target.closest('.en,.ic,.z'))answer('next')});
 /* A picture to tap: hit(x,y,W,H) gives the name of what is there. */
 let artHit=null;
 function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}

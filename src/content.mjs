@@ -26,7 +26,7 @@ export function readContent(dir){
   if(cmd=='bau'&&key&&rest==null&&!l.includes('|')){const L=C.bau[key]=[];add=a=>{need(a,3);const end=/[.!?]$/.exec(a[0])?.[0];if(!end)fail('no full stop');const P=a[0].slice(0,-1).split(' /').map(x=>x.trim()).map(x=>x[0]=='*'?{t:x.slice(1,-1),v:1}:x[0]==','?{t:x.slice(1).trim(),tail:1}:{t:x});if(!P[1].v||P[0].v)fail('the verb must be second');L.push({P,end,cue:a[1],en:a[2]})};continue}
   if(cmd=='dialog'&&key&&rest!=null){const D={k:key,pic:need(R,3)[0],who:R.slice(1,3),L:[],q:[]};C.dialog.push(D);add=a=>{if(a[0][0]=='?')D.q.push([a[0].slice(1).trim(),...need(a,5).slice(1)]);else{if(!/^[♀♂]/.test(a[0]))fail('♀, ♂ or ? expected');D.L.push([a[0].replace(/^(.) /,'$1'),need(a,2)[1]])}};continue}
   if(l.startsWith('ort ')){const [k,pic]=need(cut(l.slice(4)),2),O={k,pic,L:[]};C.schatz.push(O);add=a=>O.L.push(need(a,2));continue}
-  if(cmd=='akzent'&&key){const O={k:key,de:R[0],at:need(R,2)[1].split(' ').map(Number),L:[]};C.akzent.push(O);add=a=>O.L.push(need(a,4));continue}
+  if(cmd=='akzent'&&key){const O={k:key,de:R[0],at:need(R,2)[1].split(' ').map(Number),L:[]};C.akzent.push(O);add=a=>O.L.push(need(a,7));continue}
   if(cmd=='saga'){const K={pic:need(R,3)[0],de:R[1],en:R[2],P:[]};C.saga.push(K);add=a=>K.P.push(need(a,3));continue}
   if(l=='affix'||l=='prefix'){const O=C[l];add=a=>{O[need(a,2)[0]]=a[1]};continue}
   if(l=='ganz'){add=a=>C.ganz.push(...a[0].split(' '));continue}

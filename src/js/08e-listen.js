@@ -15,7 +15,7 @@ const showHeard=()=>{const h=document.querySelector('#body .hear');if(!h)return 
 const talkBaby=(w,...a)=>!G.sk[w]?.ok||Math.random()<.4?talkEar(...a):(sayNow(a[1]),talk(...a));
 /* Prices to hear: 45 and 54 sound alike to a beginner. */
 const PRICES=[1,2,3,7,12].flatMap(e=>[45,54,23,32,67,76,89,98,50,20].map(c=>e+c/100)),swapped=n=>(n%10)*10+(n/10|0);
-const hearWord=k=>{const s=wordTxt(k),pic=DICT[k].pic&&poolFor(k).filter(x=>DICT[x].pic).length>2;sayNow(s);return askWord(k,earHTML(s,s),pic?three(k,poolFor(k).filter(x=>DICT[x].pic),x=>DICT[x].pic):three(k,poolFor(k)),pic?x=>picture(x,'pt'):wordHTML,pic?'pics':'pics words')};
+const hearWord=k=>{const s=wordTxt(k),pic=DICT[k].pic&&poolFor(k).filter(x=>DICT[x].pic).length>2;sayNow(s);return askWord(k,earHTML(s,s),pic?others(k,poolFor(k),x=>DICT[x].pic):others(k,poolFor(k)),pic?x=>picture(x,'pt'):wordHTML,pic?'pics':'pics words')};
 const HEAR={
  async word(k){const ok=await hearWord(k);if(ok)credit(k);else miss(k);return ok},
  async phrase(){const kind=any(['clock','price','number','cat','many','many']),q=(s,right,wrong,html,cls,why)=>{sayNow(s);return pick(earHTML(s,s),right,wrong,{html,cls,text:s,why:why||line(de(s),'sm')+`<div class="mid">${html(right)}</div>`})};
@@ -23,10 +23,10 @@ const HEAR={
   if(kind=='price'){const n=any(PRICES),c=Math.round(n*100)%100,e=n|0;return q(W('Das macht ')+eurDe(n)+'.',eur(n),three(eur(n),[eur(e+swapped(c)/100),eur(e+1+c/100),eur(e*10+c/100)]),x=>esc(x),'pics words')}
   if(kind=='number'){const n=21+rnd(79);return q(numDe(n),n,three(n,[swapped(n),n+10>99?n-10:n+10,n+1,n-1].filter(x=>x>9)),x=>String(x),'pics words')}
   if(kind=='cat'){const p=any(Object.keys(PREP));return q(W('Die Katze ist ')+PREP[p][0]+'.',p,three(p,Object.keys(PREP)),catSVG,'pics')}
-  const L=earWords().filter(k=>DICT[k].pic&&DICT[k].pl&&DICT[k].pl!=k&&!DICT[k].only),a=any(L.length>1?L:stageWords('baby').filter(k=>DICT[k].pic&&DICT[k].pl&&DICT[k].pl!=k)),b=any(poolFor(a).filter(k=>DICT[k].pl&&DICT[k].pic&&DICT[k].pic!=DICT[a].pic)),n=1+rnd(2),s=n>1?'die '+DICT[a].pl:wordTxt(a),face=([k,n])=>`<span class="pt mid">${DICT[k].pic.repeat(n)}</span>`,R=[a,n];return q(s,R,[[a,3-n],...(b?[[b,1],[b,2]]:[])],face,'pics',card(a))},
+  const L=earWords().filter(k=>DICT[k].pic&&DICT[k].pl&&DICT[k].pl!=k&&!DICT[k].only),a=any(L.length>1?L:stageWords('baby').filter(k=>DICT[k].pic&&DICT[k].pl&&DICT[k].pl!=k)),b=others(a,poolFor(a),x=>DICT[x].pic,x=>!!DICT[x].pl,1)[0],n=1+rnd(2),s=n>1?'die '+DICT[a].pl:wordTxt(a),face=([k,n])=>`<span class="pt mid">${DICT[k].pic.repeat(n)}</span>`,R=[a,n];return q(s,R,[[a,3-n],...(b?[[b,1],[b,2]]:[])],face,'pics',card(a))},
  async sentence(k){const [s,en]=DICT[k].ex,P=parseDe(s),hit=P.filter(x=>x.w==k),end=`<div class="say"><p>${de(s)}</p><span class="ens">${esc(t(en))}</span></div>`;sayNow(s);let ok;
-  if(hit.length==1&&hit[0].t==k&&(Math.random()<.5||!DICT[k].pic)){const top=earHTML(s)+`<div class="say"><p>${gapHTML(s,hit[0])}</p>${enBtn(en)}</div>`;ok=await writeOr(k,1,()=>write(top,k,{why:end}),()=>pick(top,k,three(k,poolFor(k).filter(x=>!P.some(y=>y.w==x))),{html:plain,cls:'pics words',why:end}))}
-  else ok=await pick(earHTML(s,s),k,three(k,poolFor(k).filter(x=>DICT[x].pic&&!P.some(y=>y.w==x)),x=>DICT[x].pic),{html:x=>picture(x,'pt'),cls:'pics',why:end});
+  if(hit.length==1&&hit[0].t==k&&(Math.random()<.5||!DICT[k].pic)){const top=earHTML(s)+`<div class="say"><p>${gapHTML(s,hit[0])}</p>${enBtn(en)}</div>`;ok=await writeOr(k,1,()=>write(top,k,{why:end}),()=>pick(top,k,others(k,poolFor(k),x=>x,x=>!P.some(y=>y.w==x)),{html:plain,cls:'pics words',why:end}))}
+  else ok=await pick(earHTML(s,s),k,others(k,poolFor(k),x=>DICT[x].pic,x=>!P.some(y=>y.w==x)),{html:x=>picture(x,'pt'),cls:'pics',why:end});
   if(ok)used(s);else miss(k);return ok},
  async dialog(D){const back=curArt,pair=on=>art('pair',null,{...D,on}),line1=([s],i)=>`<button class="ic who${s[0]=='♀'?'f':'m'}" data-say="${esc(s)}" aria-label="${t('Listen')} ${i+1}">${I.spk}</button>`,all=D.L.map(x=>x[0].slice(1)).join(' ');pair();
   const run=async()=>{let n;for(const [s] of D.L){if(n&&n!=VOICE.turn)return;pair(s[0]);const p=speak(s);n=VOICE.turn;await p;if(n!=VOICE.turn)return;await wait(250)}pair()};playDialog=run;
