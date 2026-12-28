@@ -30,7 +30,7 @@ function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.
 
 /* ---------- learning rounds ---------- */
 const picture=(k,c='pic')=>DICT[k].pic?`<span class="${c}">${DICT[k].pic}</span>`:'';
-const card=k=>`<div class="reveal">${picture(k)}<b data-w="${esc(k)}" class="z">${wordHTML(k)}</b><button class="ic" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button><p>${esc(mean(k))}</p>${DICT[k].pl?`<p class="mute de">die ${esc(DICT[k].pl)}</p>`:''}</div>`;
+const card=k=>`<div class="reveal">${picture(k)}<b data-w="${esc(k)}" class="z">${markedHTML(k)}</b><button class="ic" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button><p>${esc(mean(k))}</p>${DICT[k].pl?`<p class="mute de">die ${esc(DICT[k].pl)}</p>`:''}</div>`;
 const line=(s,cls='')=>`<div class="line ${cls}">${s}</div>`;
 async function intro(k){met(k);sayNow(wordTxt(k));newWord(k);await tell(card(k)+`<div class="say"><p>${de(DICT[k].ex[0])}</p>${enBtn(DICT[k].ex[1],DICT[k].ex[0])}</div>`)}
 /* Every word until it was right once; a missed one comes back after two others. */
@@ -61,7 +61,7 @@ const GEN={der:'der',die:'die',das:'das'};
 const askArticle=async k=>{await teach('gender');ANS=DICT[k].g;const a=await ask(line(`<span class="blank sm"></span> ${soft(k)}`)+picture(k,'pic sm mid'),['der','die','das'].map(x=>[`<span class="g-${x}">${x}</span>`,x,'tile']),{cls:'by3 arts'});return mark(a==ANS,card(k)+ruleFor(k))};
 /* Endings that give the gender away. */
 const RULES=[[/(ung|heit|keit|schaft|tät|ion|ei|ik)$/,'die',"Words in -%1 are always die."],[/(chen|lein)$/,'das',"Words in -%1 are always das."],[/(um|ment)$/,'das',"Words in -%1 are nearly always das."],[/(ling|ismus|or)$/,'der',"Words in -%1 are always der."],[/(in)$/,'die',"Women and girls in a job or role end in -in and are die."],[/(e)$/,'die',"Most words in -e are die."]];
-const ruleFor=k=>{const h=halves(k);if(h&&DICT[h[1]].g==DICT[k].g)return `<p class="hint">${t('The last part decides:')} ${wordHTML(h[1])}</p>`;const r=RULES.find(r=>r[0].test(k)&&r[1]==DICT[k].g&&k.length>3);return r?`<p class="hint">${t(r[2],r[0].exec(k)[1])}</p>`:''};
+const ruleFor=k=>{const h=DICT[k].g&&partsOf(k)?.at(-1)[1];if(h&&DICT[h].g==DICT[k].g)return `<p class="hint">${t('The last part decides:')} ${wordHTML(h)}</p>`;const r=RULES.find(r=>r[0].test(k)&&r[1]==DICT[k].g&&k.length>3);return r?`<p class="hint">${t(r[2],r[0].exec(k)[1])}</p>`:''};
 const askPlural=async k=>{await teach('plural');const pl=DICT[k].pl,uml=s=>s.replace(/au(?=[^aouäöü]*$)|[aou](?=[^aouäöü]*$)/,m=>({a:'ä',o:'ö',u:'ü',au:'äu'})[m]),L=[...new Set([k,k+'e',k+'en',k+'n',k+'s',k+'er',uml(k),uml(k)+'e',uml(k)+'er'].filter(x=>x!=pl&&!/ee|een|enen|ss$|eer|sen$/.test(x.slice(-4))&&x!=k))];ANS=pl;
  const near=shuffle(L).sort((a,b)=>(/[äöü]/.test(b)==/[äöü]/.test(pl))-(/[äöü]/.test(a)==/[äöü]/.test(pl))).slice(0,3),top=line(`${wordHTML(k)}`)+`<div class="arrow">${picture(k,'pic sm mid')}${picture(k,'pic sm mid')}</div>`;if(canWrite(k)&&writes()){const r=await write(top+line(`<span class="de">die <span class="blank"></span></span>`,'sm'),pl,{also:['die '+pl],strict:1,why:card(k)});if(r!==null)return r;ANS=pl}const a=await ask(top,tiles(shuffle([pl,...near]),x=>plain('die '+x)),{cls:'pics words'});return mark(a==pl,card(k))};
 /* Which test comes next: recognising first, then recalling, then article, sentence and plural. */

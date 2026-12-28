@@ -40,6 +40,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `34-hoeren` | conversations: `dialog stage \| picture \| woman \| man`, lines with ♀ or ♂, questions with ? |
 | `35-saga` | the story: `saga \| picture \| title \| English`, then seven pages `pictures \| German \| English` |
 | `36-schatz` | treasure hunt: `ort place \| picture`, then `clue \| English` |
+| `38-teile` | what words are made of: endings, loose parts of verbs, and words with a dot between their parts, `Bröt(Brot)·chen` |
 | `37-akzent` | where people come from: `akzent key \| town \| longitude latitude`, then `what they say \| standard German \| English \| what gives it away` |
 | `26-riddles`, `27-cases` | riddles `word \| clue \| English …`, crime cases with suspects, clues and solution |
 | `28-year` | festivals: date, who says what, words, questions, note |

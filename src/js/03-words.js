@@ -21,22 +21,28 @@ const nomOf=k=>`${DICT[k].g} ${k}`,accOf=k=>DICT[k].only?`die ${k}`:`${ACC[DICT[
 const einAcc=k=>DICT[k].only||!DICT[k].pl?k:`${{der:'einen',die:'eine',das:'ein'}[DICT[k].g]} ${oblique(k)}`;
 
 /* ---------- word cards ---------- */
+const cap=s=>s[0].toUpperCase()+s.slice(1);
 /* Handschuh → Hand, Schuh: both halves must be entries. */
-const cap=s=>s[0].toUpperCase()+s.slice(1),NOSPLIT=new Set(['Freitag','Urlaub','Partner','Teppich','Garten','Anhang','Termin','Bruder','Besuch','Vertrag']);
-function halves(k){if(!DICT[k]?.g||k.length<7||NOSPLIT.has(k))return null;for(let i=3;i<=k.length-3;i++){const b=cap(k.slice(i));if(!DICT[b]?.g)continue;const h=k.slice(0,i);for(const c of [h,h.replace(/(es|s|en|n|e)$/,''),h+'e',h+'en',h.replace(/s$/,'en')])for(const x of [c,c.toLowerCase()]){const a=c.length>2&&lookup(x);if(a&&a[0]!='#'&&a!=k&&DICT[a])return [a,b]}}return null}
-const rowOf=k=>`<button class="cr" data-peek="${esc(k)}"><b>${wordHTML(k)}</b><i>${esc(mean1(k))}</i></button>`;
+function halves(k){if(!DICT[k]?.g||k.length<7)return null;for(let i=3;i<=k.length-3;i++){const b=cap(k.slice(i));if(!DICT[b]?.g)continue;const h=k.slice(0,i);for(const c of [h,h.replace(/(es|s|en|n|e)$/,''),h+'e',h+'en',h.replace(/s$/,'en')])for(const x of [c,c.toLowerCase()]){const a=c.length>2&&lookup(x);if(a&&a[0]!='#'&&a!=k&&DICT[a])return [a,b]}}return null}
+/* What a word is made of: [as written, its entry, or nothing and the English meaning, how an ending is listed]. Listed in 38-teile.txt, or found: nouns of two entries, and verbs with a loose part. */
+const partsOf=k=>{const L=DATA.teile[k],p=DICT[k]?.v?.[0];if(L)return L;if(DATA.ganz.includes(k))return null;if(p){const b=k.slice(p.length);return DICT[b]?[[p,'',DATA.prefix[p]],[b,b]]:null}const h=halves(k);if(!h)return null;const n=k.length-h[1].length;return [[k.slice(0,n),h[0]],[k.slice(n),h[1]]]};
+const partMean=([,w,en])=>w?mean1(w):t(en);
+/* The word with its parts marked: resting the mouse on one shows what it means. On a word card each part with an entry opens it. */
+const markedHTML=(k,open)=>{const P=k.length<23&&partsOf(k);return P?`<span class="de" lang="de">${art1(k)}${P.map(p=>`<span class="seg" data-tip="${esc((p[1]?wordTxt(p[1])+': ':'')+partMean(p))}" ${open&&p[1]?`data-peek="${esc(p[1])}"`:''}>${esc(p[0])}</span>`).join('')}</span>`:wordHTML(k)};
+/* Geburtstag: die Geburt + s, der Tag */
+const partRow=p=>{if(!p[1])return `<div class="cr"><b class="de" lang="de">${esc(p[3]||p[0])}</b><i>${esc(partMean(p))}</i></div>`;const link=p[0].toLowerCase().startsWith(p[1].toLowerCase())?p[0].slice(p[1].length):'';return rowOf(p[1],link&&`<small>+ ${esc(link)}</small>`)};
+const rowOf=(k,more='')=>`<button class="cr" data-peek="${esc(k)}"><b>${wordHTML(k)}${more}</b><i>${esc(mean1(k))}</i></button>`;
 const status=k=>{const s=G.sk[k];return !LEARN.has(k)&&!s?'':!s||!s.n&&!s.ok?t('New'):s.lv>=4?t('Known'):t('Learning')};
 const PRON=['ich','du','er/sie/es','wir','ihr','sie/Sie'];
 let trail=[],onCard=null;
 function cardHTML(k,form){const up=trail.at(-1),back=up?`<button class="cback" data-act="back">‹ ${esc(up)}</button>`:'';
  if(k[0]=='#')return `<div class="ctop">${back}</div><div class="ph"><b class="de">${esc(k.slice(1))}</b></div><div class="mean">${mean(k)}</div><button class="ic cx" data-act="shut" aria-label="${t('Close')}">${I.x}</button>`;
- const e=DICT[k],h=halves(k),v=e.v;let forms='';
+ const e=DICT[k],h=partsOf(k),v=e.v;let forms='';
  if(e.g&&!e.only)forms=`<table class="ft"><tr><td>${t('Subject')}</td><td>${qde(nomOf(k))}</td></tr><tr><td>${t('Object (accusative)')}</td><td>${qde(accOf(k))}</td></tr><tr><td>${t('Dative, after mit, in …')}</td><td>${qde(datOf(k))}</td></tr>${e.pl?`<tr><td>${t('Plural')}</td><td class="de">die ${esc(e.pl)}</td></tr>`:''}</table>`;
  else if(v){const [pre,...f]=v,end=pre?` … ${pre}`:'',R=e.ref?['mich','dich','sich','uns','euch','sich'].map(x=>' '+x):['','','','','',''];forms=`<table class="ft">${PRON.map((p,i)=>`<tr><td>${p}</td><td class="de">${esc(f[i]+R[i]+end)}</td></tr>`).join('')}<tr><td>${t('Past')}</td><td class="de">${f[8]?'ist':'hat'}${e.ref?' sich':''} ${esc(f[7])}</td></tr><tr><td>${t('Past in stories')}</td><td class="de">${esc(f[6]+end)}</td></tr></table>`}
  return `<div class="ctop">${back}<span class="tag">${status(k)}</span><button class="ic" data-act="say" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button>${e.pic?`<span class="cpic">${e.pic}</span>`:''}</div>
- <div class="ph"><b>${wordHTML(k)}</b></div>
- ${form&&form!=k&&form.toLowerCase()!=k.toLowerCase()?`<div class="tform de">${esc(form)}</div>`:''}<div class="mean">${esc(mean(k))}</div>${forms}
- ${h?`<div class="cs">${h.map(rowOf).join('')}</div>`:''}
+ <div class="ph"><b>${markedHTML(k,true)}</b></div>
+ ${form&&form!=k&&form.toLowerCase()!=k.toLowerCase()?`<div class="tform de">${esc(form)}</div>`:''}<div class="mean">${esc(mean(k))}</div>${h?`<div class="cs">${h.map(partRow).join('')}</div>`:''}${forms}
  ${e.ex?`<div class="say"><p>${qde(e.ex[0])}</p>${enBtn(e.ex[1],e.ex[0])}</div>`:''}
  <div class="cfoot">${LEARN.has(k)||G.sk[k]?`<button class="btn ghost" data-act="again">${t('Practise')}</button><button class="btn ghost" data-act="known">${t('I know this')}</button>`:''}</div><button class="ic cx" data-act="shut" aria-label="${t('Close')}">${I.x}</button>`}
 function drawCard(k,form){onCard=k;$('pop').innerHTML=cardHTML(k,form);$('pop').classList.add('on');$('pop').scrollTop=0}

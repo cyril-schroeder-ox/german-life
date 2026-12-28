@@ -1,0 +1,277 @@
+# What words are made of. Nouns made of two entries are split without being listed here, see partsOf in 03-words.js.
+# affix: -ending | what it does          prefix: the loose part of a separable verb | what it adds
+# teile: words with a dot between their parts. In brackets the entry a part belongs to, or its meaning in English when there is no entry.
+# ganz: words that must not be split, because the parts do not explain them.
+
+affix
+-chen | makes something small, always das
+-lein | makes something small, always das
+-in | a woman who is or does this, always die
+-heit | makes a noun out of an adjective, always die
+-schaft | a group or a bond, always die
+-ei | the place where it is made, always die
+-lich | makes an adjective
+-bar | that can be done, or full of
+
+prefix
+ein | in, into
+los | off, setting out
+an | on, at
+aus | out, off
+zusammen | together
+auf | up, open, on
+raus | out
+weg | away
+hin | there, away from the speaker
+her | here, towards the speaker
+rein | in, inside
+vorbei | past
+mit | with, along
+vor | before, in front
+ab | off, away, down
+zurück | back
+wieder | again
+frei | free
+fern | far
+dazu | to it
+klar | clear
+krank | ill
+zu | to, closed
+weh | sore
+kennen | to know
+um | around, changing
+herunter | down
+
+teile
+Standes(civil status)·amt
+Bahn·steig(platform to step up to)
+Last(load)·wagen
+Pass(pass)·wort
+Fried(fenced in, in old German)·hof
+Park(parken)·scheibe(disc)
+Park(parken)·platz(place)
+Ein(in, into)·topf
+Ein(in, into)·fahrt
+Rat(council)·haus
+Donners(thunder, and the god Donar)·tag
+Frei(the goddess Frija)·tag
+Mitt(middle)·woch(Woche)
+Erd(earth)·apfel
+Erd(earth)·beere(berry)
+Bürger(citizen)·meister
+Bürger(citizen)·meisterin(Meister)
+Zauber(magic)·lehrling(apprentice)
+Nicht·schwimmer(swimmer)
+Pilz·berater(adviser)
+Christ(Christ)·kind
+Grund(ground, basis)·schule
+Drei(three)·eck(corner)
+Regen·bogen(arch)
+Eis·diele(hall, parlour)
+Jugend·zentrum(centre)
+Bürger(citizen)·amt
+Bäcker·ei
+Wasch(waschen)·salon(salon)
+Glück·wunsch(wish)
+Jugend·herberge(hostel)
+Touristen(Tourist)·information(information)
+Wirts(landlord)·haus
+Heim(home)·reise
+Karten(cards)·spielen
+Arzt·praxis(practice)
+Schwieger(by marriage)·eltern
+Schwieger(by marriage)·mutter
+Schwieger(by marriage)·vater
+Zenti(hundredth)·meter
+Quadrat(square)·meter
+Werk(work)·statt(place)
+Ruhe·stand(condition)
+Tages(Tag)·schau(show)
+Stamm(regular)·tisch
+Volks(people)·hoch·schule
+Volks(people)·fest
+Treppen(Treppe)·steigen
+Oster(Ostern)·eier(Ei)·suchen
+Oster(Ostern)·baum
+Oster(Ostern)·hase
+Oster(Ostern)·sonntag
+Schweine(Schwein)·braten(roast)
+Sauer·kraut(herb, cabbage)
+Sauer·braten(roast)
+Bananen(Banane)·schale(peel)
+Eier(Ei)·schale(shell)
+Kaffee·satz(what settles at the bottom)
+Joghurt(yoghurt)·becher
+Ruhe·zone(zone)
+Ruhe·bereich(area)
+Raucher(smoker)·bereich(area)
+Ein(one)·bahn(way)·straße
+Sack(sack)·gasse(lane)
+Halte(halten)·verbot(ban)
+Not(emergency)·ausgang(exit)
+Lawinen(avalanche)·gefahr(danger)
+Umwelt·zone(zone)
+Buch·druck(printing)
+Haupt(main)·stadt
+Leder(leather)·hose
+Gummi(rubber)·stiefel
+Matsch(mud)·hose
+Klein·garten·verein
+Tier·heim(home)
+Lieblings(favourite)·zahl
+Köpf(Kopf)·chen
+Schwänz(tail)·chen
+Bröt(Brot)·chen
+Würst(Wurst)·chen
+Hähn(rooster)·chen
+Tür·chen
+Glöck(Glocke)·chen
+Küss(kiss)·chen
+Häpp(bite)·chen
+Licht·lein
+Götter(Gott)·funken(spark)
+Mahl(meal)·zeit
+Krank·schreibung(written note)
+Polter(making a racket)·abend
+Wahl(election)·sonntag
+Freund·schaft
+Mann·schaft
+Gesund·heit
+Frei·heit
+Kind·heit
+Freund·in
+Lehrer·in
+Nachbar·in
+Enkel·in
+Professor(professor)·in
+Bar(in cash)·zahlung(payment)
+Karten(card)·zahlung(payment)
+Schild(shield)·kröte(toad)
+Vorstellungs(introduction)·gespräch
+Gehalts(Gehalt)·verhandlung(negotiation)
+Gehalts(Gehalt)·erhöhung(raise)
+Fitness(fitness)·studio
+Finanz(finance)·amt
+Mit(mit)·arbeiter(worker)
+Mit(mit)·bewohner(resident)
+Bio(organic)·tonne(bin)
+Haus·gemeinschaft(community)
+Stern·singer(singer)
+Aller(of all)·heiligen(saints)
+Flug·zeug(gear, thing)
+Spiel·zeug(gear, thing)
+Klo(loo)·papier
+Pizza·schachtel(box)
+Gast·geber(giver)
+Luft·ballon(balloon)
+Bundes(federal)·land(state)
+National(national)·feiertag
+Staats(state)·feiertag
+Apfel·mus(purée)
+Apfel·strudel(strudel)
+Quark(curd cheese)·strudel(strudel)
+Zimt(cinnamon)·schnecke
+Kugel(ball)·schreiber(writer)
+Süd(south)·tirol(Tyrol)
+Personal(personal)·ausweis
+Auto·kennzeichen(identifying mark)
+Rast(a break)·stätte(place)
+Koffer·raum(room, space)
+Küchen(Küche)·dienst(duty)
+Fund(find)·büro
+Morgen·stern
+Liefer(delivery)·wagen
+Uhr·macher(maker)
+Hals·tuch(cloth)
+Hand·tuch(cloth)
+Taschen(pocket)·tuch(cloth)
+Kopf·hörer(listener)
+Taucher(diver)·brille
+Basken(Basque)·mütze
+Kuckucks(cuckoo)·uhr
+Trachten(traditional dress)·hut
+Bahnsteig·kante(edge)
+Taxi·fahrerin(driver)
+Bade(baden)·wanne(tub)
+Bau(bauen)·klötze(blocks)
+Ruck(back, of the body)·sack(sack)
+Hör(hören)·saal(hall)
+Speise(food)·karte(card)
+Lebens(Leben)·lauf(course)
+Brief·marke(mark, stamp)
+Kaffee·maschine(machine)
+Wasch(waschen)·maschine(machine)
+Spül(to rinse)·maschine(machine)
+Steuer·erklärung(declaration)
+Glüh(to glow)·wein
+Sonnen(Sonne)·creme(cream)
+Eich(oak)·hörnchen(little horn)
+Jahr·hundert
+Pfann(pan)·kuchen
+Curry(curry)·wurst
+Linsen(lentils)·suppe
+Linsen(lentils)·eintopf
+Nudel(noodle)·suppe
+Tief(deep)·kühl·pizza
+Gemüse·pfanne(pan)
+Fisch·stäbchen(little sticks)
+Kartoffel·brei(mash)
+Grieß(semolina)·brei(mash)
+Sonnenblumen(Sonnenblume)·öl
+Kaffeepausen(Kaffeepause)·raum(room, space)
+Arbeitsplatz·beschreibung(description)
+Groß·raum(room, space)
+Riesen(giant)·rad
+Feuer·werk(work)
+Mitter(middle)·nacht
+herz(Herz)·lich
+glück(Glück)·lich
+freund(Freund)·lich
+täg(Tag)·lich
+pünkt(point)·lich
+wunder(wonder)·bar
+dank(Dank)·bar
+lang·weilig(from Weile, a while)
+deutsch·sprachig(speaking)
+gerade(straight)·aus
+stunden(Stunde)·lang
+zwei·mal(times)
+drei·mal(times)
+unter·wegs(on the way)
+gleich·zeitig(from Zeit, time)
+berg(Berg)·auf
+
+Spiel·platz(place)
+Markt·platz(town square)
+Sport·platz(field)
+Arbeits(Arbeit)·platz(place)
+Fußball·platz(field)
+Auto·bahn(track)
+Fahr(fahren)·bahn(track)
+Taschen(pocket)·geld
+Taschen(pocket)·lampe
+Bild·schirm(screen)
+Schwimm(schwimmen)·bad(bath)
+Vor(front, first)·name
+Vor(ahead of)·mittag
+Sonnen(Sonne)·schein(shine)
+Fliegen(fly, the insect)·pilz
+Betriebs(company)·ausflug
+Tank·stelle(place)
+Bau(bauen)·stelle(place)
+Halte(halten)·stelle(place)
+See(sea)·mann
+Koch·mütze(hat)
+Schatz(treasure)·suche
+Brief·kasten(box)
+Weihnachtsbaum·kugel(ball)
+Brat(sausage meat, das Brät)·wurst
+Apfelkuchen·rezept(recipe)
+Feier(celebration)·tag
+Feier(celebration)·abend
+Eisen·bahn(track)
+Führer(driver)·schein
+
+ganz
+Urlaub Partner Teppich Garten Anhang Termin Bruder Besuch Vertrag Studierende Lebkuchen Rosenmontag Landtag Ausflug Vorfahrt Bodensee
+aufhören vorschlagen anfangen einladen aufpassen anbieten
