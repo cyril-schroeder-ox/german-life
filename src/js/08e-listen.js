@@ -15,7 +15,7 @@ const showHeard=()=>{const h=document.querySelector('#body .hear');if(!h)return 
 const talkBaby=(w,...a)=>!G.sk[w]?.ok||Math.random()<.4?talkEar(...a):(sayNow(a[1]),talk(...a));
 /* Prices to hear: 45 and 54 sound alike to a beginner. */
 const PRICES=[1,2,3,7,12].flatMap(e=>[45,54,23,32,67,76,89,98,50,20].map(c=>e+c/100)),swapped=n=>(n%10)*10+(n/10|0);
-const hearWord=k=>{const s=wordTxt(k),pic=DICT[k].pic&&poolFor(k).filter(x=>DICT[x].pic).length>2;sayNow(s);return askWord(k,earHTML(s,s),pic?others(k,poolFor(k),x=>DICT[x].pic):others(k,poolFor(k)),pic?x=>picture(x,'pt'):wordHTML,pic?'pics':'pics words')};
+const hearWord=k=>{const s=wordTxt(k),pic=DICT[k].pic&&poolFor(k).filter(x=>DICT[x].pic).length>2;sayNow(s);return askWord(k,earHTML(s,s),pic?others(k,poolFor(k),x=>DICT[x].pic):others(k,poolFor(k)),pic?x=>picture(x,'pt'):wordHTML,pic?'pics':'pics words',1)};
 const HEAR={
  async word(k){const ok=await hearWord(k);if(ok)credit(k);else miss(k);return ok},
  async phrase(){const kind=any(['clock','price','number','cat','many','many']),q=(s,right,wrong,html,cls,why)=>{sayNow(s);return pick(earHTML(s,s),right,wrong,{html,cls,text:s,why:why||line(de(s),'sm')+`<div class="mid">${html(right)}</div>`})};

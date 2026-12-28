@@ -68,7 +68,7 @@ let inBook=false;
 document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),p=e.target.closest('[data-peek]'),z=e.target.closest('.z[data-w]'),stop=()=>{e.stopPropagation();e.preventDefault()};
  if(p){stop();if(!pop)closeWord();return peek(p.dataset.peek)}
  if(z){stop();return pop?peek(z.dataset.w):openWord(z.dataset.w,z.dataset.f)}
- const b=e.target.closest('[data-act],[data-say]'),a=b?.dataset.act;if(b?.dataset.say){stop();return speak(b.dataset.say)}
+ const b=e.target.closest('[data-act],[data-say]'),a=b?.dataset.act;if(b?.dataset.say){stop();askRes?.hold?.();return speak(b.dataset.say)}
  if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else{const s=skill(onCard);if(a=='known')setLv(s,5);else{s.lk=s.lk||G.d;setLv(s,0);s.due=Date.now()}s.n=s.n||1;save();b.classList.add('on');$('pop').querySelector('.tag').textContent=status(onCard)}return}
  if(!pop&&onCard)closeWord()},true);
 
@@ -84,6 +84,8 @@ let enOpen='';
 let readTill=0;
 const letRead=s=>{readTill=Math.max(readTill,performance.now()+700+75*s.length)},halted=()=>$('pop').classList.contains('on')||performance.now()<readTill;
 const tempo=k=>G.tempo?.[k]??.75,setTempo=(k,score)=>{(G.tempo??={})[k]=clamp(tempo(k)*(score>=.85?1.12:score<.6?.85:1),.65,1.6);return score};
-const enBtn=(en,say,done)=>`${enOpen==(done?en:t(en))?`<span class="ens">${esc(enOpen)}</span>`:''}<div class="sbar">${enOpen==(done?en:t(en))?'':`<button class="en" data-en="${esc(done?en:t(en))}">EN</button>`}${say?`<button class="en" data-say="${esc(say)}" aria-label="${t('Listen')}">${I.spk}</button>`:''}</div>`;
-document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=document.createElement('span');s.className='ens';s.textContent=enOpen=b.dataset.en;letRead(enOpen);b.parentNode.before(s);b.remove()}
+const sayBtn=s=>`<button class="en" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button>`;
+/* Below the text: the speaker, then EN, whose place the translation takes. */
+const enBtn=(en,say,done)=>{const x=done?en:t(en),on=enOpen==x;return `${on&&!say?`<span class="ens">${esc(x)}</span>`:''}<div class="sbar">${say?sayBtn(say):''}${on?say?`<span class="ens">${esc(x)}</span>`:'':`<button class="en" data-en="${esc(x)}">EN</button>`}</div>`};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=document.createElement('span');s.className='ens';s.textContent=enOpen=b.dataset.en;letRead(enOpen);if(b.parentNode.querySelector('[data-say]'))b.replaceWith(s);else{b.parentNode.before(s);b.remove()}}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});
