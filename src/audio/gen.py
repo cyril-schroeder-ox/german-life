@@ -50,8 +50,8 @@ def ordinal(n, end):
 
 MONTH = 'Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
 LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'PIN': 'Pin', 'LKW': 'El-Ka-We', 'PKW': 'Pe-Ka-We', 'TÜV': 'Tüff', 'MfG': 'Em-Eff-Geh', '20*C+M+B*27': 'zwanzig, Ce, Em, Be, siebenundzwanzig', "O'zapft": 'Ozapft', 'CD': 'Ce-De',
-           'km/h': 'Kilometer pro Stunde', 'km': 'Kilometer', 'kg': 'Kilo', 'z. B.': 'zum Beispiel', 'Nr.': 'Nummer', 'Str.': 'Straße', 'ca.': 'circa', '€': 'Euro', '%': 'Prozent', '&': 'und', 'EU': 'E-U', 'VHS': 'Vau-Ha-Ess', 'OV': 'O-Vau',
-           'Ärztin': 'Ährztin', 'Igel': 'Iegel', 'mähen': 'mä-en', 'dauern': 'dau-ern'}  # the last ones are unclear as they are written
+           'km/h': 'Kilometer pro Stunde', 'km': 'Kilometer', 'kg': 'Kilo', 'z. B.': 'zum Beispiel', 'Nr.': 'Nummer', 'Str.': 'Straße', 'ca.': 'circa', '€': 'Euro', '%': 'Prozent', '&': 'und', 'EU': 'E-U', 'VHS': 'Vau-Ha-Ess', 'OV': 'O-Vau', 'EG': 'E-Geh', 'cm': 'Zentimeter', 'WLAN': 'Weh-Lahn', 'Pst': 'Psst', 'Zi. heißt': 'Zett-I heißt', 'Blk. heißt': 'Be-El-Ka heißt', 'Zi.,': 'Zimmer,', 'Blk.,': 'Balkon,', 'Zi': 'Zimmer', 'Blk': 'Balkon',
+           'Ärztin': 'Ährztin', 'Igel': 'Iegel', 'mähen': 'mä-en', 'dauern': 'dau-ern', 'verzieh': 'verziehh'}  # the last ones are unclear as they are written
 
 
 def aloud(s):
@@ -61,6 +61,7 @@ def aloud(s):
     for a, b in LETTERS.items():
         s = re.sub(r'(?<!\w)' + re.escape(a) + r'(?!\w)', b, s)
     s = re.sub(r'(?<=\d)–(?=\d)', ' bis ', re.sub(r'(?<=\d) (?=\d{3}\b)', '', s))
+    s = re.sub(r'(\d+)\. (?=(Stock)|bis )', lambda m: ordinal(int(m[1]), 'er' if m[2] else 'en') + ' ', s)
     s = re.sub(r'(\d+)\. (?=' + MONTH + ')', lambda m: ordinal(int(m[1]), 'en' if re.search(r'\b(am|vom|zum|bis|den|dem)\s$', s[:m.start()], re.I) else 'e') + ' ', s)
     s = re.sub(r'(\d+),(\d\d) Euro', lambda m: num(int(m[1]), False) + ' Euro' + (' ' + num(int(m[2])) if int(m[2]) else ''), s)
     s = re.sub(r'(?<!\d)(0\d+|\d{5})(?!\d)', lambda m: ' '.join(ONES[int(c)] for c in m[1]), s)
