@@ -1,0 +1,396 @@
+# The journalist: ten episodes, one big case. Format in 41-cafe.txt.
+# A clue: hinweis key | sentence | English | whom it is about (falk, reuter, brandt, kessler) | the others it could be mistaken for | belastet or entlastet | stark if it proves something in the end
+# meldung: what is known | English | the headline that is right | wrong | wrong
+# geruecht: sentence | English | sicher or unsicher | why
+
+satz wahl_zeitung | für die Zeitung schreiben | write for the newspaper
+satz wahl_zeitung | fragen, prüfen, schreiben | asking, checking, writing
+satz wahl_zeitung | Frau Wolf sucht jemanden für den Stadtanzeiger. Sie kennt dich noch von der Schulkatze! | Frau Wolf is looking for somebody for the city paper. She still remembers you from the school cat!
+satz auf_zeitung | In der Redaktion gibt es etwas Neues. | There is something new at the editorial office.
+
+folge zeitung1 | 📰 | Der erste Tag | The first day
+bild room 📰 ☕ | wolf
+wolf: Willkommen beim Stadtanzeiger! Bei uns gibt es drei Regeln: fragen, prüfen, schreiben. In dieser Reihenfolge! | Welcome to the city paper! We have three rules: ask, check, write. In that order!
+? Was macht man, bevor man schreibt? | What do you do before you write? | Man prüft alles. | Man druckt alles. | Man erzählt alles.
+wolf: Fang klein an. Such für jede Meldung die Überschrift, die wirklich stimmt. | Start small. For every news item, find the headline that is really true.
+= meldung 3
+bild room 📰 📷 | pia
+pia: Ich bin Pia, ich mache die Fotos. Komm mit ins Freibad! Dort wird heute gefeiert. | I'm Pia, I take the photos. Come along to the open-air pool! They're celebrating there today.
+bild out 🏊 🎈 | kessler
+kessler: Guten Tag! Kessler, vom Verein „Rettet das Freibad“. Wir haben 60.000 Euro gesammelt. Am Samstag bekommt die Stadt das Geld, und das Bad bleibt offen! | Hello! Kessler, from the association "Save the Pool". We've collected 60,000 euros. On Saturday the city gets the money, and the pool stays open!
+? Wofür hat der Verein gesammelt? | What did the association collect for? | damit das Freibad offen bleibt | damit das Freibad größer wird | damit das Freibad umziehen kann
+! Was fragst du Herrn Kessler noch? | What else do you ask Herr Kessler?
+- Wer passt auf so viel Geld auf? | Who looks after so much money? | geldfrage ruf+3 | Unsere Kassenwartin, Frau Falk. Und ich natürlich. Bei uns müssen immer zwei unterschreiben. | Our treasurer, Frau Falk. And me, of course. With us, two people always have to sign.
+- Schwimmen Sie selbst gern? | Do you like swimming yourself? | nett | Ich? Nein, ich kann gar nicht schwimmen. Aber sagen Sie das bitte niemandem! | Me? No, I can't swim at all. But please don't tell anybody!
+> Vielen Dank für Ihren Besuch! Ich helfe dem Verein seid drei Jahren und freue mich über jeden Artikel. Klaus Kessler | Thank you for your visit! I have been helping the association for three years and I'm happy about every article. Klaus Kessler
+? Was steht auf der Karte von Herrn Kessler? | What does it say on Herr Kessler's card? | Er hilft dem Verein schon drei Jahre. | Er hilft dem Verein erst drei Wochen. | Er hilft dem Verein noch drei Jahre.
+
+folge zeitung2 | 💶 | Das leere Konto | The empty account
+bild out 🏊 🎤 | brandt
+brandt: Liebe Bürgerinnen und Bürger! Heute ist ein schöner Tag für unsere Stadt. | Dear citizens! Today is a beautiful day for our city.
+bild out 🏊 🎤 | kessler
+kessler: Entschuldigung, Herr Bürgermeister … Es ist etwas Schreckliches passiert. Das Konto ist leer! | Excuse me, Mr Mayor … Something terrible has happened. The account is empty!
+*: Niemand klatscht mehr. Pia macht ein Foto. Man sieht darauf vier Gesichter: den Bürgermeister, Herrn Kessler, Frau Falk und den Bademeister. | Nobody is clapping any more. Pia takes a photo. It shows four faces: the mayor, Herr Kessler, Frau Falk and the pool attendant.
+> Kontoauszug des Vereins | The association's bank statement
+> Donnerstag, 16 Uhr: 60.000 Euro an die Firma Seeblick | Thursday, 4 p.m.: 60,000 euros to the company Seeblick
+> Unterschriften: Falk, Kessler | Signatures: Falk, Kessler
+? Was ist mit dem Geld passiert? | What happened to the money? | Es wurde an eine Firma geschickt. | Es wurde an eine Bank verschenkt. | Es wurde von einer Firma geschickt.
+= hinweis konto unterschrift
+bild room 📰 📌 | wolf
+wolf: Das ist kein kleiner Artikel mehr. Das ist dein großer Fall! Was du findest, kommt an diese Wand. | This isn't a small article any more. This is your big case! Whatever you find goes on this wall.
+wolf: Und denk daran: Bis alles bewiesen ist, schreiben wir „soll“ und „angeblich“. | And remember: until everything is proven, we write "is said to" and "allegedly".
+= geruecht 3
+! Was schreibst du heute? | What do you write today?
+- 60.000 Euro sind verschwunden. Die Polizei sucht das Geld. | 60,000 euros have disappeared. The police are looking for the money. | ruf+5 | Kurz, klar und alles geprüft. So geht das! | Short, clear and all of it checked. That's how it's done!
+- Hat jemand aus dem Verein das Geld gestohlen? | Did somebody from the association steal the money? | frech ruf-2 | Mit einem Fragezeichen kann man viel behaupten. Vorsicht! | You can claim a lot with a question mark. Careful!
+
+folge zeitung3 | 🚗 | Das neue Auto | The new car
+bild room ☕ 🚗 | falk
+falk: Alle sehen mich an, als wäre ich eine Diebin. Zwölf Jahre lang habe ich jeden Cent gezählt! | Everybody looks at me as if I were a thief. For twelve years I've counted every cent!
+falk: Am Donnerstag war ich gar nicht in der Stadt. Ich war bei meiner Mutter in Kiel. | On Thursday I wasn't in town at all. I was at my mother's in Kiel.
+? Wo war Frau Falk am Donnerstag, wenn sie die Wahrheit sagt? | Where was Frau Falk on Thursday if she is telling the truth? | bei ihrer Mutter | bei ihrer Schwester | mit ihrer Mutter bei der Bank
+*: Vor dem Haus steht ein neues Auto. | There is a new car in front of the house.
+= hinweis auto
+! Wie fragst du nach dem Auto? | How do you ask about the car?
+- Darf ich fragen, seit wann Sie das Auto haben? | May I ask how long you've had the car? | autook ruf+4 | Seit Montag. Es gehört meinem Bruder, meins ist in der Werkstatt. Hier, sehen Sie: sein Name. | Since Monday. It belongs to my brother, mine is at the garage. Here, look: his name.
+- Woher haben Sie das Geld für so ein Auto? | Where did you get the money for a car like that? | autofrech ruf-4 | Das reicht. Bitte gehen Sie jetzt. | That's enough. Please leave now.
+( autook
+= hinweis bruder
+)
+bild room 📰 📷 | pia
+pia: Glaubst du ihr? | Do you believe her?
+! Was antwortest du? | What do you answer?
+- Ich glaube ihr, aber ich brauche einen Beweis. | I believe her, but I need proof. | glaubt | Dann such die Fahrkarte nach Kiel! | Then look for the ticket to Kiel!
+- Ich glaube niemandem, bevor ich nicht alles gesehen habe. | I don't believe anybody before I've seen everything. | glaubtnicht | Du klingst schon wie die Chefin! | You already sound like the boss!
+
+folge zeitung4 | 🔦 | Licht im Vereinshaus | Light in the clubhouse
+bild out 🏊 🛟 | reuter
+reuter: Ich bin hier seit zwanzig Jahren Bademeister. Wenn das Bad zumacht, verliere ich meine Arbeit. | I've been the pool attendant here for twenty years. If the pool closes, I lose my job.
+reuter: Am Donnerstagabend habe ich etwas Komisches gesehen. Im Vereinshaus war Licht, obwohl dort niemand sein sollte. | On Thursday evening I saw something odd. There was a light on in the clubhouse although nobody was supposed to be there.
+? Warum fand Herr Reuter das Licht komisch? | Why did Herr Reuter find the light odd? | Niemand sollte dort sein. | Niemand wollte dort sein. | Jemand sollte dort sein.
+= hinweis licht
+bild out 🏊 🍟 | gisela
+gisela: Der Reuter? Der hat doch überall Schulden! Das sagt jedenfalls mein Nachbar. | Reuter? He has debts everywhere! At least that's what my neighbour says.
+? Was ist die Aussage von Gisela? | What is Gisela's statement? | ein Gerücht | ein Beweis | ein Versprechen
+= hinweis schulden
+! Es wird schon dunkel. Wohin gehst du noch? | It's already getting dark. Where else do you go?
+- ins Vereinshaus, wo das Licht war | to the clubhouse, where the light was | vereinshaus
+- zu Herrn Reuters Chef im Rathaus | to Herr Reuter's boss at the town hall | rathaus
+( vereinshaus
+bild room 🔦 🗄️
+*: Im Vereinshaus riecht es nach kaltem Kaffee. Im Papierkorb liegt ein Blatt, auf dem jemand geübt hat: zehnmal der Name „Falk“. | The clubhouse smells of cold coffee. In the bin there is a sheet of paper on which somebody has been practising: the name "Falk" ten times.
+? Was hat jemand geübt? | What has somebody been practising? | eine Unterschrift | eine Überschrift | eine Rede
+= hinweis papierkorb
+)
+( rathaus
+bild room 🏛️ 📋 | chefin
+chefin: Herr Reuter? Am Donnerstag hat er bis 18 Uhr den Schwimmkurs für die Kleinen gegeben. Dreißig Eltern haben zugesehen. | Herr Reuter? On Thursday he taught the swimming class for the little ones until 6 p.m. Thirty parents were watching.
+? Konnte Herr Reuter um 16 Uhr bei der Bank sein? | Could Herr Reuter be at the bank at 4 p.m.? | Nein, er war im Schwimmbad. | Nein, er war im Rathaus. | Ja, er war früher fertig.
+= hinweis kurs
+)
+
+folge zeitung5 | 🏛️ | Ein Plan für ein Hotel | A plan for a hotel
+bild room 🏛️ 🖼️ | brandt
+brandt: Ich habe leider nur fünf Minuten. Stellen Sie Ihre Fragen! | I'm afraid I only have five minutes. Ask your questions!
+! Womit fängst du an? | What do you start with?
+- Kennen Sie die Firma Seeblick? | Do you know the company Seeblick? | direkt | Seeblick? Äh … nie gehört. Oder doch, ich glaube, die bauen Hotels. | Seeblick? Er … never heard of it. Or yes, I think they build hotels.
+- Was passiert mit dem Platz, wenn das Freibad schließt? | What happens to the site if the pool closes? | klug ruf+3 | Dann wird dort gebaut. Es gibt schon einen Plan, von einer Firma namens Seeblick. | Then something will be built there. There is already a plan, by a company called Seeblick.
+> Hotel Seeblick, 80 Zimmer, eröffnet im nächsten Sommer | Hotel Seeblick, 80 rooms, opening next summer
+> Der Bau beginnt, sobald das Freibad geschlossen ist. | Construction begins as soon as the open-air pool is closed.
+? Wann kann das Hotel gebaut werden? | When can the hotel be built? | wenn das Freibad geschlossen ist | bevor das Freibad geschlossen ist | wenn das Freibad gerettet ist
+= hinweis hotel
+brandt: Ich weiß, wie das aussieht. Aber ich habe mit dem Geld des Vereins nichts zu tun! | I know what this looks like. But I have nothing to do with the association's money!
+bild room 📰 ☎️ | kessler
+kessler: Hallo, hier ist Kessler. Ich will ja niemanden beschuldigen. Aber haben Sie das neue Auto von Frau Falk gesehen? | Hello, this is Kessler. I don't want to accuse anybody. But have you seen Frau Falk's new car?
+? Was will Herr Kessler mit seiner Frage erreichen? | What does Herr Kessler want to achieve with his question? | dass du Frau Falk verdächtigst | dass du Frau Falk vertraust | dass du Frau Falk hilfst
+( direkt
+bild room 📰 📷 | pia
+pia: Der Bürgermeister war nervös. Aber nervös zu sein, ist noch kein Verbrechen. | The mayor was nervous. But being nervous is not a crime yet.
+)
+
+folge zeitung6 | ✉️ | Ein Brief ohne Namen | A letter without a name
+bild room 📰 ✉️ | pia
+pia: Der lag heute Morgen unter der Tür. Niemand hat ihn unterschrieben. | This was lying under the door this morning. Nobody signed it.
+> Frau Falk lügt! Sie ist seid Donnerstag reich. Fragen Sie sie doch, woher das Auto kommt! | Frau Falk is lying! She has been rich since Thursday. Why don't you ask her where the car comes from!
+? Wen beschuldigt der Brief? | Whom does the letter accuse? | die Kassenwartin | den Bademeister | den Bürgermeister
+wolf: Wer so einen Brief schreibt, hat Angst. Schau dir die Sprache genau an. Jeder Mensch macht seine eigenen Fehler. | Whoever writes a letter like that is afraid. Look closely at the language. Every person makes their own mistakes.
+= vergleich
+( fehler
+wolf: „Seid“ statt „seit“! Ein kleiner Buchstabe, und plötzlich hat der Brief einen Namen. Sehr gut! | "Seid" instead of "seit"! One small letter, and suddenly the letter has a name. Very good!
+)
+( !fehler
+wolf: Sicher ist das nicht. Lies die Briefe später noch einmal, wenn du Zeit hast. | That's not certain. Read the letters again later when you have time.
+)
+! Druckt ihr den Brief? | Do you print the letter?
+- Nein. Ein Brief ohne Namen ist kein Beweis. | No. A letter without a name is no proof. | ruf+5 | Richtig. Sonst macht er uns zu seinem Werkzeug. | Right. Otherwise he makes us his tool.
+- Ja, die Leute sollen selbst entscheiden. | Yes, people should decide for themselves. | gedruckt ruf-6 | Gut, es ist dein Artikel. Aber Frau Falk wird das nicht vergessen. | All right, it's your article. But Frau Falk won't forget this.
+( gedruckt
+bild room 📰 ☎️ | falk
+falk: Heute hat jemand „Diebin“ an meine Tür geschrieben. Danke dafür. | Today somebody wrote "thief" on my door. Thanks for that.
+)
+
+folge zeitung7 | 🎫 | Die Fahrkarte | The ticket
+bild room ☕ 🎫 | falk
+( gedruckt
+falk: Eigentlich wollte ich nie wieder mit Ihnen reden. Aber die Wahrheit ist mir wichtiger. | I actually never wanted to speak to you again. But the truth matters more to me.
+)
+falk: Hier, das habe ich in meinem Mantel gefunden! | Here, I found this in my coat!
+> Kiel Hauptbahnhof, Donnerstag, ab 14:21 Uhr, an 17:05 Uhr | Kiel main station, Thursday, departs 2:21 p.m., arrives 5:05 p.m.
+> Kontrolliert um 15:58 Uhr | Checked at 3:58 p.m.
+? Wo war Frau Falk um 16 Uhr? | Where was Frau Falk at 4 p.m.? | im Zug | auf der Bank | in Kiel
+? Was bedeutet das für ihre Unterschrift? | What does that mean for her signature? | Jemand anders hat unterschrieben. | Niemand anders hat unterschrieben. | Jemand anders hat widersprochen.
+= hinweis fahrkarte
+bild room 📰 ☎️ | kessler
+kessler: Ich habe gehört, Sie haben einen neuen Beweis? Von wem denn? Mir können Sie es doch sagen! | I hear you have new evidence? Who from? You can tell me, can't you?
+! Was sagst du Herrn Kessler? | What do you tell Herr Kessler?
+- Meine Quellen verrate ich nicht. | I don't reveal my sources. | quelle ruf+5 | Natürlich, natürlich. War ja nur eine Frage. | Of course, of course. It was only a question.
+- Frau Falk hat ihre Fahrkarte gefunden. | Frau Falk has found her ticket. | verraten ruf-5 | Ach. Das ist ja … interessant. Entschuldigung, ich muss los! | Oh. That's … interesting. Excuse me, I have to go!
+( verraten
+bild room 📰 ☎️ | falk
+falk: Heute Nacht war jemand in meiner Wohnung! Zum Glück liegt die Fahrkarte bei Ihnen. | Somebody was in my flat last night! Luckily you have the ticket.
+)
+bild room 📰 📷 | pia
+pia: Wir haben noch einen Nachmittag. Was sehen wir uns an? | We have one more afternoon. What shall we look at?
+! Wohin geht ihr? | Where do you go?
+- ins Amt: Wem gehört die Firma Seeblick? | to the office: who owns the company Seeblick? | firma
+- noch einmal ins Rathaus: Was hat der Bürgermeister am Donnerstag gemacht? | to the town hall again: what did the mayor do on Thursday? | termin
+( firma
+bild room 🗄️ 📑
+> Firma Seeblick. Sie gehört: Rolf Voss und Karin Lindner | Company Seeblick. It is owned by: Rolf Voss and Karin Lindner
+*: Karin Lindner … Den Namen hast du noch nie gehört. Im Archiv der Zeitung liegt aber ein altes Hochzeitsfoto. | Karin Lindner … You've never heard the name. But in the newspaper's archive there is an old wedding photo.
+> Wir haben geheiratet! Karin Lindner und Klaus Kessler | We got married! Karin Lindner and Klaus Kessler
+? Wem gehört ein Teil der Firma? | Who owns part of the company? | der Frau von Herrn Kessler | der Mutter von Herrn Kessler | der Frau von Herrn Brandt
+= hinweis lindner
+)
+( termin
+bild room 🏛️ 📋 | chefin
+chefin: Am Donnerstag? Da war der Bürgermeister den ganzen Tag in Berlin. Er hat dort eine Rede gehalten, hier ist das Foto. | On Thursday? The mayor was in Berlin all day. He gave a speech there, here's the photo.
+? Wer kann am Donnerstag nicht bei der Bank gewesen sein? | Who can't have been at the bank on Thursday? | der Bürgermeister | der Bademeister | die Chefin
+= hinweis berlin
+)
+
+folge zeitung8 | 📌 | Die Wand | The wall
+bild room 📌 📰 | wolf
+wolf: Morgen früh wird gedruckt. Zeig mir deine Wand! Für wen spricht was, und gegen wen? | We print tomorrow morning. Show me your wall! What speaks for whom, and against whom?
+= wand 4
+( !fehler
+bild room 📌 📷 | pia
+pia: Eine Sache schaffen wir heute noch. | There is one more thing we can do today.
+! Was prüft ihr noch einmal? | What do you check once more?
+- die Briefe | the letters | briefe
+- die Firma | the company | nachfirma
+( briefe
+= vergleich
+)
+( nachfirma
+> Firma Seeblick. Sie gehört: Rolf Voss und Karin Lindner | Company Seeblick. It is owned by: Rolf Voss and Karin Lindner
+> Wir haben geheiratet! Karin Lindner und Klaus Kessler | We got married! Karin Lindner and Klaus Kessler
+= hinweis lindner
+)
+)
+( fehler
+( !firma
+bild room 📌 📷 | pia
+pia: Eine Sache fehlt noch: Wem gehört eigentlich diese Firma? Ich habe im Archiv etwas gefunden! | One thing is still missing: who actually owns this company? I've found something in the archive!
+> Firma Seeblick. Sie gehört: Rolf Voss und Karin Lindner | Company Seeblick. It is owned by: Rolf Voss and Karin Lindner
+> Wir haben geheiratet! Karin Lindner und Klaus Kessler | We got married! Karin Lindner and Klaus Kessler
+= hinweis lindner
+)
+)
+wolf: So. Jetzt musst du dich entscheiden. Einen falschen Namen auf der ersten Seite kann man nicht zurücknehmen. | Right. Now you have to decide. A wrong name on the front page can't be taken back.
+= anklage
+
+folge zeitung9 | 🗞️ | Die erste Seite | The front page
+( urteil=beweis
+bild room 📰 🗞️ | wolf
+wolf: Die Polizei hat heute Morgen Herrn Kessler verhaftet. Deine Beweise waren so klar, dass er alles zugegeben hat. | The police arrested Herr Kessler this morning. Your evidence was so clear that he has confessed to everything.
+? Warum hat Herr Kessler alles zugegeben? | Why did Herr Kessler confess to everything? | weil die Beweise klar waren | obwohl die Beweise klar waren | weil die Beweise weg waren
+bild out 🏊 🎉 | falk
+falk: Das Geld ist wieder da! Und an meiner Tür steht jetzt „Entschuldigung“. | The money is back! And now it says "sorry" on my door.
+)
+( urteil=knapp
+bild room 📰 🗞️ | wolf
+wolf: Du hast den Richtigen, aber deine Beweise sind zu schwach. Herr Kessler sagt, alles sei ein Missverständnis. | You've got the right man, but your evidence is too weak. Herr Kessler says it's all a misunderstanding.
+? Was behauptet Herr Kessler? | What does Herr Kessler claim? | Es sei ein Missverständnis. | Es sei ein Geständnis. | Es sei ein Geschenk.
+*: Eine Woche später findet die Polizei das Geld. Die Hälfte ist schon weg. Das Freibad öffnet trotzdem, aber nur im Juli und August. | A week later the police find the money. Half of it is already gone. The pool opens anyway, but only in July and August.
+)
+( urteil=falsch
+bild room 📰 ⚖️ | wolf
+wolf: Wir haben uns geirrt, und die ganze Stadt hat es gelesen. Setz dich. Jetzt schreiben wir den schwersten Artikel, den es gibt. | We were wrong, and the whole city has read it. Sit down. Now we'll write the hardest article there is.
+? Was für ein Artikel ist das? | What kind of article is it? | eine Entschuldigung | eine Einladung | eine Entscheidung
+! Wie fängt er an? | How does it begin?
+- Wir haben einen Fehler gemacht. | We have made a mistake. | sorry ruf+8 | Fünf Wörter. Besser kann man es nicht sagen. | Five words. It can't be said any better.
+- Leider ist es zu einem Missverständnis gekommen. | Unfortunately there has been a misunderstanding. | feige ruf-3 | So reden Politiker. Aber gut, es wird gedruckt. | That's how politicians talk. But all right, it will be printed.
+*: Drei Tage später verhaftet die Polizei Herrn Kessler am Flughafen. In seinem Koffer liegt das Hochzeitsfoto, aber kein Geld. | Three days later the police arrest Herr Kessler at the airport. In his suitcase there is the wedding photo, but no money.
+bild out 🏊 🪣 | reuter
+reuter: Dann sammeln wir eben noch einmal. Diesmal helfen alle mit, und du auch! | Then we'll just collect again. This time everybody helps, and so do you!
+)
+bild out 🏊 ☀️ | kleine
+kleine: Bist du von der Zeitung? Schreib bitte, dass das Wasser zu kalt ist! | Are you from the newspaper? Please write that the water is too cold!
+! Was versprichst du? | What do you promise?
+- Das prüfe ich zuerst selbst! | I'll check that myself first! | gesprungen
+- Das kommt morgen auf die erste Seite. | That goes on the front page tomorrow. | kalt
+( gesprungen
+*: Du springst mit allen Kleidern ins Wasser. Es stimmt. Es ist wirklich zu kalt. | You jump into the water with all your clothes on. It's true. It really is too cold.
+)
+( kalt
+*: Am nächsten Tag steht auf der ersten Seite: „Freibad offen, Wasser zu kalt“. Alle Kinder der Stadt kommen trotzdem. | The next day the front page says: "Pool open, water too cold". All the children in the city come anyway.
+)
+
+folge zeitung10 | ☕ | Zehn Jahre später | Ten years later
+bild room 📰 🌱 | pia
+pia: Frau Wolf geht in Rente. Rate mal, wer ab morgen die Zeitung leitet. | Frau Wolf is retiring. Guess who will be running the paper from tomorrow.
+wolf: Hier, der Schlüssel. Und die drei Regeln kennst du ja. | Here, the key. And you know the three rules.
+? In welcher Reihenfolge arbeitet man bei der Zeitung? | In which order do you work at the newspaper? | fragen, prüfen, schreiben | fragen, schreiben, prüfen | schreiben, prüfen, fragen
+( urteil=falsch
+wolf: Weißt du noch, die Entschuldigung? Ich habe sie behalten. Seitdem hast du jeden Satz zweimal geprüft. | Do you remember the apology? I've kept it. Since then you've checked every sentence twice.
+)
+( urteil=beweis
+wolf: Weißt du noch, die Sache mit „seid“ und „seit“? Das erzähle ich heute noch auf jeder Feier. | Do you remember the business with "seid" and "seit"? I still tell that at every party.
+)
+( urteil=knapp
+wolf: Weißt du noch, das Freibad? Der richtige Name, und trotzdem zu früh. Daraus haben wir beide gelernt. | Do you remember the pool? The right name, and still too early. We both learned from that.
+)
+bild room 📰 🎧 | neue
+neue: Guten Tag, ich bin die Neue. Womit soll ich anfangen? | Hello, I'm the new one. What should I start with?
+! Was gibst du ihr als Erstes? | What do you give her first?
+- eine Meldung über eine Katze, die verschwunden ist | an item about a cat that has disappeared | katze | Eine Katze? Ich wollte doch über Politik schreiben! | A cat? But I wanted to write about politics!
+- einen Kaffee und den Platz am Fenster | a coffee and the seat by the window | platz | Von hier aus sieht man ja das Freibad! | You can see the open-air pool from here!
+( katze
+wolf: So haben wir alle angefangen. | That's how we all started.
+)
+
+folge besuch_zeitung | 📰 | Die alten Kollegen | The old colleagues
+bild room 📰 📷 | pia
+pia: Ich habe beim Aufräumen das Foto vom Freibad gefunden. Vier Gesichter, und eines davon hat gelogen. | While tidying up I found the photo from the pool. Four faces, and one of them was lying.
+? Wie viele Leute auf dem Foto haben die Wahrheit gesagt? | How many people in the photo told the truth? | drei | vier | eins
+( gedruckt
+falk: Den Brief ohne Namen habe ich Ihnen übrigens verziehen. Es hat nur neun Jahre gedauert. | I've forgiven you for the letter without a name, by the way. It only took nine years.
+)
+( !gedruckt
+falk: Sie haben damals den Brief nicht gedruckt. Das habe ich Ihnen nie vergessen. | You didn't print the letter back then. I've never forgotten that.
+)
+bild room 📰 ☕ | neue
+neue: Die Zeitung gibt es noch, jeden Morgen. Und jede Überschrift wird zweimal geprüft, wegen Ihnen! | The newspaper still exists, every morning. And every headline is checked twice, because of you!
+! Was liest du als Erstes in der Zeitung? | What do you read first in the newspaper?
+- den Wetterbericht, denn der stimmt nie | the weather report because it's never right | froh | Den prüfen wir auch zweimal. Ehrlich! | We check that twice, too. Honestly!
+- die Seite mit den Katzen | the page with the cats | froh | Die habe ich nur für Sie gemacht. | I made that one just for you.
+
+hinweis konto | Das Geld ging am Donnerstag um 16 Uhr an die Firma Seeblick. | The money went to the company Seeblick on Thursday at 4 p.m. | alle
+hinweis unterschrift | Auf dem Papier stehen zwei Namen: Falk und Kessler. | There are two names on the paper: Falk and Kessler. | alle
+hinweis auto | Vor Frau Falks Haus steht ein neues Auto. | There is a new car in front of Frau Falk's house. | falk | belastet
+hinweis bruder | Das neue Auto gehört dem Bruder von Frau Falk. | The new car belongs to Frau Falk's brother. | falk | entlastet
+hinweis licht | Am Donnerstagabend war Licht im Vereinshaus. | On Thursday evening there was a light on in the clubhouse. | alle
+hinweis schulden | Der Bademeister soll überall Schulden haben. | The pool attendant is said to have debts everywhere. | reuter | belastet
+hinweis papierkorb | Jemand hat zehnmal den Namen „Falk“ geübt. | Somebody practised the name "Falk" ten times. | falk | entlastet | stark
+hinweis kurs | Der Bademeister hat bis 18 Uhr den Schwimmkurs gegeben. | The pool attendant taught the swimming class until 6 p.m. | reuter | entlastet
+hinweis hotel | Der Bürgermeister kennt den Plan für das Hotel. | The mayor knows the plan for the hotel. | brandt | belastet
+hinweis fehler | Im Brief ohne Namen steht „seid“ statt „seit“, genau wie auf Herrn Kesslers Karte. | The letter without a name says "seid" instead of "seit", just like Herr Kessler's card. | kessler | belastet | stark
+hinweis fahrkarte | Frau Falk saß um 16 Uhr im Zug. | Frau Falk was on the train at 4 p.m. | falk | entlastet | stark
+hinweis lindner | Ein Teil der Firma Seeblick gehört Herrn Kesslers Frau. | Part of the company Seeblick belongs to Herr Kessler's wife. | kessler | belastet | stark
+hinweis berlin | Der Bürgermeister war am Donnerstag in Berlin. | The mayor was in Berlin on Thursday. | brandt | entlastet
+
+# Whose letter has the mistake of the anonymous one: person | text | English
+zettel kessler | Ich helfe dem Verein seid drei Jahren. | I have been helping the association for three years.
+zettel falk | Ich zähle seit zwölf Jahren jeden Cent. | I have counted every cent for twelve years.
+zettel reuter | Das Wasser ist seit gestern wieder warm. | The water has been warm again since yesterday.
+zettel brandt | Ihr seid alle willkommen, auch abends! | You are all welcome, in the evening too!
+
+meldung
+Montag, Bahnhofstraße. Ein Bus fährt gegen einen Baum. Niemand ist verletzt. | Monday, Bahnhofstraße. A bus drives into a tree. Nobody is hurt. | Bus fährt gegen Baum, niemand verletzt | Bus fährt gegen Baum, Fahrer verletzt | Baum fällt auf Bus, niemand verletzt
+Der Bäcker backt eine Brezel, die drei Meter lang ist. Um zwölf Uhr ist sie aufgegessen. | The baker bakes a pretzel that is three metres long. At twelve o'clock it has been eaten up. | Drei Meter lange Brezel in kurzer Zeit gegessen | Drei Meter lange Brezel zum Kauf angeboten | Zwölf Meter lange Brezel in kurzer Zeit gegessen
+Eine Kuh steht auf den Schienen. Der Zug nach Hamburg kommt eine Stunde später an. | A cow is standing on the tracks. The train to Hamburg arrives an hour late. | Zug wegen Kuh eine Stunde zu spät | Kuh wegen Zug eine Stunde zu spät | Zug trotz Kuh pünktlich in Hamburg
+Die Bibliothek bleibt ab Mai auch am Sonntag geöffnet. Das haben die Bürger gewünscht. | From May the library will also stay open on Sundays. The citizens asked for it. | Bibliothek ab Mai auch sonntags offen | Bibliothek ab Mai nur sonntags offen | Bibliothek im Mai sonntags geschlossen
+Ein Junge findet im Park 500 Euro und bringt sie zur Polizei. Er bekommt 50 Euro als Dank. | A boy finds 500 euros in the park and takes them to the police. He gets 50 euros as a thank-you. | Junge gibt 500 Euro ab und wird belohnt | Junge verliert 500 Euro und wird belohnt | Junge gibt 50 Euro ab und wird belohnt
+In der Goethestraße wird ab morgen gebaut. Autos müssen einen anderen Weg nehmen. | There will be construction in Goethestraße from tomorrow. Cars have to take another route. | Goethestraße ab morgen für Autos gesperrt | Goethestraße ab morgen für Autos geöffnet | Goethestraße seit gestern für Autos gesperrt
+Der Verein verliert das Spiel 0:3, aber die Fans singen bis zum Schluss. | The club loses the match 0-3, but the fans sing to the very end. | Fans singen trotz Niederlage | Fans singen wegen Niederlage | Fans gehen trotz Sieg
+Eine Frau von 102 Jahren lernt Englisch. Ihr Enkel lebt in London. | A woman aged 102 is learning English. Her grandson lives in London. | Frau lernt mit 102 Jahren Englisch für ihren Enkel | Frau lernt mit 102 Jahren Englisch von ihrem Enkel | Frau lehrt mit 102 Jahren Englisch für ihren Enkel
+Der Sturm hat zwanzig Bäume umgeworfen. Der Stadtpark ist bis Freitag zu. | The storm blew down twenty trees. The city park is closed until Friday. | Stadtpark nach Sturm bis Freitag geschlossen | Stadtpark nach Sturm ab Freitag geschlossen | Stadtpark vor Sturm bis Freitag geschlossen
+Weniger Menschen kaufen Fleisch. Der Fleischer verkauft jetzt auch Käse aus Nüssen. | Fewer people buy meat. The butcher now sells cheese made of nuts, too. | Fleischer verkauft jetzt auch Käse ohne Milch | Fleischer verkauft jetzt nur Käse ohne Milch | Fleischer verkauft jetzt auch Milch ohne Käse
+Die Feuerwehr holt einen Papagei vom Dach. Er sagt „Danke“ und beißt den Feuerwehrmann. | The fire brigade gets a parrot down from a roof. It says "thank you" and bites the firefighter. | Papagei wird gerettet und beißt seinen Retter | Papagei wird gebissen und rettet seinen Retter | Papagei rettet Feuerwehrmann vom Dach
+Der Preis für das Ticket steigt im Januar von 49 auf 58 Euro. | The price of the ticket goes up from 49 to 58 euros in January. | Ticket wird im Januar teurer | Ticket wird im Januar billiger | Ticket wird ab Januar abgeschafft
+
+geruecht
+Laut Polizei wurde niemand verletzt. | According to the police, nobody was hurt. | sicher | _laut_ names a source: here the police.
+Der Sänger soll heimlich geheiratet haben. | The singer is said to have married secretly. | unsicher | _soll … haben_: somebody says so, nobody has checked it.
+Die Bürgermeisterin hat den Plan heute bestätigt. | The mayor confirmed the plan today. | sicher | _bestätigen_: the person herself says that it is true.
+Angeblich schließt das Kino im Herbst. | Allegedly the cinema will close in the autumn. | unsicher | _angeblich_: somebody claims it, without proof.
+Auf dem Foto sieht man den Zug um 8:15 Uhr. | The photo shows the train at 8:15. | sicher | A photo with a time is evidence.
+Ich habe gehört, dass der Chef geht. | I've heard that the boss is leaving. | unsicher | _Ich habe gehört_: nobody knows from whom.
+Der Trainer will nichts davon gewusst haben. | The coach claims he knew nothing about it. | unsicher | _will … haben_: he claims it about himself.
+Das Gericht hat gestern entschieden. | The court decided yesterday. | sicher | A decision that can be read by everybody.
+Vermutlich war es ein Kurzschluss. | It was presumably a short circuit. | unsicher | _vermutlich_: a guess, even if a good one.
+Drei Zeugen haben dasselbe Auto gesehen. | Three witnesses saw the same car. | sicher | Three people who say the same thing independently.
+Er sagt, er sei den ganzen Abend zu Hause gewesen. | He says he was at home all evening. | unsicher | _sei_ instead of _ist_: these are his words, not ours.
+Das Ergebnis steht auf der Seite der Stadt. | The result is on the city's website. | sicher | An official source that anyone can check.
+Es heißt, das neue Stadion werde viel teurer. | It is said that the new stadium will be much more expensive. | unsicher | _es heißt_ and _werde_: people say so.
+Die Ärztin hat uns den Bericht gezeigt. | The doctor showed us the report. | sicher | You have seen the document yourself.
+
+glossary
+das Archiv, Archive | archive
+der Bademeister, Bademeister | pool attendant
+der Bürger, Bürger | citizen
+die Bürgerin, Bürgerinnen | citizen (woman)
+die Diebin, Diebinnen | thief (woman)
+der Donnerstagabend, Donnerstagabende | Thursday evening
+die Entscheidung, Entscheidungen | decision
+der Fan, Fans | fan
+der Fleischer, Fleischer | butcher
+das Freibad, Freibäder | open-air pool
+das Geständnis, Geständnisse | confession
+das Hochzeitsfoto, Hochzeitsfotos | wedding photo
+der Kontoauszug, Kontoauszüge | bank statement
+der Kurzschluss, Kurzschlüsse | short circuit
+die Meldung, Meldungen | news item
+das Missverständnis, Missverständnisse | misunderstanding
+die Niederlage, Niederlagen | defeat
+der Papagei, Papageien | parrot
+die Politik | politics
+der Politiker, Politiker | politician
+die Quelle, Quellen | source
+die Redaktion, Redaktionen | editorial office
+die Reihenfolge, Reihenfolgen | order, sequence
+der Retter, Retter | rescuer
+der Schwimmkurs, Schwimmkurse | swimming class
+der Sieg, Siege | victory
+der Stadtanzeiger, Stadtanzeiger | city paper
+der Sänger, Sänger | singer
+das Ticket, Tickets | ticket
+das Verbrechen, Verbrechen | crime
+das Vereinshaus, Vereinshäuser | clubhouse
+das Werkzeug, Werkzeuge | tool
+die Kassenwartin, Kassenwartinnen | treasurer (woman)
+schrecklich | terrible | Schreckliches
+vermutlich | presumably
+ab·schaffen | to abolish
+auf·essen | to eat up
+belohnen | to reward
+beschuldigen | to accuse
+erreichen | to reach, to achieve
+interessant | interesting
+jedenfalls | at any rate
+lehren | to teach
+namens | by the name of
+schwach | weak
+um·werfen | to knock over
+verdächtigen | to suspect
+verhaften | to arrest
+verraten | to reveal, to betray
+vertrauen | to trust
+widersprechen | to contradict
+zu·sehen | to watch
+zurück·nehmen | to take back
+Falk | a name | Falks
+Kessler | a name | Kesslers
+Reuter | a name | Reuters
+Karin | a name
+Klaus | a name
+Rolf | a name
+Voss | a name
+Pia | a name | Pias
+Kiel | Kiel, a port in the north
+London | London
+Seeblick | the name of a company: sea view
+der Trainer, Trainer | coach
+gedruckt | printed
+meins | mine

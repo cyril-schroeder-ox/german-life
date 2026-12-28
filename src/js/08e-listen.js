@@ -7,7 +7,7 @@ document.addEventListener('input',e=>{if(e.target.closest('.dial'))G.speed=+e.ta
 document.addEventListener('change',e=>{if(e.target.closest('.dial')){save();if(VOICE.last)speak(VOICE.last)}});
 /* The button that speaks, the speed and, where it is no secret, the text. */
 const earHTML=(s,text,btn=`<button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button>`)=>`<div class="earbar">${btn}${dialHTML()}${text?`<button class="en" data-en="${esc(text)}">DE</button>`:''}</div>${s.split(' ').length>2?helf(s):''}`;
-const sayNow=s=>{if(PACE&&!G.mute)setTimeout(()=>speak(s),250)};
+const sayNow=s=>{window.HEARD?.(s);if(PACE&&!G.mute)setTimeout(()=>speak(s),250)};
 /* What someone says, only to be heard; the text shows with a tap, and by itself once the answer was right. With the sound off it is there to read. */
 const talkEar=(who,s,en)=>G.mute?talk(who,s,en):(sayNow(s),`<div class="say hear" data-text="${esc(s)}">${WHO[who]?`<small>${esc(WHO[who])}</small>`:''}<div class="ear"><button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button></div><div class="sbar"><button class="en" data-en="${esc(s)}">DE</button><button class="en" data-en="${esc(t(en))}">EN</button></div>${helf(s)}</div>`);
 const showHeard=()=>{const h=document.querySelector('#body .hear');if(!h)return 0;h.innerHTML=`<p>${de(h.dataset.text)}</p>`;return 1};
