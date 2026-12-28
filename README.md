@@ -52,6 +52,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `43-muster` | patterns and small words, one at a time: `muster key | stage | klein, praep, binde or gram | German | English | what to remember`, then sentences with a [gap], English and three answers, the right one first. Code: `15-muster.js`, also the Focus page. |
 | `44-lesen`, `45-klemme`, `46-eigen` | longer texts with questions on the whole, conversations when something goes wrong, things to say in one's own words; the format stands at the top of each. Code: `16-lesen.js` |
 | `47-wendung` | everyday expressions, sayings and phrases that help when nothing was understood, by stage: sentence with a [gap], meaning, three answers, a situation and its English, a note, the group. Code: `17-wendung.js` |
+| (no text file) | hands-free review of words and expressions, by ear only: `18-frei.js`. Its English questions and meanings are recorded too, as `E:` texts. |
 | `40-spiele` | games shared with 人生: group chats (`gruppe`), announcements (`ansage`, `{}` stands for the part that changes), textbook and spoken German (`umgang`), the flea market, phone apps (`app`), errands (`ausflug`), love letters (`brief`), a day alone (`tag`); each heading has a comment with its columns |
 | `31-touren` | tours of the countries and regions where German is spoken: facts, local words (written, or only spoken), situations, questions |
 | `23-notes`, `24-guide` | culture notes, grammar pages |

@@ -4,8 +4,8 @@
   python3 src/audio/gen.py /tmp/strings.json <supertonic folder> <whisper folder> <work folder>
 
 Voices: Supertonic 3 (sherpa-onnx-supertonic-3-tts-int8, https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models), a woman for
-words, a woman and a man in turn for sentences. Each clip is checked by speech recognition (sherpa-onnx-whisper-small, release
-asr-models) and spoken again when it was not understood. Needs pip sherpa-onnx numpy, ffmpeg with libopus.
+words, a woman and a man in turn for sentences, the man for English. Each clip is checked by speech recognition (sherpa-onnx-whisper-small, release
+asr-models) and spoken again when it was not understood. Texts that begin with E: are English, for the hands-free review. Needs pip sherpa-onnx numpy, ffmpeg with libopus.
 Output: ../german-life-audio/audio/index.json {packs:[{f,n}], c:{fnv1a(text):[pack,offset,length]}} and pNN-hash.webm, WebM/Opus clips.
 Clips in the work folder are kept, so a rerun only records new texts. Packs that exist are kept too and new ones are added, so that phones
 only download what is new; FULL=1 packs everything afresh and drops texts that are gone.
@@ -55,6 +55,8 @@ LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'P
 
 
 def aloud(s):
+    if s.startswith('E:'):
+        return s[2:]
     s = s.lstrip('♀♂')
     for a, b in LETTERS.items():
         s = re.sub(r'(?<!\w)' + re.escape(a) + r'(?!\w)', b, s)
@@ -72,7 +74,7 @@ def aloud(s):
 def plain(s):
     s = re.sub(r'\s*([+=–-])\s*(?=\d)', lambda m: {'+': ' plus ', '=': ' ist '}.get(m[1], ' minus '), s)  # recognition writes 8+1=9
     s = re.sub(r'(\d+)[.:](\d\d) Uhr', r'\1 Uhr \2', s)
-    s = re.sub(r'\d+', lambda m: num(int(m[0])), aloud(s)).lower()
+    s = (aloud(s) if s.startswith('E:') else re.sub(r'\d+', lambda m: num(int(m[0])), aloud(s))).lower()
     return re.sub(r'[^a-zäöü]', '', s.replace('ß', 'ss'))
 
 
@@ -91,6 +93,7 @@ def alike(a, b):
 
 
 TTS = ASR = None
+EARS = {}
 
 
 def init(tts, asr):
@@ -100,21 +103,32 @@ def init(tts, asr):
     TTS = so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(num_threads=1, supertonic=so.OfflineTtsSupertonicModelConfig(
         duration_predictor=p + 'duration_predictor.int8.onnx', text_encoder=p + 'text_encoder.int8.onnx', vector_estimator=p + 'vector_estimator.int8.onnx',
         vocoder=p + 'vocoder.int8.onnx', tts_json=p + 'tts.json', unicode_indexer=p + 'unicode_indexer.bin', voice_style=p + 'voice.bin'))))
-    p = asr + '/small-'
-    ASR = so.OfflineRecognizer.from_whisper(encoder=p + 'encoder.int8.onnx', decoder=p + 'decoder.int8.onnx', tokens=p + 'tokens.txt', language='de', num_threads=1)
+    EARS['path'] = asr + '/small-'
+
+
+def ears(lang):
+    """Speech recognition for one language at a time."""
+    global ASR
+    if EARS.get('lang') != lang:
+        import sherpa_onnx as so
+        p = EARS['path']
+        ASR = so.OfflineRecognizer.from_whisper(encoder=p + 'encoder.int8.onnx', decoder=p + 'decoder.int8.onnx', tokens=p + 'tokens.txt', language=lang, num_threads=1)
+        EARS['lang'] = lang
 
 
 def record(job):
     import numpy as np
     import sherpa_onnx as so
     text, work = job
+    lang = 'en' if text.startswith('E:') else 'de'
+    ears(lang)
     say, sentence, best = aloud(text), text[-1] in '.!?…“', (-1, None, '')
-    voice = {'♀': WOMAN, '♂': MAN}.get(text[0]) or MAN if text[0] == '♂' or sentence and int(fnv(text), 16) % 2 else WOMAN
+    voice = MAN if lang == 'en' else {'♀': WOMAN, '♂': MAN}.get(text[0]) or MAN if text[0] == '♂' or sentence and int(fnv(text), 16) % 2 else WOMAN
     tries = [(say, 12, v) for v in ((.95, .88, 1.0, .82) if sentence else (.88, .95, .8, 1.02))]
     tries += [(say if sentence else say + end, 20, v) for v in (.9, .8, 1.0) for end in '.!']
     for words, steps, speed in tries:
         g = so.GenerationConfig()
-        g.sid, g.num_steps, g.speed, g.extra = voice, steps, speed, {'lang': 'de'}
+        g.sid, g.num_steps, g.speed, g.extra = voice, steps, speed, {'lang': lang}
         a = TTS.generate(words, g)
         x, sr = np.asarray(a.samples, np.float32), a.sample_rate
         loud = np.nonzero(np.abs(x) > .012)[0]
@@ -176,7 +190,7 @@ def main():
     print(len(texts), 'texts,', len(todo), 'to record', flush=True)
     if todo:
         with Pool(os.cpu_count(), init, (tts, asr)) as pool:
-            for i, (t, q, heard) in enumerate(pool.imap_unordered(record, [(t, work) for t in todo])):
+            for i, (t, q, heard) in enumerate(pool.imap_unordered(record, [(t, work) for t in sorted(todo, key=lambda t: t.startswith('E:'))])):
                 if q < .8:
                     print('%.2f %s | %s' % (q, t, heard), flush=True)
                 if i % 100 == 99:
