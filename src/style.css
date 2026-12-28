@@ -121,3 +121,6 @@ mark{background:none;color:inherit;font-weight:700;border-bottom:3px solid var(-
 /* notes */
 #sheet textarea,#sheet.write input,.paste input{display:block;width:100%;font:500 19px/1.4 var(--f);color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0 0;resize:none;user-select:text;-webkit-user-select:text}#sheet textarea:focus,#sheet.write input:focus,.paste input:focus{outline:0;border-color:var(--sign)}#nsend{margin-top:14px}#nsend:disabled{opacity:.4}
 [data-set=k] button{font-size:22px;padding:4px 2px;line-height:1.2}[data-set=k] small{display:block;font-size:14px;font-weight:600}.chips button{background:var(--card);border-radius:16px;padding:7px 13px;min-height:42px;font-size:18px;font-weight:600}.chips .on{background:var(--sign);color:#1d1d1b}#ngap .mute{margin:10px 0 6px}
+/* on a map */
+.bag{display:flex;justify-content:center;gap:7px;margin-top:10px}.bag b{width:38px;height:40px;border-radius:9px;background:var(--card);border:1.5px dashed var(--mute);display:grid;place-items:center;font-size:23px}.bag b:not(:empty){background:#d0342c;color:#fff;border:0}.std{margin-top:4px;color:var(--mute);font-size:.86em}
+#scene.told #art{height:44%}

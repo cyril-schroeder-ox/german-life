@@ -1,0 +1,74 @@
+# Treasure hunt: a place on the map, then clues to it.
+# ort entry | picture, then   clue | English
+
+ort Bäckerei | 🥨
+Hier riecht es schon um sechs Uhr nach frischem Brot. | Here it smells of fresh bread at six in the morning.
+Ich hole Brötchen für das Frühstück. | I'm getting rolls for breakfast.
+Hier arbeitet jemand, während alle anderen schlafen. | Somebody works here while everybody else is asleep.
+ort Kirche | ⛪
+Am Sonntag hört man hier die Glocken. | On Sundays you hear the bells here.
+Hier heiraten viele Paare. | Many couples get married here.
+Das Gebäude hat einen hohen Turm mit einer Uhr. | The building has a high tower with a clock.
+ort Bahnhof | 🚉
+Mein Zug fährt in zehn Minuten ab. | My train leaves in ten minutes.
+Hier warten Leute mit Koffern auf Gleis drei. | People with suitcases are waiting here on platform three.
+Eine Stimme sagt: Bitte Vorsicht an der Bahnsteigkante! | A voice says: Please stand clear of the platform edge!
+ort Schule | 🏫
+Hier lernen Kinder lesen und schreiben. | Children learn to read and write here.
+Es klingelt, und alle laufen auf den Hof. | The bell rings and everybody runs to the yard.
+In den Ferien ist es hier ganz still. | During the holidays it is very quiet here.
+ort Krankenhaus | 🏥
+Mein Freund hat sich das Bein gebrochen. Ich besuche ihn. | My friend has broken his leg. I'm visiting him.
+Hier sind auch nachts Ärzte da. | There are doctors here at night too.
+In diesem Haus kommen viele Babys zur Welt. | Many babies are born in this building.
+ort Post | 📮
+Ich möchte ein Paket nach Mexiko schicken. | I would like to send a parcel to Mexico.
+Hier kauft man Briefmarken. | You buy stamps here.
+ort Bank | 🏦
+Ich brauche Geld aus dem Automaten. | I need money from the machine.
+Hier kann man ein Konto eröffnen. | You can open an account here.
+ort Hotel | 🏨
+Wir möchten ein Zimmer für zwei Nächte. | We would like a room for two nights.
+Das Frühstück gibt es hier bis zehn, den Schlüssel am Empfang. | Breakfast is served until ten here, and the key is at reception.
+ort Kino | 🎬
+Um acht fängt der Film an. | The film starts at eight.
+Hier ist es dunkel, und es riecht nach Popcorn. | It is dark here and smells of popcorn.
+ort Schloss | 🏰
+Hier hat früher ein König gewohnt. | A king used to live here.
+Das Gebäude ist sehr alt und hat hundert Zimmer. | The building is very old and has a hundred rooms.
+ort Park | 🌳
+Hier liegen die Leute im Gras und lesen. | People lie on the grass here and read.
+Unter diesen Bäumen kann man gut spazieren gehen. | Under these trees you can go for a nice walk.
+ort Zoo | 🦁
+Hier wohnen Löwen, Affen und Elefanten. | Lions, monkeys and elephants live here.
+Bitte nicht füttern! | Please do not feed!
+ort Museum | 🖼️
+Hier hängen alte Bilder. Bitte nicht anfassen! | Old pictures hang here. Please do not touch!
+Montags geschlossen. Eine Führung beginnt um elf. | Closed on Mondays. A guided tour starts at eleven.
+ort Stadion | 🏟️
+Am Samstag spielt hier unsere Mannschaft. | Our team plays here on Saturday.
+Tor! Fünfzigtausend Menschen springen auf. | Goal! Fifty thousand people jump up.
+ort Hafen | ⛵
+Hier kommen die Schiffe an. | The ships arrive here.
+Es riecht nach Fisch, und die Möwen schreien. | It smells of fish, and the seagulls are screaming.
+ort Markt | 🥕
+Hier verkaufen Bauern am Samstag Gemüse und Eier. | Farmers sell vegetables and eggs here on Saturdays.
+Drei Kilo Kartoffeln, frisch vom Feld! | Three kilos of potatoes, fresh from the field!
+ort Kiosk | 🗞️
+Ich hole nur schnell eine Zeitung und Kaugummi. | I'm just quickly getting a newspaper and chewing gum.
+Der kleinste Laden der Stadt hat auch spät noch offen. | The smallest shop in town is open late too.
+ort Schwimmbad | 🏊
+Vergiss die Badehose nicht! | Don't forget your swimming trunks!
+Hier darf man nicht vom Rand springen. | You must not jump from the edge here.
+ort Apotheke | 💊
+Ich brauche etwas gegen Husten. | I need something for a cough.
+Hier bekommt man die Medizin, die der Arzt aufschreibt. | Here you get the medicine the doctor prescribes.
+ort Bibliothek | 📚
+Hier darf man nicht laut sprechen. | You are not allowed to talk loudly here.
+Bitte geben Sie das Buch bis zum Freitag zurück! | Please return the book by Friday!
+ort Rathaus | 🏛️
+Hier arbeitet die Bürgermeisterin. | The mayor works here.
+Hier holt man seinen neuen Ausweis ab. | You collect your new identity card here.
+ort Tankstelle | ⛽
+Das Auto braucht Benzin. | The car needs petrol.
+Hier kann man auch die Reifen prüfen. | You can check the tyres here too.
