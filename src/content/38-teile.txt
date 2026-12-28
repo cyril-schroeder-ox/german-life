@@ -23,6 +23,8 @@ auf | up, open, on
 raus | out
 weg | away
 hin | there, away from the speaker
+hinein | into it, away from the speaker
+hinzu | to it, in addition
 her | here, towards the speaker
 rein | in, inside
 vorbei | past

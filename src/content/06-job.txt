@@ -13,15 +13,15 @@ meal | die Kartoffelsuppe, Kartoffelsuppen | potato soup | 🍲
 
 place office | das Büro | 🏢 | office,mail | tense,read mail,dusie,order job,dictation | feierabend
 ask becker | Guten Morgen! In fünf Minuten beginnt die Besprechung. | Good morning! The meeting starts in five minutes.
-place bank | die Bank | 🏦 | money | numbers,pay,compounds money | bar
+place bank | die Bank | 🏦 | money | numbers,pay,compounds money,handy | bar
 ask bankerin | Ihr neues Konto ist fertig. Kommen Sie bitte vorbei! | Your new account is ready. Please come by!
-place doctor | die Arztpraxis | 🩺 | health | past,reply doctor,conj,cases | krank
+place doctor | die Arztpraxis | 🩺 | health | past,reply doctor,conj,cases,ubahn | krank
 ask arzt | Sie haben heute einen Termin bei mir. | You have an appointment with me today.
-place diy | der Baumarkt | 🔨 | tools,repair | way,wohin,prep,sep | sonntag
+place diy | der Baumarkt | 🔨 | tools,repair | way,wohin,prep,sep,imbiss | sonntag
 ask wolf | In Ihrer Küche tropft es! Fahren Sie schnell zum Baumarkt! | There is a drip in your kitchen! Go to the DIY store quickly!
-place post | die Post | 📮 | post | read post,hoeren,trash,numbers | klingel
+place post | die Post | 📮 | post | read post,hoeren,trash,numbers,liebe | klingel
 ask postbotin | Sie waren nicht zu Hause. Ihr Paket liegt bei der Post. | You were not at home. Your parcel is at the post office.
-place pub | die Kneipe | 🍻 | after | chat alex,tatort,perfect,reply smalltalk,akzent,taxi,menu inn | stammtisch
+place pub | die Kneipe | 🍻 | after | chat alex,tatort,perfect,reply smalltalk,akzent,taxi,menu inn,umgang | stammtisch
 ask emre | Endlich Feierabend! Kommst du mit in die Kneipe? | Finally off work! Are you coming to the pub?
 mile office | das Gespräch mit dem Chef | the talk with the boss
 ask becker | Können Sie bitte in mein Büro kommen? Es geht um Ihre Zukunft. | Could you please come to my office? It is about your future.

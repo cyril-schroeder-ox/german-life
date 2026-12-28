@@ -20,9 +20,9 @@ place play | der Spielplatz | 🛝 | play,where | prep,kein,plural,spy | drausse
 ask freund | Kommst du mit auf den Spielplatz? | Are you coming to the playground?
 place zoo | der Zoo | 🦁 | zoo | memory,mein,who tiere,plural,compounds tiere | zoo
 ask opa | Wir gehen heute in den Zoo. Die Affen warten schon! | We are going to the zoo today. The monkeys are waiting!
-place pool | das Schwimmbad | 🏊 | sport,week | signs pool,order kind,wagon kind | seepferdchen
+place pool | das Schwimmbad | 🏊 | sport,week | signs pool,order kind,wagon kind,ansage | seepferdchen
 ask papa | Pack deine Badehose ein, wir gehen ins Schwimmbad! | Pack your trunks, we are going to the pool!
-place martin | der Marktplatz | 🏮 | family,seasons | article,song martin,song entchen | laterne
+place martin | der Marktplatz | 🏮 | family,seasons | article,song martin,song entchen,gruppe | laterne
 ask oma | Komm zum Marktplatz! Wir singen heute Lieder. | Come to the market square! We are singing songs today.
 mile school | die Fahrradprüfung | cycling test
 ask lehrerin | Heute ist die Fahrradprüfung. Bring deinen Helm mit! | Today is the cycling test. Bring your helmet!
