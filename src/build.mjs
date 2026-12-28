@@ -38,6 +38,7 @@ for(const [o,v] of C.tenses){de(o,'tenses');de(v,'tenses');if(!DICT[v]?.v)proble
 for(const L of Object.values(C.bau))for(const b of L){de(b.P.map(p=>p.t).join(' ')+b.end,'bau');de(b.cue.replace(/ \(Perfekt\)/,''),'bau')}
 /* Parts of words: [as written, entry or nothing, English where there is no entry]. */
 const capital=s=>s[0].toUpperCase()+s.slice(1);
+for(const k in C.mehr)if(!DICT[k])problems.push(`more about: no entry ${k}`);
 for(const [k,P] of Object.entries(C.teile)){if(!DICT[k])problems.push(`parts: no entry ${k}`);C.teile[k]=P.map(([x,by],i)=>{if(!by&&i==P.length-1&&C.affix['-'+x])return [x,'',C.affix['-'+x],'-'+x];const e=by?DICT[by]&&by:[capital(x),x.toLowerCase()].find(w=>DICT[w]);if(!e&&!by)problems.push(`parts: ${k}: no meaning for ${x}`);return e?[x,e]:[x,'',by]})}
 for(const k of C.ganz)if(!DICT[k])problems.push(`parts: no entry ${k}`);
 for(const k in DICT)if(DICT[k].v?.[0]&&!C.prefix[DICT[k].v[0]])problems.push(`parts: no meaning for the prefix of ${k}`);
@@ -78,7 +79,7 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
+const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
 for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js)].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
 /* In the page a translation is found by a number made from the English text, see t() in 01-base.js. */
 const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
@@ -92,7 +93,7 @@ put(path.join(OUT,'dist/claude'),'index.html',html.replace(/url\(fonts\/([^)]+)\
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#ffcc00">\n<link rel="icon" href="any-192.png">\n<link rel="apple-touch-icon" href="icon-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* A new version is looked for on open and on return, and shown at once when the page was just opened or is hidden. */
 const reg=`<script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{if(Date.now()-(+sessionStorage.up||0)<15000)return;sessionStorage.up=Date.now();location.reload()};
-sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r.update().catch(()=>{});setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
+sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r?.update().catch(()=>{});setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
 sw.addEventListener("controllerchange",()=>{if(!had)return;if(Date.now()-t0<20000||document.visibilityState!="visible")go();else pend=true})}</script>\n</body>`;
 put(OUT,'index.html',html.replace('<title>',()=>head+'<title>').replace('</body>',()=>reg));
 for(const f of fonts)put(OUT,'fonts/'+f,asset(f));for(const f of pngs)put(OUT,f,asset(f));

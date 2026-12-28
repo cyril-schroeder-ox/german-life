@@ -51,7 +51,7 @@ das Kilo, Kilos | kilo | ⚖️ | Tausend Gramm sind ein Kilo. | A thousand gram
 das Angebot, Angebote | offer | 🏷️ | Heute im Angebot: zwei Brote für drei Euro! | On offer today: two loaves for three euros!
 
 words computer | The computer course
-der Rechner, Rechner | computer | 🖥️ | Mein alter Rechner ist langsam, ich brauche einen neuen Computer. | My old computer is slow, I need a new one.
+der Rechner, Rechner | computer | 💻 | Mein alter Rechner ist langsam, ich brauche einen neuen Computer. | My old computer is slow, I need a new one.
 die Datei, Dateien | file | 📄 | Vergiss nicht, die Datei zu speichern! | Don't forget to save the file!
 speichern | to save (a file) | 💾 | Ich speichere den Text auf dem Computer. | I am saving the text on the computer.
 löschen | to delete; to extinguish | 🗑️ | Diese E-Mail ist Werbung, ich lösche sie. | This e-mail is advertising, I am deleting it.
