@@ -26,10 +26,10 @@ for(const id in FITS)new MutationObserver(FITS[id]).observe($(id),{childList:tru
 /* ---------- status bar, sheets, scenes ---------- */
 function toast(s){const e=document.createElement('div');e.className='toast';e.innerHTML=s;$('toasts').append(e);setTimeout(()=>e.remove(),3600)}
 let hudKey='';
-function hud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.de+(r.bad>1),G.lang,G.mute].join();if(k==hudKey)return;hudKey=k;
+function hud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.de+(r.bad>1),G.mute].join();if(k==hudKey)return;hudKey=k;
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${qde(stage().de)}<i role="img" aria-label="${t('%1 of %2 words',p.n,p.all)}"><u style="width:${p.part*100}%"></u></i></div>`;
  $('needs').innerHTML=[['food',G.food,t('Food')],['bolt',G.energy,t('Energy')],['heart',G.mood,t('Mood')]].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0}/100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
- $('task').hidden=!r;if(r)$('task').innerHTML=`${WHO[r.who]?`<small>${esc(WHO[r.who])}</small>`:''}${r.ear&&!G.mute&&!(r.bad>1)?`<div class="hears"><button class="ic" data-say="${esc(r.de)}" aria-label="${t('Listen')}">${I.spk}</button><div class="sbar"><button class="en" data-en="${esc(r.de)}">DE</button><button class="en" data-en="${esc(t(r.en))}">${esc(G.lang.toUpperCase())}</button></div></div>`:`<div>${de(r.de)}</div>${enBtn(r.en,r.de)}`}`}
+ $('task').hidden=!r;if(r)$('task').innerHTML=`${WHO[r.who]?`<small>${esc(WHO[r.who])}</small>`:''}${r.ear&&!G.mute&&!(r.bad>1)?`<div class="hears"><button class="ic" data-say="${esc(r.de)}" aria-label="${t('Listen')}">${I.spk}</button><div class="sbar"><button class="en" data-en="${esc(r.de)}">DE</button><button class="en" data-en="${esc(t(r.en))}">EN</button></div></div>`:`<div>${de(r.de)}</div>${enBtn(r.en,r.de)}`}`}
 const need=(k,v)=>{G[k]=clamp(G[k]+v,0,100)};
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
 
@@ -68,7 +68,9 @@ let artHit=null;
 function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
 const ac=$('art'),A=ac.getContext('2d');
 ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k)artHit.res(k)});
-const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
+/* Names written into a picture belong to their place too: [place, x, y, width, height], set down as the picture is drawn. */
+let NAMES=[];
+const nearest=(pts,x,y,r)=>{const n=NAMES.find(n=>x>=n[1]&&x<=n[1]+n[3]&&y>=n[2]&&y<=n[2]+n[4]&&pts.some(p=>p[0]==n[0]));if(n)return n[0];let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* Android back closes the word, then the panel, then leaves the place. */
 function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}

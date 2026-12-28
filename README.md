@@ -51,6 +51,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `42-tier` | the pet: animals in the shelter, needs, commands, hiding places (each heading has a comment with its columns) and its story in episodes; `{n}` is the name of the pet. Code: `14-tier-bild.js` (drawing, following, needs; shared with 人生), `14b-tier.js`. |
 | `43-muster` | patterns and small words, one at a time: `muster key | stage | klein, praep, binde or gram | German | English | what to remember`, then sentences with a [gap], English and three answers, the right one first. Code: `15-muster.js`, also the Focus page. |
 | `44-lesen`, `45-klemme`, `46-eigen` | longer texts with questions on the whole, conversations when something goes wrong, things to say in one's own words; the format stands at the top of each. Code: `16-lesen.js` |
+| `47-wendung` | everyday expressions, sayings and phrases that help when nothing was understood, by stage: sentence with a [gap], meaning, three answers, a situation and its English, a note, the group. Code: `17-wendung.js` |
 | `40-spiele` | games shared with 人生: group chats (`gruppe`), announcements (`ansage`, `{}` stands for the part that changes), textbook and spoken German (`umgang`), the flea market, phone apps (`app`), errands (`ausflug`), love letters (`brief`), a day alone (`tag`); each heading has a comment with its columns |
 | `31-touren` | tours of the countries and regions where German is spoken: facts, local words (written, or only spoken), situations, questions |
 | `23-notes`, `24-guide` | culture notes, grammar pages |
@@ -58,6 +59,6 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 
 A form that could be two words is marked: `Wagen{Wagen}`. Separable verbs are written `auf·stehen`. German inside the code goes through `W('…')` so that the build can check it.
 
-Explanations go through `t('English')`; a file `src/lang/es.json` with `{"English": "Español"}` adds a language; its patterns under `"~"` cover the sentences the games put together, and the build stops when a text has no translation.
+Explanations are in English and go through `t()`, which fills in `%1` and the name of the pet `{n}`.
 
 Font: Barlow, SIL Open Font License (`src/assets/OFL.txt`).

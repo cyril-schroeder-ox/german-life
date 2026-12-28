@@ -1,6 +1,5 @@
 /* Build the game: node src/build.mjs [-v]
    Reads src/content/*.txt, works out every form of every word, checks that each word in each text has an entry, and writes the page. */
-import {english} from './lang.mjs';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
 import {readContent,wordKey} from './content.mjs';import {conjugate,finite,verbForms,usesSein,nounForms,adjForms} from './forms.mjs';
 const SRC=path.dirname(fileURLToPath(import.meta.url)),OUT=path.dirname(SRC),rd=p=>fs.readFileSync(path.join(SRC,p),'utf8'),verbose=process.argv.includes('-v');
@@ -69,6 +68,7 @@ for(const k in C.satz)for(const s of C.satz[k])de(s[0].replace('{}','Kaffee'),'s
 for(const x of C.text){const w='text '+x.de;de(x.de,w);for(const p of x.P)de(p[0],w);for(const [q,,...A] of x.q)for(const s of [q,...A])de(s,w);for(const s of x.o||[])de(s,w);de(x.own[0],w)}
 for(const x of C.eigen){const w='eigen '+x.de;de(x.de,w);de(x.own.q,w);de(x.own.de,w);for(const h of x.own.help)de(h.replace(/…/g,' '),w)}
 for(const x of C.klemme){const w='klemme '+x.k;de(x.de,w);de(x.sit[0],w);for(const t of x.S){de(t.de,w);for(const a of t.a){de(a[0],w);de(a[2],w);for(const m of (a[4]||'').matchAll(/_([^_]+)_/g))de(m[1].replace(/…/g,' '),w)}}de(x.own.q,w);de(x.own.de,w);for(const h of x.own.help)de(h.replace(/…/g,' '),w)}
+for(const w of C.wendung){de(w.L[0].replace(/[[\]]/g,''),'wendung');for(const x of w.L[2])de(x,'wendung');de(w.sit,'wendung');for(const x of w.info.matchAll(/_([^_]+)_/g))de(x[1].replace(/…/g,' '),'wendung')}
 for(const m of C.muster){de(m.de.replace(/[-…]/g,' '),'muster '+m.k);for(const [s,,A] of m.L){de(s.replace(/[[\]]/g,''),'muster '+m.k);de(A[0],'muster '+m.k)}for(const x of m.info.matchAll(/_([^_]+)_/g))de(x[1].replace(/…/g,' '),'muster '+m.k)}
 for(const r of C.tier){for(const x of [r[2],r[4],...r.slice(6,9)])de(x,'tier')}for(const r of C.bedarf)for(const x of [r[1],...r.slice(3,7)])de(x,'bedarf');for(const r of C.befehl)for(const x of r.slice(1,3))de(x,'befehl');for(const r of C.versteck)de(r[1],'versteck');
 for(const r of C.gast)for(const x of [r[0],...r.slice(2)])de(x,'gast');
@@ -95,13 +95,8 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses,gruppe:C.gruppe,ansage:C.ansage,umgang:C.umgang,flohmarkt:C.flohmarkt,folge:C.folge,satz:C.satz,gast:C.gast,muster:C.muster,text:C.text,klemme:C.klemme,eigen:C.eigen,adj:[...soft].filter(k=>C.words[k]),tier:C.tier,bedarf:C.bedarf,befehl:C.befehl,versteck:C.versteck,antwort:C.antwort,app:C.app,ausflug:C.ausflug,brief:C.brief,tag:C.tag};
-for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js,rd('js/08h-zimmer.js')+rd('js/08i-stadt.js')+rd('js/08j-weg.js')+rd('js/13-folgen.js')+rd('js/13c-cafe.js')+rd('js/14b-tier.js')+rd('js/15-muster.js')+rd('js/16-lesen.js'))].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
-/* In the page a translation is found by a number made from the English text, see t() in 01-base.js. */
-const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
-for(const [l,L] of Object.entries(langs)){const N=Object.fromEntries(Object.entries(L).map(([k,v])=>[k=='~'?k:fnv(k),v]));if(Object.keys(N).length<Object.keys(L).length){console.error(l+'.json: two texts have the same number');process.exit(1)}langs[l]=N}
-let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p).replace(/^\/\*[^]*?\*\/\n/gm,'')).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA)).replace('__LANGS__',()=>lit(langs));
+const DATA={wendung:C.wendung,families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses,gruppe:C.gruppe,ansage:C.ansage,umgang:C.umgang,flohmarkt:C.flohmarkt,folge:C.folge,satz:C.satz,gast:C.gast,muster:C.muster,text:C.text,klemme:C.klemme,eigen:C.eigen,adj:[...soft].filter(k=>C.words[k]),tier:C.tier,bedarf:C.bedarf,befehl:C.befehl,versteck:C.versteck,antwort:C.antwort,app:C.app,ausflug:C.ausflug,brief:C.brief,tag:C.tag};
+let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p).replace(/^\/\*[^]*?\*\/\n/gm,'')).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA));
 const VER=crypto.createHash('sha1').update(html).digest('hex').slice(0,7);html=html.replace('@@VER',VER);
 const assets=fs.readdirSync(path.join(SRC,'assets')).sort(),put=(d,f,x)=>{fs.mkdirSync(path.dirname(path.join(d,f)),{recursive:true});fs.writeFileSync(path.join(d,f),x)};
 const fonts=assets.filter(f=>f.endsWith('.woff2')),pngs=assets.filter(f=>f.endsWith('.png')),asset=f=>fs.readFileSync(path.join(SRC,'assets',f));

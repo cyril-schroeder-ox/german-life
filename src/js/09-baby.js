@@ -80,9 +80,10 @@ const BODY=[['Kopf',0,-122],['Auge',-24,-78],['Auge',24,-78],['Nase',0,-58],['Mu
 /* What is touched: small parts first, then the whole head, tummy, arms and legs. The part that is asked for gets a wider margin,
    and all of the face is the head when the head is asked for. */
 const oval=(x,y,a,b,p,q)=>((x-a)/p)**2+((y-b)/q)**2<=1,sides=f=>(x,y)=>f(-Math.abs(x),y);
-const PARTS=[['Auge',sides((x,y)=>oval(x,y,-24,-78,15,17)),sides((x,y)=>oval(x,y,-24,-78,24,24))],['Nase',(x,y)=>oval(x,y,0,-57,12,11),(x,y)=>oval(x,y,0,-57,18,18)],['Mund',(x,y)=>oval(x,y,0,-34,24,13),(x,y)=>oval(x,y,0,-32,32,20)],['Ohr',sides((x,y)=>oval(x,y,-72,-70,14,22)),sides((x,y)=>oval(x,y,-72,-70,26,32))],
+const PARTS=[['Auge',sides((x,y)=>oval(x,y,-24,-78,15,17)),sides((x,y)=>oval(x,y,-24,-78,24,24))],['Nase',(x,y)=>oval(x,y,0,-57,12,11),(x,y)=>oval(x,y,0,-57,26,22)],['Mund',(x,y)=>oval(x,y,0,-34,24,13),(x,y)=>oval(x,y,0,-32,32,20)],['Ohr',sides((x,y)=>oval(x,y,-72,-70,14,22)),sides((x,y)=>oval(x,y,-72,-70,26,32))],
  ['Kopf',(x,y)=>oval(x,y,0,-78,70,72),(x,y)=>oval(x,y,0,-80,88,80)],['Hand',sides((x,y)=>x<-46&&oval(x,y,-76,10,42,30)),sides((x,y)=>x<-44&&oval(x,y,-80,10,50,38))],['Fuß',sides((x,y)=>y>98&&oval(x,y,-36,118,36,42)),sides((x,y)=>y>84&&oval(x,y,-36,118,46,52))],['Bauch',(x,y)=>oval(x,y,0,46,54,58),(x,y)=>oval(x,y,0,46,64,62)]];
-const partAt=(x,y,w)=>(PARTS.find(p=>p[0]==w&&p[2](x,y))||PARTS.find(p=>p[1](x,y))||[null])[0];
+/* What the finger is on counts first; the wider margin only reaches where no other small part is. */
+const partAt=(x,y,w)=>{const on=PARTS.filter(p=>p[1](x,y)).map(p=>p[0]),own=on.includes(w)?w:on[0]||null;return w!='Kopf'&&own&&own!=w&&own!='Kopf'&&own!='Bauch'?own:PARTS.some(p=>p[0]==w&&p[2](x,y))?w:own};
 const bodyAt=(W,H)=>[W/2,H*.52,Math.min(W/250,H/310)];
 ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle='#bfdde4';c.lineWidth=1.5;for(let x=0;x<W;x+=34){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}for(let y=0;y<H;y+=34){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
  const [x,y,s]=bodyAt(W,H);c.save();c.translate(x,y);c.scale(s,s);const S='#f6cfab',D='#e5b48c',e=(a,b,p,q,k,r=0)=>{c.fillStyle=k;c.beginPath();c.ellipse(a,b,p,q,r,0,7);c.fill()};

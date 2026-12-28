@@ -13,7 +13,7 @@ const noArt=async f=>{$('scene').classList.add('noart');try{return await f()}fin
 const nextBtn=(s=t('Next'))=>`<button class="btn main wide" data-next>${s}</button>`;
 
 /* Paragraphs to read, or to hear one after the other with the text behind a button. */
-const absatz=(x,ear)=>`<article class="lang${x.P.length>3?' lg':''}">${x.P.map(([s,en])=>ear?`<div class="say hear" data-text="${esc(s)}"><div class="ear"><button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button></div><div class="sbar"><button class="en" data-en="${esc(s)}">DE</button><button class="en" data-en="${esc(t(en))}">${esc(G.lang.toUpperCase())}</button></div></div>`:`<div class="say"><p>${de(s)}</p>${enBtn(en,s)}</div>`).join('')}</article>`;
+const absatz=(x,ear)=>`<article class="lang${x.P.length>3?' lg':''}">${x.P.map(([s,en])=>ear?`<div class="say hear" data-text="${esc(s)}"><div class="ear"><button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button></div><div class="sbar"><button class="en" data-en="${esc(s)}">DE</button><button class="en" data-en="${esc(t(en))}">EN</button></div></div>`:`<div class="say"><p>${de(s)}</p>${enBtn(en,s)}</div>`).join('')}</article>`;
 const kopf=(pic,s,extra='')=>`<h3 class="kap">${pic} ${de(s)}${extra}</h3>`;
 const sayAll=async L=>{let n;for(const s of L){if(n&&n!=VOICE.turn)return;const p=speak(s);n=VOICE.turn;await p;await wait(400)}};
 /* Events in the order they happened; a wrong tap shows and waits for another one. */
@@ -35,7 +35,7 @@ Object.assign(PLAY,{
   await eigene({q:W('Worum geht es? Schreib zwei oder drei Sätze!'),qe:'What is it about? Write two or three sentences!',de:x.own[0],en:x.own[1]},'t:'+x.de,top,more);return n/of}),
  eigen:()=>noArt(async()=>{const x=nextLong(DATA.eigen);await eigene(x.own,'e:'+x.de,kopf('',x.de),`<div class="bilder${x.pics.length<2?' one':''}">${x.pics.map(p=>`<i>${p}</i>`).join('')}</div>`);didText(x.de);return 1}),
  async klemme(){const x=nextLong(DATA.klemme),v=MANN.has(x.who)?'♂':'♀',F1=['😠','🙁','😐','🙂','😊'];let mood=1,n=0;const top=()=>kopf(x.pic,x.de,` <span class="face">${F1[mood]}</span>`),pic=()=>x.tel?art('phone',x.who):art('room',x.who,{e:[x.pic]}),
-   says=(s,en)=>`<div class="say"><small>${esc(WHO[x.who])}</small><p>${de(s)}</p>${enBtn(en,v+s)}</div>`,hears=(s,en)=>`<div class="say hear" data-text="${esc(s)}"><small>${esc(WHO[x.who])}</small><div class="ear"><button class="ic" data-say="${v+esc(s)}" aria-label="${t('Listen')}">${I.spk}</button></div><div class="sbar"><button class="en" data-en="${esc(s)}">DE</button><button class="en" data-en="${esc(t(en))}">${esc(G.lang.toUpperCase())}</button></div></div>`;
+   says=(s,en)=>`<div class="say"><small>${esc(WHO[x.who])}</small><p>${de(s)}</p>${enBtn(en,v+s)}</div>`,hears=(s,en)=>`<div class="say hear" data-text="${esc(s)}"><small>${esc(WHO[x.who])}</small><div class="ear"><button class="ic" data-say="${v+esc(s)}" aria-label="${t('Listen')}">${I.spk}</button></div><div class="sbar"><button class="en" data-en="${esc(s)}">DE</button><button class="en" data-en="${esc(t(en))}">EN</button></div>${helf(v+s)}</div>`;
   pic();ANS=null;enOpen='';await tell(kopf(x.pic,x.de)+EN(x.sit[0],x.sit[1]),t('Next'));
   for(const T1 of x.S){enOpen='';ANS=T1.a[0];const ear=x.tel&&!G.mute;if(ear)sayNow(v+T1.de);const a=await ask(top()+(ear?hears:says)(T1.de,T1.en),shuffle([...T1.a]).map(o=>[plain(o[0]),o,'tile']),{cls:'opts'}),ok=a==T1.a[0];hush();
    if(ok){n++;used(a[0])}mood=clamp(mood+(ok?1:-1),0,4);enOpen='';ANS=null;if(!G.mute)sayNow(v+a[2]);

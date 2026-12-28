@@ -6,7 +6,7 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
 /* sk[word]: n times seen, ok read right without help, od last day read, lk day of the last look-up, in: introduced, lv and due for spaced recall.
    d is the day in the game; days holds the real days with something learned. */
-const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},lt:{},own:[],write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,seenIntro:false,hi:null});
+const fresh=()=>({v:1,look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},lt:{},own:[],write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},sp:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,seenIntro:false,hi:null});
 let G=fresh();
 let stored=null,behind=false;
 try{stored=localStorage.getItem(GKEY);const j=JSON.parse(stored);if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
@@ -16,22 +16,11 @@ function save(){try{if(newer())return;const s=JSON.stringify(G);localStorage.set
 document.addEventListener('visibilitychange',()=>{document.visibilityState=='visible'?newer():save()});addEventListener('focus',newer);
 
 /* ---------- explanations ----------
-   Everything that is not German goes through t(). src/lang/xx.json maps the English text to another language; English is the fallback. */
-/* A short number for a text: translations are found by it, so that the English is not in the file twice; recordings too. */
-const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h},HASH={};
-const t=(s,...a)=>{const L=LANGS[G.lang];let r=L?L[HASH[s]??=fnv(s).toString(36)]||composed(L,s):s;a.forEach((x,i)=>{r=r.replaceAll(`%${i+1}`,x)});return named(r)};
-/* {n} in a text is the name of the pet. */
+   Everything that is not German goes through t(): %1, %2 … are filled in, {n} is the name of the pet. */
+/* A short number for a text: recordings are found by it. */
+const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h};
+const t=(s,...a)=>{a.forEach((x,i)=>{s=s.replaceAll(`%${i+1}`,x)});return named(s)};
 let tierN='';const named=s=>s?.includes('{n}')?s.replaceAll('{n}',tierN||G.pet?.n||'Krümel'):s;
-/* Sentences the games put together ("Where is the …?") have patterns under "~" in the language file. A noun arrives there with its Spanish article:
-   {1} the noun, {1:bare} without the article, {1:to} with "a" before a person; {está|están} by its number, {frío/fría} by its gender. */
-const bare=s=>s.replace(/^(el|la|los|las) /i,''),UNTOLD=new Set();
-function composed(L,s){if(/\d ×/.test(s))return s;
- L.rules=L.rules||Object.entries(L['~']).map(([k,v])=>[new RegExp('^'+k.replace(/[?.]/g,'\\$&').replace(/\{\d\}/g,'(.+)')+'$'),v]);
- for(const [re,v] of L.rules){const m=re.exec(s);if(!m)continue;
-  const A=m.slice(1).map(x=>{if(L[x])x=L[x];const a=/^an? /.test(x);x=x.replace(/^(the|an?) /i,'').replace(/^(El|La|Los|Las) /,y=>y.toLowerCase());if(/^(la mamá|el papá)$/.test(x))x=cap(bare(x));return a?x.replace(/^(el|la|los|las) /,(y,z)=>({el:'un ',la:'una ',los:'unos ',las:'unas '}[z])):x}),n=A[0]||'',pl=/^(l|un)[oa]s /.test(n),f=/^(las?|unas?|Mamá)( |$)/.test(n),who=/^the /.test(m[1]||'')?'':'a ';
-  const r=v.replace(/\{(\d)(:\w+)?\}/g,(y,i,o)=>o==':bare'?bare(A[i-1]):o==':to'?who+A[i-1]:A[i-1]).replace(/\{([^{}|]+)\|([^{}|]+)\}/g,(y,a,b)=>pl?b.includes('/')?`{${b}}`:b:a.includes('/')?`{${a}}`:a).replace(/\{([^{}/]+)\/([^{}/]+)\}/g,(y,a,b)=>f?b:a);
-  return cap(r.replace(/ de el /g,' del ').replace(/(^| )a el /g,'$1al '))}
- UNTOLD.add(s);return s}
 /* Marks German written in the code, so that the build can check its words. */
 const W=s=>s;
 

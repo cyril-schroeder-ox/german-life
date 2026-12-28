@@ -1,0 +1,136 @@
+# Everyday expressions and sayings (17-wendung.js): met one a day, then coming back like words do.
+# wendung stage
+# sentence with a [gap] | what it really means | right, wrong, wrong | a situation for it | in English | where it comes from, when it is said | group
+# Groups: h phrases for when you do not understand (they come first and more often), g good wishes and comfort, j yes and joy, n no and anger, i about oneself, w wisdom.
+# A question never offers two of the same group.
+
+wendung kind
+Noch [einmal], bitte! | Could you say that again, please? | einmal, eins, mal | Du hast das Wort nicht gehört. | You didn't hear the word. | Works everywhere, with children and with strangers. Tap it when you listen, and you hear it again. | h
+Etwas [langsamer], bitte! | A little more slowly, please! | langsamer, langsam, lange | Die Frau spricht sehr schnell. | The woman speaks very fast. | Nobody minds. Tap it when you listen, and it is said more slowly. | h
+Das habe ich nicht [verstanden]. | I didn't understand that. | verstanden, verstehen, versteht | Du hast alles gehört, aber was heißt das? | You heard everything, but what does it mean? | Better than nodding. Among friends _Hä?_ is enough, but it is not polite. | h
+Was [bedeutet] das? | What does that mean? | bedeutet, sagt, macht | Du siehst ein neues Wort. | You see a new word. | You can also ask _Was heißt das?_ | h
+Wie [sagt] man das auf Deutsch? | How do you say that in German? | sagt, spricht, redet | Du kennst das Wort nur auf Englisch. | You only know the word in English. | Point at the thing and ask. | h
+Wie [schreibt] man das? | How do you spell that? | schreibt, malt, sagt | Du möchtest den Namen in dein Heft schreiben. | You want to write the name in your exercise book. | Germans then say the letters one by one. | h
+Ich [weiß] es nicht. | I don't know. | weiß, kenne, kann | Die Lehrerin fragt etwas Schweres. | The teacher asks something difficult. | _wissen_ is for facts, _kennen_ for people and places. | h
+Alles [klar]! | All right! | klar, hell, sauber | Papa sagt: Wir essen um sechs. | Dad says: We eat at six. | It says that you understood and agree. As a question it asks whether everything is fine. | g
+Keine [Ahnung]! | No idea! | Ahnung, Idee, Frage | Wo ist der Ball? Du weißt es nicht. | Where is the ball? You don't know. | Among friends and in the family. | h
+[Schade]! | What a pity! | Schade, Schön, Schnell | Dein Freund kann heute nicht spielen. | Your friend can't play today. | One word is enough. _Wie schade!_ is a little stronger. | n
+[Pass] auf! | Watch out! | Pass, Mach, Hör | Ein Auto kommt, und Emma sieht es nicht. | A car is coming and Emma doesn't see it. | From _aufpassen_. To several children you say _Passt auf!_ | n
+Das macht [nichts]. | It doesn't matter. | nichts, nicht, kein | Emma hat Wasser auf dein Heft geschüttet. Es tut ihr leid. | Emma spilt water on your exercise book. She is sorry. | The kind answer when somebody says sorry. | g
+Kein [Problem]! | No problem! | Problem, Fehler, Ende | Jonas fragt, ob du ihm helfen kannst. | Jonas asks if you can help him. | Said when somebody asks for something or thanks you. | g
+Ich bin gleich [wieder] da. | I'll be right back. | wieder, noch, schon | Du musst kurz ins Bad. | You have to go to the bathroom for a moment. | _gleich_ is in a moment. | i
+Das ist nicht [fair]! | That's not fair! | fair, schön, leicht | Dein Bruder bekommt zwei Stück Kuchen, du nur eins. | Your brother gets two pieces of cake, you only one. | The English word, used by every German child. | n
+Du bist [dran]! | It's your turn! | dran, da, drin | Ihr spielt, und jetzt ist Lena an der Reihe. | You are playing and now it is Lena's turn. | Short for _an der Reihe_. _Ich bin dran!_ is my turn. | j
+
+wendung teen
+Können Sie das bitte [wiederholen]? | Could you repeat that, please? | wiederholen, zurückholen, abholen | Der Lehrer hat eine Zahl gesagt, und es war laut. | The teacher said a number and it was noisy. | The polite form of _Noch einmal, bitte!_ | h
+Das war zu [schnell] für mich. | That was too fast for me. | schnell, schwer, früh | Jemand hat dir in drei Sekunden den Weg erklärt. | Somebody explained the way to you in three seconds. | Then add: _Etwas langsamer, bitte!_ | h
+Können Sie das bitte [aufschreiben]? | Could you write that down, please? | aufschreiben, unterschreiben, aufräumen | Du hörst eine lange Adresse. | You hear a long address. | _aufschreiben_ is to write down, _unterschreiben_ to sign. | h
+Können Sie das bitte [buchstabieren]? | Could you spell that, please? | buchstabieren, bezahlen, benutzen | Der Name am Telefon ist sehr lang. | The name on the phone is very long. | _der Buchstabe_ is a letter of the alphabet. | h
+Sprechen Sie [Englisch]? | Do you speak English? | Englisch, Musik, Berlin | Es geht auf Deutsch gar nicht mehr weiter. | You can't get any further in German. | The last way out. Try the other phrases first! | h
+Mein Deutsch ist noch nicht so [gut]. | My German isn't that good yet. | gut, gute, guter | Jemand denkt, dass du aus Deutschland kommst. | Somebody thinks that you come from Germany. | Then most people speak more clearly, and many say something nice. | h
+Ich drücke dir die [Daumen]! | Good luck! | Daumen, Hände, Knöpfe | Lena schreibt morgen eine Prüfung. | Lena has an exam tomorrow. | Literally: I press my thumbs for you. | g
+Das ist mir [egal]. | I don't mind either way. | egal, klar, neu | Pizza oder Nudeln? Du magst beides. | Pizza or pasta? You like both. | It can sound cold. _Beides ist gut_ is friendlier. | i
+Lass mich in [Ruhe]! | Leave me alone! | Ruhe, Pause, Zeit | Dein kleiner Bruder nervt dich seit einer Stunde. | Your little brother has been getting on your nerves for an hour. | Literally: leave me in quiet. Not for teachers. | n
+Das ist ja der [Hammer]! | That's amazing! | Hammer, Nagel, Löffel | Du hast zwei Karten für das Konzert bekommen. | You got two tickets for the concert. | Literally: that is the hammer. | j
+Mach dir keine [Sorgen]! | Don't worry! | Sorgen, Fragen, Angst | Oma hat Angst, weil du allein mit dem Zug fährst. | Grandma is afraid because you are taking the train alone. | Literally: make yourself no worries. | g
+Du nervst mich [total]! | You are really getting on my nerves! | total, ganz, alles | Jonas singt seit zwei Stunden dasselbe Lied. | Jonas has been singing the same song for two hours. | _der Nerv_ is the nerve. Strong, but common among friends. | n
+Ich habe die Nase [voll]! | I've had enough! | voll, leer, rot | Es regnet seit drei Wochen. | It has been raining for three weeks. | Literally: I have a full nose. | n
+Mir ist [langweilig]. | I'm bored. | langweilig, lange, langsam | Es ist Sonntag, und niemand hat Zeit. | It is Sunday and nobody has time. | Careful: _Ich bin langweilig_ means that you are boring. | i
+Übung macht den [Meister]. | Practice makes perfect. | Meister, Lehrer, Schüler | Klavier spielen ist am Anfang schwer. | Playing the piano is hard at the beginning. | Literally: practice makes the master. | w
+
+wendung student
+Ich habe keinen [Plan]. | I haven't got a clue. | Plan, Stift, Platz | Alle reden über die Prüfung, und du verstehst nichts. | Everybody talks about the exam and you understand nothing. | Among friends. A map, _der Stadtplan_, has nothing to do with it. | h
+Das kommt [darauf] an. | That depends. | darauf, daran, dafür | Gehst du morgen schwimmen? Vielleicht, wenn die Sonne scheint. | Are you going swimming tomorrow? Maybe, if the sun shines. | Goes on with _ob_ or _wie_: Das kommt darauf an, wie das Wetter ist. | i
+Da hast du [recht]. | You're right there. | recht, richtig, rechts | Lena sagt, dass du zu wenig schläfst. Das stimmt. | Lena says that you sleep too little. That's true. | In German you have right, you are not right. | j
+Das ist nicht mein [Bier]. | That's none of my business. | Bier, Wein, Tee | Zwei Leute in der WG streiten. Du willst nichts damit zu tun haben. | Two people in the shared flat are arguing. You want nothing to do with it. | Literally: that is not my beer. | n
+Ich habe einen [Kater]. | I have a hangover. | Kater, Hund, Vogel | Gestern war die Party. Heute tut der Kopf weh. | Yesterday was the party. Today your head hurts. | _der Kater_ is a tomcat. | i
+Wir sitzen alle im selben [Boot]. | We are all in the same boat. | Boot, Zug, Auto | Morgen ist die Prüfung, und niemand hat gelernt. | The exam is tomorrow and nobody has studied. | Said to people who have the same problem. | g
+Das ist mir zu [hoch]. | That's over my head. | hoch, tief, groß | Der Professor erklärt eine Stunde lang etwas, und du verstehst kein Wort. | The professor explains something for an hour and you don't understand a word. | Literally: that is too high for me. | h
+Ich bin [gespannt]! | I can't wait to see! | gespannt, spannend, müde | Morgen kommen die Noten. | The marks come tomorrow. | You are _gespannt_, the film is _spannend_. | j
+Wer nicht fragt, bleibt [dumm]. | If you don't ask, you won't learn. | dumm, klug, schnell | Lena hat eine Frage, aber sie sagt nichts. | Lena has a question, but she says nothing. | From the song of the German _Sesamstraße_, Sesame Street. | w
+Morgen, morgen, nur nicht [heute], sagen alle faulen Leute. | Tomorrow, says every lazy person. | heute, gestern, später | Paul will seit einer Woche sein Zimmer putzen. | Paul has wanted to clean his room for a week. | A rhyme for people who put things off. | w
+
+wendung reise
+Wir sind spät [dran]. | We're running late. | dran, da, dabei | Der Zug fährt in zehn Minuten, und ihr seid noch zu Hause. | The train leaves in ten minutes and you are still at home. | Also _früh dran_, when you are early. | n
+Ich habe mich [verlaufen]. | I'm lost. | verlaufen, gelaufen, verloren | Du findest das Hotel nicht mehr. | You can't find the hotel any more. | On foot. In the car it is _Ich habe mich verfahren._ | i
+Gute [Reise]! | Have a good trip! | Reise, Fahrt, Weg | Deine Freundin fliegt morgen nach Wien. | Your friend is flying to Vienna tomorrow. | By car you can also say _Gute Fahrt!_ | g
+Ich verstehe kein [Wort]. | I don't understand a single word. | Wort, Buch, Bild | In den Bergen spricht jemand Dialekt. | Up in the mountains somebody speaks dialect. | Stronger than _Das habe ich nicht verstanden._ | h
+Das ist nur ein [Katzensprung]. | It's only a stone's throw. | Katzensprung, Kindergarten, Spaziergang | Vom Hotel bis zum Strand sind es zwei Minuten. | It is two minutes from the hotel to the beach. | Literally: a cat's jump. | j
+Mir läuft das Wasser im [Mund] zusammen. | It makes my mouth water. | Mund, Auge, Kopf | Vor dir steht ein Teller Käsespätzle. | There is a plate of cheese spaetzle in front of you. | Literally: the water runs together in my mouth. | j
+Andere Länder, andere [Sitten]. | Other countries, other customs. | Sitten, Seiten, Städte | In Belgien isst man Pommes mit viel Mayo. | In Belgium people eat chips with a lot of mayonnaise. | Said with a shrug when something is done differently. | w
+Ich habe [Heimweh]. | I'm homesick. | Heimweh, Fieber, Hunger | Du bist seit drei Wochen weg und denkst an zu Hause. | You have been away for three weeks and think of home. | The opposite is _Fernweh_: the longing to be far away. | i
+Das war [umsonst]. | That was for nothing. | umsonst, kostenlos, billig | Du bist zum Museum gelaufen, und es ist zu. | You walked to the museum and it is closed. | _umsonst_ is also free of charge. The situation tells you which. | n
+Ende gut, alles [gut]. | All's well that ends well. | gut, schön, neu | Der Koffer war weg, aber jetzt ist er wieder da. | The suitcase was gone, but now it is back. | Said with relief at the end of a story. | w
+
+wendung job
+Ich bin ganz [Ohr]. | I'm all ears. | Ohr, Auge, Mund | Dein Kollege möchte dir etwas erzählen. | Your colleague would like to tell you something. | Friendly, and it shows that you have time. | j
+Das ist nicht mein [Ding]. | It's not my thing. | Ding, Tag, Haus | Alle singen Karaoke, du nicht. | Everybody sings karaoke, you don't. | Lighter than _Das mag ich nicht._ | n
+Wir schaffen [das]! | We can do it! | das, dem, den | Das Projekt ist groß, und die Zeit ist kurz. | The project is big and time is short. | Gives courage to a whole team. | g
+Das ist ein [Teufelskreis]. | It's a vicious circle. | Teufelskreis, Kalender, Kofferraum | Du schläfst schlecht, trinkst viel Kaffee und schläfst noch schlechter. | You sleep badly, drink a lot of coffee and sleep even worse. | Literally: a devil's circle. | n
+Ich melde mich bei [Ihnen]. | I'll be in touch. | Ihnen, Sie, Ihr | Du musst erst nachdenken und rufst später an. | You have to think first and will phone later. | From _sich melden_: to get in touch. To friends: _bei dir_. | i
+Wo drückt der [Schuh]? | What's the problem? | Schuh, Hut, Stuhl | Deine Kollegin sieht traurig aus. | Your colleague looks sad. | Literally: where does the shoe pinch? | g
+Jetzt mal [Butter] bei die Fische! | Get to the point! | Butter, Salz, Brot | Der Chef redet und redet und sagt nicht, was er will. | The boss talks and talks and doesn't say what he wants. | From the north, and the wrong grammar belongs to it. | n
+Das kann ich [bestätigen]. | I can confirm that. | bestätigen, besuchen, bestellen | Die Chefin fragt, ob der Termin am Montag stimmt. | The boss asks if the appointment on Monday is right. | For mails and meetings. | j
+Aller Anfang ist [schwer]. | The first step is always the hardest. | schwer, leicht, schön | Es ist dein erster Tag, und nichts klappt. | It is your first day and nothing works. | Comfort for beginners, in a job and in a language. | w
+Es ist noch kein Meister vom Himmel [gefallen]. | Nobody is born an expert. | gefallen, geflogen, gekommen | Der neue Kollege macht Fehler und schämt sich. | The new colleague makes mistakes and is ashamed. | Literally: no master has fallen from the sky yet. | w
+
+wendung karriere
+Wir müssen am [Ball] bleiben. | We have to stay on it. | Ball, Tisch, Rand | Der Kunde hat noch nicht geantwortet. Ihr ruft jede Woche an. | The client hasn't answered yet. You call every week. | From football: stay on the ball. | j
+Das ist Schnee von [gestern]. | That's old news. | gestern, heute, morgen | Ein Kollege redet immer noch über den Streit von 2010. | A colleague is still talking about the argument of 2010. | Literally: that is yesterday's snow. | n
+Ich lege die Karten auf den [Tisch]. | I'll be honest with you. | Tisch, Stuhl, Schrank | Du sagst dem Team die ganze Wahrheit. | You tell the team the whole truth. | From card games: now everybody can see them. | i
+Eine Hand wäscht die [andere]. | You scratch my back, I'll scratch yours. | andere, nächste, zweite | Du hilfst Emre mit den Zahlen, er hilft dir mit dem Brief. | You help Emre with the numbers, he helps you with the letter. | Literally: one hand washes the other. | w
+Das geht mir auf den [Keks]. | That gets on my nerves. | Keks, Kuchen, Käse | Der Drucker ist schon wieder kaputt. | The printer is broken yet again. | Literally: it goes onto my biscuit. Not to the boss. | n
+Da ist der [Wurm] drin. | Something is wrong with it. | Wurm, Hund, Fisch | Du hast das Programm dreimal neu gestartet, und es geht immer noch nicht. | You have restarted the program three times and it still doesn't work. | Literally: the worm is in it, as in an apple. | n
+Hut [ab]! | I'm impressed! | ab, auf, an | Deine Kollegin hat allein das ganze Fest geplant. | Your colleague planned the whole party alone. | Hats off, just as in English. | j
+Kopf [hoch]! | Cheer up! | hoch, runter, weg | Jonas hat die Stelle nicht bekommen. | Jonas didn't get the job. | Literally: head up! | g
+Ohne [Fleiß] kein Preis. | No pain, no gain. | Fleiß, Fleisch, Geld | Du hast ein Jahr lang jeden Abend gelernt und jetzt die Prüfung bestanden. | You studied every evening for a year and have now passed the exam. | _der Fleiß_ is hard work, _der Preis_ the prize. | w
+Reden ist Silber, Schweigen ist [Gold]. | Sometimes it is better to say nothing. | Gold, Geld, gut | Du kennst ein Geheimnis und erzählst es nicht. | You know a secret and don't tell it. | Talk is silver, silence is golden. | w
+
+wendung liebe
+Ich habe [Schmetterlinge] im Bauch. | I'm in love and nervous. | Schmetterlinge, Bienen, Vögel | Gleich kommt Alex zum ersten Date. | Alex is about to arrive for the first date. | Butterflies in the stomach, only for love. | i
+Du [fehlst] mir. | I miss you. | fehlst, fehlt, fehle | Alex ist seit einer Woche in Hamburg. | Alex has been in Hamburg for a week. | Turned round: you are missing to me. | i
+Das ist Liebe auf den ersten [Blick]. | It's love at first sight. | Blick, Tag, Kuss | Sie haben sich gesehen und sofort gewusst: Das ist es. | They saw each other and knew at once: this is it. | _der Blick_ is the look. | j
+Das ist nicht der [Rede] wert. | Don't mention it. | Rede, Frage, Sache | Alex dankt dir für den Kaffee. | Alex thanks you for the coffee. | A modest answer to a big thank you. | g
+Wir sind auf einer [Wellenlänge]. | We are on the same wavelength. | Wellenlänge, Autobahn, Insel | Ihr lacht über dieselben Dinge. | You laugh about the same things. | Like two radios. | j
+Er hat mir einen [Korb] gegeben. | He turned me down. | Korb, Kuss, Ring | Du hast Paul eingeladen, und er hat Nein gesagt. | You invited Paul and he said no. | Literally: he gave me a basket. | n
+Nimm dir nicht alles so zu [Herzen]! | Don't take everything to heart! | Herzen, Händen, Ohren | Die Schwiegermutter mag deinen Kuchen nicht, und du bist traurig. | Your mother-in-law doesn't like your cake and you are sad. | For people who think too long about a sentence. | g
+Liebe geht durch den [Magen]. | The way to the heart is through the stomach. | Magen, Bauch, Mund | Alex kocht für dich dein Lieblingsessen. | Alex cooks your favourite meal for you. | Literally: love goes through the stomach. | w
+Gegensätze ziehen sich [an]. | Opposites attract. | an, aus, um | Sie ist laut, er ist leise, und sie sind glücklich. | She is loud, he is quiet, and they are happy. | But there is also _Gleich und Gleich gesellt sich gern._ | w
+Was sich liebt, das [neckt] sich. | Teasing is a sign of affection. | neckt, nervt, weckt | Die beiden machen den ganzen Abend Witze übereinander. | The two make jokes about each other all evening. | _necken_ is to tease. | w
+
+wendung eltern
+Das ist kein [Weltuntergang]. | It's not the end of the world. | Weltuntergang, Geburtstag, Spaziergang | Emma hat eine Tasse kaputt gemacht und weint. | Emma has broken a cup and is crying. | Said calmly, it dries tears. | g
+Jetzt ist aber [Schluss]! | That's enough now! | Schluss, Schnee, Schrank | Die Kinder springen um zehn Uhr abends auf dem Bett. | The children are jumping on the bed at ten in the evening. | _aber_ makes it stronger here, it doesn't mean but. | n
+Ich habe kein Auge [zugemacht]. | I didn't sleep a wink. | zugemacht, aufgemacht, angemacht | Das Baby hat die ganze Nacht geweint. | The baby cried all night. | Literally: I didn't close an eye. | i
+Aller guten Dinge sind [drei]. | Third time lucky. | drei, zwei, vier | Zweimal hat es nicht geklappt. Ihr versucht es noch einmal. | It didn't work twice. You try again. | Literally: all good things are three. | w
+Wie die Zeit [vergeht]! | How time flies! | vergeht, geht, vergisst | Emma kommt schon in die Schule. | Emma is starting school already. | With a sigh, looking at photos. | i
+Der [Apfel] fällt nicht weit vom Stamm. | Like father, like son. | Apfel, Baum, Vogel | Emma ist genauso stur wie Papa. | Emma is just as stubborn as Dad. | Literally: the apple doesn't fall far from the trunk. | w
+Da müssen wir [durch]. | We just have to get through it. | durch, weg, vorbei | Alle sind krank, und der Kühlschrank ist leer. | Everybody is ill and the fridge is empty. | When complaining doesn't help. | g
+Das kannst du [vergessen]! | Forget it! | vergessen, vergleichen, verlieren | Emma möchte vor dem Essen ein Eis. | Emma wants an ice cream before dinner. | A clear no. | n
+Gut [gemacht]! | Well done! | gemacht, getan, gekonnt | Emma hat zum ersten Mal allein die Schuhe angezogen. | Emma put on her shoes by herself for the first time. | For small and big people. | j
+Was Hänschen nicht lernt, lernt [Hans] nimmermehr. | What you don't learn young, you never learn. | Hans, Hänsel, Hase | Opa sagt, dass Kinder früh lesen sollen. | Grandpa says that children should read early. | _Hänschen_ is little Hans. You are proving it wrong right now. | w
+
+wendung rente
+Man ist so [alt], wie man sich fühlt. | You are as old as you feel. | alt, groß, lang | Heinz ist siebzig und lernt surfen. | Heinz is seventy and is learning to surf. | Popular on birthday cards. | w
+Immer mit der [Ruhe]! | Take it easy! | Ruhe, Pause, Uhr | Alle rennen, aber ihr habt viel Zeit. | Everybody is running, but you have plenty of time. | Literally: always with calm! | g
+Das waren noch [Zeiten]! | Those were the days! | Zeiten, Tage, Jahre | Ihr seht alte Fotos an. | You are looking at old photos. | Said while telling stories from the past. | i
+Alter schützt vor [Torheit] nicht. | There's no fool like an old fool. | Torheit, Krankheit, Freiheit | Opa klettert mit achtzig auf den Baum. | Grandpa climbs the tree at eighty. | _die Torheit_ is an old word for foolishness. | w
+Wer [rastet], der rostet. | Use it or lose it. | rastet, rennt, redet | Gisela geht jeden Morgen schwimmen. | Gisela goes swimming every morning. | Who rests gets rusty: _rasten_, _rosten_. | w
+Ich bin wunschlos [glücklich]. | I have everything I want. | glücklich, traurig, möglich | Sonne, Kaffee, Kuchen, und die ganze Familie ist da. | Sun, coffee, cake, and the whole family is there. | Literally: happy without a wish. | j
+Unkraut [vergeht] nicht. | It takes more than that to finish me off. | vergeht, versteht, verliert | Heinz war lange krank und lacht schon wieder. | Heinz was ill for a long time and is laughing again already. | Weeds don't die: a joke about yourself. | j
+Was lange währt, wird endlich [gut]. | Good things take time. | gut, lang, alt | Nach zwanzig Jahren ist das Haus fertig. | After twenty years the house is finished. | _währen_ is an old word for to last. | w
+Das ist nicht mehr [zeitgemäß]. | That's out of date. | zeitgemäß, möglich, fertig | Der Verein schreibt noch alle Briefe mit der Schreibmaschine. | The club still writes all its letters on a typewriter. | Polite criticism. | n
+Man lernt nie [aus]. | You're never done learning. | aus, ein, auf | Mit siebzig fängst du an, Italienisch zu lernen. | At seventy you start to learn Italian. | _auslernen_ is to finish learning. | w
+
+wendung gross
+Ich verstehe nur [Bahnhof]. | It's all Greek to me. | Bahnhof, Flughafen, Bus | Das Finanzamt hat einen Brief mit drei Seiten geschickt. | The tax office has sent a letter of three pages. | Literally: I only understand train station. | h
+Wo ein Wille ist, ist auch ein [Weg]. | Where there's a will, there's a way. | Weg, Zug, Haus | Alle sagen, es geht nicht. Du machst es trotzdem. | Everybody says it can't be done. You do it anyway. | Said to yourself or to others, before something hard. | w
+Lügen haben kurze [Beine]. | Lies don't get you far. | Beine, Arme, Haare | Jonas hat gesagt, er ist krank. Dann hast du ihn im Kino gesehen. | Jonas said he was ill. Then you saw him at the cinema. | Literally: lies have short legs. | w
+Der Ton macht die [Musik]. | It's not what you say but how you say it. | Musik, Arbeit, Farbe | Der Nachbar hat recht, aber er schreit. | The neighbour is right, but he is shouting. | Literally: the tone makes the music. | w
+Das ist die [Ruhe] vor dem Sturm. | It's the calm before the storm. | Ruhe, Pause, Party | In einer Stunde kommen zwanzig Gäste. Jetzt ist es noch leise. | Twenty guests are coming in an hour. It is still quiet now. | Just as in English. | i
+Man soll den Tag nicht vor dem [Abend] loben. | Don't count your chickens before they hatch. | Abend, Morgen, Mittag | Es steht zwei zu null, aber das Spiel ist noch nicht vorbei. | It is two nil, but the match isn't over yet. | Literally: don't praise the day before the evening. | w
+Da liegt der [Hund] begraben. | That's the heart of the problem. | Hund, Schatz, Fisch | Nach langem Suchen weißt du endlich, warum das Auto nicht fährt. | After a long search you finally know why the car won't go. | Literally: that is where the dog is buried. | j
+Ich habe [Tomaten] auf den Augen. | I'm blind today. | Tomaten, Gurken, Kartoffeln | Du suchst deine Brille, und sie liegt vor dir. | You are looking for your glasses and they are right in front of you. | Literally: I have tomatoes on my eyes. | i
+Jetzt haben wir den [Salat]! | Now we're in a mess! | Salat, Kuchen, Käse | Du hast nicht getankt, und jetzt steht das Auto. | You didn't fill up and now the car has stopped. | Said when it went wrong just as somebody had warned. | n
+Alles hat ein Ende, nur die [Wurst] hat zwei. | Everything comes to an end. | Wurst, Schlange, Straße | Der Urlaub ist vorbei, und alle sind ein bisschen traurig. | The holiday is over and everybody is a little sad. | A sausage has two ends. Good for a goodbye with a smile. | w
