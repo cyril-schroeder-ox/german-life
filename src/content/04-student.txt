@@ -19,7 +19,7 @@ place amt | das Bürgeramt | 🏢 | amt | form,falsch,dusie,signs office,fundbue
 ask krause | Guten Tag. Sie müssen noch Ihre Wohnung anmelden. | Good day. You still have to register your address.
 place super | der Supermarkt | 🛒 | shopping,rubbish | deposit,trash,shop super,ansage | pfand
 ask emre | Der Kühlschrank ist leer. Kannst du einkaufen gehen? | The fridge is empty. Can you go shopping?
-place baker | die Bäckerei | 🥨 | baker | cases,shop bakery,pay,handy | brot
+place baker | die Bäckerei | 🥨 | baker | cases,shop bakery,essen kaffee,pay,handy | brot
 ask baecker | Guten Morgen! Die Brezeln sind noch ganz warm! | Good morning! The pretzels are still quite warm!
 place wash | der Waschsalon | 🧺 | flat | tense,wohin,chat wg,sep,prep,flohmarkt,eigen | putzplan
 ask emre | Wir haben keine sauberen Handtücher mehr. Gehst du waschen? | We have no clean towels left. Will you do the washing?

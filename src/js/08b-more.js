@@ -109,7 +109,7 @@ Object.assign(ARTS,{
 });
 Object.assign(TITLE,{order:['🧩','Wohin mit dem Verb?','Sentence builder'],sep:['🧺','Fang das Verb!','Split verbs'],kamelle:['🍬','Kamelle!','Catch the sweets'],eggs:['🥚','Eier suchen','The egg hunt'],dictation:['👂','Diktat','Dictation'],who:['🎭','Wer bin ich?','Who am I?'],tatort:['🔎','Tatort','Crime scene'],rota:['🧽','Der Putzplan','The cleaning rota'],polite:['🎩','Könnten Sie …?','Being polite'],cv:['📃','Der Lebenslauf','The CV'],knigge:['🎩','Was macht man da?','Manners']});
 Object.assign(TEACH,{polite:'polite',kamelle:'gender'});
-const titleOf=id=>{const [g,a]=id.split(' ');if(g=='muster'){const m=MUSTER.find(m=>m.k==a);return m&&['🧩',m.de,m.en]}if(g=='folge'){const f=FOLGE[a];return f&&[f.pic,f.de,f.en]}if(g!='fest'&&g!='tour')return TITLE[g];const f=DATA[g].find(f=>f.k==a);return f&&[f.pic,f.de,f.en]};
+const titleOf=id=>{const [g,a]=id.split(' ');if(g=='muster'){const m=MUSTER.find(m=>m.k==a);return m&&['🧩',m.de,m.en]}if(g=='essen')return ESSTITEL[a];if(g=='folge'){const f=FOLGE[a];return f&&[f.pic,f.de,f.en]}if(g!='fest'&&g!='tour')return TITLE[g];const f=DATA[g].find(f=>f.k==a);return f&&[f.pic,f.de,f.en]};
 /* Every game there is, by the id it is started with. */
 const GAMES=()=>[...new Set(ORDER.flatMap(s=>Object.values(STAGES[s].place).flatMap(p=>p.play))),...DATA.fest.map(f=>'fest '+f.k),'tier','wendung',...DATA.folge.map(f=>'folge '+f.k),...DATA.muster.map(m=>'muster '+m.k)];
 

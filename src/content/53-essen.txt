@@ -1,0 +1,37 @@
+# Words for eating out; the six situations are made up in 19-essen.js.
+
+glossary
+das Anstoßen | clinking glasses
+die Blase, Blasen | bubble
+das Büfett, Büfetts | buffet
+der Cappuccino, Cappuccinos | cappuccino
+der Flammkuchen, Flammkuchen | tarte flambée
+das Hiertrinken | drinking it here
+die Kohlensäure | carbonation, fizz
+die Kuhmilch | cow's milk
+der Lachs, Lachse | salmon
+die Mandel, Mandeln | almond
+die Paprika, Paprikas | pepper
+die Reservierung, Reservierungen | booking, reservation
+das Rind, Rinder | cattle, beef
+die Rosine, Rosinen | raisin
+der Rotkohl | red cabbage
+das Schweinefleisch | pork
+die Walnuss, Walnüsse, -n | walnut
+Worte | words
+achtzigsten | eightieth
+allergisch | allergic
+zweit | in twos
+dritt | in threes
+viert | in fours
+fünft | in fives
+sechst | in sixes
+notieren | to note down | notiert, notierte, notiert
+vertan | made a mistake (sich vertun)
+wievielt | how many (zu wievielt)
+A | the letter A
+E | the letter E
+I | the letter I
+M | the letter M
+R | the letter R
+Y | the letter Y
