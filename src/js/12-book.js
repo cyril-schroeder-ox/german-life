@@ -31,9 +31,9 @@ function sub(h){const s=$('sheet'),keep=[...s.childNodes],top=s.scrollTop,back=(
 $('bbk').onclick=openBook;
 /* Games met so far. */
 const argName=id=>{for(const s of ORDER)for(const p of Object.values(STAGES[s].place))if(p.play.includes(id))return p};
-$('bgm').onclick=()=>{const L=Object.keys(G.fun).filter(titleOf).sort((a,b)=>G.fun[b].last-G.fun[a].last),many={};for(const id of L)many[id.split(' ')[0]]=(many[id.split(' ')[0]]||0)+1;
- sheet(`<h2>${t('Games')}</h2>${L.length?`<div class="sets">${L.map(id=>{const [g,a]=id.split(' '),T=titleOf(id),p=a&&many[g]>1&&argName(id);return `<button class="set" data-id="${id}"><span>${p?p.pic:T[0]}</span><b>${esc(t(T[2]))}</b>${stars(G.fun[id].best)}</button>`}).join('')}</div>`:`<p class="mute">${t('Games you come across are kept here.')}</p>`}`,'tall');
- $('sheet').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{closeAll();playGame(b.dataset.id)})};
+$('bgm').onclick=()=>{const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^folge /.test(id)).sort((a,b)=>G.fun[b].last-G.fun[a].last),many={};for(const id of L)many[id.split(' ')[0]]=(many[id.split(' ')[0]]||0)+1;
+ sheet(`<h2>${t('Games')}</h2>${jobRow()}${L.length?`<div class="sets">${L.map(id=>{const [g,a]=id.split(' '),T=titleOf(id),p=a&&many[g]>1&&argName(id);return `<button class="set" data-id="${id}"><span>${p?p.pic:T[0]}</span><b>${esc(t(T[2]))}</b>${stars(G.fun[id].best)}</button>`}).join('')}</div>`:`<p class="mute">${t('Games you come across are kept here.')}</p>`}`,'tall');
+ $('sheet').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{closeAll();playGame(b.dataset.id)});jobWire()};
 
 /* ---------- progress as a file, for a new phone ---------- */
 const readSave=async f=>{try{const j=JSON.parse(await f.text());return j.app=='lebenslauf'&&j.save?.v==1&&ORDER.includes(j.save.stage)&&j.save.sk?j.save:null}catch(e){return null}};

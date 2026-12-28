@@ -77,7 +77,7 @@ async function dayEnd(){const L=G.rec.slice(-5);G.five={d:dkey(0),n:3};dayMark()
  art('out',null,['🌻','🌳']);ANS=undefined;await tell(`<div class="reveal"><b>${de(W('Geschafft!'))}</b><p>${t('Done for today')}</p>${fire()}</div>${weekRow()}${L.length?`<h3>${t('New words')}</h3>${chips(L)}`:''}`,newestDay()?t('OK'):t('The story goes on'));
  if(!newestDay())await sagaNext()}
 /* A game met before, rather one not played for a while or not yet mastered. */
-function dayGame(){const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
+function dayGame(){const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file|folge)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
 /* Parts done stay done when the player leaves in between. */
 const day=()=>scene(async()=>{if(G.five.d!=dkey(0)&&G.five.on!=dkey(0))G.five={on:dkey(0),n:0};const b=$('rbar'),bar=x=>{b.hidden=false;b.firstElementChild.style.width=x*100+'%'},step=f=>async()=>{await f();G.five.n++;save()};
  art('out',null,['🌻','🌳']);

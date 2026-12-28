@@ -82,9 +82,9 @@ async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.rec.includes(k))
 const unplayed=p=>p.play.filter(g=>!G.fun[g]).length/p.play.length;
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.filter(learned).length/w.length};
 function grownReq(k){const S=stage(),a=S.lines[k]&&k!='home'?S.lines[k]:k=='mile'?S.mile.ask:S.place[k].ask;return {k,at:k=='mile'?S.mile.at:S.place[k]?k:'home',who:a[0],de:a[1],en:a[2]}}
-function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();
+function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();if(jobDue())return jobReq();
  if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-unplayed(S.place[k]),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
-function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
+function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='job')return jobTuer();if(k=='home'&&G.req?.k=='job')return G.job?jobTuer():berufWahl();if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
 
 /* A visit: some words of the place, one of its games, then something about life there. */
 async function visit(k){const S=stage(),p=S.place[k],show=()=>{$('scene').className='on full';art(...(PLACEART[S.k+'.'+k]||['room',p.ask[0]]))};
@@ -106,7 +106,7 @@ const milestone=()=>scene(async()=>{const M=stage().mile,A=PLACEART[G.stage+'.'+
  await tell(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.pass));if(G.stage=='gross')await albumScene();else await grow(ORDER[ORDER.indexOf(G.stage)+1])}).then(()=>planSoon());
 async function grow(k){const was=stage(),S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,req:null,todo:null,fresh:0,newd:[],energy:100,food:75,mood:85,wx:'sun'});[G.x,G.y]=k=='baby'?[4.5,8.7]:[MAPS[k].door.home[0],6.4];
  $('scene').className='on full';art('town');await tell(`<div class="towns">${townSign(was.de,true)}${townSign(S.de)}</div>${line(esc(t(S.en)),'sm')}${talk('',...S.lines.hello)}`,t('Go'));enterStage();save()}
-function enterStage(){useMap(MAPS[G.stage]);bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);cam.y=inView(q[1]);hudKey='';hud()}
+function enterStage(){useStreet();useMap(MAPS[G.stage]);bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);cam.y=inView(q[1]);hudKey='';hud()}
 /* The end of a life: a page for every stage, then a new one. What was learned stays. */
 async function albumScene(){for(const s of DATA.stages){const a=G.album[s.k]||{};art('town');await tell(`${townSign(s.de)}<div class="shots">${(s.k=='baby'?['🛁','📖','🎂']:Object.keys(s.place).filter(k=>a[k]).map(k=>s.place[k].pic)).map((p,i)=>`<span style="rotate:${[-4,3,-2,5,-5,2][i%6]}deg">${p}</span>`).join('')}</div>`)}
  const n=Object.keys(G.sk).filter(learned).length,days=Object.keys(G.days).length;ANS='new';art('night');const a=await ask(`<div class="reveal"><b>${de(W('Es war ein schönes Leben.'))}</b><p>${t('%1 words, %2 days',n,days)}</p></div>`,[[de(W('Ein neues Leben beginnen')),'new'],[de(W('Hier bleiben')),'stay']],{leave:false});

@@ -26,6 +26,10 @@ export function english(DICT,D,js,games=''){
  for(const g of D.gruppe)add(g.en,...g.M.map(m=>m[2]),...g.Q.map(q=>q[1]));
  for(const r of D.ansage)add(r.en,r.qen,...r.V.map(v=>v[1]));
  for(const r of D.umgang)add(r[2],r[3]);
+ for(const f of D.folge){add(f.en);for(const l of f.L){if(l.en)add(l.en);for(const o of l.O||[]){add(o.en);if(o.ren)add(o.ren)}}}
+ for(const k in D.satz)add(...D.satz[k].map(s=>s[1]));
+ for(const r of D.gast)add(r[1]);
+ for(const r of D.antwort)add(r[1]);
  for(const a of D.app)add(a.goal[1]);
  for(const x of D.ausflug)add(x[2],x[5],x[10]);
  for(const b of D.brief)add(b.en,...b.L.map(l=>l[2]),...[...b.Q,b.A].map(q=>q[1]));
