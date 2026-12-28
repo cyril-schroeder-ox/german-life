@@ -118,3 +118,6 @@ mark{background:none;color:inherit;font-weight:700;border-bottom:3px solid var(-
 .wear{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:14px}.wear button{background:var(--card);border-radius:18px;padding:7px 14px;min-height:42px;font-weight:600}.wear [aria-pressed=true]{box-shadow:inset 0 0 0 2.5px var(--ink)}
 #bt{display:flex}#bt button{flex:1 1 auto;padding:0 5px;white-space:nowrap}
 .file{display:block;width:100%;text-align:center;margin:10px 0;cursor:pointer}
+/* notes */
+#sheet textarea,#sheet.write input,.paste input{display:block;width:100%;font:500 19px/1.4 var(--f);color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0 0;resize:none;user-select:text;-webkit-user-select:text}#sheet textarea:focus,#sheet.write input:focus,.paste input:focus{outline:0;border-color:var(--sign)}#nsend{margin-top:14px}#nsend:disabled{opacity:.4}
+[data-set=k] button{font-size:22px;padding:4px 2px;line-height:1.2}[data-set=k] small{display:block;font-size:14px;font-weight:600}.chips button{background:var(--card);border-radius:16px;padding:7px 13px;min-height:42px;font-size:18px;font-weight:600}.chips .on{background:var(--sign);color:#1d1d1b}#ngap .mute{margin:10px 0 6px}
