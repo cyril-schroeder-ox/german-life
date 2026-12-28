@@ -1,7 +1,7 @@
 /* ---------- notes from one player to another ----------
    NOTE (11d-note.js, the same file in all three games) turns a note into a code and back. It travels in a message as a link; the game of its language
    opens it. Notes stay on this phone. */
-const GAMES3={de:['Lebenslauf','german-life','Deutsch'],es:['Mexican Spanish Stories','mexican-spanish-stories','Español'],zh:['人生','mandarin-city','中文']};
+const GAMES3={de:['Lebenslauf','german-life','Deutsch'],es:['Chisme','mexican-spanish-stories','Español'],zh:['人生','mandarin-city','中文']};
 const noteLink=c=>`https://cyril-schroeder-ox.github.io/${GAMES3[/note-(..)/.exec(c)[1]][1]}/#${c}`;
 const noteText=(l,c)=>`💌 ${{de:'Für dich! Zum Öffnen antippen:',es:'¡Para ti! Tócalo para abrirlo:',zh:'给你的！点一下打开：'}[l]}\n${noteLink(c)}`;
 /* Somebody else's German: words the dictionary knows can be tapped, the rest is plain text. */
