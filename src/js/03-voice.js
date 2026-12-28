@@ -13,7 +13,8 @@ async function voiceLoad(){if(VOICE.busy||VOICE.idx&&VOICE.have==VOICE.idx.packs
   if(!VOICE.idx){const r=c&&await c.match('index.json');if(!r)return;VOICE.idx=await r.json()}
   if(!c)return;const P=VOICE.idx.packs,save=navigator.connection?.saveData;navigator.storage?.persist?.().catch(()=>{});let n=0;
   for(const p of P){if((await c.match(p.f))||!save&&(await voicePack(p.f))&&(await c.match(p.f)))n++;VOICE.have=n}
-  if(n==P.length)for(const k of await c.keys())if(!k.url.endsWith('/index.json')&&!P.some(p=>k.url.endsWith('/'+p.f)))c.delete(k)}finally{VOICE.busy=false}}
+  if(n==P.length)for(const k of await c.keys())if(!k.url.endsWith('/index.json')&&!P.some(p=>k.url.endsWith('/'+p.f)))c.delete(k);
+  /* A broken connection: a few more tries, half a minute apart. */if(n<P.length&&!save&&(VOICE.again=(VOICE.again||0)+1)<7)setTimeout(voiceLoad,3e4)}finally{VOICE.busy=false}}
 addEventListener('online',()=>voiceLoad());document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')voiceLoad()});
 /* Shown in the book until everything is on the phone. */
 const voiceLeft=()=>VOICE.idx&&VOICE.have<VOICE.idx.packs.length?t('Recordings: %1 of %2 on this device',VOICE.have,VOICE.idx.packs.length):'';

@@ -153,7 +153,7 @@ PARTS.push(async()=>{const EX=[{"lang": "es", "note": {"k": "n", "f": "A", "t": 
 PARTS.push(async()=>{const p=await open(true,{viewport:{width:300,height:545}});await p.evaluate(()=>{T.closeAll();const G=T.G;G.stage='teen';T.enterStage();for(const g of T.DATA.guide)G.taught[g.k]=1;G.sk={};for(const k of ['Haus','Hund','Katze','gehen'])G.sk[k]={n:1,ok:2,lk:0,in:1,lv:1,due:0,f:1};T.revision()});
  await p.click('#rart [data-k=d]');await p.click('#body [data-next]');const text=()=>p.evaluate(()=>document.querySelector('#body').innerText),turned=()=>p.locator('.yn').count();const first=await text(),hid=!/house|dog|cat|go/i.test(first.replace('Show',''));
  await p.keyboard.down('ArrowRight');await p.keyboard.down('ArrowRight');await p.keyboard.down('ArrowRight');const held=await turned();await p.keyboard.up('ArrowRight');check('a card is turned, and a held key does not answer',hid&&held==1,first);
- await p.keyboard.press('ArrowLeft');let n=1;while(await p.locator('.fc').count()&&n++<12){await p.keyboard.press('Space');await p.keyboard.press('ArrowRight')}
+ await p.keyboard.press('ArrowLeft');let n=1;while(await p.locator('.fc').count()&&n++<12){if(n==3)await p.click('#body',{position:{x:20,y:80}});else await p.keyboard.press('Space');await p.keyboard.press('ArrowRight')}
  const r=await p.evaluate(()=>[['Haus','Hund','Katze','gehen'].map(k=>T.G.sk[k].lv).sort().join(),T.G.karten]);check('the honest answer decides when a word comes back',r[0]=='0,2,2,2'&&n==5&&r[1]=='d'&&!p.errors.length,JSON.stringify(r)+n+p.errors.join());
  await p.evaluate(()=>{T.closeAll?.();T.G.karten='e'});await p.context().close()});
 /* The level check: who knows everything starts as far on as possible, who knows nothing stays; what was skipped comes up for revision. */
