@@ -2,7 +2,7 @@
 
 A life simulation game for learning German from zero. You start as a baby at home, go to school, study, travel, work, marry, raise children and grow old in a German town. Everything people say and every sign is in German; tap a word for its meaning, gender, forms and an example.
 
-- Eleven stages of life with their own street, about 60 words each and 54 kinds of games: der/die/das, cases, sentences to build, separable verbs to catch, dictation, riddles, crime cases, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
+- Eleven stages of life with their own street, about 60 words each and 55 kinds of games: der/die/das, cases, sentences to build, separable verbs to catch, dictation, riddles, crime cases, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
 - Answers to write: once a word was right three times it may be typed instead of tapped, more often from stage to stage. ae, oe, ue and ss count as ä, ö, ü and ß; a slip of the finger counts, a wrong form does not (`src/js/06b-write.js`).
 - Listening from the baby stage on (`src/js/08e-listen.js`): words are heard before they are read, later phrases, sentences and conversations. One speed for everything that is spoken, and all of it playable with the sound off.
 - Five minutes a day (`src/js/11c-day.js`): a few reviews, a few new words and a game, then a page of a story in 27 chapters that goes on only there. Seven days in a row bring something to wear; a missed day can be covered. After twelve new words there is a short recap.

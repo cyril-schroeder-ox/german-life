@@ -5,8 +5,9 @@ ARTS.schatz=(c,W1,H,S={P:[],got:{}})=>{c.fillStyle='#a9cf8f';c.fillRect(0,0,W1,H
  if(S.trail?.length>1){c.strokeStyle='#d0342c';c.lineWidth=3;c.setLineDash([7,7]);c.beginPath();S.trail.forEach((i,n)=>{const [x,y]=cellAt(i,W1,H);n?c.lineTo(x,y):c.moveTo(x,y)});c.stroke();c.setLineDash([])}
  S.P.forEach((p,i)=>{if(!p)return;const [x,y]=cellAt(i,W1,H),z=Math.min(h*.44,w*.5,52),g=S.got[i];rr(c,x-w*.42,y-h*.4,w*.84,h*.8,10,S.on==i?'#ffe58a':'rgba(255,253,246,.82)');big(c,S.end==i?'💰':p.pic,x,y+h*.09,z);let f=Math.min(15,h*.19);c.font=`700 ${f}px ${FN}`;while(c.measureText(p.k).width>w*.8)c.font=`700 ${--f}px ${FN}`;txt(c,p.k,x,y+h*.28,f,'#1d1d1b');
   if(g){rr(c,x+w*.2,y-h*.42,24,24,6,'#d0342c');txt(c,g,x+w*.2+12,y-h*.42+13,16,'#fff')}})};
+const placeEn=k=>mean1(k).replace(/^the |,.*/g,'');
 /* The corner under the button for leaving stays free. A clue that says where the place is. */
-function nextTo(P,i){const L=i%COLS?P[i-1]:null,R=(i+1)%COLS?P[i+1]:null,d=p=>datOf(p.k),e=p=>mean1(p.k).replace(/^the /,'');
+function nextTo(P,i){const L=i%COLS?P[i-1]:null,R=(i+1)%COLS?P[i+1]:null,d=p=>datOf(p.k),e=p=>placeEn(p.k);
  return L&&R?[`${W('Es ist zwischen')} ${d(L)} ${W('und')} ${d(R)}.`,`It is between the ${e(L)} and the ${e(R)}.`]:L?[`${W('Es ist rechts neben')} ${d(L)}.`,`It is to the right of the ${e(L)}.`]:[`${W('Es ist links neben')} ${d(R)}.`,`It is to the left of the ${e(R)}.`]}
 Object.assign(PLAY,{async schatz(){$('scene').classList.add('close-up');const all=shuffle(DATA.schatz),goal=all.find(p=>/^.{4,6}$/.test(p.k)),P=shuffle([goal,...all.filter(p=>p!=goal).slice(0,10)]),_=P.splice(2,0,null),word=[...goal.k.toUpperCase()],at=shuffle(P.map((_,i)=>i).filter(i=>P[i]&&P[i]!=goal)).slice(0,word.length),S={P,got:{},trail:[]};let turn=0,let1=shuffle(word);while(let1.join('')==word.join(''))let1=shuffle(word);
  const tap=top=>askArt(top,(x,y,W1,H)=>String(Math.min(COLS-1,x/W1*COLS|0)+COLS*Math.min(3,y/H*4|0))),bag=()=>`<div class="bag">${let1.map(l=>`<b>${l}</b>`).join('')}</div>`;
