@@ -19,7 +19,9 @@ document.addEventListener('visibilitychange',()=>{document.visibilityState=='vis
    Everything that is not German goes through t(). src/lang/xx.json maps the English text to another language; English is the fallback. */
 /* A short number for a text: translations are found by it, so that the English is not in the file twice; recordings too. */
 const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h},HASH={};
-const t=(s,...a)=>{const L=LANGS[G.lang];let r=L?L[HASH[s]??=fnv(s).toString(36)]||composed(L,s):s;a.forEach((x,i)=>{r=r.replaceAll(`%${i+1}`,x)});return r};
+const t=(s,...a)=>{const L=LANGS[G.lang];let r=L?L[HASH[s]??=fnv(s).toString(36)]||composed(L,s):s;a.forEach((x,i)=>{r=r.replaceAll(`%${i+1}`,x)});return named(r)};
+/* {n} in a text is the name of the pet. */
+let tierN='';const named=s=>s?.includes('{n}')?s.replaceAll('{n}',tierN||G.pet?.n||'Krümel'):s;
 /* Sentences the games put together ("Where is the …?") have patterns under "~" in the language file. A noun arrives there with its Spanish article:
    {1} the noun, {1:bare} without the article, {1:to} with "a" before a person; {está|están} by its number, {frío/fría} by its gender. */
 const bare=s=>s.replace(/^(el|la|los|las) /i,''),UNTOLD=new Set();

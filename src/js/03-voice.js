@@ -3,7 +3,7 @@
    and packs of Opus clips. All of them are downloaded, so that the game speaks without a network; what is missing is fetched on the next opening or
    as soon as there is a network again. Only the data saver of the phone holds this back: then a pack is loaded when it is needed. */
 const VOICE={base:window.claude?'audio/':'../german-life-audio/audio/',idx:null,packs:{},el:null,turn:0,have:0,busy:false},ACACHE='lebenslauf-audio';
-const spoken=s=>s.replace(/\{[^}]*\}/g,'').replace(/\s+/g,' ').trim();
+const spoken=s=>named(s).replace(/\{[^}]*\}/g,'').replace(/\s+/g,' ').trim();
 /* What is ordered in a shop has too many combinations to record: it is put together from its parts. */
 const pieces=s=>{const k=s.match(/^(.+:) (Kaffee|Tee|Limonade|Eis|Kuchen|Suppe|Salat|belegte Brötchen|Waffeln)$/);if(k)return k.slice(1);const z=s.match(/^(Es ist zwischen .+) (und .+)\.$/);if(z)return z.slice(1);const e=s.match(/^(.+?[.!?]) (\S+ Euro), bitte\.$/)||s.match(/^(Na gut, ich gehe runter auf) (\S+ Euro)\.$/)||s.match(/^(Treffen wir uns in der Mitte:) (\S+ Euro)!$/);if(e)return [e[1],e[2][0].toLowerCase()+e[2].slice(1),...(s.endsWith('bitte.')?['bitte']:[])];
  const m=s.match(/^(?:(Guten Tag!|Hallo!|Moin!) )?(Ich hätte gern|Ich nehme|Für mich) (.+?)(, bitte)?\.$/);return m&&(m[4]||!m[1]&&m[2]=='Ich hätte gern')?[...(m[1]?[m[1]]:[]),m[2],...m[3].split(/, (?!aber)| (?=und )/),...(m[4]?['bitte']:[])]:[s]};

@@ -12,21 +12,23 @@ function gilt(S,c){const m=/^(\w+)([<>=])(\w+)$/.exec(c);if(!m)return c[0]=='!'?
 const SPIEL={};   // the special parts of the careers, each (state, words after the name) => share or nothing
 const papier=L=>`<div class="sign9 doc">${L.map(l=>`<div class="zl9"><p>${de(l.de)}</p>${enBtn(l.en,l.de)}</div>`).join('')}</div>`;
 /* Plays one episode with the state S; resolves with the share of right answers. */
-async function spieleFolge(F,S){let good=0,of=0,doc='',said=[],who='',stop=0;const flush=async()=>{while(said.length){enOpen='';ANS=null;await ask(said.splice(0,2).map(l=>talk(l.who,l.de,l.en)).join(''),[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`})}};
+async function spieleFolge(F,S){tierN=S.n!=null&&S.coat?S.n:'';let good=0,of=0,doc='',said=[],who='';const flush=async()=>{while(said.length){enOpen='';ANS=null;await ask(said.splice(0,2).map(l=>talk(l.who,l.de,l.en)).join(''),[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`})}};
  for(let i=0;i<F.L.length;i++){const l=F.L[i];if(l.k=='('){if(!gilt(S,l.c)){let n=1;while(n){const x=F.L[++i].k;n+=x=='('?1:x==')'?-1:0}}continue}if(l.k==')')continue;
-  if(l.k=='say'){if(said.length&&doc)doc='';if(l.who!='*'&&l.who!=who){await flush();who=l.who;if(curArt[0]!='cafe')art(curArt[0],who,curArt[2])}said.push(l);continue}
-  await flush();if(l.k=='bild'){doc='';who=l.who||'';l.art=='cafe'?art('cafe',null,{S,who}):art(l.art,who||null,l.art=='room'?{e:l.e}:l.e);continue}
+  if(l.k=='say'){if(said.length&&doc)doc='';if(l.who!='*'&&l.who!=who){await flush();who=l.who;if(curArt[0]=='pet')art('pet',null,{...curArt[2],who});else if(curArt[0]!='cafe')art(curArt[0],who,curArt[2])}said.push(l);if(l.fx)wirkt(S,l.fx);continue}
+  await flush();if(l.k=='bild'){doc='';who=l.who||'';l.art=='cafe'?art('cafe',null,{S,who}):l.art=='pet'?art('pet',null,{P:S,pose:l.e[0],e:l.e.slice(1),who}):art(l.art,who||null,l.art=='room'?{e:l.e}:l.e);continue}
   if(l.k=='>'){const L=[l];while(F.L[i+1]?.k=='>')L.push(F.L[++i]);doc=papier(L);if(F.L[i+1]?.k!='?'){enOpen='';ANS=null;await ask(doc,[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`})}L.forEach(x=>S.log?.push(x.de));continue}
   if(l.k=='?'){enOpen='';ANS=l.A[0];of++;const a=await ask(doc+EN(l.de,l.en),tiles(shuffle(l.A),plain),{cls:'opts',end:doc?1:0}),ok=a==l.A[0];if(ok){good++;used(l.A[0])}await mark(ok,EX(l.de,l.en)+line(de(l.A[0]),'sm'));continue}
   if(l.k=='!'){enOpen='';ANS=l.O[0];const o=await ask(EN(l.de,l.en),l.O.map(o=>[de(o.de),o,'tile']),{cls:'opts'});used(o.de);wirkt(S,o.fx);await wait(250);if(o.re){enOpen='';ANS=null;await ask(talk(who,o.re,o.ren),[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`})}continue}
   if(l.k=='='){const [n,...a]=l.w.split(' '),r=await SPIEL[n](S,...a);if(typeof r=='number'){good+=r*3;of+=3}continue}
  }await flush();return of?good/of:1}
 /* As a game of its own an episode changes nothing in the story. */
-PLAY.folge=async k=>{const F=FOLGE[k],c=k.replace(/\d+$/,''),S=G.job?.k==c?structuredClone(G.job):{k:c,f:{},...(BERUF[c]?.new?.()||{}),...SPIELPROBE[c]};if(S.k=='cafe'&&!S.karte.length)Object.assign(S,SPIELPROBE.cafe);art('room',null,{e:[F.pic]});return spieleFolge(F,S)};
+PLAY.folge=async k=>{const F=FOLGE[k],c=k.replace(/\d+$/,''),S=c=='tier'?structuredClone(G.pet?.coat?G.pet:PROBETIER()):G.job?.k==c?structuredClone(G.job):{k:c,f:{},...(BERUF[c]?.new?.()||{}),...SPIELPROBE[c]};if(S.k=='cafe'&&!S.karte.length)Object.assign(S,SPIELPROBE.cafe);art('room',null,{e:[F.pic]});return spieleFolge(F,S)};
 const SPIELPROBE={cafe:{karte:['kaffee','kuchen','limo','suppe','brot'],team:['clara'],name:'Kaffeeklatsch'}};
 /* The next episode in the story itself. */
-async function jobFolge(){const L=jobStory(),F=L[G.job.n];if(!F)return;const S=structuredClone(G.job);const whole=await scene(async()=>{art('room',null,{e:[F.pic]});await tell(`<div class="reveal"><span class="pic">${F.pic}</span><small>${G.job.n+1} / ${L.length}</small><b>${de(F.de)}</b></div>`,t('Start'));const s=await spieleFolge(F,S),f=G.fun['folge '+F.k]=G.fun['folge '+F.k]||{n:0,best:0};f.n++;f.last=Date.now();f.best=Math.max(f.best,s>=.95?3:s>=.7?2:1);
-  Object.assign(G.job,S,{n:S.n+1,d:G.d});need('mood',14);spend(12);await tell(`<div class="reveal"><b>${stars(s>=.95?3:s>=.7?2:1)}</b><p>${plain(F.de)}</p></div>`)});if(whole){useStreet();if(G.req?.k=='job'){G.req=null;hud()}planSoon()}else planSoon();return whole}
+async function jobFolge(){const L=jobStory(),F=L[G.job.n];if(!F)return;const S=structuredClone(G.job),whole=await kapitel(F,`${G.job.n+1} / ${L.length}`,S,()=>Object.assign(G.job,S,{n:S.n+1,d:G.d}));if(whole){useStreet();if(G.req?.k=='job'){G.req=null;hud()}}planSoon();return whole}
+/* One episode as a scene; what it changes is kept only when it was played to its end. */
+const kapitel=(F,no,S,keep)=>scene(async()=>{art('room',null,{e:[F.pic]});await tell(`<div class="reveal"><span class="pic">${F.pic}</span><small>${no}</small><b>${de(F.de)}</b></div>`,t('Start'));const s=await spieleFolge(F,S),f=G.fun['folge '+F.k]=G.fun['folge '+F.k]||{n:0,best:0};f.n++;f.last=Date.now();f.best=Math.max(f.best,s>=.95?3:s>=.7?2:1);
+  keep();need('mood',14);spend(12);await tell(`<div class="reveal"><b>${stars(s>=.95?3:s>=.7?2:1)}</b><p>${plain(F.de)}</p></div>`)});
 const jobDue=()=>JOBSTAGES.includes(G.stage)&&(G.job?G.job.n<jobStory().length&&G.d>G.job.d:G.d>G.since||ORDER.indexOf(G.stage)>ORDER.indexOf('karriere'));
 const jobReq=()=>{const [s,en]=G.job?satz('auf_'+G.job.k):satz('beruf');return {k:'job',at:G.job&&MAP?.door.job?'job':'home',who:'emre',de:s,en}};
 /* Which career? It can be changed later in the list of games. */

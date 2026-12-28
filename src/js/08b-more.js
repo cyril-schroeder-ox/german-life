@@ -111,7 +111,7 @@ Object.assign(TITLE,{order:['🧩','Wohin mit dem Verb?','Sentence builder'],sep
 Object.assign(TEACH,{polite:'polite',kamelle:'gender'});
 const titleOf=id=>{const [g,a]=id.split(' ');if(g=='folge'){const f=FOLGE[a];return f&&[f.pic,f.de,f.en]}if(g!='fest'&&g!='tour')return TITLE[g];const f=DATA[g].find(f=>f.k==a);return f&&[f.pic,f.de,f.en]};
 /* Every game there is, by the id it is started with. */
-const GAMES=()=>[...new Set(ORDER.flatMap(s=>Object.values(STAGES[s].place).flatMap(p=>p.play))),...DATA.fest.map(f=>'fest '+f.k),...DATA.folge.map(f=>'folge '+f.k)];
+const GAMES=()=>[...new Set(ORDER.flatMap(s=>Object.values(STAGES[s].place).flatMap(p=>p.play))),...DATA.fest.map(f=>'fest '+f.k),'tier',...DATA.folge.map(f=>'folge '+f.k)];
 
 /* ---------- the year ----------
    The calendar of the game skips ahead: every few game days the next festival is there, from childhood on. */

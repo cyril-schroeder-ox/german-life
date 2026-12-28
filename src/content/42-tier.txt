@@ -1,0 +1,257 @@
+# The pet: its story in episodes (format in 41-cafe). {n} is the name the player gave. Conditions: k=dog, k=cat, alt (taken in as an adult).
+
+# coat | kind | the shelter's words | English | a clue | English | on the poster | wrong | wrong
+tier
+yellow | dog | Er ist jung und spielt den ganzen Tag. | He is young and plays all day. | Wer spielt den ganzen Tag? | Who plays all day? | braunes Fell | schwarzes Fell | weißes Fell
+white | dog | Er ist klein und hat Angst vor dem Regen. | He is small and afraid of the rain. | Wer hat Angst vor dem Regen? | Who is afraid of the rain? | weißes Fell | braunes Fell | schwarzes Fell
+panda | dog | Er ist sehr groß, aber ganz lieb. | He is very big, but really sweet. | Wer ist sehr groß? | Who is very big? | schwarzes und weißes Fell | graues und braunes Fell | rotes und weißes Fell
+grey | dog | Er ist ruhig und schläft gern unter dem Tisch. | He is quiet and likes sleeping under the table. | Wer schläft unter dem Tisch? | Who sleeps under the table? | graues Fell | braunes Fell | rotes Fell
+orange | cat | Sie ist groß und frisst sehr gern. | She is big and loves eating. | Wer frisst sehr gern? | Who loves eating? | rotes Fell | graues Fell | schwarzes Fell
+black | cat | Sie geht in der Nacht gern nach draußen. | She likes going outside at night. | Wer geht in der Nacht nach draußen? | Who goes outside at night? | schwarzes Fell | weißes Fell | graues Fell
+calico | cat | Sie ist frech und klaut Socken. | She is cheeky and steals socks. | Wer klaut Socken? | Who steals socks? | buntes Fell | graues Fell | schwarzes Fell
+tabby | cat | Sie ist klein und sehr neugierig. | She is small and very curious. | Wer ist sehr neugierig? | Who is very curious? | graues Fell | rotes Fell | weißes Fell
+
+# what the pet needs: need | what you see | English | right | wrong | wrong | afterwards | English
+bedarf
+food | Die Schüssel ist leer, und dein Tier schaut dich an. | The bowl is empty, and your pet is looking at you. | Ich gebe ihm Futter. | Ich gebe ihm Schokolade. | Ich esse das Futter. | Es frisst alles auf. | It eats everything up.
+food | Dein Tier sitzt vor dem Kühlschrank. | Your pet is sitting in front of the fridge. | Es hat Hunger. | Es hat Fieber. | Es hat Geburtstag. | Jetzt ist es satt. | Now it is full.
+food | Das Wasser ist alle, und es ist sehr warm. | The water is all gone, and it's very warm. | Ich hole frisches Wasser. | Ich hole warmen Kaffee. | Ich hole kalte Limonade. | Es trinkt und trinkt. | It drinks and drinks.
+joy | Dein Tier bringt dir einen Ball. | Your pet brings you a ball. | Es möchte spielen. | Es möchte schlafen. | Es möchte lesen. | Ihr spielt eine halbe Stunde. | You play for half an hour.
+joy | Dein Tier steht an der Tür und schaut nach draußen. | Your pet is standing at the door, looking outside. | Es möchte nach draußen. | Es möchte ins Bett. | Es möchte ins Kino. | Draußen riecht alles spannend! | Everything smells exciting outside!
+joy | Du arbeitest, und dein Tier legt den Kopf auf dein Bein. | You are working, and your pet puts its head on your leg. | Es möchte gestreichelt werden. | Es möchte gewaschen werden. | Es möchte verkauft werden. | Es schließt die Augen. | It closes its eyes.
+clean | Dein Tier war im Garten. Jetzt ist der Teppich braun. | Your pet was in the garden. Now the carpet is brown. | Wir gehen zusammen ins Bad. | Wir gehen zusammen ins Theater. | Wir gehen zusammen ins Bett. | Jetzt seid ihr beide nass. | Now you are both wet.
+clean | Dein Tier riecht nach Fisch. | Your pet smells of fish. | Es braucht ein Bad. | Es braucht einen Fisch. | Es braucht ein Buch. | Es riecht nach Seife und ist beleidigt. | It smells of soap and is offended.
+clean | Die Haare liegen überall in der Wohnung. | There is hair everywhere in the flat. | Ich hole die Bürste. | Ich hole die Gabel. | Ich hole die Schere. | Das Fell ist weich und glatt. | The fur is soft and smooth.
+
+# commands: key | word | what it means | English | pose
+befehl
+sitz | Sitz! | Setz dich hin! | Sit down! | sit
+platz | Platz! | Leg dich hin! | Lie down! | lie
+hier | Hier! | Komm zu mir! | Come to me! | walk
+hopp | Hopp! | Spring! | Jump! | jump
+pfote | Gib Pfote! | Gib mir die Hand! | Give me your hand! | paw
+rolle | Rolle! | Dreh dich auf den Rücken! | Turn onto your back! | roll
+bitte | Mach bitte, bitte! | Bitte um etwas zu essen! | Beg for something to eat! | beg
+schlaf | Schlaf! | Mach die Augen zu! | Close your eyes! | sleep
+
+# where it is hidden: place | who saw it | English
+versteck
+bank | Ich habe ein Tier gesehen. Es liegt unter der Bank. | I saw an animal. It's lying under the bench.
+baum | Schau mal nach oben! Da sitzt etwas auf dem Baum. | Look up! Something is sitting in the tree.
+auto | Hinter dem roten Auto bewegt sich etwas. | Something is moving behind the red car.
+karton | Der Karton neben der Laterne macht Geräusche. | The box next to the street lamp is making noises.
+brunnen | Vor dem Brunnen trinkt gerade ein Tier. | An animal is drinking in front of the fountain right now.
+busch | Zwischen den zwei Büschen habe ich einen Schwanz gesehen. | I saw a tail between the two bushes.
+
+satz tier_ruf | Komm nach Hause! Ich möchte mit dir reden. | Come home! I want to talk to you.
+satz tier_zu | Geh nach Hause! Dein Tier wartet auf dich. | Go home! Your pet is waiting for you.
+
+folge tier1 | 🥺 | Bitte, bitte! | Please, please!
+bild room 🐾 🍽️ | mama
+*: Du möchtest ein Tier. Heute fragst du deine Eltern. | You want a pet. Today you ask your parents.
+mama: Ein Tier? Das ist viel Arbeit! Warum möchtest du ein Tier? | A pet? That's a lot of work! Why do you want a pet?
+? Was sagst du? | What do you say? | Ich möchte einen Freund haben. | Ich möchte keinen Freund haben. | Ich möchte viel Arbeit haben.
+papa: Und wer hilft uns mit dem Tier? | And who will help us with the pet?
+! Was machst du jeden Tag? | What will you do every day?
+- Ich gehe jeden Tag mit nach draußen. | I'll go outside with it every day. | v:raus | Auch am Sonntag um sieben Uhr? Das merke ich mir! | Even on Sunday at seven o'clock? I'll remember that!
+- Ich gebe ihm jeden Tag Futter. | I'll give it food every day. | v:futter | Auch am Sonntag um sieben Uhr? Das merke ich mir! | Even on Sunday at seven o'clock? I'll remember that!
+- Ich mache jeden Tag alles sauber. | I'll clean everything up every day. | v:sauber | Alles? Jeden Tag? Das merke ich mir! | Everything? Every day? I'll remember that!
+*: Am Morgen liegt ein Zettel auf dem Tisch. | In the morning there's a note on the table.
+> Wir haben Ja gesagt! Um drei Uhr fahren wir ins Tierheim. | We said yes! We're going to the animal shelter at three o'clock.
+> Zieh bitte alte Schuhe an! | Please put on old shoes!
+? Wohin fahrt ihr? | Where are you going? | ins Tierheim | ins Schwimmbad | ins Kino
+? Was ziehst du an? | What do you put on? | alte Schuhe | neue Schuhe | alte Hüte
+
+folge tier2 | 🏠 | Im Tierheim | At the animal shelter
+( alt
+*: Deine Wohnung ist so still. Heute fährst du ins Tierheim. | Your home is so quiet. Today you're going to the animal shelter.
+)
+bild room 🦴 🧶 | pflegerin
+pflegerin: Hallo! Hier wohnen Hunde und Katzen. Sie suchen alle ein Zuhause. | Hello! Dogs and cats live here. They are all looking for a home.
+= tierheim
+= tiername
+bild pet sit | pflegerin
+pflegerin: Eine gute Wahl! Und das hier ist wichtig. | A good choice! And this here is important.
+> Jeden Tag frisches Wasser! | Fresh water every day!
+> Morgens und abends Futter, aber keine Schokolade! | Food in the morning and evening, but no chocolate!
+> Am Anfang braucht ein Tier viel Ruhe. | In the beginning a pet needs a lot of rest.
+? Was ist nicht gut für dein Tier? | What isn't good for your pet? | die Schokolade | das Wasser | das Futter
+? Was braucht dein Tier am Anfang? | What does your pet need in the beginning? | viel Ruhe | viel Musik | viel Schokolade
+
+folge tier3 | 🌙 | Die erste Nacht | The first night
+bild room 🛒 🧺
+( k=dog
+> Wir brauchen ein Bett, eine Leine, eine Schüssel und einen Ball. | We need a bed, a lead, a bowl and a ball.
+? Was brauchst du auf der Straße? | What do you need in the street? | die Leine | das Bett | die Schüssel
+)
+( k=cat
+> Wir brauchen ein Bett, eine Schüssel, eine Bürste und eine kleine Maus aus Stoff. | We need a bed, a bowl, a brush and a little cloth mouse.
+? Womit spielt eine Katze? | What does a cat play with? | mit der Maus | mit dem Bett | mit der Schüssel
+)
+? Woraus trinkt dein Tier? | What does your pet drink from? | aus der Schüssel | aus der Flasche | aus dem Bett
+bild pet sit 🌙
+*: Es ist Nacht. {n} ist allein und weint. | It is night. {n} is alone and crying.
+! Was machst du? | What do you do?
+- Komm, du schläfst in meinem Bett! | Come on, you're sleeping in my bed! | bett | Jetzt schlaft ihr beide. Das Bett ist ein bisschen voll. | Now you're both asleep. The bed is a bit full.
+- Ich gebe dir meinen Pullover. | I'll give you my jumper. | pulli | Der Pullover riecht nach dir. Bald ist alles still. | The jumper smells of you. Soon all is quiet.
+- Ich singe ein Lied für dich. | I'll sing a song for you. | lied | Nach drei Liedern schläft {n}. Und du auch! | After three songs {n} is asleep. And so are you!
+
+folge tier4 | 🎓 | Sitz! | Sit!
+bild pet stand | trainer
+( k=cat
+trainer: Eine Katze? Das ist neu! Aber gut, wir versuchen es. | A cat? That's new! But fine, we'll try it.
+)
+( k=dog
+trainer: Hallo, ihr zwei! Heute lernt ihr zusammen. | Hello, you two! Today you'll learn together.
+)
+trainer: Ein Tier versteht keine langen Sätze. Sag nur ein Wort! | An animal doesn't understand long sentences. Say just one word!
+= befehle
+trainer: Super! Übt jeden Tag ein bisschen. | Great! Practise a little every day.
+
+folge tier5 | 📢 | Weg! | Gone!
+bild room 🚪 🥣
+*: Die Tür ist offen, und {n} ist weg! | The door is open, and {n} is gone!
+*: Keine Angst! Du machst ein Plakat für die Straße. | Don't be afraid! You make a poster for the street.
+= plakat
+= suche
+bild pet jump
+*: Da bist du ja! {n} springt hoch und will nur noch nach Hause. | There you are! {n} jumps up and just wants to go home.
+
+folge tier6 | 💊 | Bauchweh | Tummy ache
+bild pet lie
+*: {n} frisst heute nichts und liegt nur im Bett. | {n} isn't eating anything today and just lies in bed.
+? Was sagst du am Telefon? | What do you say on the phone? | Mein Tier frisst seit gestern nichts. | Mein Tier frisst seit gestern alles. | Mein Tier liest seit gestern nichts.
+bild pet lie | tieraerztin
+tieraerztin: Der Bauch ist ganz hart. Was hat dein Tier gestern gefressen? | The tummy is very hard. What did your pet eat yesterday?
+! Was antwortest du? | What do you answer?
+- eine halbe Pizza | half a pizza | pizza | Eine halbe Pizza! Dann ist ja alles klar. | Half a pizza! Well, that explains it.
+- eine Socke | a sock | socke | Schon wieder eine Socke! Das ist heute die dritte. | Another sock! That's the third one today.
+- Das weiß ich leider nicht. | Unfortunately I don't know. | weissnicht | Dann schauen wir mal genau nach. | Then let's have a close look.
+> Zweimal am Tag eine halbe Tablette, immer nach dem Fressen. | Half a tablet twice a day, always after eating.
+> Drei Tage lang nur Reis mit Huhn. | Only rice with chicken for three days.
+> Wenn es am Freitag nicht besser ist, kommt bitte wieder. | If it isn't better on Friday, please come back.
+? Wann bekommt dein Tier die Tablette? | When does your pet get the tablet? | nach dem Fressen | vor dem Fressen | nach dem Spielen
+? Wie viel ist das an einem Tag? | How much is that in one day? | eine ganze Tablette | eine halbe Tablette | zwei ganze Tabletten
+? Wann musst du wieder zur Ärztin? | When do you have to go back to the vet? | wenn es am Freitag nicht besser ist | wenn es am Freitag wieder gut ist | wenn es am Montag regnet
+bild pet stand 🍗
+*: Am dritten Tag steht {n} auf und klaut dein Brötchen. Alles ist wieder gut! | On the third day {n} gets up and steals your roll. Everything is fine again!
+
+folge tier7 | 🌷 | Die Tulpen | The tulips
+bild room ✉️ 🐾
+> Liebe Nachbarn, gestern hat Ihr Tier alle meine Tulpen ausgegraben. | Dear neighbours, yesterday your pet dug up all my tulips.
+> Außerdem ist es jeden Morgen um sechs Uhr sehr laut. | Besides, it is very loud every morning at six o'clock.
+> Bitte sprechen Sie mit mir. Krause, zweiter Stock | Please talk to me. Krause, second floor
+? Worüber ärgert sich Frau Krause? | What is Ms Krause annoyed about? | über die Tulpen und den Lärm | über die Tulpen und das Wetter | über den Müll und den Lärm
+bild room 🌷 🚪 | krause
+krause: Da bist du ja. Meine Tulpen waren so schön! | There you are. My tulips were so beautiful!
+! Was sagst du? | What do you say?
+- Es tut mir sehr leid. Ich kaufe Ihnen neue. | I'm very sorry. I'll buy you new ones. | nett | Das ist lieb von dir. Rot und gelb, bitte! | That's kind of you. Red and yellow, please!
+- Das war ich nicht! | It wasn't me! | frech | Das weiß ich. Das war dein Tier! | I know that. It was your pet!
+- Blumen wachsen doch wieder. | But flowers grow back. | frech | Ja, im nächsten Jahr! | Yes, next year!
+krause: Und der Lärm am Morgen? | And the noise in the morning?
+? Was schlägst du vor? | What do you suggest? | Wir gehen früher raus, dann ist es leiser. | Wir gehen früher raus, damit es laut ist. | Wir stehen auf, obwohl es leiser ist.
+krause: Einverstanden. Und jetzt möchte ich es einmal streicheln. | Agreed. And now I'd like to stroke it once.
+
+folge tier8 | 👵 | Oma passt auf | Grandma looks after it
+bild room 🧳 ✍️
+*: Du fährst am Wochenende weg, und Oma passt auf {n} auf. Schreib ihr einen Zettel! | You're going away at the weekend, and Grandma is looking after {n}. Write her a note!
+? Es soll morgens Futter geben. Welcher Satz ist richtig? | There should be food in the morning. Which sentence is right? | Morgens gibst du bitte Futter. | Morgens du gibst bitte Futter. | Morgens bitte Futter du gibst.
+? Bei Regen nur kurz raus. Welcher Satz ist richtig? | Only out briefly when it rains. Which sentence is right? | Wenn es regnet, geht ihr nur kurz raus. | Wenn es regnet, ihr geht nur kurz raus. | Wenn regnet es, geht ihr nur kurz raus.
+? Bei Problemen soll sie anrufen. Welcher Satz ist richtig? | She should call if there are problems. Which sentence is right? | Ruf mich an, wenn etwas passiert. | Ruf mich an, wenn passiert etwas. | Mich ruf an, wenn etwas passiert.
+bild room 📞 🍰 | oma
+oma: Alles klar, mein Schatz! Aber was mache ich, wenn es traurig ist? | All right, my darling! But what do I do if it's sad?
+! Was sagst du Oma? | What do you tell Grandma?
+- Dann singst du ihm etwas vor. | Then you sing it something. | omalied | Ich singe aber sehr laut! | But I sing very loudly!
+- Dann rufst du mich an. | Then you call me. | omaruf | Und dann sagst du ihm Gute Nacht? Das ist süß. | And then you'll say good night to it? That's sweet.
+- Dann bekommt es ein Stück Wurst. | Then it gets a piece of sausage. | omawurst | Ein Stück? Bei mir bekommt jeder zwei! | One piece? With me everybody gets two!
+*: Am Sonntag kommt eine Nachricht von Oma. | On Sunday a message comes from Grandma.
+> Wir haben zusammen ferngesehen und Kuchen gegessen. Ich glaube, dein Tier möchte hier wohnen. | We watched TV together and ate cake. I think your pet would like to live here.
+? Was meint Oma? | What does Grandma mean? | Deinem Tier gefällt es bei ihr. | Deinem Tier gefällt es nicht bei ihr. | Dein Tier ist heute weggelaufen.
+
+folge tier9 | 🩶 | Graue Haare | Grey hairs
+bild pet lie
+*: {n} läuft langsamer als früher und hat graue Haare um die Nase. | {n} walks more slowly than before and has grey hairs around the nose.
+bild pet sit | tieraerztin
+tieraerztin: Das ist keine Krankheit. Ihr Tier wird einfach alt, und das Herz ist müde. | It isn't an illness. Your pet is simply getting old, and its heart is tired.
+> Jeden Morgen eine kleine Tablette für das Herz, am besten in einem Stück Käse. | One little tablet for the heart every morning, best in a piece of cheese.
+> Lieber dreimal kurz nach draußen als einmal lang. | Better to go out three times briefly than once for long.
+> Treppen sind jetzt schwer. Tragen Sie Ihr Tier nach oben. | Stairs are hard now. Carry your pet upstairs.
+? Wie bekommt dein Tier die Tablette? | How does your pet get the tablet? | in einem Stück Käse | in einem Glas Milch | in einem Stück Brot
+? Was ist jetzt besser? | What is better now? | dreimal kurz nach draußen | einmal lang nach draußen | gar nicht nach draußen
+? Und auf der Treppe? | And on the stairs? | Ich trage mein Tier nach oben. | Mein Tier trägt mich nach oben. | Ich trage mein Tier nach draußen.
+! Was macht ihr heute Abend? | What are you doing this evening?
+- Wir sitzen zusammen auf dem Sofa. | We're sitting on the sofa together. | sofa | {n} schläft auf deinem Bein ein. Du bewegst dich zwei Stunden nicht. | {n} falls asleep on your leg. You don't move for two hours.
+- Wir gehen langsam durch den Park. | We're walking slowly through the park. | park | {n} bleibt an jedem Baum stehen. Ihr habt ja Zeit. | {n} stops at every tree. You have plenty of time, after all.
+
+folge tier10 | 🕯️ | Abschied | Goodbye
+bild pet sleep
+*: {n} ist sehr alt geworden. Heute möchte dein Tier nur noch bei dir liegen. | {n} has become very old. Today your pet just wants to lie with you.
+! Was machst du? | What do you do?
+- Ich bleibe die ganze Nacht hier. | I'll stay here all night. | wache | Es ist warm und still. Du hörst jeden Atemzug. | It's warm and quiet. You hear every breath.
+- Ich erzähle von früher. | I'll talk about the old days. | erzaehlt | Du erzählst von den Tulpen und von der langen Suche. | You talk about the tulips and the long search.
+*: Am Morgen ist es ganz still. {n} ist im Schlaf gestorben. | In the morning it's completely quiet. {n} died asleep.
+bild room 🕯️ 🖼️ | mama
+mama: Es tut mir so leid. Weißt du noch, die erste Nacht? | I'm so sorry. Do you remember the first night?
+( bett
+? Wo hat {n} in der ersten Nacht geschlafen? | Where did {n} sleep on the first night? | in meinem Bett | auf meinem Pullover | in der Küche
+)
+( pulli
+? Was hast du {n} in der ersten Nacht gegeben? | What did you give {n} on the first night? | meinen Pullover | meinen Ball | mein Brötchen
+)
+( lied
+? Was hast du in der ersten Nacht gemacht? | What did you do on the first night? | Ich habe gesungen. | Ich habe gelesen. | Ich habe gekocht.
+)
+bild room 🕯️ 🖼️ | papa
+( v=raus
+papa: Du bist wirklich jeden Tag mit nach draußen gegangen. Sogar am Sonntag um sieben Uhr! | You really did go outside with it every day. Even on Sundays at seven o'clock!
+)
+( v=futter
+papa: Du hast ihm wirklich jeden Tag Futter gegeben. Sogar am Sonntag um sieben Uhr! | You really did feed it every day. Even on Sundays at seven o'clock!
+)
+( v=sauber
+papa: Du hast wirklich jeden Tag alles sauber gemacht. Na ja, fast jeden Tag. | You really did clean everything up every day. Well, almost every day.
+)
+*: Auf dem Regal steht jetzt ein Foto. Es war ein schönes Leben. | There's a photo on the shelf now. It was a good life. | tot
+
+folge tier11 | 🧸 | Bitte, bitte, bitte! | Please, please, please!
+bild room 🐾 🧸 | emma
+emma: Bitte, bitte! Ich möchte ein Tier! Ich mache alles selbst, versprochen! | Please, please! I want a pet! I'll do everything myself, I promise!
+*: Das hast du doch schon einmal gehört. | You've heard that before, haven't you?
+( v=raus
+? Was hast du damals selbst versprochen? | What did you yourself promise back then? | Ich gehe jeden Tag mit nach draußen. | Ich gehe jeden Tag mit nach Hause. | Ich gehe keinen Tag mit nach draußen.
+)
+( v=futter
+? Was hast du damals selbst versprochen? | What did you yourself promise back then? | Ich gebe ihm jeden Tag Futter. | Ich gebe ihm keinen Tag Futter. | Ich gebe ihm jeden Tag Schokolade.
+)
+( v=sauber
+? Was hast du damals selbst versprochen? | What did you yourself promise back then? | Ich mache jeden Tag alles sauber. | Ich mache jeden Tag alles nass. | Ich mache keinen Tag alles sauber.
+)
+! Was antwortest du Emma? | What do you answer Emma?
+- Ja, aber wir suchen zusammen aus. | Yes, but we'll choose together. | neu | Ja, ja, ja! Ich hole schon meine Schuhe! | Yes, yes, yes! I'm getting my shoes already!
+- Fragen wir Papa und Mama, was sie damals gedacht haben. | Let's ask Dad and Mum what they thought back then. | neu | Die haben Ja gesagt. Das weiß ich von Oma! | They said yes. I know that from Grandma!
+bild room 🦴 🧶 | pflegerin
+= tierheim
+= tiername
+bild pet jump | emma
+emma: Das ist der schönste Tag in meinem Leben! | This is the most beautiful day of my life!
+
+glossary
+das Zuhause, - | home
+der Pullover, Pullover | jumper
+der Satz, Sätze | sentence
+das Bauchweh, - | tummy ache
+klauen | to pinch, to steal
+aus·graben | to dig up
+außerdem | besides
+worüber | about what
+streicheln | to stroke
+die Krankheit, Krankheiten | illness
+der Atemzug, Atemzüge | breath
+frech | cheeky
+beleidigt | offended
+Hopp | jump!
+die Pfote, Pfoten | paw
+der Schwanz, Schwänze | tail
+die Flocke, Flocken | flake
+Momo | a name
+Mimi | a name
