@@ -149,3 +149,12 @@ body:not(.stickr) #stick{right:auto;left:14px}body.stickr #dock{bottom:calc(92px
 .day9{padding:9px 2px;font-size:18px}.day9 small{color:var(--mute);font-size:14px}.day9 p{margin:6px 0 0}.day9 i{font-style:normal;font-weight:700}.ok9{color:#2f8f4e}
 .noart .slip:first-child{margin-right:54px}.noart .chat h3{margin-right:0}
 @media (max-height:480px){.imb{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.zl9{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;padding:5px 0}.zl9+.zl9{border-top:1px solid var(--line)}.zl9 p{margin:0}.zl9 .sbar{grid-column:2;grid-row:1;flex-direction:column;gap:4px;margin:0}.zl9 .en{min-height:28px;padding:1px 8px}.zl9 .ens{grid-column:1/3;grid-row:2}
+.jobs small{font-weight:400;font-size:15px;color:var(--mute)}
+.karte9 .tile{position:relative;font-size:15px;min-height:74px;padding:6px 2px}.karte9 small{display:block}.chk{position:absolute;right:7px;top:4px;color:#2f8f4e;font-style:normal;font-weight:700}
+.pr9{display:block;font-weight:400;font-size:14px;color:var(--mute);margin-top:3px}
+.name9{display:flex;gap:8px;margin-top:6px}.name9 input{flex:1;min-width:0;font:600 18px var(--f);padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+.order9{display:grid;gap:4px;margin-top:8px}.order9 label{display:grid;grid-template-columns:34px minmax(0,1fr) 40px;column-gap:8px;align-items:center;background:var(--card);border-radius:12px;padding:6px 12px}.order9 span:first-child{font-size:25px;grid-row:1/3}.order9 b{font-size:17px}.order9 small{grid-column:2/3;grid-row:2;color:var(--mute);font-size:13px;min-height:0}.order9 input{grid-column:1/4;width:100%;accent-color:#d9a500;height:26px;margin:0}.order9 output{grid-column:3;grid-row:1/3;text-align:right;font-weight:700;font-size:19px}
+.kasse9{width:100%;border-collapse:collapse;font-size:18px;margin:4px 0 10px}.kasse9 td{padding:7px 10px;border-bottom:1px solid var(--line)}.kasse9 td:last-child{text-align:right;font-variant-numeric:tabular-nums}.kasse9 .sum td{font-weight:700;border-bottom:0;border-top:2px solid var(--ink)}
+.set small{color:var(--mute)}
+.dim9{opacity:.45}

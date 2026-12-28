@@ -1,0 +1,418 @@
+# A career in episodes. The heading: folge key | picture | title | English
+# bild cafe | who   or   bild room emoji emoji | who      who: sentence | English      *: told, nobody speaks
+# > a paper to read | English      ? question | English | right | wrong | wrong
+# ! free choice | English, then - answer | English | what it changes | what the other person says | English
+# = special part      ( condition … )
+
+satz beruf | Komm nach Hause! Ich muss dich etwas fragen. | Come home! I have to ask you something.
+satz beruf_frage | Du arbeitest viel. Aber macht dich das auch glücklich? Du kannst noch einmal neu anfangen. | You work a lot. But does it make you happy? You can still start afresh.
+satz wahl_cafe | ein eigenes Café aufmachen | open a café of my own
+satz wahl_cafe | Speisekarte, Personal, Rechnungen, Gäste | menu, staff, bills, guests
+satz wahl_cafe | Endlich! Davon träumst du doch schon seit dem Studium. | At last! You have been dreaming of that since you were a student.
+satz wahl_buero | im Büro bleiben | stay in the office
+satz wahl_buero | Projekte, Besprechungen, Kollegen | projects, meetings, colleagues
+satz wahl_buero | Auch gut. Dort kennst du jeden, und der Kaffee ist umsonst. | Fine too. You know everybody there, and the coffee is free.
+satz auf_cafe | In deinem Café wartet Arbeit auf dich. | There is work waiting for you in your café.
+satz auf_buero | Im Büro wartet Arbeit auf dich. | There is work waiting for you in the office.
+satz morgen | Für heute ist alles fertig. Morgen geht es weiter. | Everything is done for today. We'll go on tomorrow.
+
+satz wetter_heiss | Diese Woche wird es richtig heiß, über dreißig Grad. | It's going to be really hot this week, over thirty degrees.
+satz wetter_heiss | Die ganze Woche scheint die Sonne, und es ist so warm wie im Süden. | The sun will shine all week, and it will be as warm as in the south.
+satz wetter_warm | Diese Woche bleibt es trocken und angenehm warm. | It will stay dry and pleasantly warm this week.
+satz wetter_warm | Der Wetterbericht sagt: zwanzig Grad und ein paar Wolken. | The weather forecast says: twenty degrees and a few clouds.
+satz wetter_regen | Diese Woche regnet es fast jeden Tag. | It will rain almost every day this week.
+satz wetter_regen | Nimm einen Schirm mit, es bleibt die ganze Woche nass und kühl. | Take an umbrella, it will stay wet and cool all week.
+satz wetter_kalt | In der Nacht kommt Schnee, und es wird eiskalt. | Snow is coming in the night, and it will be freezing cold.
+satz wetter_kalt | Diese Woche bleibt es unter null Grad. | It will stay below zero this week.
+satz woche_normal | Sonst ist nichts Besonderes los. | Otherwise there's nothing special on.
+satz woche_normal | Es wird wohl eine ganz normale Woche. | It will probably be a perfectly normal week.
+satz woche_fest | Am Samstag ist Straßenfest, direkt vor unserer Tür! | There's a street festival on Saturday, right outside our door!
+satz woche_fest | Am Wochenende kommt ein Zirkus in die Stadt. Dann ist alles voll. | A circus is coming to town at the weekend. Everything will be full.
+satz woche_ferien | Es sind Ferien, und viele sind verreist. | It's the holidays, and many people are away.
+satz woche_ferien | Die halbe Stadt ist im Urlaub. Es wird ruhig. | Half the town is on holiday. It will be quiet.
+satz woche_baustelle | Vor dem Haus ist eine Baustelle. Man kommt kaum zur Tür. | There are roadworks outside. You can hardly get to the door.
+satz woche_baustelle | Die Straße ist gesperrt, da kommen weniger Leute vorbei. | The street is closed, so fewer people will come past.
+satz woche_messe | Diese Woche ist Buchmesse, und die Hotels sind ausgebucht. | It's the book fair this week, and the hotels are fully booked.
+satz woche_messe | Zwei Busse mit Touristen haben sich angemeldet. | Two coaches of tourists have booked.
+
+satz kritik_fehlt | Schönes Café, aber leider war das hier schon wieder aus: {} | Nice café, but unfortunately this had run out again: {}
+satz kritik_fehlt | Ich bin extra gekommen, und dann gab es das nicht mehr: {} | I came specially, and then there was none of this left: {}
+satz kritik_langsam | Wir haben eine halbe Stunde auf den Kellner gewartet. | We waited half an hour for the waiter.
+satz kritik_langsam | Viel zu wenig Personal! Niemand hatte Zeit für uns. | Far too few staff! Nobody had time for us.
+satz kritik_teuer | Alles ist lecker, aber für Studenten viel zu teuer. | Everything is delicious, but much too expensive for students.
+satz kritik_gut | Mein neues Lieblingscafé! Das müsst ihr probieren: {} | My new favourite café! You must try this: {}
+satz kritik_gut | Nette Leute, ruhige Musik, und das war besonders gut: {} | Nice people, quiet music, and this was especially good: {}
+satz rest | Wir mussten viel wegwerfen. Bestell nächste Woche lieber etwas weniger. | We had to throw a lot away. Better order a little less next week.
+satz lob | Das war eine tolle Woche! Wenn es so weitergeht, brauchen wir mehr Stühle. | That was a great week! If it goes on like this, we'll need more chairs.
+satz minus | Diese Woche haben wir mehr ausgegeben als verdient. | This week we spent more than we earned.
+satz geht | Es hat gereicht. Reich werden wir so nicht, aber es geht. | It was enough. We won't get rich like this, but it'll do.
+satz kredit | Du hast kein Geld mehr. Ich leihe dir 500 Euro, aber nur dieses eine Mal! | You have no money left. I'll lend you 500 euros, but only this once!
+
+# What a guest says | English | the right answer | wrong | wrong
+gast
+Entschuldigung, ist hier noch frei? | Excuse me, is this seat free? | Ja, setzen Sie sich bitte! | Ja, stehen Sie bitte auf! | Ja, setzen Sie bitte ab!
+Wir möchten gern zahlen. | We'd like to pay. | Zusammen oder getrennt? | Warm oder kalt? | Groß oder klein?
+Meine Suppe ist kalt. | My soup is cold. | Tut mir leid, ich mache sie warm. | Tut mir leid, ich mache sie kalt. | Tut mir leid, ich mache sie sauber.
+Ich vertrage keine Milch. | I can't have milk. | Wir haben auch Hafermilch. | Wir haben auch Buttermilch. | Wir haben auch Schlagsahne.
+Zum Mitnehmen, bitte! | To take away, please! | Gern, ich packe es ein. | Gern, ich packe es aus. | Gern, ich bringe es an den Tisch.
+Kann ich hier mit Karte zahlen? | Can I pay by card here? | Ja, ab zehn Euro. | Ja, ab zehn Uhr. | Ja, ab zehn Grad.
+Haben Sie einen Kinderstuhl? | Do you have a high chair? | Ja, ich hole ihn sofort. | Ja, ich hole sie sofort. | Ja, ich hole es sofort.
+Wo ist denn die Toilette? | Where is the toilet, please? | Hinten links, neben der Küche. | Gestern links, neben der Küche. | Hinten links, neben den Kuchen.
+Das habe ich nicht bestellt. | I didn't order that. | Entschuldigung, ich tausche es um. | Entschuldigung, ich trinke es aus. | Entschuldigung, ich esse es auf.
+Darf mein Hund mit hinein? | May my dog come in too? | Ja, wenn er an der Leine bleibt. | Ja, wenn er an der Kasse bleibt. | Ja, wenn er an der Decke bleibt.
+Was können Sie empfehlen? | What can you recommend? | Der Kuchen ist heute ganz frisch. | Der Kuchen ist heute ganz alt. | Der Kuchen war gestern ganz frisch.
+Stimmt so! | Keep the change! | Vielen Dank, sehr nett! | Nein, das stimmt nicht! | Wie viel fehlt denn noch?
+Ich habe um elf einen Tisch reserviert. | I booked a table for eleven. | Auf welchen Namen? | Auf welchen Stuhl? | Auf welche Straße?
+Könnten Sie die Musik leiser machen? | Could you turn the music down? | Natürlich, das ist kein Problem. | Natürlich, das ist mein Problem. | Natürlich, dann singe ich mit.
+Ich glaube, die Rechnung stimmt nicht. | I think the bill is wrong. | Zeigen Sie mal, ich rechne nach. | Zeigen Sie mal, ich koche nach. | Zeigen Sie mal, ich fahre nach.
+Ist in dem Kuchen Alkohol? | Is there alcohol in the cake? | Nein, den können auch Kinder essen. | Nein, den dürfen Kinder nicht essen. | Nein, den können nur Kinder essen.
+
+# What to answer to a review: about what | English | right | wrong | wrong
+antwort
+fehlt | We're sorry. We'll order more next week. | Das tut uns leid. Nächste Woche bestellen wir mehr. | Das tut uns leid. Nächste Woche bestellen wir weniger. | Das ist uns egal. Nächste Woche bestellen wir nichts.
+fehlt | Thank you for telling us. We'll keep some for you. | Danke für den Hinweis. Wir heben Ihnen gern etwas auf. | Danke für den Hinweis. Wir essen es gern selbst auf. | Danke für den Hinweis. Wir geben Ihnen leider nichts.
+langsam | I apologise. We're looking for more staff. | Ich entschuldige mich. Wir suchen gerade mehr Personal. | Ich beschwere mich. Wir suchen gerade mehr Geduld. | Ich entschuldige mich. Wir suchen gerade weniger Gäste.
+langsam | You're right, that was too long. The next coffee is free. | Sie haben recht, das war zu lang. Der nächste Kaffee ist umsonst. | Sie haben Zeit, das war nicht lang. Der nächste Kaffee ist teurer. | Sie haben recht, das war zu kurz. Der nächste Kaffee dauert länger.
+teuer | We understand. From today there's a student price. | Das verstehen wir. Ab heute gibt es einen Preis für Studenten. | Das verstehen wir nicht. Ab heute ist alles noch teurer. | Das verstehen wir. Ab heute gibt es keine Studenten mehr.
+gut | Thank you very much! We look forward to your next visit. | Vielen Dank! Wir freuen uns auf Ihren nächsten Besuch. | Vielen Dank! Wir freuen uns, dass Sie nicht mehr kommen. | Schade! Wir ärgern uns über Ihren nächsten Besuch.
+gut | That makes us happy! Give our regards to your friends. | Das macht uns glücklich! Grüßen Sie Ihre Freunde von uns. | Das macht uns traurig! Grüßen Sie Ihre Freunde von uns. | Das macht uns glücklich! Erzählen Sie es bitte niemandem.
+
+folge cafe1 | 🔑 | Ein eigener Laden | A place of your own
+bild room ☕ 📰 | emre
+*: Du hast 3000 Euro gespart. Das ist nicht viel, aber es reicht für den Anfang. | You have saved 3000 euros. That's not much, but it's enough for a start.
+emre: Ich habe drei Anzeigen für dich gefunden. Lies sie genau, sonst wird es teuer! | I've found three ads for you. Read them carefully, or it will get expensive!
+> 1. Laden an der Universität, 960 Euro Miete im Monat. Viele Studenten, aber sie haben wenig Geld. | 1. Shop by the university, rent 960 euros a month. Lots of students, but they have little money.
+> 2. Laden am Marktplatz, 1520 Euro Miete im Monat. Hier kommt jeder vorbei, auch Touristen. | 2. Shop on the market square, rent 1520 euros a month. Everybody comes past here, tourists too.
+> 3. Kleiner Laden am Park, 640 Euro Miete im Monat. Ruhig und grün, aber nur wenige Plätze. | 3. Small shop by the park, rent 640 euros a month. Quiet and green, but only a few seats.
+? Welcher Laden hat die niedrigste Miete? | Which shop has the lowest rent? | der Laden am Park | der Laden am Marktplatz | der Laden an der Universität
+? Wo darf der Kaffee nicht zu teuer sein? | Where mustn't the coffee be too expensive? | an der Universität | am Marktplatz | im Park
+! Welchen Laden nimmst du? | Which shop do you take? | 
+- den Laden an der Universität | the shop by the university | ort:uni | Gute Idee, Studenten trinken den ganzen Tag Kaffee. | Good idea, students drink coffee all day.
+- den Laden am Marktplatz | the shop on the market square | ort:markt | Mutig! Dann müssen aber viele Gäste kommen. | Brave! But then a lot of guests have to come.
+- den Laden am Park | the shop by the park | ort:park | Schön! Klein anfangen ist nie falsch. | Lovely! It's never wrong to start small.
+bild room 🗝️ 📋 | vermieterin
+vermieterin: Guten Tag, ich bin Frau Baumann, die Vermieterin. Bevor Sie unterschreiben, lesen Sie bitte den Vertrag. | Hello, I'm Ms Baumann, the landlady. Please read the contract before you sign.
+> Die Miete wird am ersten Tag des Monats bezahlt. | The rent is paid on the first day of the month.
+> Musik ist draußen nur bis zweiundzwanzig Uhr erlaubt. | Music outside is only allowed until ten p.m.
+> Wer kündigen möchte, muss das drei Monate vorher schreiben. | Anyone who wants to give notice must write three months in advance.
+> Reparaturen unter 100 Euro bezahlt der Mieter selbst. | The tenant pays for repairs under 100 euros.
+? Der Wasserhahn tropft. Die Reparatur kostet 60 Euro. Wer bezahlt? | The tap is dripping. The repair costs 60 euros. Who pays? | du selbst | Frau Baumann | niemand
+? Du willst im Dezember ausziehen. Wann musst du kündigen? | You want to move out in December. When do you have to give notice? | im September | im November | im Dezember
+vermieterin: Sie haben alles verstanden, das gefällt mir. Hier sind die Schlüssel! | You understood everything, I like that. Here are the keys!
+! Die Wände sind grau. Was machst du? | The walls are grey. What do you do?
+- Ich streiche sie selbst. | I'll paint them myself. | geld-80 farbe | Selbst? Dann passen Sie auf den Boden auf! | Yourself? Then mind the floor!
+- Ich bezahle einen Maler. | I'll pay a painter. | geld-400 farbe | Dann ist es morgen Abend fertig. | Then it will be finished tomorrow evening.
+- Ich kaufe nur ein paar Pflanzen. | I'll only buy a few plants. | geld-60 pflanze | Grün hilft immer. | Green always helps.
+= name
+
+folge cafe2 | 📋 | Die Speisekarte | The menu
+bild cafe | emre
+emre: Ein Café braucht eine gute Karte. Aber nicht alles passt an jeden Ort. | A café needs a good menu. But not everything suits every place.
+> Kalte Getränke und Eis laufen im Sommer am besten. | Cold drinks and ice cream sell best in summer.
+> Suppe und Tee trinkt und isst man, wenn es draußen ungemütlich ist. | Soup and tea are for when it's nasty outside.
+> Kuchen, Suppe und Salat halten nicht lange. Was übrig bleibt, wirft man weg. | Cake, soup and salad don't keep long. What is left over gets thrown away.
+> Kaffee, Tee, Limonade und Eis kann man aufheben. | Coffee, tea, lemonade and ice cream can be kept.
+? Was kannst du in der nächsten Woche noch verkaufen? | What can you still sell the following week? | die Limonade | den Kuchen | den Salat
+? Es schneit. Was wollen die Gäste? | It's snowing. What do the guests want? | eine heiße Suppe | einen kalten Salat | ein großes Eis
+= karte
+( ort=uni
+emre: Und denk daran: Studenten schauen zuerst auf den Preis. | And remember: students look at the price first.
+)
+( ort=markt
+emre: Am Marktplatz darf es etwas mehr kosten. Aber dann muss es auch gut sein. | On the market square it may cost a bit more. But then it has to be good, too.
+)
+( ort=park
+emre: Im Park sitzen Familien mit Kindern. Süßes geht dort immer. | There are families with children in the park. Sweet things always sell there.
+)
+> Neu in der Stadt! Am Montag machen wir auf. Der erste Kaffee ist umsonst. | New in town! We open on Monday. The first coffee is free.
+? Was steht auf deinem Plakat? | What does your poster say? | Der erste Kaffee kostet nichts. | Der erste Kaffee kostet mehr. | Am Montag ist geschlossen.
+! Wo hängst du das Plakat auf? | Where do you hang the poster?
+- überall in der Straße | all along the street | geld-40 ruf+6 | Jetzt weiß es wirklich jeder. | Now absolutely everybody knows.
+- nur an meiner Tür | only on my door | ruf+1 | Hoffentlich kommt da jemand vorbei. | Let's hope somebody comes past.
+
+folge cafe3 | 🎈 | Die Eröffnung | The opening
+bild cafe | emre
+emre: Heute geht es los! Ich habe extra Urlaub genommen und helfe dir. | Today's the day! I took a day off specially and I'll help you.
+emre: Zuerst hörst du den Wetterbericht, dann bestellst du beim Lieferanten. Bestell nicht zu viel! | First you listen to the forecast, then you order from the supplier. Don't order too much!
+= woche warm normal
+emre: Allein schaffst du das auf Dauer nicht. Du brauchst Leute. | You can't do this alone in the long run. You need people.
+
+folge cafe4 | 🙋 | Das Team | The team
+bild cafe | emre
+emre: Drei Leute haben sich beworben. Lies erst einmal, was sie schreiben. | Three people have applied. Read what they write first.
+> Clara: Ich habe acht Jahre in einem Hotel gearbeitet. Am Wochenende kann ich leider nicht. | Clara: I worked in a hotel for eight years. Unfortunately I can't work at weekends.
+> Tim: Ich studiere und brauche einen Job. Erfahrung habe ich keine, aber gute Laune. | Tim: I'm a student and need a job. I have no experience, but I'm always cheerful.
+> Yusuf: Ich bin Bäcker und backe gern. Mit fremden Leuten rede ich nicht so viel. | Yusuf: I'm a baker and love baking. I don't talk that much to strangers.
+? Wer hat schon mit Gästen gearbeitet? | Who has worked with guests before? | Clara | Tim | Yusuf
+? Wer kommt samstags nicht? | Who won't come on Saturdays? | Clara | Tim | Yusuf
+? Wer bleibt lieber in der Küche? | Who would rather stay in the kitchen? | Yusuf | Tim | Clara
+! Wem gibst du die Stelle? | Who do you give the job to?
+- Clara | Clara | team:clara ruf+4 | Eine gute Wahl. Mit Gästen kennt sie sich aus. | A good choice. She knows about guests.
+- Tim | Tim | team:tim ruf+2 | Der ist lustig! Aber kann er auch pünktlich sein? | He's fun! But can he be on time, too?
+- Yusuf | Yusuf | team:yusuf ruf+3 | Dann riecht es hier bald nach frischem Brot. | Then it will soon smell of fresh bread here.
+( team=clara
+bild cafe | clara
+clara: Ich freue mich auf die Arbeit! Eine Frage: Wie viel verdiene ich in der Stunde? | I'm looking forward to the work! One question: how much do I earn an hour?
+)
+( team=tim
+bild cafe | tim
+tim: Cool, danke! Ich bin nur zehn Minuten zu spät, oder? Wie viel verdiene ich in der Stunde? | Cool, thanks! I'm only ten minutes late, right? How much do I earn an hour?
+)
+( team=yusuf
+bild cafe | yusuf
+yusuf: Danke. Ich fange um fünf Uhr an, dann ist um acht alles fertig. Wie viel verdiene ich in der Stunde? | Thank you. I'll start at five, then everything is ready by eight. How much do I earn an hour?
+)
+! Was antwortest du? | What do you answer?
+- fünfzehn Euro | fifteen euros | ruf+3 fair | Das ist fair. Dann bis morgen! | That's fair. See you tomorrow, then!
+- vierzehn Euro und das Trinkgeld | fourteen euros and the tips | ruf+2 trinkgeld | Mit dem Trinkgeld passt das. Bis morgen! | With the tips that's fine. See you tomorrow!
+- Das sehen wir später. | We'll see about that later. | ruf-3 geizig | Na ja. Das würde ich gern bald wissen. | Well. I'd like to know that soon.
+= woche regen normal
+
+folge cafe5 | 🌡️ | Die Hitzewelle | The heatwave
+bild cafe | emre
+emre: Im Radio reden alle nur noch vom Wetter. Hast du genug kalte Getränke? | Everybody on the radio is talking about the weather. Do you have enough cold drinks?
+( geizig
+emre: Übrigens, dein Team wartet immer noch auf eine Antwort wegen des Lohns. | By the way, your team is still waiting for an answer about the pay.
+! Was sagst du deinem Team? | What do you tell your team?
+- Fünfzehn Euro, und das ab sofort. | Fifteen euros, starting now. | ruf+3 fair | Na endlich! | At last!
+- Wir haben gerade kein Geld. | We have no money right now. | ruf-4 | Das hört niemand gern. | Nobody likes hearing that.
+)
+= woche heiss normal
+emre: Wegen der Hitze schläft ein alter Herr an Tisch vier. Was machen wir? | Because of the heat an old gentleman is asleep at table four. What do we do?
+! Was machst du? | What do you do?
+- Ich bringe ihm ein Glas Wasser. | I'll bring him a glass of water. | ruf+4 opaherbert | Schau, er lacht! Er heißt Herbert und will morgen wiederkommen. | Look, he's smiling! His name is Herbert and he wants to come back tomorrow.
+- Ich lasse ihn schlafen. | I'll let him sleep. | ruf+2 opaherbert | Er ist aufgewacht und hat fünf Euro Trinkgeld gegeben. | He woke up and left a five-euro tip.
+- Ich wecke ihn. Wir brauchen den Tisch. | I'll wake him. We need the table. | ruf-3 | Er ist gegangen, ohne ein Wort zu sagen. | He left without saying a word.
+
+folge cafe6 | 🔍 | Besuch vom Amt | A visit from the authorities
+bild cafe | pruefer
+pruefer: Guten Morgen, Vogel, Gesundheitsamt. Ich möchte Ihre Küche sehen. | Good morning, Vogel, public health office. I'd like to see your kitchen.
+> Der Kühlschrank darf höchstens sieben Grad haben. | The fridge may be at most seven degrees.
+> Wer mit Essen arbeitet, wäscht sich vorher die Hände. | Anyone who works with food washes their hands first.
+> Auf jedem Behälter steht ein Datum. | There is a date on every container.
+> Tiere haben in der Küche nichts zu suchen. | Animals have no business in the kitchen.
+? Dein Kühlschrank zeigt neun Grad. Was machst du? | Your fridge shows nine degrees. What do you do? | Ich stelle ihn kälter. | Ich stelle ihn wärmer. | Ich stelle ihn nach draußen.
+? In einer Dose ist Suppe, aber es steht nichts darauf. Was fehlt? | There's soup in a container, but nothing is written on it. What is missing? | das Datum | der Preis | der Löffel
+? Eine Katze sitzt auf dem Küchentisch. Was sagst du? | A cat is sitting on the kitchen table. What do you say? | Die Katze muss sofort hinaus. | Die Katze darf gern bleiben. | Die Katze muss sofort kochen.
+pruefer: Sehr gut. Aber in dieser Ecke liegt Mehl auf dem Boden. | Very good. But there is flour on the floor in this corner.
+! Was antwortest du Herrn Vogel? | What do you answer Mr Vogel?
+- Sie haben recht. Ich wische das sofort auf. | You're right. I'll wipe it up at once. | ruf+4 sauber | So wünsche ich mir das. Sie bekommen einen grünen Punkt für die Tür. | That's how I like it. You get a green dot for your door.
+- Das ist kein Mehl, das ist Deko. | That's not flour, that's decoration. | ruf-2 | Sehr witzig. Ich komme in einem Monat wieder. | Very funny. I'll be back in a month.
+- Wollen Sie vielleicht ein Stück Kuchen? | Would you perhaps like a piece of cake? | ruf-5 | Wollen Sie mich etwa bestechen? Das schreibe ich auf! | Are you trying to bribe me? I'm writing that down!
+= woche warm baustelle
+
+folge cafe7 | 🔧 | Die Kaffeemaschine | The coffee machine
+bild cafe | emre
+*: Montag, sieben Uhr. Die Kaffeemaschine macht ein lautes Geräusch, dann ist es still. | Monday, seven o'clock. The coffee machine makes a loud noise, then it's quiet.
+( team=tim
+bild cafe | tim
+tim: Ich muss dir etwas sagen. Ich habe vergessen, Wasser nachzufüllen. Es tut mir wirklich leid. | I have to tell you something. I forgot to refill the water. I'm really sorry.
+! Was sagst du zu Tim? | What do you say to Tim?
+- Das kann jedem passieren. | It can happen to anyone. | ruf+3 nett | Danke! Dafür bleibe ich heute länger. | Thank you! I'll stay longer today for that.
+- Das ziehe ich dir vom Lohn ab. | I'll take it out of your wages. | geld+100 ruf-4 streng | Oh. Na gut. | Oh. All right.
+)
+( !team=tim
+emre: Kein Kaffee an einem Montag! Das ist eine Katastrophe. | No coffee on a Monday! That's a catastrophe.
+)
+bild room 📞 🔧 | schulz
+schulz: Kaffeemaschinen Schulz, guten Tag! Was ist denn kaputt? | Schulz coffee machines, hello! What's broken?
+? Was sagst du am Telefon? | What do you say on the phone? | Sie läuft, aber es kommt kein Wasser. | Sie läuft, aber es kommt kein Gast. | Es regnet, aber es kommt kein Wasser.
+schulz: Das klingt nach der Pumpe. Ich kann heute noch kommen, das kostet 180 Euro. Morgen kostet es nur 120. | That sounds like the pump. I can still come today, that costs 180 euros. Tomorrow it's only 120.
+> Sonderangebot: neue Maschine, doppelt so schnell, 700 Euro. Garantie: zwei Jahre. | Special offer: new machine, twice as fast, 700 euros. Guarantee: two years.
+? Was ist an der neuen Maschine besser? | What is better about the new machine? | Sie arbeitet schneller. | Sie arbeitet leiser. | Sie arbeitet umsonst.
+! Wie entscheidest du dich? | What do you decide?
+- Reparieren Sie sie bitte heute! | Please repair it today! | geld-180 repariert | In einer Stunde bin ich da. | I'll be there in an hour.
+- Morgen reicht auch. | Tomorrow is soon enough. | geld-120 ruf-4 repariert | Gut, dann gibt es heute eben Tee. | Fine, then it's tea today.
+- Ich kaufe die neue. | I'll buy the new one. | geld-700 ruf+5 neuemaschine | Die werden Sie lieben! | You'll love it!
+= woche kalt normal
+
+folge cafe8 | 🕵️ | Die geheime Testerin | The secret tester
+bild cafe | emre
+emre: Hast du gehört? Frau Roth von der Zeitung testet heimlich alle Cafés der Stadt! | Have you heard? Ms Roth from the newspaper is secretly testing all the cafés in town!
+> Sie kommt immer allein. | She always comes alone.
+> Sie bestellt nur Kleinigkeiten, aber von allem etwas. | She only orders little things, but some of everything.
+> Sie schreibt nie, solange jemand hinschaut. | She never writes while somebody is watching.
+bild cafe
+> An Tisch eins sitzt eine Frau mit zwei Kindern. | A woman with two children is sitting at table one.
+> An Tisch zwei schreibt ein junger Mann in ein großes Heft. | A young man is writing in a large notebook at table two.
+> An Tisch drei probiert eine Frau erst den Kuchen, dann die Suppe, dann den Tee. | A woman at table three is trying first the cake, then the soup, then the tea.
+? An welchem Tisch sitzt Frau Roth? | At which table is Ms Roth sitting? | an Tisch drei | an Tisch zwei | an Tisch eins
+? Warum ist es nicht der junge Mann? | Why isn't it the young man? | weil er vor allen Leuten schreibt | weil er mit zwei Kindern kommt | weil er alles ein bisschen probiert
+! Was machst du jetzt? | What do you do now?
+- Ich behandle sie wie jeden anderen Gast. | I treat her like any other guest. | ruf+6 echt | So ist es richtig. Wer echt ist, muss keine Angst haben. | That's right. If you're genuine, you needn't be afraid.
+- Ich schenke ihr eine ganze Torte. | I give her a whole cake as a present. | ruf-2 geld-30 | Oje, jetzt weiß sie, dass du es weißt. | Oh dear, now she knows that you know.
+bild cafe | testerin
+testerin: Sie haben mich erkannt, nicht wahr? Morgen steht es in der Zeitung. | You recognised me, didn't you? It'll be in the paper tomorrow.
+( ruf>59
+> In diesem Café fühlt man sich sofort zu Hause. Vier von fünf Sternen! | You feel at home in this café right away. Four out of five stars!
+? Hat es Frau Roth gefallen? | Did Ms Roth like it? | ja, sehr | nein, gar nicht | nur der Tee
+)
+( ruf<60
+> Nette Idee, aber hier läuft noch nicht alles rund. Zwei von fünf Sternen. | Nice idea, but not everything runs smoothly here yet. Two out of five stars.
+? Was meint Frau Roth? | What does Ms Roth think? | Es gibt noch Probleme. | Es gibt keine Probleme. | Es gibt keinen Kaffee.
+)
+= woche regen messe
+
+folge cafe9 | 💐 | Die große Bestellung | The big order
+bild cafe | emre
+emre: Eine E-Mail für dich! Jemand möchte bei uns eine Hochzeit feiern. | An e-mail for you! Somebody wants to celebrate a wedding with us.
+> Wir heiraten am zwölften Mai und möchten mit vierzig Gästen bei Ihnen feiern. | We're getting married on the twelfth of May and would like to celebrate with forty guests at your place.
+> Sechs Gäste essen kein Fleisch, und meine Schwester darf keine Nüsse essen. | Six guests don't eat meat, and my sister mustn't eat nuts.
+> Wir brauchen den Raum von vierzehn bis zwanzig Uhr. | We need the room from two till eight p.m.
+? Für wie viele Leute deckst du den Tisch, wenn das Brautpaar auch sitzen will? | How many people do you lay the table for if the couple want to sit too? | für zweiundvierzig | für vierzig | für sechsunddreißig
+? Welchen Kuchen darf die Schwester essen? | Which cake may the sister eat? | den Apfelkuchen ohne Nüsse | den Nusskuchen mit Äpfeln | den Apfelkuchen mit Nüssen
+? Wie viele Stunden dauert die Feier? | How many hours does the party last? | sechs | acht | vier
+! Wie viel verlangst du? | How much do you ask?
+- 600 Euro | 600 euros | geld+600 ruf+5 hochzeit | Das ist ein guter Preis. Sie haben sofort zugesagt! | That's a good price. They said yes at once!
+- 900 Euro | 900 euros | geld+900 ruf-2 hochzeit | Sie haben lange überlegt, aber dann doch zugesagt. | They thought about it for a long time, but then said yes after all.
+- Ich mache es umsonst. | I'll do it for free. | geld-200 ruf+12 hochzeit | Umsonst? Du bist verrückt! Aber alle reden jetzt über dich. | For free? You're mad! But everybody is talking about you now.
+( opaherbert
+*: Am Tag der Hochzeit steht Herbert in der Tür. Die Braut ist seine Enkelin. | On the day of the wedding Herbert is standing in the doorway. The bride is his granddaughter.
+? Wer ist Herbert? | Who is Herbert? | der Großvater der Braut | der Vater der Braut | der Bruder der Braut
+)
+= woche warm fest
+
+folge cafe10 | 🏆 | Ein Angebot | An offer
+bild room 💼 🧾 | becker
+becker: Guten Tag, Becker, von der Kette „Schnellkaffee“. Wir möchten Ihr Café kaufen. | Hello, I'm Becker, from the „Schnellkaffee“ chain. We'd like to buy your café.
+> Wir zahlen Ihnen 10000 Euro. | We will pay you 10,000 euros.
+> Der Name wird geändert, und die Maschinen ersetzen das Personal. | The name will be changed, and machines will replace the staff.
+> Sie dürfen in dieser Straße fünf Jahre lang kein neues Café eröffnen. | You may not open a new café in this street for five years.
+? Was passiert mit deinem Team? | What happens to your team? | Es verliert die Arbeit. | Es bekommt mehr Lohn. | Es bekommt neue Maschinen.
+? Darfst du nebenan neu anfangen? | May you start again next door? | erst nach fünf Jahren | schon nach fünf Wochen | sofort
+( team=clara
+bild cafe | clara
+clara: Ich habe es gehört. Egal, wie du dich entscheidest, es war meine schönste Stelle. | I heard. Whatever you decide, it was the nicest job I ever had.
+)
+( team=tim
+bild cafe | tim
+tim: Ich war diese Woche kein einziges Mal zu spät. Bitte verkauf uns nicht! | I wasn't late once this week. Please don't sell us!
+)
+( team=yusuf
+bild cafe | yusuf
+yusuf: Du weißt, ich rede nicht viel. Aber ohne dich backe ich hier nicht weiter. | You know I don't talk much. But I won't go on baking here without you.
+)
+! Verkaufst du dein Café? | Do you sell your café?
+- Nein, niemals! | No, never! | ruf+10 behalten | Ich wusste es! Heute gibt es Kuchen für alle. | I knew it! Today there's cake for everyone.
+- Nein, ich mache lieber ein zweites auf. | No, I'd rather open a second one. | geld-1500 ruf+8 zweites | Noch eins? Dann brauchst du mehr Leute. Ich kenne da jemanden! | Another one? Then you need more people. I know somebody!
+- Ja, aber mein Team muss bleiben. | Yes, but my team has to stay. | geld+8000 verkauft | Hm. Gut, das schreiben wir in den Vertrag. | Hm. All right, we'll put that in the contract.
+bild cafe | emre
+( !verkauft
+emre: Erinnerst du dich an den leeren Laden mit den grauen Wänden? Schau dich jetzt um! | Do you remember the empty shop with the grey walls? Look around now!
+)
+( verkauft
+emre: Jetzt hast du Geld und Zeit. Und dein Team macht den Kaffee wie immer. | Now you have money and time. And your team makes the coffee the way it always did.
+)
+( ruf>74
+*: In der Stadt sagt man: Wer hier nicht war, hat etwas verpasst. | In town they say: if you haven't been here, you've missed something.
+)
+( ruf<75
+*: Es ist nicht das bekannteste Café der Stadt, aber es ist deins. | It isn't the best-known café in town, but it is yours.
+)
+
+glossary
+die Anzeige, Anzeigen | ad, advertisement
+wenig | little, few | wenige weniger wenigen
+niedrig | low
+mutig | brave
+Baumann | a surname; a farmer
+die Vermieterin, Vermieterinnen | landlady
+der Mieter, Mieter | tenant
+die Reparatur, Reparaturen | repair
+der Wasserhahn, Wasserhähne | tap
+der Ort, Orte | place
+ungemütlich | nasty, uncomfortable
+übrig | left over
+das Plakat, Plakate | poster
+die Eröffnung, Eröffnungen | opening
+extra | specially; extra
+der Wetterbericht, Wetterberichte | weather forecast
+der Lieferant, Lieferanten, -en | supplier
+Clara | a name
+Yusuf | a name
+Herbert | a name
+Roth | a surname; red, in an old spelling
+die Laune, Launen | mood
+samstags | on Saturdays
+die Wahl, Wahlen | choice; election
+cool | cool
+fair | fair
+die Hitzewelle, Hitzewellen | heatwave
+die Hitze, - | heat
+der Lohn, Löhne | wage
+auf·wachen | to wake up
+wecken | to wake
+das Gesundheitsamt, Gesundheitsämter | public health office
+höchstens | at most
+der Behälter, Behälter | container
+kälter | colder
+wärmer | warmer
+hinaus | out, outside
+auf·wischen | to wipe up
+der Punkt, Punkte | dot, point; full stop
+die Deko, - | decoration
+witzig | funny
+etwa | about, roughly; in questions: perhaps, surely not
+bestechen | to bribe
+nach·füllen | to refill
+die Katastrophe, Katastrophen | catastrophe
+klingen | to sound
+die Pumpe, Pumpen | pump
+das Sonderangebot, Sonderangebote | special offer
+doppelt | double, twice
+die Garantie, Garantien | guarantee
+entscheiden | to decide
+die Testerin, Testerinnen | tester (woman)
+testen | to test
+heimlich | secretly
+die Kleinigkeit, Kleinigkeiten | little thing
+solange | as long as, while
+hin·schauen | to look at something
+probieren | to try, to taste
+behandeln | to treat
+zwölfte | twelfth | zwölften
+decken | to cover; to lay the table
+das Brautpaar, Brautpaare | bride and groom
+die Braut, Bräute | bride
+der Nusskuchen, Nusskuchen | nut cake
+verlangen | to demand, to ask for
+zu·sagen | to accept, to say yes
+überlegen | to think about something | überlegt
+der Schnellkaffee, - | quick coffee, here the name of a chain
+ersetzen | to replace
+das Personal, - | staff
+nebenan | next door
+niemals | never
+Hm | hm
+bekannteste | best-known
+deins | yours
+davon | of it, about it
+angenehm | pleasant
+die Wolke, Wolken | cloud
+eiskalt | ice-cold
+wohl | probably; well
+das Straßenfest, Straßenfeste | street festival
+der Zirkus, Zirkusse | circus
+die Buchmesse, Buchmessen | book fair
+ausgebucht | fully booked
+das Lieblingscafé, Lieblingscafés | favourite café
+weiter·gehen | to go on
+aus·geben | to spend money
+leihen | to lend, to borrow
+vertragen | to tolerate food or medicine
+die Hafermilch, - | oat milk
+die Buttermilch, - | buttermilk
+die Schlagsahne, - | whipped cream
+der Kinderstuhl, Kinderstühle | high chair
+um·tauschen | to exchange
+empfehlen | to recommend
+reservieren | to book, to reserve
+der Alkohol, - | alcohol
+der Hinweis, Hinweise | hint, piece of information
+sich entschuldigen | to apologise
+die Geduld, - | patience
+der Kaffeeklatsch, - | chat over coffee and cake
+der Zimt, - | cinnamon
+der Lieblingsplatz, Lieblingsplätze | favourite spot
+Sonstiges | other things
+der Verlust, Verluste | loss

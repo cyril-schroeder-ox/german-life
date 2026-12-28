@@ -64,6 +64,10 @@ for(const r of C.autobahn){de(r[0],'autobahn');de(r[2],'autobahn')}for(const r o
 for(const g of C.gruppe){const at='gruppe '+g.k;de(g.de,at);for(const m of g.M)de(m[1],at);for(const q of g.Q)for(const x of [q[0],...q.slice(2)])de(x,at)}
 for(const r of C.ansage){de(r.q,'ansage');for(const [v] of r.V){de(r.de.replace('{}',v),'ansage');de(r.A.replace('{}',v),'ansage')}}
 for(const r of C.umgang)for(const x of [r[0],r[1],...r.slice(4)])de(x,'umgang');
+for(const f of C.folge){const at='folge '+f.k;de(f.de,at);let d=0;for(const l of f.L){if(l.de)de(l.de,at);for(const x of l.A||[])de(x,at);for(const o of l.O||[]){de(o.de,at);if(o.re)de(o.re,at)}d+=l.k=='('?1:l.k==')'?-1:0;if(l.A&&new Set(l.A).size<l.A.length)problems.push(at+': the same answer twice: '+l.de)}if(d)problems.push(at+': a condition is not closed')}
+for(const k in C.satz)for(const s of C.satz[k])de(s[0].replace('{}','Kaffee'),'satz '+k);
+for(const r of C.gast)for(const x of [r[0],...r.slice(2)])de(x,'gast');
+for(const r of C.antwort)for(const x of r.slice(2))de(x,'antwort');
 for(const a of C.app){const at='app '+a.k;for(const x of [a.de,a.goal[0],...a.S.flat()])de(x,at)}
 for(const x of C.ausflug)for(const i of [1,3,4,6,7,8,9])de(x[i],'ausflug');
 for(const b of C.brief){const at='brief '+b.de;for(const x of [b.at,b.de,...b.L.flatMap(l=>[l[0],l[1]]),...[...b.Q,b.A].flatMap(q=>[q[0],...q.slice(2)])])de(x,at)}
@@ -87,8 +91,8 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses,gruppe:C.gruppe,ansage:C.ansage,umgang:C.umgang,flohmarkt:C.flohmarkt,app:C.app,ausflug:C.ausflug,brief:C.brief,tag:C.tag};
-for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js,rd('js/08h-zimmer.js')+rd('js/08i-stadt.js')+rd('js/08j-weg.js'))].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
+const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses,gruppe:C.gruppe,ansage:C.ansage,umgang:C.umgang,flohmarkt:C.flohmarkt,folge:C.folge,satz:C.satz,gast:C.gast,antwort:C.antwort,app:C.app,ausflug:C.ausflug,brief:C.brief,tag:C.tag};
+for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js,rd('js/08h-zimmer.js')+rd('js/08i-stadt.js')+rd('js/08j-weg.js')+rd('js/13-folgen.js')+rd('js/13c-cafe.js'))].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
 /* In the page a translation is found by a number made from the English text, see t() in 01-base.js. */
 const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
 for(const [l,L] of Object.entries(langs)){const N=Object.fromEntries(Object.entries(L).map(([k,v])=>[k=='~'?k:fnv(k),v]));if(Object.keys(N).length<Object.keys(L).length){console.error(l+'.json: two texts have the same number');process.exit(1)}langs[l]=N}
