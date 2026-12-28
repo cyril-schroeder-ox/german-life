@@ -13,9 +13,13 @@ function fit(root){if(!root.offsetWidth)return;const E=[...root.querySelectorAll
   for(let k=.94;wide.length&&k>=(S[0]>30?.4:SMALLEST);k-=.06){g.forEach((e,i)=>e.style.fontSize=S[i]*k*z+'px');wide=wide.filter(tooWide)}
   for(const e of wide){e.classList.remove('whole');e.classList.add('split')}}}
 /* When a page with a next button (or answers marked 'all', to be seen together) is too tall for the screen, its text and emoji get smaller step by step. The drawing keeps its size;
-   under a large one there is only room for the word, not for its example. */
+   under a large one there is only room for the word, not for its example.
+   A question with a few answers shrinks less; when a long text still pushes them off the screen, the page opens at its end, as the text was shown before. */
 const LOWER=['low','lower','least'];
-function fitBody(){const b=$('body');b.classList.remove(...LOWER);fit(b);if(!b.offsetWidth||!b.querySelector('[data-next],.all'))return;for(const c of LOWER){if(b.scrollHeight<=b.clientHeight+1)return;b.classList.add(c);fit(b)}}
+let endOf=null;
+function fitBody(){const b=$('body'),n=b.querySelectorAll('[data-i]').length,all=b.querySelector('[data-next],.all'),few=!all&&n>1&&n<7&&b.querySelector('.rows');b.classList.remove(...LOWER);fit(b);if(!b.offsetWidth||!all&&!few)return;
+ const high=()=>b.scrollHeight>b.clientHeight+1;for(const c of few?LOWER.slice(0,2):LOWER){if(!high())return;b.classList.add(c);fit(b)}
+ if(few&&high()&&endOf!=few){endOf=few;b.scrollTop=1e5}}
 const FITS={body:fitBody,sheet:()=>fit($('sheet')),pop:()=>fit($('pop')),task:()=>fit($('task'))};
 for(const id in FITS)new MutationObserver(FITS[id]).observe($(id),{childList:true,subtree:true});addEventListener('resize',()=>{for(const id in FITS)FITS[id]()});
 
@@ -37,8 +41,10 @@ function closeAll(){closeWord();closeSheet()}
 /* A place: a picture, someone speaking and answers to choose from. Words can be looked up everywhere. */
 const LEFT=Symbol('left');let askRes=null,curArt=null;
 /* true when the scene ran to its end, false when the player left early */
-async function scene(fn){closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist();$('body').innerHTML='';let whole=true;try{await fn()}catch(e){if(e!==LEFT)throw e;whole=false}
- $('scene').className='';hush();askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud();return whole}
+/* One scene at a time: a second one, from a double tap or a timer, does not start. After an error the street goes on. */
+let inScene=false;
+async function scene(fn){if(inScene)return false;inScene=true;closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist();$('body').innerHTML='';let whole=true,wrong;try{await fn()}catch(e){whole=false;if(e!==LEFT)wrong=e}inScene=false;
+ $('scene').className='';hush();askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud();if(wrong)throw wrong;return whole}
 function art(...a){curArt=a;paintArt()}
 function talk(who,s,en){const n=WHO[who];return `<div class="say">${n?`<small>${esc(n)}</small>`:''}<p>${de(s)}</p>${en?enBtn(en,s):''}</div>`}
 /* rows: [html, value, 'tile' or nothing]. Resolves with the value. */
@@ -98,6 +104,6 @@ const ARTS={
  blocks(c,W,H,n=0){ARTS.room(c,W,H,{e:['🧸']});const K=['#e2574c','#f2b632','#4f86c6','#7dbb42','#b8478a','#f08a3c','#2f9e8f','#c98f55'],s=Math.min(24,(H-40)/8);c.save();c.translate(W*.34,H-10);c.scale(2,2);person(c,0,0,LOOKS.baby,{dir:1});c.restore();for(let i=0;i<n;i++)rr(c,W*.62+((i*7)%5-2)*2,H-26-(i+1)*s,s*2.300,s-1,3,K[i%8])},
  /* The sign at the edge of a town: the stage that ends is crossed out, the next one is ahead. */
  town(c,W,H){ARTS.out(c,W,H);c.fillStyle='#8d9296';c.beginPath();c.moveTo(W*.1,H);c.lineTo(W*.46,H-52);c.lineTo(W*.54,H-52);c.lineTo(W*.9,H);c.fill();c.fillStyle='#fff';for(let i=0;i<3;i++)c.fillRect(W/2-2,H-12-i*17,4,9-i*2);c.save();c.translate(W/2,H-10);c.scale(1.700,1.700);person(c,0,0,myLook(),{dir:1,back:1});c.restore()}};
-function paintArt(){if(!curArt)return;const d=Math.min(devicePixelRatio||1,3),W=ac.clientWidth,H=ac.clientHeight;if(!W)return;const w1=Math.round(W*d),h1=Math.round(H*d);if(ac.width!=w1||ac.height!=h1){ac.width=w1;ac.height=h1}A.setTransform(d,0,0,d,0,0);const [p,w,x]=curArt;ARTS[p](A,W,H,x);if(w&&LOOKS[w])bust(A,W/2,H-64,1.250,LOOKS[w])}
+function paintArt(){if(!curArt)return;const d=Math.min(devicePixelRatio||1,3),W=ac.clientWidth,H=ac.clientHeight;if(!W)return;const w1=Math.round(W*d),h1=Math.round(H*d);if(ac.width!=w1||ac.height!=h1){ac.width=w1;ac.height=h1}A.setTransform(d,0,0,d,0,0);const [p,w,x]=curArt;ARTS[p](A,W,H,x);if(w&&lookOf(w))bust(A,W/2,H-64,1.250,lookOf(w))}
 addEventListener('resize',paintArt);
 const townSign=(a,crossed)=>`<div class="town ${crossed?'gone':''}"><b class="de">${esc(a)}</b></div>`;

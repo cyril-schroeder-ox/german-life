@@ -3,6 +3,8 @@
    leads to the next one. Time only moves with what the player does. */
 const STAGES=Object.fromEntries(DATA.stages.map(s=>[s.k,s])),ORDER=DATA.stages.map(s=>s.k);
 const stage=()=>STAGES[G.stage],myLook=()=>({...LOOKS[stage().k],...G.look,wear:G.wear,...(G.stage=='gross'?{hair:'#d8d4ce'}:G.stage=='rente'?{hair:'#b4aca4'}:{})});
+/* The family takes after the player. */
+const KIN=new Set(['mama','papa','oma','opa','emma','paul']),lookOf=k=>KIN.has(k)&&G.look?{...LOOKS[k],...(G.look.skin?{skin:G.look.skin}:{}),...(G.look.hair&&!/^o/.test(k)?{hair:G.look.hair}:{})}:LOOKS[k];
 Object.assign(LOOKS,{baby:{baby:1,s:.95,hair:'#6b4a2c',top:'#ffcc00',leg:'#f7f3e8',skin:'#f6cfab'},kind:{s:.82,top:'#ffcc00',leg:'#34506b',skin:'#f3cba8',bag:'#2f7d6d'},teen:{s:.93,top:'#e8694f',leg:'#2d4f7c',skin:'#f3cba8',bag:'#1d1d1b'},student:{top:'#4b8f78',leg:'#33363f',skin:'#f3cba8',bag:'#a5733f'},
  reise:{top:'#3f86c9',leg:'#6b5a44',skin:'#f3cba8',bag:'#d0342c'},job:{top:'#f4f1ea',leg:'#33363f',skin:'#f3cba8',bag:'#5b4a3a'},karriere:{top:'#33405f',leg:'#33363f',skin:'#f3cba8',bag:'#8a5d31'},liebe:{top:'#c9527a',leg:'#33405f',skin:'#f3cba8'},eltern:{top:'#ffcc00',leg:'#34506b',skin:'#f3cba8'},rente:{top:'#6b8f5a',leg:'#5b4a3a',skin:'#efc6a4'},gross:{top:'#7a5b8a',leg:'#4c4c48',skin:'#ecc3a2'},
  mama:{hair:'#5a3a24',top:'#d8574a',leg:'#4b4a66',skin:'#f3cba8',lang:1},papa:{hair:'#7a5a34',top:'#3f7fa8',leg:'#3a3f4a',skin:'#eebf97'},opa:{hair:'#c9c5c0',top:'#6b7d5a',leg:'#4c4c48',skin:'#ecbf9b'},oma:{hair:'#dcd8d2',top:'#8f5a9a',leg:'#4a4354',skin:'#efc6a4',bun:1},
@@ -104,7 +106,7 @@ const milestone=()=>scene(async()=>{const M=stage().mile,A=PLACEART[G.stage+'.'+
  await tell(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.pass));if(G.stage=='gross')await albumScene();else await grow(ORDER[ORDER.indexOf(G.stage)+1])}).then(()=>planSoon());
 async function grow(k){const was=stage(),S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,req:null,todo:null,fresh:0,newd:[],energy:100,food:75,mood:85,wx:'sun'});[G.x,G.y]=k=='baby'?[4.5,8.7]:[MAPS[k].door.home[0],6.4];
  $('scene').className='on full';art('town');await tell(`<div class="towns">${townSign(was.de,true)}${townSign(S.de)}</div>${line(esc(t(S.en)),'sm')}${talk('',...S.lines.hello)}`,t('Go'));enterStage();save()}
-function enterStage(){useMap(MAPS[G.stage]);bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.y=q[1];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);hudKey='';hud()}
+function enterStage(){useMap(MAPS[G.stage]);bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);cam.y=inView(q[1]);hudKey='';hud()}
 /* The end of a life: a page for every stage, then a new one. What was learned stays. */
 async function albumScene(){for(const s of DATA.stages){const a=G.album[s.k]||{};art('town');await tell(`${townSign(s.de)}<div class="shots">${(s.k=='baby'?['🛁','📖','🎂']:Object.keys(s.place).filter(k=>a[k]).map(k=>s.place[k].pic)).map((p,i)=>`<span style="rotate:${[-4,3,-2,5,-5,2][i%6]}deg">${p}</span>`).join('')}</div>`)}
  const n=Object.keys(G.sk).filter(learned).length,days=Object.keys(G.days).length;ANS='new';art('night');const a=await ask(`<div class="reveal"><b>${de(W('Es war ein schönes Leben.'))}</b><p>${t('%1 words, %2 days',n,days)}</p></div>`,[[de(W('Ein neues Leben beginnen')),'new'],[de(W('Hier bleiben')),'stay']],{leave:false});

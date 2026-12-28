@@ -41,7 +41,7 @@ Object.assign(PLAY,{async hoeren(){const lv=G.ear,W1=[...new Set(earWords())].sl
  G.ear=clamp(lv+(s>=.8?1:s<.5?-1:0),0,3);return s}});
 TITLE.hoeren=['🎧','Hör gut zu!','Listening'];
 /* Two people talking; waves come from the one who speaks. */
-ARTS.pair=(c,W1,H,D)=>{ARTS.room(c,W1,H,{e:[]});const s=Math.min(1.1,H/120);for(const [i,x] of [W1*.27,W1*.73].entries()){const on=D.on==(i?'♂':'♀'),L=LOOKS[D.who[i]];if(on){c.strokeStyle='#c79a00';c.lineWidth=4;c.lineCap='round';for(const r of [44,56]){c.beginPath();c.arc(x,H-62*s,r*s,i?Math.PI-.5:-.5,i?Math.PI+.5:.5);c.stroke()}}c.globalAlpha=!D.on||on?1:.55;bust(c,x,H-50*s,s,L);c.globalAlpha=1}big(c,D.pic,W1/2,H-26,34)};
+ARTS.pair=(c,W1,H,D)=>{ARTS.room(c,W1,H,{e:[]});const s=Math.min(1.1,H/120);for(const [i,x] of [W1*.27,W1*.73].entries()){const on=D.on==(i?'♂':'♀'),L=lookOf(D.who[i]);if(on){c.strokeStyle='#c79a00';c.lineWidth=4;c.lineCap='round';for(const r of [44,56]){c.beginPath();c.arc(x,H-62*s,r*s,i?Math.PI-.5:-.5,i?Math.PI+.5:.5);c.stroke()}}c.globalAlpha=!D.on||on?1:.55;bust(c,x,H-50*s,s,L);c.globalAlpha=1}big(c,D.pic,W1/2,H-26,34)};
 
 /* ---------- whole sentences ----------
    First parts to tap into order, later the sentence is written. Every order that German allows counts: whatever comes first, the verb is second. */

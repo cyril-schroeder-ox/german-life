@@ -33,12 +33,16 @@ function sign(s){sheet(`<div class="plate">${de(s[2],s[3])}</div>`);used(s[2])}
  cv.addEventListener('wheel',e=>{e.preventDefault();cam.z=clamp(cam.z*(e.deltaY<0?1.1:.9),.6,2.4)},{passive:false})}
 
 function shade(){const h=G.t/60;const S=[[5,.55,'18,24,70'],[6.5,.22,'255,150,90'],[8,0,'255,200,140'],[16.5,0,'255,170,90'],[18.3,.24,'240,110,60'],[19.6,.46,'50,40,110'],[21,.56,'16,20,66'],[29,.56,'16,20,66']];let i=0;while(i<S.length-2&&h>S[i+1][0])i++;const a=S[i],b=S[i+1],f=clamp((h-a[0])/(b[0]-a[0]),0,1);const ca=a[2].split(',').map(Number),cb=b[2].split(',').map(Number);return [a[1]+(b[1]-a[1])*f,ca.map((v,j)=>v+(cb[j]-v)*f|0).join(',')]}
-let last=0;
+let last=0,tdir=1,tback=false,turnFor=0;
+/* The way someone faces changes only once a new direction has lasted a moment, so that short bends do not make the head flicker. */
+function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/d,sy=(dx+dy)/d,w=Math.abs(sx)>.2?sx>0?1:-1:mdir,b=sy<-.35||sy<.1&&mback;if(w==mdir&&b==mback){turnFor=0;tdir=w;tback=b;return}if(w!=tdir||b!=tback){tdir=w;tback=b;turnFor=0}turnFor+=dt;if(turnFor>=(path.length>1?.16:.05)){mdir=w;mback=b;turnFor=0}}
+/* Up or down, the view stops at the edge of the place, so that the screen is not half empty. The cards at the top cover the first 150 pixels. */
+function inView(y){const h=VH/2/cam.z,a=-110+h-150/cam.z,b=(MW+MH)*16+50-h;return a<b?clamp(y,a,b):(a+b)/2}
 function step(dt){ph+=dt;moving=false;
- if(!walkOn(dt)&&!paused){if(path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy),s=(G.energy<15?2.3:3.9)*dt;if(d<=s){G.x=tx;G.y=ty;path.shift()}else{G.x+=dx/d*s;G.y+=dy/d*s;moving=true;const sx=(dx-dy)/d;if(Math.abs(sx)>.1)mdir=sx>0?1:-1;mback=(dx+dy)/d<-.3}if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
+ if(!walkOn(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
   }
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
- const L=!moving&&!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(q[1]-cam.y)*k}}
+ const L=!moving&&!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
 let sky0='',shade0='';
 function draw(){const dpr=Math.min(devicePixelRatio||1,3),w=Math.round(VW*dpr),H=Math.round(VH*dpr);for(const c of [cv,fx])if(c.width!=w||c.height!=H){c.width=w;c.height=H}
  const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx!='rain'?'#8cc8cf':'#9fb3b6',X=VW/2-cam.x*cam.z,Y=VH/2-cam.y*cam.z,world=c=>c.setTransform(dpr*cam.z,0,0,dpr*cam.z,X*dpr,Y*dpr);if(sky!=sky0)document.body.style.background=sky0=sky;
@@ -51,3 +55,6 @@ function draw(){const dpr=Math.min(devicePixelRatio||1,3),w=Math.round(VW*dpr),H
 function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!$('scene').classList.contains('full')){step(dt);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
+/* A phone may drop the memory of canvases while another app is in front: paint the ground and the picture of the scene anew on the way back. */
+const repaint=()=>{if(document.visibilityState=='visible'&&MAP){bake();paintArt()}};
+document.addEventListener('visibilitychange',repaint);addEventListener('pageshow',e=>{if(e.persisted)repaint()});for(const id of ['ground','art'])$(id).addEventListener('contextrestored',repaint);

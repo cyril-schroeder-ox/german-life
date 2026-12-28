@@ -24,6 +24,7 @@ export function english(DICT,D,js){
  for(const k of D.saga)add(k.en,...k.P.map(p=>p[2]));
  for(const d of D.dialog)add(...d.L.map(x=>x[1]),...d.q.map(q=>q[1]));
  for(const x of D.tenses)add(...x.slice(2));
+ add(...Object.values(D.mehr));
  for(const d of D.dusie)add(d[2],d[5]);
  for(const c of Object.values(D.signs).flat())add(...c.slice(1));
  for(const r of Object.values(D.read).flat()){add(r.en);for(const q of r.q)add(q[1])}

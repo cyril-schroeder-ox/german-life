@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -31,6 +31,7 @@ export function readContent(dir){
   if(l=='affix'||l=='prefix'){const O=C[l];add=a=>{O[need(a,2)[0]]=a[1]};continue}
   if(l=='ganz'){add=a=>C.ganz.push(...a[0].split(' '));continue}
   if(l=='teile'){add=a=>{const P=a[0].split('·').map(x=>/^([^(]+)(?:\((.+)\))?$/.exec(x)?.slice(1)||fail('not understood')),k=P.map(p=>p[0]).join('');if(C.teile[k])fail('there twice');C.teile[k]=P};continue}
+  if(l=='mehr'){add=a=>{if(C.mehr[need(a,2)[0]])fail('there twice');C.mehr[a[0]]=a[1]};continue}
   if(l=='families'){add=a=>C.families.push({p:need(a,2)[0],v:a[1].split(',').map(x=>x.trim())});continue}
   if(l=='dusie'){add=a=>C.dusie.push(need(a,6));continue}
   if(l=='glossary'){add=a=>C.gloss.push([...need(a,2),where]);continue}
