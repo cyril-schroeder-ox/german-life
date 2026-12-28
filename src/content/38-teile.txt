@@ -37,6 +37,7 @@ vorbei | past
 mit | with, along
 vor | before, in front
 ab | off, away, down
+herein | in, into
 entgegen | towards
 zurück | back
 nach | after; again, topping up

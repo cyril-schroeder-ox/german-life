@@ -15,7 +15,7 @@ place park | der Park | 🌳 | love,looks | past,hoeren,chat love,reply date,con
 ask alex | Das Wetter ist schön. Gehen wir im Park spazieren? | The weather is lovely. Shall we go for a walk in the park?
 place cook | der Kochkurs | 👩‍🍳 | cooking | cook salad,cook cookies,shop market,klemme | spargel
 ask koch | Heute lernen wir, wie man Kartoffelsalat macht! | Today we are learning how to make potato salad!
-place furniture | das Möbelhaus | 🛋️ | furniture | adjectives,prep,wagon zuhause,dat,numbers,flohmarkt | kueche
+place furniture | das Möbelhaus | 🛋️ | furniture | moebel,adjectives,prep,wagon zuhause,dat,numbers,flohmarkt | kueche
 ask alex | Wir ziehen zusammen! Wir brauchen ein Sofa. | We are moving in together! We need a sofa.
 place inlaws | die Schwiegereltern | 🏡 | inlaws,adj | because,mein,knigge einladung,reply inlaws,dusie,article,eigen | kaffee
 ask gisela | Kommt ihr am Sonntag zum Kaffee? Ich habe gebacken. | Are you coming for coffee on Sunday? I have been baking.
