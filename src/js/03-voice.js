@@ -19,8 +19,10 @@ addEventListener('online',()=>voiceLoad());document.addEventListener('visibility
 const voiceLeft=()=>VOICE.idx&&VOICE.have<VOICE.idx.packs.length?t('Recordings: %1 of %2 on this device',VOICE.have,VOICE.idx.packs.length):'';
 function voicePack(f){return VOICE.packs[f]||=(async()=>{try{const c=await acache();let r=c&&await c.match(f);if(!r){r=await fetch(VOICE.base+f);if(!r.ok)throw 0;if(c)await c.put(f,r.clone()).catch(()=>{})}return await r.blob()}catch(e){delete VOICE.packs[f];return null}})()}
 async function clip(t){const e=VOICE.idx?.c[fnv(t)];if(!e)return null;const b=await voicePack(VOICE.idx.packs[e[0]].f);return b&&b.slice(e[1],e[1]+e[2],'audio/webm')}
-const playClip=b=>new Promise((res,rej)=>{const a=VOICE.el||=new Audio(),u=URL.createObjectURL(b);a.src=u;a.defaultPlaybackRate=a.playbackRate=VOICE.rate||1;a.onended=()=>{URL.revokeObjectURL(u);res()};a.onerror=rej;a.play().catch(rej)});
-async function speak(s,rate=1){VOICE.rate=rate;s=spoken(s);const turn=++VOICE.turn;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}
+const playClip=b=>new Promise((res,rej)=>{const a=VOICE.el||=new Audio(),u=URL.createObjectURL(b);a.src=u;a.preservesPitch=true;a.defaultPlaybackRate=a.playbackRate=VOICE.rate||1;a.onended=()=>{URL.revokeObjectURL(u);res()};a.onerror=rej;a.play().catch(rej)});
+/* ♀ or ♂ in front of a line of a conversation asks for that voice. */
+const hush=()=>{VOICE.turn++;VOICE.last=null;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}};
+async function speak(s){VOICE.rate=G.speed;s=spoken(VOICE.last=s);const turn=++VOICE.turn;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}
  let L=[await clip(s)];if(!L[0])L=await Promise.all(pieces(s).map(clip));if(turn!=VOICE.turn)return;
  if(!L.every(Boolean))return deviceSay(s);try{for(const b of L){if(turn!=VOICE.turn)return;await playClip(b)}}catch(e){if(e?.name!='AbortError'&&turn==VOICE.turn)deviceSay(s)}}
-function deviceSay(s){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';u.rate=.88*(VOICE.rate||1);const V=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),v=V.find(v=>/de[-_]DE/i.test(v.lang)&&/natural|neural|google/i.test(v.name))||V.find(v=>/de[-_]DE/i.test(v.lang))||V[0];if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function deviceSay(s){s=s.replace(/^[♀♂]/,'');try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';u.rate=VOICE.rate||1;const V=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),v=V.find(v=>/de[-_]DE/i.test(v.lang)&&/natural|neural|google/i.test(v.name))||V.find(v=>/de[-_]DE/i.test(v.lang))||V[0];if(v)u.voice=v;return new Promise(res=>{u.onend=u.onerror=res;speechSynthesis.speak(u);setTimeout(res,1500+s.length*120)})}catch(e){}}

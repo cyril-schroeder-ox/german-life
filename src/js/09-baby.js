@@ -57,10 +57,10 @@ function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return d
  G.turn=(G.turn||0)+1;if(G.turn%3==0&&G.todo.length)return duty(G.todo[0]);
  const w=pickWords([...BABY.home,...BABY.people.filter(w=>w!='Baby')].filter(w=>w!=G.lastW),1)[0];if(!w||G.sk[w]?.od==G.d)return duty(G.todo[0]||'sleep');G.lastW=w;
  const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,de:`${W('Das')} ${areIs(w)} ${nameOf(w)}.`,en:`${DICT[w].only?'These are':'This is'} ${theEn(w)}.`};
- const f=any(FIND)(w);return {kind:'find',k:'word',w,who,de:f[0],en:f[1]}}
+ const f=any(FIND)(w);return {kind:'find',ear:!G.sk[w]?.ok||Math.random()<.4,k:'word',w,who,de:f[0],en:f[1]}}
 function touch(o){const r=G.req;if(r&&r.w==o.w){
-  if(r.kind=='show'){G.req=null;spend(2);met(o.w);G.sk[o.w].in=1;G.fresh++;sheet(card(o.w)+`<div class="say"><p>${qde(DICT[o.w].ex[0])}</p>${enBtn(DICT[o.w].ex[1],DICT[o.w].ex[0])}</div>`,'one').then(()=>planSoon(300));return}
-  if(r.kind=='find'){if(r.bad)miss(o.w);else{credit(o.w);used(r.de);yay=1.2;need('mood',3)}G.req=null;spend(4);hud();save();planSoon(900);return}
+  if(r.kind=='show'){G.req=null;spend(2);met(o.w);sayNow(wordTxt(o.w));G.sk[o.w].in=1;G.fresh++;sheet(card(o.w)+`<div class="say"><p>${qde(DICT[o.w].ex[0])}</p>${enBtn(DICT[o.w].ex[1],DICT[o.w].ex[0])}</div>`,'one').then(()=>planSoon(300));return}
+  if(r.kind=='find'){if(r.bad)miss(o.w);else{credit(o.w);used(r.de);yay=1.2;need('mood',3);if(r.ear&&!G.mute)toast(`<span class="de">${esc(r.de)}</span>`)}G.req=null;spend(4);hud();save();planSoon(900);return}
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;const go=o.go=='blocks'?'work':o.go;
  sheet(card(o.w)+(go&&DUTY[go]?`<button class="btn main wide" id="ogo">${plain(DUTY[go][3])}</button>`:''),'one');if($('ogo'))$('ogo').onclick=()=>{closeSheet();babyGo(go)}}
@@ -70,7 +70,7 @@ const play1=async(k,fn)=>{if(await scene(fn))done(k);else planSoon()};
 
 /* Meal: someone names a food, or shows one. */
 const meal=()=>play1('meal',async()=>{const who=any(['mama','oma']),P=BABY.food;art('room',who,{e:['🥣','🍼']});
- await drill(pickWords(P,5),w=>{const d=w=='Wasser'||w=='Milch';return G.sk[w].ok&&Math.random()<.5?later1(w,P):wordToPic(w,P,talk(who,d?`${W('Trink')} ${accOf(w)}!`:`${W('Iss')} ${accOf(w)}!`,`${d?'Drink':'Eat'} the ${mean1(w)}!`))});
+ await drill(pickWords(P,5),w=>{const d=w=='Wasser'||w=='Milch';return G.sk[w].ok&&Math.random()<.5?later1(w,P):wordToPic(w,P,talkBaby(w,who,d?`${W('Trink')} ${accOf(w)}!`:`${W('Iss')} ${accOf(w)}!`,`${d?'Drink':'Eat'} the ${mean1(w)}!`))});
  spend(8);G.food=100;need('mood',5)});
 /* From the second time on: also the word for a picture, and the article. */
 const later1=(w,P)=>DICT[w].g&&!DICT[w].only&&G.sk[w].ok>1&&Math.random()<.5?askArticle(w):picToWord(w,P);
@@ -92,15 +92,15 @@ ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle=
  for(const d of [-24,24]){e(d,-78,8,10,'#2a1d18');e(d+3,-82,3,3,'#fff')}e(0,-57,7,5,D);e(-44,-52,10,7,'rgba(230,100,80,.35)');e(44,-52,10,7,'rgba(230,100,80,.35)');c.strokeStyle='#b0503c';c.lineWidth=4;c.beginPath();c.arc(0,-46,17,.4,Math.PI-.4);c.stroke();
  for(const p of BODY)if(p[0]==wet)for(let i=0;i<7;i++){c.strokeStyle='#7fc4d6';c.lineWidth=1.5;c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(p[1]+Math.cos(i*2.4)*i*3.4,p[2]+Math.sin(i*2.4)*i*3.4,7+i%3*2,0,7);c.fill();c.stroke()}c.restore()};
 const bath=()=>play1('bath',async()=>{$('scene').classList.add('close-up');art('bath');
- await drill(pickWords(BABY.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`${W('Wo ist')} ${MY[DICT[w].g]} ${w}?`,`Where is your ${mean1(w)}?`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return partAt((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);await wait(650);return true}await tell(card(w));return false});
+ await drill(pickWords(BABY.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talkBaby(w,'mama',`${W('Wo ist')} ${MY[DICT[w].g]} ${w}?`,`Where is your ${mean1(w)}?`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return partAt((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);await wait(showHeard()?1100:650);return true}await tell(card(w));return false});
  need('mood',6);spend(9)});
 
 /* The toy animals, the window and the wardrobe. */
 const SOUND={Hund:W('wau wau'),Katze:W('miau'),Kuh:W('muh'),Schwein:W('oink'),Huhn:W('gack gack'),Ente:W('quak quak'),Vogel:W('piep piep')};
-const zooBox=()=>play1('toys',async()=>{const P=BABY.animals;art('room','opa',{e:['🧸','🪀']});await drill(pickWords(P,6),w=>{const n=G.sk[w].ok;return SOUND[w]&&n&&Math.random()<.4?picToSound(w):n&&Math.random()<.5?later1(w,P):wordToPic(w,P,talk('opa',`${W('Das ist')} ${nomOf(w)}!`,`That is the ${mean1(w).split(', ')[0]}!`))});need('mood',6);spend(8)});
+const zooBox=()=>play1('toys',async()=>{const P=BABY.animals;art('room','opa',{e:['🧸','🪀']});await drill(pickWords(P,6),w=>{const n=G.sk[w].ok;return SOUND[w]&&n&&Math.random()<.4?picToSound(w):n&&Math.random()<.5?later1(w,P):wordToPic(w,P,talkBaby(w,'opa',`${W('Das ist')} ${nomOf(w)}!`,`That is the ${mean1(w).split(', ')[0]}!`))});need('mood',6);spend(8)});
 const picToSound=w=>wordToPic(w,Object.keys(SOUND),talk('opa',`${W('Wer macht')} ${SOUND[w]}?`,'Who makes this sound?'));
-const window1=()=>play1('sky',async()=>{const P=BABY.sky;art('out','papa',['🌳']);await drill(pickWords(P,5),w=>G.sk[w].ok&&Math.random()<.5?later1(w,P):wordToPic(w,P,talk('papa',`${W('Siehst du')} ${accOf(w)}?`,`Can you see the ${mean1(w)}?`)));need('mood',6);spend(7)});
-const dressing=()=>play1('dress',async()=>{const P=BABY.clothes;art('room','oma',{e:['🧺','🪞']});await drill(pickWords(P,5),w=>G.sk[w].ok&&Math.random()<.5?later1(w,P):wordToPic(w,P,talk('oma',`${W('Wo ist')} ${MY[DICT[w].g]} ${w}?`,`Where is your ${mean1(w)}?`)));need('mood',5);spend(7)});
+const window1=()=>play1('sky',async()=>{const P=BABY.sky;art('out','papa',['🌳']);await drill(pickWords(P,5),w=>G.sk[w].ok&&Math.random()<.5?later1(w,P):wordToPic(w,P,talkBaby(w,'papa',`${W('Siehst du')} ${accOf(w)}?`,`Can you see the ${mean1(w)}?`)));need('mood',6);spend(7)});
+const dressing=()=>play1('dress',async()=>{const P=BABY.clothes;art('room','oma',{e:['🧺','🪞']});await drill(pickWords(P,5),w=>G.sk[w].ok&&Math.random()<.5?later1(w,P):wordToPic(w,P,talkBaby(w,'oma',`${W('Wo ist')} ${MY[DICT[w].g]} ${w}?`,`Where is your ${mean1(w)}?`)));need('mood',5);spend(7)});
 
 /* Picture book: read the line, find its picture. */
 const WHOP=[[W('Das Baby'),'👶','The baby'],[W('Mama'),'👩','Mum'],[W('Papa'),'👨','Dad'],[W('Opa'),'👴','Grandpa'],[W('Oma'),'👵','Grandma'],[W('Die Katze'),'🐱','The cat'],[W('Der Hund'),'🐶','The dog']];

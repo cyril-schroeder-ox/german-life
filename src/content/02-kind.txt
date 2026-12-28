@@ -11,14 +11,14 @@ meal | die Pfannkuchen, pl | pancakes | 🥞
 meal | das Schnitzel, Schnitzel | schnitzel | 🍖
 meal | die Suppe, Suppen | soup | 🍲
 
-place school | die Grundschule | 🏫 | things,numbers | clock,sums,order kind,dictation | schultuete
+place school | die Grundschule | 🏫 | things,numbers | clock,sums,order kind,dictation,hoeren | schultuete
 ask lehrerin | Guten Morgen, Kinder! Die Schule fängt an. | Good morning, children! School is starting.
 bye lehrerin | Super gemacht! Bis morgen! | Well done! See you tomorrow!
 place kiosk | der Kiosk | 🍬 | sweets,colours | shop kiosk,akk,domino artikel | taschengeld
 ask freund | Ich habe Taschengeld. Komm, wir gehen zum Kiosk! | I have pocket money. Come on, let's go to the kiosk!
-place play | der Spielplatz | 🛝 | play,where | prep,plural | draussen
+place play | der Spielplatz | 🛝 | play,where | prep,kein,plural | draussen
 ask freund | Kommst du mit auf den Spielplatz? | Are you coming to the playground?
-place zoo | der Zoo | 🦁 | zoo | memory,who tiere,plural,compounds tiere | zoo
+place zoo | der Zoo | 🦁 | zoo | memory,mein,who tiere,plural,compounds tiere | zoo
 ask opa | Wir gehen heute in den Zoo. Die Affen warten schon! | We are going to the zoo today. The monkeys are waiting!
 place pool | das Schwimmbad | 🏊 | sport,week | signs pool,order kind,wagon kind | seepferdchen
 ask papa | Pack deine Badehose ein, wir gehen ins Schwimmbad! | Pack your trunks, we are going to the pool!

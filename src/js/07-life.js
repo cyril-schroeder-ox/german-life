@@ -32,12 +32,12 @@ function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.
 const picture=(k,c='pic')=>DICT[k].pic?`<span class="${c}">${DICT[k].pic}</span>`:'';
 const card=k=>`<div class="reveal">${picture(k)}<b data-w="${esc(k)}" class="z">${wordHTML(k)}</b><button class="ic" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button><p>${esc(mean(k))}</p>${DICT[k].pl?`<p class="mute de">die ${esc(DICT[k].pl)}</p>`:''}</div>`;
 const line=(s,cls='')=>`<div class="line ${cls}">${s}</div>`;
-async function intro(k){met(k);G.sk[k].in=1;G.fresh++;await tell(card(k)+`<div class="say"><p>${de(DICT[k].ex[0])}</p>${enBtn(DICT[k].ex[1],DICT[k].ex[0])}</div>`)}
+async function intro(k){met(k);sayNow(wordTxt(k));G.sk[k].in=1;G.fresh++;await tell(card(k)+`<div class="say"><p>${de(DICT[k].ex[0])}</p>${enBtn(DICT[k].ex[1],DICT[k].ex[0])}</div>`)}
 /* Every word until it was right once; a missed one comes back after two others. */
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const k=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,k);if(unmet(k)){await intro(k);again();continue}
   if(await test(k)){if(!bad.has(k)){credit(k);need('mood',2)}}else{bad.add(k);miss(k);again()}save();hud()}}
 /* Marks the chosen answer; a wrong one is followed by the explanation. */
-async function mark(ok,extra){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');await wait(ok?450:300);if(!ok&&extra)await tell(extra);return ok}
+async function mark(ok,extra){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');await wait(ok?(showHeard()?1100:450):300);if(!ok&&extra)await tell(extra);return ok}
 /* Three other values that differ from the first and from each other in what the player sees. */
 const three=(k,pool,key=x=>x,n=3)=>{const seen=new Set([key(k)]);return shuffle(pool).filter(x=>{const v=key(x);if(!v||seen.has(v))return false;seen.add(v);return true}).slice(0,n)};
 const tiles=(L,html)=>L.map(x=>[html(x),x,'tile']);
@@ -69,7 +69,7 @@ function wordGame(k){const n=G.sk[k]?.ok||0,e=DICT[k];if(!n)return e.pic?wordToP
  const T=[gapTest,e.pic&&Math.random()<.6?picToWord:meanToWord];if(e.g&&!e.only)T.push(askArticle);if(n>1&&e.pl&&e.pl!=k)T.push(askPlural);return any(T)(k)}
 
 /* ---------- days ---------- */
-function plan(){if(G.req||!G.seenIntro||paused)return;G.req=G.stage=='baby'?babyNext():grownNext();hud();save()}
+function plan(){if(G.req||!G.seenIntro||paused)return;G.req=G.stage=='baby'?babyNext():grownNext();if(G.stage=='baby')sayNow(G.req.de);hud();save()}
 const planSoon=(ms=500)=>setTimeout(plan,ms*PACE);
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req?.k==k){used(G.req.de);G.req=null}hud();planSoon()}
 const wordList=L=>`<div class="wl">${L.map(rowOf).join('')}</div>`;

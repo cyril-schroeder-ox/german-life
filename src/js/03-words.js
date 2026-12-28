@@ -49,7 +49,7 @@ let inBook=false;
 document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),p=e.target.closest('[data-peek]'),z=e.target.closest('.z[data-w]'),stop=()=>{e.stopPropagation();e.preventDefault()};
  if(p){stop();if(!pop)closeWord();return peek(p.dataset.peek)}
  if(z){stop();return pop?peek(z.dataset.w):openWord(z.dataset.w,z.dataset.f)}
- const b=e.target.closest('[data-act],[data-say]'),a=b?.dataset.act;if(b?.dataset.say){stop();return speak(b.dataset.say,b.dataset.slow?.7:1)}
+ const b=e.target.closest('[data-act],[data-say]'),a=b?.dataset.act;if(b?.dataset.say){stop();return speak(b.dataset.say)}
  if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else{const s=skill(onCard);if(a=='known')setLv(s,5);else{s.lk=s.lk||G.d;setLv(s,0);s.due=Date.now()}s.n=s.n||1;save();b.classList.add('on');$('pop').querySelector('.tag').textContent=status(onCard)}return}
  if(!pop&&onCard)closeWord()},true);
 

@@ -1,0 +1,72 @@
+# Whole sentences to build. The subject comes first, *verbs* are marked, a part that begins with a comma stays at the end.
+# sentence in parts | the verbs as a clue | English
+bau kind
+ich / *gehe* / heute / in die Schule. | gehen | I am going to school today.
+wir / *spielen* / am Nachmittag / im Garten. | spielen | We play in the garden in the afternoon.
+Paul / *isst* / jeden Tag / einen Apfel. | essen | Paul eats an apple every day.
+ich / *kann* / schon / *schwimmen*. | können, schwimmen | I can swim already.
+mein Bruder / *malt* / ein Bild / für Oma. | malen | My brother is painting a picture for Grandma.
+wir / *möchten* / morgen / in den Zoo / *gehen*. | möchten, gehen | We would like to go to the zoo tomorrow.
+bau teen
+ich / *stehe* / am Wochenende / spät / *auf*. | aufstehen | I get up late at the weekend.
+Lena / *trifft* / heute Abend / ihre Freunde. | treffen | Lena is meeting her friends this evening.
+wir / *müssen* / für die Prüfung / *lernen*. | müssen, lernen | We have to study for the exam.
+der Film / *fängt* / um acht Uhr / *an*. | anfangen | The film starts at eight.
+ich / *rufe* / dich / morgen / *an*. | anrufen | I will call you tomorrow.
+wir / *haben* / gestern / das Spiel / *gewonnen*. | gewinnen (Perfekt) | We won the match yesterday.
+bau student
+ich / *habe* / gestern / meinen Schlüssel / *verloren*. | verlieren (Perfekt) | I lost my key yesterday.
+Emre / *putzt* / jeden Freitag / die Küche. | putzen | Emre cleans the kitchen every Friday.
+wir / *kaufen* / nach der Arbeit / im Supermarkt / *ein*. | einkaufen | We go shopping at the supermarket after work.
+ich / *bin* / heute / mit dem Fahrrad / *gefahren*. | fahren (Perfekt) | I went by bike today.
+ich / *muss* / mich / heute / im Bürgeramt / *anmelden*. | müssen, anmelden | I have to register at the citizens' office today.
+meine Eltern / *kommen* / am Samstag / zu Besuch. | kommen | My parents are coming to visit on Saturday.
+bau travel
+wir / *fahren* / morgen / mit dem Zug / nach Wien. | fahren | We are going to Vienna by train tomorrow.
+der Zug / *kommt* / um zehn Uhr / in Hamburg / *an*. | ankommen | The train arrives in Hamburg at ten.
+ich / *habe* / im Internet / ein Zimmer / *gebucht*. | buchen (Perfekt) | I booked a room online.
+wir / *sind* / in Köln / *umgestiegen*. | umsteigen (Perfekt) | We changed in Cologne.
+ich / *möchte* / heute / das Schloss / *besuchen*. | möchten, besuchen | I would like to visit the castle today.
+wir / *bleiben* / bis Sonntag / in den Bergen. | bleiben | We are staying in the mountains until Sunday.
+bau job
+ich / *schicke* / Ihnen / heute / den Vertrag. | schicken | I will send you the contract today.
+die Besprechung / *beginnt* / um neun Uhr / im ersten Stock. | beginnen | The meeting begins at nine on the first floor.
+ich / *kann* / morgen / leider / nicht / *kommen*. | können, kommen | Unfortunately I can't come tomorrow.
+Frau Wolf / *hat* / gestern / die E-Mail / *geschrieben*. | schreiben (Perfekt) | Ms Wolf wrote the e-mail yesterday.
+wir / *arbeiten* / am Freitag / nur bis zwei Uhr. | arbeiten | On Friday we only work until two.
+ich / *bleibe* / heute / zu Hause /, weil ich krank bin. | bleiben | I am staying at home today because I am ill.
+bau career
+ich / *würde* / gern / mehr Verantwortung / *übernehmen*. | würde, übernehmen | I would like to take on more responsibility.
+wir / *müssen* / den Termin / auf Montag / *verschieben*. | müssen, verschieben | We have to move the appointment to Monday.
+unser Team / *hat* / letzte Woche / das Projekt / *beendet*. | beenden (Perfekt) | Our team finished the project last week.
+ich / *arbeite* / seit fünf Jahren / in dieser Firma. | arbeiten | I have worked at this company for five years.
+der Chef / *stellt* / morgen / die neue Kollegin / *vor*. | vorstellen | The boss is introducing the new colleague tomorrow.
+ich / *hätte* / gern / einen Termin /, weil ich mehr Geld möchte. | hätte | I would like an appointment because I want more money.
+bau love
+wir / *haben* / uns / im Urlaub / *kennengelernt*. | kennenlernen (Perfekt) | We got to know each other on holiday.
+ich / *freue* / mich / auf das Wochenende / mit dir. | freuen | I am looking forward to the weekend with you.
+Alex / *kocht* / heute Abend / für uns. | kochen | Alex is cooking for us this evening.
+wir / *ziehen* / im Mai / zusammen / *um*. | umziehen | We are moving together in May.
+ich / *habe* / dir / Blumen / *mitgebracht*. | mitbringen (Perfekt) | I have brought you flowers.
+wir / *wollen* / im Sommer / *heiraten*. | wollen, heiraten | We want to get married in summer.
+bau family
+Emma / *muss* / jetzt / ins Bett / *gehen*. | müssen, gehen | Emma has to go to bed now.
+Papa / *holt* / die Kinder / um vier Uhr / *ab*. | abholen | Dad picks the children up at four.
+unsere Tochter / *hat* / heute Nacht / schlecht / *geschlafen*. | schlafen (Perfekt) | Our daughter slept badly last night.
+wir / *lesen* / jeden Abend / eine Geschichte. | lesen | We read a story every evening.
+Emma / *will* / nicht / ins Bett /, obwohl sie müde ist. | wollen | Emma doesn't want to go to bed although she is tired.
+die Kinder / *dürfen* / nach dem Essen / im Garten / *spielen*. | dürfen, spielen | The children may play in the garden after the meal.
+bau retired
+ich / *arbeite* / jeden Morgen / im Garten. | arbeiten | I work in the garden every morning.
+wir / *sind* / gestern / im Wald / *spazieren gegangen*. | spazieren gehen (Perfekt) | We went for a walk in the forest yesterday.
+Heinz / *lernt* / seit einem Jahr / Klavier. | lernen | Heinz has been learning the piano for a year.
+unsere Enkel / *besuchen* / uns / am Sonntag. | besuchen | Our grandchildren are visiting us on Sunday.
+ich / *habe* / früher / viel / *gearbeitet*. | arbeiten (Perfekt) | I used to work a lot.
+wir / *haben* / jetzt / mehr Zeit /, weil wir nicht mehr arbeiten. | haben | We have more time now because we no longer work.
+bau late
+ich / *erzähle* / den Kindern / heute Abend / ein Märchen. | erzählen | I am telling the children a fairy tale this evening.
+Oma / *hat* / uns / viele Geschichten / *erzählt*. | erzählen (Perfekt) | Grandma told us many stories.
+wir / *haben* / 1970 / in Bremen / *geheiratet*. | heiraten (Perfekt) | We got married in Bremen in 1970.
+mein Enkel / *hilft* / mir / mit dem Computer. | helfen | My grandson helps me with the computer.
+ich / *denke* / oft / an die alte Zeit. | denken | I often think of the old days.
+wir / *werden* / dich / nie / *vergessen*. | werden, vergessen | We will never forget you.

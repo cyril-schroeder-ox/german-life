@@ -23,7 +23,7 @@ async function write(top,right,{also=[],why='',strict,first='',text}={}){const F
  if(v===null){F.hidden=true;roomForKeys();return null}
  const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];
  if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);await wait(n<2?1500:550);return true}
- F.hidden=true;roomForKeys();await tell(why+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
+ F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
 /* Written when it is time for that, otherwise tapped. */
 async function writeOr(k,f,w,tap){if(canWrite(k)&&writes(f)){const r=await w();if(r!==null)return r;enOpen=''}return tap()}
 function writeForm(){const F=$('type');F.innerHTML=`<div>${['ä','ö','ü','ß'].map(c=>`<button type="button" class="tile" data-c="${c}">${c}</button>`).join('')}<button type="button" class="tile" id="totap" aria-label="${t('Show answers to choose from')}">${svg('<rect x="3" y="4" width="8" height="7" rx="2"/><rect x="13" y="4" width="8" height="7" rx="2"/><rect x="3" y="13" width="8" height="7" rx="2"/><rect x="13" y="13" width="8" height="7" rx="2"/>')}</button></div><input type="text" lang="de" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="${t('Your answer')}"><button class="btn main">OK</button>`;
@@ -33,7 +33,7 @@ function writeForm(){const F=$('type');F.innerHTML=`<div>${['ä','ö','ü','ß']
  F.addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){const big1=!I1.value&&/^[A-ZÄÖÜ]/.test(ANS||'')&&c.dataset.c!='ß';I1.setRangeText(big1?c.dataset.c.toUpperCase():c.dataset.c,I1.selectionStart,I1.selectionEnd,'end');I1.oninput()}else if(e.target.closest('#totap'))answer('write',null)});
  F.addEventListener('submit',e=>{e.preventDefault();if(bareText(I1.value))answer('write',I1.value.trim())})}
 /* With the keyboard open the scene takes the room above it, and a drawing that would leave no space for the question makes way. */
-function roomForKeys(){const s=$('scene'),on=!$('type').hidden,v=window.visualViewport,h=on&&v?v.height:innerHeight,up=on&&v&&h<innerHeight-60;s.style.height=up?h+'px':'';s.style.top=up?v.offsetTop+'px':'';s.style.bottom=up?'auto':'';const c=s.classList.contains('keys');s.classList.toggle('keys',on&&h<430);if(c!=s.classList.contains('keys'))requestAnimationFrame(paintArt);if(on)$('body').querySelector('.blank')?.scrollIntoView({block:'center'})}
+function roomForKeys(){const s=$('scene'),on=!$('type').hidden,v=window.visualViewport,h=on&&v?v.height:innerHeight,up=on&&v&&h<innerHeight-60;s.style.height=up?h+'px':'';s.style.top=up?v.offsetTop+'px':'';s.style.bottom=up?'auto':'';const c=s.classList.contains('keys');s.classList.toggle('keys',on&&h<430);if(c!=s.classList.contains('keys'))requestAnimationFrame(paintArt);if(on)$('body').querySelector('.blank')?.scrollIntoView({block:'nearest'})}
 window.visualViewport?.addEventListener('resize',roomForKeys);window.visualViewport?.addEventListener('scroll',roomForKeys);addEventListener('resize',roomForKeys);
 /* A German sentence with one word to write: a word the player has read before, long enough to be worth it. */
 function gapIn(s){const L=parseDe(s).filter(x=>x.word&&x.w&&!x.sep&&x.t.length>3&&x.t.length<13&&canWrite(x.w));return L.length?any(L):null}

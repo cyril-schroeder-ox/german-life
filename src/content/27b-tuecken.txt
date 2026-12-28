@@ -1,0 +1,134 @@
+# What beginners trip over, in the format of 21-grammar: [gap] | English | right, wrong, wrong | why
+kein
+Ich habe [kein] Auto. | I don't have a car. | kein, nicht, keine | Not a car: kein. It has the endings of ein.
+Ich habe [keine] Zeit. | I have no time. | keine, kein, nicht | A noun without the: kein. Zeit is feminine, so keine.
+Das ist [nicht] mein Hund. | That is not my dog. | nicht, kein, keinen | After nicht comes mein, der or a name; kein would take the place of ein.
+Ich trinke [keinen] Kaffee. | I don't drink coffee. | keinen, kein, nicht | A noun without the: kein. Kaffee is masculine and the object, so keinen.
+Ich komme heute [nicht]. | I am not coming today. | nicht, kein, keine | The verb is negated: nicht, near the end.
+Die Suppe ist [nicht] heiß. | The soup is not hot. | nicht, keine, kein | Before an adjective: nicht.
+Wir haben [keine] Kinder. | We have no children. | keine, nicht, kein | A noun without the: kein, in the plural keine.
+Lena arbeitet am Samstag [nicht]. | Lena doesn't work on Saturday. | nicht, keine, kein | The verb is negated: nicht.
+Ich verstehe das [nicht]. | I don't understand that. | nicht, kein, keins | The verb is negated: nicht, at the end.
+Er hat [keinen] Bruder. | He has no brother. | keinen, kein, nicht | Not a brother: kein, and keinen for a masculine object.
+Das ist [keine] gute Idee. | That is not a good idea. | keine, nicht, kein | Not a good idea: keine, even with an adjective in between.
+Ich kenne die Frau [nicht]. | I don't know the woman. | nicht, keine, kein | With der, die or das it is nicht.
+Heute gibt es [kein] Eis. | There is no ice cream today. | kein, nicht, keinen | A noun without the: kein. Eis is neuter.
+Wir fahren [nicht] nach Berlin. | We are not going to Berlin. | nicht, kein, keine | Before a place: nicht.
+Ich habe [keinen] Hunger. | I am not hungry. | keinen, nicht, kein | German has hunger, a noun: keinen Hunger.
+Das schmeckt mir [nicht]. | I don't like the taste. | nicht, kein, keins | The verb is negated: nicht.
+
+modal
+Ich [kann] schwimmen. | I can swim. | kann, darf, muss | You have learned how: können.
+[Darf] ich hier parken? | May I park here? | Darf, Will, Muss | Asking for permission: dürfen.
+Ich [muss] morgen früh aufstehen. | I have to get up early tomorrow. | muss, darf, mag | There is no way around it: müssen.
+Emma [will] nicht ins Bett. | Emma doesn't want to go to bed. | will, muss, kann | Will is not the future: it says what somebody wants.
+Der Arzt sagt, ich [soll] viel trinken. | The doctor says I should drink a lot. | soll, darf, will | Somebody else wants it: sollen.
+Ich [möchte] einen Kaffee, bitte. | I would like a coffee, please. | möchte, will, muss | A friendly wish: möchte. Ich will sounds demanding.
+Hier [darf] man nicht rauchen. | You are not allowed to smoke here. | darf, muss, will | Not allowed is nicht dürfen.
+Du [musst] nicht kommen, wenn du müde bist. | You don't have to come if you are tired. | musst, darfst, kannst | Nicht müssen: you need not. Nicht dürfen would forbid it.
+[Kannst] du mir helfen? | Can you help me? | Kannst, Darfst, Sollst | Asking whether somebody is able to: können.
+Ich [mag] Schokolade. | I like chocolate. | mag, darf, soll | Liking a thing or a person: mögen, without a second verb.
+Wir [wollen] im Sommer heiraten. | We want to get married in summer. | wollen, müssen, dürfen | A firm plan: wollen.
+Papa hat gesagt, wir [sollen] leise sein. | Dad said we should be quiet. | sollen, wollen, mögen | Somebody else wants it: sollen.
+Als Kind [konnte] ich gut singen. | As a child I could sing well. | konnte, könnte, kann | In the past: konnte. Könnte is polite or imagined.
+Gestern [musste] ich lange arbeiten. | Yesterday I had to work for a long time. | musste, muss, müsste | In the past: musste, without the two dots.
+Mit achtzehn [darf] man Auto fahren. | At eighteen you are allowed to drive. | darf, muss, mag | It is allowed: dürfen.
+Ich [kann] heute leider nicht kommen. | Unfortunately I can't come today. | kann, mag, will | It is not possible: nicht können.
+
+mich
+Kannst du [mir] helfen? | Can you help me? | mir, mich, ich | Helfen takes the dative: mir.
+Lena ruft [mich] an. | Lena is calling me. | mich, mir, ich | Anrufen takes the accusative: mich.
+Ich liebe [dich]. | I love you. | dich, dir, du | Lieben takes the accusative: dich.
+Wie geht es [dir]? | How are you? | dir, dich, du | How is it going for you: dative, dir.
+Oma gibt [mir] ein Stück Kuchen. | Grandma gives me a piece of cake. | mir, mich, ich | The person who gets something: dative, mir.
+Verstehst du [mich]? | Do you understand me? | mich, mir, ich | Verstehen takes the accusative: mich.
+Ich schenke [dir] ein Buch. | I am giving you a book. | dir, dich, du | The person who gets something: dative, dir.
+Die Jacke gefällt [mir]. | I like the jacket. | mir, mich, ich | The jacket is pleasing to me: gefallen takes the dative.
+Kommst du mit [mir]? | Are you coming with me? | mir, mich, ich | After mit always the dative: mir.
+Das Geschenk ist für [dich]. | The present is for you. | dich, dir, du | After für always the accusative: dich.
+Mama sucht [dich]. | Mum is looking for you. | dich, dir, du | Suchen takes the accusative: dich.
+Der Kopf tut [mir] weh. | My head hurts. | mir, mich, ich | It hurts to me: wehtun takes the dative.
+Ich danke [dir]. | I thank you. | dir, dich, du | Danken takes the dative: dir.
+Gehst du ohne [mich]? | Are you going without me? | mich, mir, ich | After ohne always the accusative: mich.
+Hörst du [mir] zu? | Are you listening to me? | mir, mich, ich | Zuhören takes the dative: mir. But: hörst du mich?
+Siehst du [ihn]? | Do you see him? | ihn, ihm, er | Er becomes ihn in the accusative.
+Hilf [ihm] bitte! | Help him, please! | ihm, ihn, er | Er becomes ihm in the dative, and helfen takes the dative.
+
+wohin
+Die Katze liegt auf [dem] Sofa. | The cat is lying on the sofa. | dem, das, der | Where is it? Dative: das becomes dem.
+Die Katze springt auf [das] Sofa. | The cat jumps onto the sofa. | das, dem, der | Where to? Accusative: das stays das.
+Wir gehen in [die] Schule. | We are going to school. | die, der, dem | Where to? Accusative: die stays die.
+Wir sind in [der] Schule. | We are at school. | der, die, dem | Where are you? Dative: die becomes der.
+Ich hänge das Bild an [die] Wand. | I am hanging the picture on the wall. | die, der, dem | Where to? The picture moves there: accusative.
+Das Bild hängt an [der] Wand. | The picture is hanging on the wall. | der, die, den | Where is it? It stays there: dative.
+Stell die Flasche auf [den] Tisch! | Put the bottle on the table! | den, dem, der | Where to? Accusative: der becomes den.
+Die Flasche steht auf [dem] Tisch. | The bottle is on the table. | dem, den, der | Where is it? Dative: der becomes dem.
+Leg das Buch neben [die] Lampe! | Put the book next to the lamp! | die, der, das | Where to? Accusative.
+Emma sitzt unter [dem] Tisch. | Emma is sitting under the table. | dem, den, der | Where is she? Dative: dem.
+Emma kriecht unter [den] Tisch. | Emma is crawling under the table. | den, dem, der | She ends up there: where to? Accusative.
+Wir wohnen [in] der Schweiz. | We live in Switzerland. | in, nach, zu | Where? In. Countries with an article keep it.
+Wir fahren [nach] Österreich. | We are going to Austria. | nach, in, zu | To a town or a country without an article: nach.
+Ich gehe [zum] Arzt. | I am going to the doctor. | zum, nach, im | To a person: zu, with dem shortened to zum.
+Ich bin [beim] Arzt. | I am at the doctor's. | beim, zum, nach | At a person's: bei, with dem shortened to beim.
+Ich gehe nach [Hause]. | I am going home. | Hause, Haus, zu | Going home: nach Hause.
+Ich bin [zu] Hause. | I am at home. | zu, nach, in | Being at home: zu Hause.
+
+mein
+Das ist [mein] Bruder. | That is my brother. | mein, meine, meinen | Bruder is masculine: mein, like ein.
+Das ist [meine] Schwester. | That is my sister. | meine, mein, meiner | Schwester is feminine: meine, like eine.
+Paul sucht [seine] Schuhe. | Paul is looking for his shoes. | seine, ihre, sein | A boy or man owns them: sein. In the plural: seine.
+Lena sucht [ihre] Tasche. | Lena is looking for her bag. | ihre, seine, ihr | A girl or woman owns it: ihr. Tasche is feminine: ihre.
+Lena sucht [ihren] Schlüssel. | Lena is looking for her key. | ihren, seinen, ihr | Lena owns it: ihr. The key is a masculine object: -en.
+Wo ist [dein] Auto? | Where is your car? | dein, deine, deinen | Auto is neuter: dein, like ein.
+Ich besuche [meinen] Opa. | I am visiting my grandpa. | meinen, mein, meinem | A masculine object: meinen, like einen.
+[Unsere] Wohnung ist klein. | Our flat is small. | Unsere, Unser, Euer | Wohnung is feminine: unsere.
+Ist das [Ihr] Hund, Herr Kaya? | Is that your dog, Mr Kaya? | Ihr, dein, Ihre | To somebody you call Sie: Ihr with a capital letter.
+Kinder, wo sind [eure] Jacken? | Children, where are your jackets? | eure, deine, ihre | Several people you know well: euer, in the plural eure.
+Oma und Opa verkaufen [ihr] Haus. | Grandma and Grandpa are selling their house. | ihr, sein, ihre | Their is ihr too. Haus is neuter: ihr.
+Paul wohnt bei [seiner] Oma. | Paul lives with his grandma. | seiner, seine, ihrer | Paul: sein. After bei the dative: -er for feminine words.
+Emma spielt mit [ihrem] Bruder. | Emma is playing with her brother. | ihrem, ihren, seinem | Emma: ihr. After mit the dative: -em for masculine words.
+Wie heißt [deine] Mutter? | What is your mother called? | deine, dein, deiner | Mutter is feminine: deine.
+Das Mädchen sucht [seinen] Ball. | The girl is looking for her ball. | seinen, unseren, euren | The word Mädchen is neuter, so grammar says sein. Many people say ihren too.
+
+sich
+Ich wasche [mich]. | I am washing. | mich, sich, mir | Ich goes with mich.
+Er freut [sich] auf das Wochenende. | He is looking forward to the weekend. | sich, ihn, mich | Er, sie and es go with sich.
+Freust du [dich]? | Are you pleased? | dich, sich, dir | Du goes with dich.
+Wir treffen [uns] um acht. | We are meeting at eight. | uns, sich, euch | Wir goes with uns.
+Setzen Sie [sich], bitte! | Sit down, please! | sich, Sie, Ihnen | Sie goes with sich, written small.
+Ich putze [mir] die Zähne. | I am brushing my teeth. | mir, mich, sich | There is an object already, the teeth: so mir.
+Beeil [dich]! | Hurry up! | dich, dir, sich | Sich beeilen: du goes with dich.
+Lena fühlt [sich] nicht gut. | Lena doesn't feel well. | sich, sie, ihr | Sie goes with sich: sie fühlt sich.
+Kinder, zieht [euch] an! | Children, get dressed! | euch, sich, uns | Ihr goes with euch.
+Wo kann ich [mich] anmelden? | Where can I register? | mich, sich, mir | Ich goes with mich.
+Wasch [dir] bitte die Hände! | Wash your hands, please! | dir, dich, sich | There is an object already, the hands: so dir.
+Erinnerst du [dich] an den Sommer? | Do you remember the summer? | dich, dir, sich | Sich erinnern: du goes with dich.
+Sie haben [sich] im Urlaub kennengelernt. | They met on holiday. | sich, sie, ihnen | Sie goes with sich.
+Ich interessiere [mich] für Musik. | I am interested in music. | mich, mir, sich | Ich goes with mich.
+Ihr müsst [euch] ausruhen. | You have to rest. | euch, sich, ihr | Ihr goes with euch.
+
+falsch
+Zum Geburtstag [bekomme] ich ein Fahrrad. | I am getting a bike for my birthday. | bekomme, werde, komme | Bekommen means to get. To become is werden.
+Mein Vater will Arzt [werden]. | My father wants to become a doctor. | werden, bekommen, sein | To become is werden. Bekommen means to get.
+Vorsicht, das ist [Gift]! | Careful, that is poison! | Gift, Geschenk, Glück | Gift is poison. A present is ein Geschenk.
+Ruf mich an, ich habe mein [Handy] dabei. | Call me, I have my mobile with me. | Handy, Telefonzelle, Hand | Handy looks English, but means a mobile phone.
+[Wer] ist das? Das ist Lena. | Who is that? That is Lena. | Wer, Wo, Was | Wer asks for a person. Wo means where.
+[Wo] ist der Bahnhof? | Where is the station? | Wo, Wer, Wie | Wo asks for a place. Wer means who.
+Der [Chef] sitzt in seinem Büro. | The boss is in his office. | Chef, Koch, Kellner | Chef is the boss. Who cooks is der Koch.
+Paul ist zehn und geht aufs [Gymnasium]. | Paul is ten and goes to grammar school. | Gymnasium, Fitnessstudio, Schwimmbad | Das Gymnasium is a school. You do weights in the Fitnessstudio.
+Ich habe [fast] alles verstanden. | I understood almost everything. | fast, schnell, fest | Fast means almost. Quick is schnell.
+Im Sommer ist es lange [hell]. | In summer it stays light for a long time. | hell, dunkel, heiß | Hell is full of light, not a place to be afraid of.
+Ich schreibe dir einen [Brief]. | I am writing you a letter. | Brief, Karton, Buchstaben | Ein Brief is a letter to somebody. A letter of the alphabet is ein Buchstabe.
+Opa ist 68 und in [Rente]. | Grandpa is 68 and retired. | Rente, Miete, Ferien | Rente is a pension. What you pay for a flat is die Miete.
+Die [Miete] ist hoch: 900 Euro im Monat. | The rent is high: 900 euros a month. | Miete, Rente, Mitte | Rent is die Miete. Rente is a pension.
+Die Bücher stehen im [Regal]. | The books are on the shelf. | Regal, Geschenk, König | Ein Regal is a set of shelves.
+Der Mann ist [alt], er ist neunzig. | The man is old, he is ninety. | alt, hoch, groß | Alt is old. Tall is groß.
+Kannst du mir einen [Rat] geben? | Can you give me some advice? | Rat, Ratte, Rad | Ein Rat is a piece of advice. The animal is die Ratte.
+Sie trägt einen roten [Rock]. | She is wearing a red skirt. | Rock, Stein, Hut | Ein Rock is a skirt. A stone is ein Stein.
+Die [Wand] ist weiß{weiß}. | The wall is white. | Wand, Stange, Hand | Die Wand is a wall in a room.
+Ich nehme das [Menü]: Suppe, Fleisch und Eis. | I'll have the set meal: soup, meat and ice cream. | Menü, Speisekarte, Rezept | Das Menü is a set meal. The list of dishes is die Speisekarte.
+Der [See] ist im Winter gefroren. | The lake is frozen in winter. | See, Meer, Sehen | Der See is a lake. The big salty one is das Meer or die See.
+Der Hund ist sehr [brav] und wartet. | The dog is very well-behaved and waits. | brav, mutig, wild | Brav is well-behaved. Brave is mutig.
+Er ist sehr [nett], ich mag ihn. | He is very nice, I like him. | nett, Netz, nass | Nett means nice. Clean is sauber.
+Ich möchte ein Kilo [Kartoffeln] und eine Karte von Berlin. | I'd like a kilo of potatoes and a map of Berlin. | Kartoffeln, Karten, Briefe | Eine Karte is a card, a map or a ticket. A letter is ein Brief.
+Die [Firma] hat zweihundert Mitarbeiter. | The company has two hundred employees. | Firma, Unterschrift, Farm | Die Firma is a company. The name under a contract is die Unterschrift.

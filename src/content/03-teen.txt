@@ -13,11 +13,11 @@ meal | die Bratwurst, Bratwürste | fried sausage | 🌭
 
 place school | das Gymnasium | 🏫 | subjects,study | tense,conj,read teen,order teen | noten
 ask lehrerin | Guten Morgen! Nehmt bitte eure Hefte raus. | Good morning! Please take out your exercise books.
-place ice | die Eisdiele | 🍨 | ice | akk,shop ice,plural | eis
+place ice | die Eisdiele | 🍨 | ice | akk,mich,shop ice,plural | eis
 ask freundin | Mir ist so heiß! Gehen wir ein Eis essen? | I am so hot! Shall we go and get ice cream?
-place cinema | das Kino | 🎬 | film | clock,seats,read film | fsk
+place cinema | das Kino | 🎬 | film | clock,modal,seats,read film | fsk
 ask freundin | Heute Abend läuft ein guter Film. Kommst du mit ins Kino? | There is a good film on tonight. Are you coming to the cinema?
-place pitch | der Sportplatz | ⚽ | match,feel | perfect,sep,reply coach | verein
+place pitch | der Sportplatz | ⚽ | match,feel | perfect,sep,reply coach,hoeren | verein
 ask trainer | Um vier Uhr ist Training. Sei bitte pünktlich! | Training is at four. Please be on time!
 place club | das Jugendzentrum | 🎸 | phone,friends | chat lena,knigge reden,wagon teen,tense,reply teen,song freude | ja
 ask freund | Wir treffen uns im Jugendzentrum. Bis gleich! | We are meeting at the youth centre. See you soon!

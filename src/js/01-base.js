@@ -6,7 +6,7 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
 /* sk[word]: n times seen, ok read right without help, od last day read, lk day of the last look-up, in: introduced, lv and due for spaced recall.
    d is the day in the game; days holds the real days with something learned. */
-const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},write:'',newd:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},album:{},fest:{n:0,d:2},days:{},rev:null,revN:20,seenIntro:false,hi:null});
+const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},write:'',speed:.85,ear:0,mute:0,newd:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},album:{},fest:{n:0,d:2},days:{},rev:null,revN:20,seenIntro:false,hi:null});
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
 function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
