@@ -27,7 +27,7 @@ let ANS=null,PACE=1;   // the right answer and the speed of pauses, for the test
 const wait=ms=>new Promise(r=>setTimeout(r,ms*PACE));
 const unmet=k=>!G.sk[k]?.in&&!G.sk[k]?.ok;
 /* n words to practise: begun but not yet learned first, then a few new ones, then those already read today. */
-function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.sk[k];return s?.od==G.d?3:learned(k)?2:unmet(k)?1:.3};
+function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.sk[k];return (s?.od==G.d?3:learned(k)?2:unmet(k)?1:.3)-(inFocus(k)?.8:0)};
  const L=pool.map(k=>[r(k)+Math.random()*.9,k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),out=L.filter(k=>!unmet(k)||news++<room).slice(0,n);for(const k of L)if(out.length<Math.min(n,3)&&!out.includes(k))out.push(k);return out}
 
 /* ---------- learning rounds ---------- */
@@ -88,7 +88,7 @@ function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='job')return jobTuer
 
 /* A visit: some words of the place, one of its games, then something about life there. */
 async function visit(k){const S=stage(),p=S.place[k],show=()=>{$('scene').className='on full';art(...(PLACEART[S.k+'.'+k]||['room',p.ask[0]]))};
- const whole=await scene(async()=>{show();await drill(pickWords(p.g.flatMap(g=>S.words[g]),6),wordGame);const T=[...p.play].sort((a,b)=>(G.fun[a]?.last||0)-(G.fun[b]?.last||0));await playIn(T[0]);show();
+ const whole=await scene(async()=>{show();await drill(pickWords(p.g.flatMap(g=>S.words[g]),6),wordGame);const T=[...p.play].sort((a,b)=>(G.fun[a]?.last||0)-(G.fun[b]?.last||0));await playIn(T[0]);await nachspiel();show();
   if(p.note&&!G.notes[p.note])await noteScene(p.note);if(p.bye)await tell(talk(...p.bye));(G.album[S.k]=G.album[S.k]||{})[k]=G.d;need('mood',10);spend(15)});if(whole)done(k);else planSoon()}
 const noteScene=async k=>{const n=DATA.note[k];G.notes[k]=G.d;await tell(noteHTML(k))};
 const noteHTML=k=>{const n=DATA.note[k];return `<div class="note"><span class="pic">${n.pic}</span><h2>${de(n.de)}</h2><h3>${esc(t(n.en))}</h3><p>${mixed(t(n.text))}</p></div>`};

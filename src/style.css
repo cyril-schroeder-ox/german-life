@@ -159,3 +159,5 @@ body:not(.stickr) #stick{right:auto;left:14px}body.stickr #dock{bottom:calc(92px
 .set small{color:var(--mute)}
 .dim9{opacity:.45}
 .by4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.by4 .tile{text-align:center}
+.foc{display:flex;flex-wrap:wrap;gap:8px}.foc button{font:600 16px var(--f);color:var(--ink);background:var(--card);border:2px solid transparent;border-radius:12px;padding:9px 13px;min-height:44px;text-align:left}.foc button[aria-pressed=true]{background:var(--sign);color:#1d1d1b}.foc button:disabled{opacity:.45}
+.note p .de{font-weight:600}

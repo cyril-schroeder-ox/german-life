@@ -6,7 +6,7 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
 /* sk[word]: n times seen, ok read right without help, od last day read, lk day of the last look-up, in: introduced, lv and due for spaced recall.
    d is the day in the game; days holds the real days with something learned. */
-const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,seenIntro:false,hi:null});
+const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,seenIntro:false,hi:null});
 let G=fresh();
 let stored=null,behind=false;
 try{stored=localStorage.getItem(GKEY);const j=JSON.parse(stored);if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
@@ -45,7 +45,7 @@ const isDue=s=>(s.due||0)<=Date.now();
 const recallable=()=>Object.keys(G.sk).filter(k=>DICT[k]&&(G.sk[k].in||G.sk[k].ok||G.sk[k].lk));
 const dueNow=()=>recallable().filter(k=>isDue(G.sk[k]));
 const skill=k=>G.sk[k]=G.sk[k]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};
-function graded(k,right){const s=skill(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
+function graded(k,right){tally(k,right);const s=skill(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 let quiet=false;   // the book shows words without counting them as met
 /* Words seen before, in a sentence, on a card or in the list of new words before a question. Words outside the stages are kept in G.seen. */
 const seen=k=>k[0]=='#'||!!(LEARN.has(k)?G.sk[k]&&(G.sk[k].n||G.sk[k].in||G.sk[k].ok||G.sk[k].lk):G.seen[k]);

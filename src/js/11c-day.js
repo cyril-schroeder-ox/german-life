@@ -77,11 +77,11 @@ async function dayEnd(){const L=G.rec.slice(-5);G.five={d:dkey(0),n:3};dayMark()
  art('out',null,['🌻','🌳']);ANS=undefined;await tell(`<div class="reveal"><b>${de(W('Geschafft!'))}</b><p>${t('Done for today')}</p>${fire()}</div>${weekRow()}${L.length?`<h3>${t('New words')}</h3>${chips(L)}`:''}`,newestDay()?t('OK'):t('The story goes on'));
  if(!newestDay())await sagaNext()}
 /* A game met before, rather one not played for a while or not yet mastered. */
-function dayGame(){const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file|folge)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
+function dayGame(){const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file|folge|muster|tier)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
 /* Parts done stay done when the player leaves in between. */
 const day=()=>scene(async()=>{if(G.five.d!=dkey(0)&&G.five.on!=dkey(0))G.five={on:dkey(0),n:0};const b=$('rbar'),bar=x=>{b.hidden=false;b.firstElementChild.style.width=x*100+'%'},step=f=>async()=>{await f();G.five.n++;save()};
  art('out',null,['🌻','🌳']);
- try{for(const f of [step(async()=>{const L=ranked().slice(0,8),V=missedVerbs().slice(0,2),all=L.length+V.length;let n=0;if(L.length<4)return;bar(0);await recallRound(L,{right:()=>bar(++n/all*.5)});for(const x of V){enOpen='';await verbForm(...x);bar(++n/all*.5);save()}G.rev=dkey(0)}),
+ try{for(const f of [step(async()=>{const L=ranked().slice(0,8),V=missedVerbs().slice(0,2),M=dueMuster().slice(0,2),all=L.length+V.length+M.length;let n=0;if(L.length<4)return;bar(0);await recallRound(L,{right:()=>bar(++n/all*.5)});for(const x of V){enOpen='';await verbForm(...x);bar(++n/all*.5);save()}for(const m of M){enOpen='';await askMuster(m);bar(++n/all*.5)}G.rev=dkey(0)}),
   step(async()=>{bar(.5);const S=stage(),g=Object.values(S.words).map(L=>L.filter(unmet)).find(L=>L.length)||[];if(g.length)await drill(shuffle(g).slice(0,3),wordGame)}),
   step(async()=>{bar(.75);const id=dayGame();if(id){art(...gameArt(id));await playIn(id)}else for(const k of ranked().slice(0,4))graded(k,await hearWord(k));bar(1)})].slice(G.five.n))await f()}finally{b.hidden=true}
  if(recapDue())await recap();await dayEnd()}).then(()=>planSoon());
