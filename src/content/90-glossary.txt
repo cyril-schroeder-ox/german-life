@@ -158,7 +158,7 @@ täglich | daily
 dreimal | three times
 stundenlang | for hours
 lange | for a long time
-kurz | short; for a moment
+kurz | short; for a moment | kürzeste kürzesten kürzer
 fast | almost
 genug | enough
 bisschen | a bit
@@ -198,7 +198,7 @@ besser | better | bessere besseren besseres besserer
 beste | best | besten bester bestes
 gut | good; well | gute guten guter gutes gutem
 hoch | high | hohe hohen hoher hohes höher höchste höchsten
-nah | near | nahe nächste nächsten nächster nächstes
+nah | near | nahe nächste nächsten nächster nächstes näher
 dunkel | dark | dunkle dunklen dunkler dunkles
 lang | long | lange langen langer langes länger
 warm | warm
@@ -1329,3 +1329,159 @@ brav | well-behaved, good
 wem | whom, to whom
 die Ratte, Ratten | rat
 weh | with tun: to hurt
+der Bodensee, - | Lake Constance
+die Bühne, Bühnen | stage
+der Clown, Clowns | clown
+die Cousine, Cousinen | cousin (girl or woman)
+daneben | next to it
+darin | in it, inside
+darunter | under it
+das Datum, Daten | date (day)
+das Deck, Decks | deck
+das Ding, Dinge | thing
+der Dom, Dome | cathedral
+Dresden | Dresden, a city
+drinnen | inside
+die Durchsage, Durchsagen | announcement
+der Felsen, Felsen | rock
+die Figur, Figuren | figure
+das Fundbüro, Fundbüros | lost property office
+das Futter, Futter | lining; animal feed
+die Fähre, Fähren | ferry
+das Gebiss, Gebisse | set of (false) teeth
+das Geländer, Geländer | railing
+der Gärtner, Gärtner | gardener
+das Gästebuch, Gästebücher | guest book
+Nele | a name | Neles
+Till | a name
+Karl | a name | Karls
+Rosa | a name | Rosas
+Grete | a name, short for Margarete
+Margarete | a name
+Mia | a name
+Frieda | a name
+Willi | a name
+Krümel | the name of the cat; crumb
+Brandt | a surname
+Lindner | a surname
+Petersen | a surname
+Morgenstern | morning star
+Loreley | a rock on the Rhine
+Hafenstraße | Harbour Street
+Hannover | Hanover, a city
+Koblenz | Koblenz, a city
+Leipzig | Leipzig, a city
+irgendwo | somewhere
+irgendwann | at some point, sometime
+das Konzert, Konzerte | concert
+der Lieferwagen, Lieferwagen | delivery van
+der Mantel, Mäntel | coat
+die Melodie, Melodien | tune
+die Musikerin, Musikerinnen | musician (woman)
+die Mühle, Mühlen | mill
+neunter | ninth | neunte neunten neuntes
+dreizehnter | thirteenth | dreizehnte dreizehnten dreizehntes
+der Postbote, Postboten, -n | postman
+das Radio, Radios | radio
+der Rest, Reste | rest
+der Schalter, Schalter | counter; switch
+das Schaufenster, Schaufenster | shop window
+der Schritt, Schritte | step
+die Schulter, Schultern | shoulder
+der Schwarzwald, - | Black Forest
+der Seemann, Seeleute | sailor
+seitdem | since then
+der Sonntagmittag, Sonntagmittage | Sunday noon
+der Straßenrand, Straßenränder | roadside
+der Streik, Streiks | strike
+der Strom, Ströme | stream; electricity
+das Studio, Studios | studio
+der Sturm, Stürme | storm
+die Tafel, Tafeln | long table; board
+das Taxi, Taxis | taxi
+die Trompete, Trompeten | trumpet
+der Uhrmacher, Uhrmacher | clockmaker
+der Umschlag, Umschläge | envelope
+der Walzer, Walzer | waltz
+die Welle, Wellen | wave
+der Wind, Winde | wind
+die Ziege, Ziegen | goat
+ab·reisen | to leave, to depart
+aneinander | (past) each other
+an·halten | to stop
+auf·heben | to keep; to pick up
+besonderer | special | besondere besonderen besonderes besonderem
+blass | pale
+blättern | to leaf, to turn pages
+derselbe | the same | denselben dieselbe dieselben dasselbe demselben derselben
+dicht | thick, dense
+dorthin | there, to that place
+eigentlich | actually
+ein·holen | to catch up with
+erkennen | to recognise
+falls | if, in case
+fest | firm, tight
+fließen | to flow
+gleichzeitig | at the same time
+glänzen | to shine
+heraus | out
+hinauf | up
+hinunter | down
+hinten | at the back
+klatschen | to clap
+klick | click
+klopfen | to knock
+knallen | to bang
+miauen | to miaow
+mittags | at noon
+nähen | to sew
+ordentlich | tidy
+reißen | to tear
+rennen | to run
+riechen | to smell
+rutschen | to slide
+schreien | to scream, to shout
+schütteln | to shake
+sogar | even
+summen | to hum
+ticken | to tick
+unbedingt | really, at all costs
+vorbei·fahren | to pass, to drive past
+vorn | at the front
+vorsichtig | careful, carefully
+winken | to wave
+woher | where from
+worden | been (with the passive)
+zittern | to tremble
+zweit | in: zu zweit, the two of us | 
+der Park, Parks | park
+der Sitz, Sitze | seat
+der Anfang, Anfänge | beginning
+die Schiene, Schienen | rail
+lauter | nothing but, so many
+der Schal, Schals | scarf
+die Sonnenbrille, Sonnenbrillen | sunglasses
+die Mütze, Mützen | woolly hat, cap
+das Halstuch, Halstücher | neckerchief
+der Strohhut, Strohhüte | straw hat
+die Fliege, Fliegen | bow tie; fly
+die Kopfhörer, pl | headphones
+der Schnurrbart, Schnurrbärte | moustache
+der Fahrradhelm, Fahrradhelme | bicycle helmet
+die Kette, Ketten | necklace; chain
+der Regenhut, Regenhüte | rain hat
+die Schleife, Schleifen | bow, ribbon
+die Krawatte, Krawatten | tie
+die Taucherbrille, Taucherbrillen | diving mask
+die Kochmütze, Kochmützen | chef's hat
+die Medaille, Medaillen | medal
+der Blumenkranz, Blumenkränze | flower crown
+das Lebkuchenherz, Lebkuchenherzen | gingerbread heart
+der Zylinder, Zylinder | top hat
+die Clownsnase, Clownsnasen | clown nose
+die Baskenmütze, Baskenmützen | beret
+die Kuckucksuhr, Kuckucksuhren | cuckoo clock
+der Trachtenhut, Trachtenhüte | traditional hat
+die Krone, Kronen | crown
+die Fortsetzung, Fortsetzungen | continuation
+folgen | to follow

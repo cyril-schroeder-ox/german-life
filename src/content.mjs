@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -25,6 +25,7 @@ export function readContent(dir){
   if(l=='tenses'){add=a=>C.tenses.push(need(a,5));continue}
   if(cmd=='bau'&&key&&rest==null&&!l.includes('|')){const L=C.bau[key]=[];add=a=>{need(a,3);const end=/[.!?]$/.exec(a[0])?.[0];if(!end)fail('no full stop');const P=a[0].slice(0,-1).split(' /').map(x=>x.trim()).map(x=>x[0]=='*'?{t:x.slice(1,-1),v:1}:x[0]==','?{t:x.slice(1).trim(),tail:1}:{t:x});if(!P[1].v||P[0].v)fail('the verb must be second');L.push({P,end,cue:a[1],en:a[2]})};continue}
   if(cmd=='dialog'&&key&&rest!=null){const D={k:key,pic:need(R,3)[0],who:R.slice(1,3),L:[],q:[]};C.dialog.push(D);add=a=>{if(a[0][0]=='?')D.q.push([a[0].slice(1).trim(),...need(a,5).slice(1)]);else{if(!/^[♀♂]/.test(a[0]))fail('♀, ♂ or ? expected');D.L.push([a[0].replace(/^(.) /,'$1'),need(a,2)[1]])}};continue}
+  if(cmd=='saga'){const K={pic:need(R,3)[0],de:R[1],en:R[2],P:[]};C.saga.push(K);add=a=>K.P.push(need(a,3));continue}
   if(l=='families'){add=a=>C.families.push({p:need(a,2)[0],v:a[1].split(',').map(x=>x.trim())});continue}
   if(l=='dusie'){add=a=>C.dusie.push(need(a,6));continue}
   if(l=='glossary'){add=a=>C.gloss.push([...need(a,2),where]);continue}

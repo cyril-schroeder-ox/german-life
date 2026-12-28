@@ -14,7 +14,8 @@ sehen sieht sah gesehen|singen singt sang gesungen|sitzen sitzt saß gesessen|sp
 sterben stirbt starb *gestorben|stinken stinkt stank gestunken|stoßen stößt stieß gestoßen|streiten streitet stritt gestritten|tragen trägt trug getragen|treffen trifft traf getroffen|trinken trinkt trank getrunken|tun tut tat getan
 unterschreiben unterschreibt unterschrieb unterschrieben|verbinden verbindet verband verbunden|vergessen vergisst vergaß vergessen|verlieren verliert verlor verloren|versprechen verspricht versprach versprochen|verstehen versteht verstand verstanden
 bestehen besteht bestand bestanden|stechen sticht stach gestochen|betreten betritt betrat betreten|treten tritt trat *getreten|umarmen umarmt umarmte umarmt|krankschreiben krankschreibt krankschrieb krankgeschrieben
-wachsen wächst wuchs *gewachsen|waschen wäscht wusch gewaschen|weisen weist wies gewiesen|überweisen überweist überwies überwiesen|werfen wirft warf geworfen|ziehen zieht zog gezogen|umsteigen steigt stieg *gestiegen|erfinden erfindet erfand erfunden`;
+wachsen wächst wuchs *gewachsen|waschen wäscht wusch gewaschen|weisen weist wies gewiesen|überweisen überweist überwies überwiesen|werfen wirft warf geworfen|ziehen zieht zog gezogen|umsteigen steigt stieg *gestiegen|erfinden erfindet erfand erfunden
+erkennen erkennt erkannte erkannt|fließen fließt floss *geflossen|reißen reißt riss gerissen|rennen rennt rannte *gerannt|riechen riecht roch gerochen|schreien schreit schrie geschrien`;
 const S=Object.fromEntries(STRONG.trim().split(/[|\n]/).map(l=>{const [i,er,past,pp]=l.trim().split(' ');return [i,{er,past,pp:pp.replace('*',''),sein:pp[0]=='*'}]}));
 
 /* ich, du, er, wir, ihr, sie + past ich + participle */

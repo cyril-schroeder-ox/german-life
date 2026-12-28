@@ -6,7 +6,7 @@ const inkWide=e=>{const r=document.createRange(),c=getComputedStyle(e);r.selectN
 const tooWide=e=>e.matches('.tile:not(.stock *)')&&inkWide(e)||e.scrollWidth>e.clientWidth+1&&getComputedStyle(e).display!='inline'||e.getBoundingClientRect().right>inner(e.parentElement)+1;
 function fit(root){if(!root.offsetWidth)return;const E=[...root.querySelectorAll(FIT)].filter(e=>e.offsetWidth);
  for(const e of E){e.classList.remove('split');e.classList.add('whole');e.style.fontSize=''}
- const sets=new Map();for(const e of E){const k=e.matches('.tile,.set:not(.play) b,.bin,.stock small,.whos small')?e.closest('.rows,.sets')||e:e.matches('.reveal>b')?root:e;sets.has(k)?sets.get(k).push(e):sets.set(k,[e])}
+ const sets=new Map();for(const e of E){const k=e.matches('.tabs button')?e.parentElement:e.matches('.tile,.set:not(.play) b,.bin,.stock small,.whos small')?e.closest('.rows,.sets')||e:e.matches('.reveal>b')?root:e;sets.has(k)?sets.get(k).push(e):sets.set(k,[e])}
  for(const g of sets.values()){let wide=g.filter(tooWide);if(!wide.length)continue;const S=g.map(e=>parseFloat(getComputedStyle(e).fontSize));
   /* Some phones scale what is set here once more, so read back what a size becomes. */
   g[0].style.fontSize=S[0]+'px';const z=S[0]/parseFloat(getComputedStyle(g[0]).fontSize);
@@ -64,7 +64,7 @@ addEventListener('popstate',()=>{if($('pop').classList.contains('on')){cardUp();
 function bust(c,x,y,s,L){c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=L.top;c.beginPath();c.moveTo(-46,60);c.quadraticCurveTo(-44,18,-14,14);c.lineTo(14,14);c.quadraticCurveTo(44,18,46,60);c.fill();if(L.apron){c.fillStyle=L.apron;c.beginPath();c.moveTo(-20,60);c.lineTo(-15,26);c.lineTo(15,26);c.lineTo(20,60);c.fill()}
  c.fillStyle=L.skin;c.fillRect(-9,2,18,18);c.fillStyle='rgba(120,60,30,.18)';c.fillRect(-9,8,18,6);if(L.lang){c.fillStyle=L.hair;c.beginPath();c.roundRect(-33,-34,66,58,18);c.fill();c.fillStyle=L.skin;c.fillRect(-9,2,18,18)}if(L.bun){c.fillStyle=L.hair;c.beginPath();c.arc(-2,-52,12,0,7);c.fill()}c.fillStyle=L.skin;c.beginPath();c.ellipse(0,-16,25,27,0,0,7);c.fill();c.beginPath();c.arc(-25,-13,5,0,7);c.arc(25,-13,5,0,7);c.fill();
  c.fillStyle=L.hair;c.beginPath();c.moveTo(-27,-12);c.quadraticCurveTo(-32,-48,0,-48);c.quadraticCurveTo(32,-48,27,-12);c.quadraticCurveTo(22,-30,8,-32);c.quadraticCurveTo(-14,-30,-22,-24);c.fill();if(L.cap){c.fillStyle=L.cap;c.beginPath();c.moveTo(-28,-28);c.quadraticCurveTo(-26,-58,0,-56);c.quadraticCurveTo(26,-58,28,-28);c.fill();c.fillStyle='rgba(0,0,0,.12)';c.fillRect(-28,-32,56,5)}
- c.fillStyle='#2a1d18';c.beginPath();c.ellipse(-9,-13,2.6,3.6,0,0,7);c.ellipse(9,-13,2.6,3.6,0,0,7);c.fill();c.strokeStyle='#8c4a35';c.lineWidth=2.2;c.lineCap='round';c.beginPath();c.arc(0,-5,8,.35,Math.PI-.35);c.stroke();c.fillStyle='rgba(225,95,75,.28)';c.beginPath();c.arc(-16,-5,5,0,7);c.arc(16,-5,5,0,7);c.fill();c.restore()}
+ c.fillStyle='#2a1d18';c.beginPath();c.ellipse(-9,-13,2.6,3.6,0,0,7);c.ellipse(9,-13,2.6,3.6,0,0,7);c.fill();c.strokeStyle='#8c4a35';c.lineWidth=2.2;c.lineCap='round';c.beginPath();c.arc(0,-5,8,.35,Math.PI-.35);c.stroke();c.fillStyle='rgba(225,95,75,.28)';c.beginPath();c.arc(-16,-5,5,0,7);c.arc(16,-5,5,0,7);c.fill();dressUp(c,L);c.restore()}
 const big=(c,e,x,y,s)=>{c.font=`${s}px sans-serif`;c.textAlign='center';c.textBaseline='alphabetic';c.fillStyle='#000';c.fillText(e,x,y)};
 const GCOL={der:'#1b62b5',die:'#c0302a',das:'#1f7a43','':'#5b6f86'};
 const ARTS={

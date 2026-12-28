@@ -59,7 +59,7 @@ function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return d
  const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,de:`${W('Das')} ${areIs(w)} ${nameOf(w)}.`,en:`${DICT[w].only?'These are':'This is'} ${theEn(w)}.`};
  const f=any(FIND)(w);return {kind:'find',ear:!G.sk[w]?.ok||Math.random()<.4,k:'word',w,who,de:f[0],en:f[1]}}
 function touch(o){const r=G.req;if(r&&r.w==o.w){
-  if(r.kind=='show'){G.req=null;spend(2);met(o.w);sayNow(wordTxt(o.w));G.sk[o.w].in=1;G.fresh++;sheet(card(o.w)+`<div class="say"><p>${qde(DICT[o.w].ex[0])}</p>${enBtn(DICT[o.w].ex[1],DICT[o.w].ex[0])}</div>`,'one').then(()=>planSoon(300));return}
+  if(r.kind=='show'){G.req=null;spend(2);met(o.w);sayNow(wordTxt(o.w));newWord(o.w);sheet(card(o.w)+`<div class="say"><p>${qde(DICT[o.w].ex[0])}</p>${enBtn(DICT[o.w].ex[1],DICT[o.w].ex[0])}</div>`,'one').then(()=>planSoon(300));return}
   if(r.kind=='find'){if(r.bad)miss(o.w);else{credit(o.w);used(r.de);yay=1.2;need('mood',3);if(r.ear&&!G.mute)toast(`<span class="de">${esc(r.de)}</span>`)}G.req=null;spend(4);hud();save();planSoon(900);return}
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;const go=o.go=='blocks'?'work':o.go;
