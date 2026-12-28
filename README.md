@@ -6,7 +6,7 @@ A life simulation game for learning German from zero. You start as a baby at hom
 - Answers to write: once a word was right three times it may be typed instead of tapped, more often from stage to stage. ae, oe, ue and ss count as ä, ö, ü and ß; a slip of the finger counts, a wrong form does not (`src/js/06b-write.js`).
 - Listening from the baby stage on (`src/js/08e-listen.js`): words are heard before they are read, later phrases, sentences and conversations. One speed for everything that is spoken, and all of it playable with the sound off.
 - Five minutes a day (`src/js/11c-day.js`): a few reviews, a few new words and a game, then a page of a story in 27 chapters that goes on only there. Seven days in a row bring something to wear; a missed day can be covered. After twelve new words there is a short recap.
-- Notes for another player (`src/js/11e-notes.js`): a text, a missing word or words to put in order, sent as a link. The code (`11d-note.js`) is the same file in Mexican Spanish Stories and 人生.
+- Notes for another player (`src/js/11e-notes.js`): a text, a missing word or words to put in order, sent as a link. The code (`11d-note.js`) is the same file in Chisme and 人生.
 - Progress moves to another phone in a file (in the book).
 - A level check at the start or from the book leads straight to a later stage; the words left out come up for revision over the next weeks (`src/js/11b-level.js`).
 - The calendar of the game skips ahead: every few game days brings the next festival, from Three Kings to New Year's Eve.
