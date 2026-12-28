@@ -81,7 +81,7 @@ const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirS
 const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
 for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js)].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
 let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p)).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA)).replace('__LANGS__',()=>lit(langs));
-html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
+const VER=crypto.createHash('sha1').update(html).digest('hex').slice(0,7);html=html.replace('@@VER',VER);
 const assets=fs.readdirSync(path.join(SRC,'assets')).sort(),put=(d,f,x)=>{fs.mkdirSync(path.dirname(path.join(d,f)),{recursive:true});fs.writeFileSync(path.join(d,f),x)};
 const fonts=assets.filter(f=>f.endsWith('.woff2')),pngs=assets.filter(f=>f.endsWith('.png')),asset=f=>fs.readFileSync(path.join(SRC,'assets',f));
 /* Claude artifact: one file, fonts inside. */
@@ -96,8 +96,9 @@ for(const f of fonts)put(OUT,'fonts/'+f,asset(f));for(const f of pngs)put(OUT,f,
 const ic=(n,s,p)=>({src:n,sizes:s,type:'image/png',purpose:p});
 put(OUT,'manifest.webmanifest',JSON.stringify({id:'/german-life/',name:'Lebenslauf',short_name:'Lebenslauf',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#ffcc00',theme_color:'#ffcc00',icons:[ic('any-192.png','192x192','any'),ic('any-512.png','512x512','any'),ic('icon-192.png','192x192','maskable'),ic('icon-512.png','512x512','maskable')]}));
 const files=['index.html','manifest.webmanifest',...fonts.map(f=>'fonts/'+f),...pngs],h=crypto.createHash('sha1');for(const f of files)h.update(fs.readFileSync(path.join(OUT,f)));const V='leben-'+h.digest('hex').slice(0,10);
+/* Right after a release the server may still hand out the old page beside the new sw.js. Then this version is not installed yet; the next look for updates tries again. */
 put(OUT,'sw.js',`const V='${V}',CORE=${JSON.stringify(['./',...files])};
-const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));
+const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))).then(()=>Promise.all(CORE.slice(0,2).map(u=>c.match(u).then(r=>r.text())))).then(L=>{if(!L.every(s=>s.includes('${VER}')))return caches.delete(V).then(()=>{throw 0})}));
 self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('leben-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!='GET'||u.origin!=location.origin||!u.href.startsWith(self.registration.scope))return;
