@@ -1,5 +1,5 @@
 /* Every English explanation in the content and the code, so that the build can tell what a language file (src/lang/xx.json) lacks. */
-export function english(DICT,D,js){
+export function english(DICT,D,js,games=''){
  const S=new Set(),add=(...a)=>{for(const x of a)if(typeof x=='string'&&/[a-z]{2}/i.test(x))S.add(x)};
  for(const e of Object.values(DICT))add(e.en,e.ex?.[1]);
  for(const s of D.stages){add(s.en,...Object.values(s.group),...Object.values(s.lines).map(l=>l.length>1&&/ /.test(l.at(-1))?l.at(-1):0));for(const p of Object.values(s.place).concat(s.mile||[]))for(const x of ['ask','bye','start','pass','fail','title'])if(p[x])add(p[x].at(-1))}
@@ -34,4 +34,7 @@ export function english(DICT,D,js){
  for(const n of Object.values(D.note))add(n.en,n.text);
  for(const g of D.guide){add(g.en);for(const l of g.lines)for(const c of l.split(' | '))if(/[a-z]{2}/i.test(c.replace(/_[^_]+_/g,'')))add(c)}
  for(const m of js.matchAll(/\bt\((['"])((?:\\.|(?!\1).)*)\1/g))add(m[2].replace(/\\'/g,"'"));
+ /* games: the code of 08h and 08i, German with its English beside it: W('…'),'…' */
+ for(const m of games.matchAll(/\bW\('[^']*'\),'((?:\\.|[^'\\])*)'/g))add(m[1].replace(/\\'/g,"'"));
+ for(const m of games.matchAll(/\['([^']+)',W\(|\['[^'\w]+','[^']+','([^']+)'\]/g))add(m[1]||m[2]);
  return S}

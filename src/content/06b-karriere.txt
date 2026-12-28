@@ -19,7 +19,7 @@ place coffee | die Kaffeeküche | ☕ | gossip | reply coffee,hoeren,knigge arbe
 ask emre | Kommst du kurz mit in die Kaffeeküche? Es gibt Neuigkeiten! | Are you coming to the coffee kitchen for a minute? There is news!
 place tax | das Finanzamt | 🧾 | tax | signs tax,read tax,numbers | steuer
 ask beamter | Wo bleibt Ihre Steuererklärung? Die Frist endet am 31. Juli! | Where is your tax return? The deadline is 31 July!
-place outing | der Betriebsausflug | 🚣 | outing | read outing,who leute,past | ausflug
+place outing | der Betriebsausflug | 🚣 | outing | read outing,who leute,past,escape | ausflug
 ask emre | Heute ist Betriebsausflug! Wir fahren mit dem Boot und danach grillen wir. | Today is the works outing! We are going by boat and then having a barbecue.
 place gym | das Fitnessstudio | 🏋️ | fit | imperative,modal,conj,plural | stress
 ask emre | Du sitzt den ganzen Tag. Komm mit mir zum Sport! | You sit all day. Come and do some sport with me!

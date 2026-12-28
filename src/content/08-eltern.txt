@@ -11,7 +11,7 @@ meal | der Kartoffelbrei, - | mashed potatoes | 🥔
 meal | der Milchreis, - | rice pudding | 🍚
 meal | die Pommes, pl | chips, fries | 🍟
 
-place kita | die Kita | 🧸 | baby,upbringing | reply kita,hoeren,imperative,domino artikel,memory | elternzeit
+place kita | die Kita | 🧸 | baby,upbringing | reply kita,hoeren,imperative,domino artikel,memory,spy | elternzeit
 ask erzieherin | Emma hat heute den ersten Tag in der Kita. Bringen Sie sie bitte her! | It is Emma's first day at nursery today. Please bring her here!
 place paed | die Kinderärztin | 🩹 | sick | past,sich,reply paed,conj,read notes | uheft
 ask alex | Emma hat Fieber. Gehst du mit ihr zur Kinderärztin? | Emma has a temperature. Will you take her to the paediatrician?

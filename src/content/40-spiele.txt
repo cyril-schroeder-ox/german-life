@@ -1,0 +1,49 @@
+# Words for the games in 08h-zimmer.js and 08i-stadt.js; what they say is written there.
+glossary
+der Drachen, Drachen | kite
+die Vase, Vasen | vase
+die Teekanne, Teekannen | teapot
+die Schachtel, Schachteln | cardboard box
+der Kaktus, Kakteen | cactus
+die Münze, Münzen | coin
+der Eiswürfel, Eiswürfel | ice cube
+der Bleistift, Bleistifte | pencil
+das Wollknäuel, Wollknäuel | ball of wool
+das Kissen, Kissen | cushion, pillow
+der Ziegel, Ziegel | brick
+der Eimer, Eimer | bucket
+lila | purple
+orange | orange (colour)
+silbern | silver (colour)
+quadratisch | square
+dreieckig | triangular
+rechteckig | rectangular
+oval | oval
+herzförmig | heart-shaped
+sternförmig | star-shaped
+der Stoff, Stoffe | cloth, fabric
+das Leder, - | leather
+das Gummi, - | rubber
+das Porzellan, - | china, porcelain
+die Wolle, - | wool
+hart | hard
+glatt | smooth
+rau | rough
+flauschig | fluffy
+scharf | sharp; hot, spicy
+spitz | pointed
+rutschig | slippery
+durchsichtig | transparent
+die Form, Formen | shape
+das Bücherregal, Bücherregale | bookshelf
+der Kleiderschrank, Kleiderschränke | wardrobe
+der Papierkorb, Papierkörbe | wastepaper basket
+die Schublade, Schubladen | drawer
+die Jahreszeit, Jahreszeiten | season
+der Adventskranz, Adventskränze | Advent wreath, with a candle for each of the four Sundays before Christmas
+stecken | to be (hidden) somewhere; to put, to stick
+der Zweifel, Zweifel | doubt
+die Ziffer, Ziffern | digit
+der Code, Codes | code
+rückwärts | backwards
+der Tipp, Tipps | hint, tip
