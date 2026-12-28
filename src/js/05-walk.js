@@ -35,17 +35,17 @@ function sign(s){sheet(`<div class="plate">${de(s[2],s[3])}</div>`);used(s[2])}
 function shade(){const h=G.t/60;const S=[[5,.55,'18,24,70'],[6.5,.22,'255,150,90'],[8,0,'255,200,140'],[16.5,0,'255,170,90'],[18.3,.24,'240,110,60'],[19.6,.46,'50,40,110'],[21,.56,'16,20,66'],[29,.56,'16,20,66']];let i=0;while(i<S.length-2&&h>S[i+1][0])i++;const a=S[i],b=S[i+1],f=clamp((h-a[0])/(b[0]-a[0]),0,1);const ca=a[2].split(',').map(Number),cb=b[2].split(',').map(Number);return [a[1]+(b[1]-a[1])*f,ca.map((v,j)=>v+(cb[j]-v)*f|0).join(',')]}
 let last=0;
 function step(dt){ph+=dt;moving=false;
- if(!paused){if(path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy),s=(G.energy<15?2.3:3.9)*dt;if(d<=s){G.x=tx;G.y=ty;path.shift()}else{G.x+=dx/d*s;G.y+=dy/d*s;moving=true;const sx=(dx-dy)/d;if(Math.abs(sx)>.1)mdir=sx>0?1:-1;mback=(dx+dy)/d<-.3}if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
+ if(!walkOn(dt)&&!paused){if(path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy),s=(G.energy<15?2.3:3.9)*dt;if(d<=s){G.x=tx;G.y=ty;path.shift()}else{G.x+=dx/d*s;G.y+=dy/d*s;moving=true;const sx=(dx-dy)/d;if(Math.abs(sx)>.1)mdir=sx>0?1:-1;mback=(dx+dy)/d<-.3}if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
   }
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
- const L=!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(q[1]-cam.y)*k}}
+ const L=!moving&&!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(q[1]-cam.y)*k}}
 function draw(){const dpr=Math.min(devicePixelRatio||1,3);if(cv.width!=VW*dpr||cv.height!=VH*dpr){cv.width=VW*dpr;cv.height=VH*dpr}
  const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx!='rain'?'#8cc8cf':'#9fb3b6';cx.setTransform(1,0,0,1,0,0);cx.fillStyle=sky;cx.fillRect(0,0,cv.width,cv.height);
  cx.setTransform(dpr*cam.z,0,0,dpr*cam.z,(VW/2-cam.x*cam.z)*dpr,(VH/2-cam.y*cam.z)*dpr);cx.imageSmoothingQuality='high';if(bg)cx.drawImage(bg,-OX,-OY,BW,BH);
  const Z=MAP.props.map(p=>[p[0]+p[1],p[2]]);const rain=G.wx=='rain';for(const n of MAP.npc)if(h>6&&h<23)Z.push([n.x+n.y,c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
  Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain})]);if(MAP.sprites)Z.push(...MAP.sprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
  const [a,k]=shade();if(a>.01){cx.save();cx.setTransform(1,0,0,1,0,0);cx.globalCompositeOperation='multiply';const m=k.split(',').map(v=>255-(255-v)*a|0);cx.fillStyle=`rgb(${m})`;cx.fillRect(0,0,cv.width,cv.height);cx.restore();if(h<6.5||h>18)lights(cx,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1))}
- if(MAP.over)MAP.over(cx);
+ if(MAP.over)MAP.over(cx);keyMark(cx);
  if(rain){cx.setTransform(dpr,0,0,dpr,0,0);cx.strokeStyle='rgba(220,235,245,.4)';cx.lineWidth=1.2;cx.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;cx.moveTo(x,y);cx.lineTo(x-3,y+13)}cx.stroke()}}
 function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!$('scene').classList.contains('full')){step(dt);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
