@@ -5,6 +5,8 @@ A life simulation game for learning German from zero. You start as a baby at hom
 - Eleven stages of life with their own street, about 60 words each and 52 kinds of games: der/die/das, cases, sentences to build, separable verbs to catch, dictation, riddles, crime cases, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
 - Answers to write: once a word was right three times it may be typed instead of tapped, more often from stage to stage. ae, oe, ue and ss count as ä, ö, ü and ß; a slip of the finger counts, a wrong form does not (`src/js/06b-write.js`).
 - Listening from the baby stage on (`src/js/08e-listen.js`): words are heard before they are read, later phrases, sentences and conversations. One speed for everything that is spoken, and all of it playable with the sound off.
+- Five minutes a day (`src/js/11c-day.js`): a few reviews, a few new words and a game, then a page of a story in 27 chapters that goes on only there. Seven days in a row bring something to wear; a missed day can be covered. After twelve new words there is a short recap.
+- Progress moves to another phone in a file (in the book).
 - A level check at the start or from the book leads straight to a later stage; the words left out come up for revision over the next weeks (`src/js/11b-level.js`).
 - The calendar of the game skips ahead: every few game days brings the next festival, from Three Kings to New Year's Eve.
 - A stage ends when 85% of its words were read right on two days in the game. Words come back after ten minutes, then one, three, seven, sixteen, thirty-five and ninety days.
@@ -35,6 +37,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `25-trains` | words that grow part by part |
 | `33-bau` | whole sentences to build: `parts / *verbs* \| verbs as a clue \| English` |
 | `34-hoeren` | conversations: `dialog stage \| picture \| woman \| man`, lines with ♀ or ♂, questions with ? |
+| `35-saga` | the story: `saga \| picture \| title \| English`, then seven pages `pictures \| German \| English` |
 | `26-riddles`, `27-cases` | riddles `word \| clue \| English …`, crime cases with suspects, clues and solution |
 | `28-year` | festivals: date, who says what, words, questions, note |
 | `29-cv` | lines of a CV and their headings |

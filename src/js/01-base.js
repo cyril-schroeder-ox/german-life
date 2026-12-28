@@ -6,7 +6,7 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
 /* sk[word]: n times seen, ok read right without help, od last day read, lk day of the last look-up, in: introduced, lv and due for spaced recall.
    d is the day in the game; days holds the real days with something learned. */
-const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},write:'',speed:.85,ear:0,mute:0,newd:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},album:{},fest:{n:0,d:2},days:{},rev:null,revN:20,seenIntro:false,hi:null});
+const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},write:'',speed:.85,ear:0,mute:0,newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},rev:null,revN:20,seenIntro:false,hi:null});
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
 function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
@@ -49,5 +49,10 @@ function miss(k){if(!DICT[k])return;graded(k,false);G.sk[k].lk=G.d}
 
 /* ---------- real days ---------- */
 const dkey=off=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-function streak(){let n=0,off=G.days[dkey(0)]?0:1;while(G.days[dkey(off)]){n++;off++}return n}
-function dayMark(){const k=dkey(0),first=!G.days[k];G.days[k]=(G.days[k]||0)+1;if(first&&streak()>1)toast(`🔥 ${t('%1-day streak',streak())}`)}
+/* A day covered by a spare one keeps the streak but does not count. */
+function streak(){let n=0,off=G.days[dkey(0)]?0:1;for(;;off++){if(G.days[dkey(off)])n++;else if(!G.iced[dkey(off)])return n}}
+function coverDays(){const L=[];let off=1;while(!G.days[dkey(off)]&&!G.iced[dkey(off)]&&L.length<=G.ice)L.push(dkey(off++));if(L.length&&L.length<=G.ice&&streakAt(off)){G.ice-=L.length;for(const k of L)G.iced[k]=1}}
+const streakAt=off=>!!(G.days[dkey(off)]||G.iced[dkey(off)]);
+function dayMark(){const k=dkey(0),first=!G.days[k];if(first)coverDays();G.days[k]=(G.days[k]||0)+1;if(first){const n=streak();if(n%7==0)G.owe++;if(n>1)toast(`🔥 ${t('%1-day streak',n)}`)}}
+/* A word shown for the first time. */
+const newWord=k=>{G.sk[k].in=1;G.fresh++;if(!G.rec.includes(k))G.rec.push(k)};

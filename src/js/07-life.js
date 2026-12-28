@@ -2,7 +2,7 @@
    Each stage has its own street, words and games. When 85% of its words have been read without help on two days, a life event
    leads to the next one. Time only moves with what the player does. */
 const STAGES=Object.fromEntries(DATA.stages.map(s=>[s.k,s])),ORDER=DATA.stages.map(s=>s.k);
-const stage=()=>STAGES[G.stage],myLook=()=>({...LOOKS[stage().k],...G.look,...(G.stage=='gross'?{hair:'#d8d4ce'}:G.stage=='rente'?{hair:'#b4aca4'}:{})});
+const stage=()=>STAGES[G.stage],myLook=()=>({...LOOKS[stage().k],...G.look,wear:G.wear,...(G.stage=='gross'?{hair:'#d8d4ce'}:G.stage=='rente'?{hair:'#b4aca4'}:{})});
 Object.assign(LOOKS,{baby:{baby:1,s:.95,hair:'#6b4a2c',top:'#ffcc00',leg:'#f7f3e8',skin:'#f6cfab'},kind:{s:.82,top:'#ffcc00',leg:'#34506b',skin:'#f3cba8',bag:'#2f7d6d'},teen:{s:.93,top:'#e8694f',leg:'#2d4f7c',skin:'#f3cba8',bag:'#1d1d1b'},student:{top:'#4b8f78',leg:'#33363f',skin:'#f3cba8',bag:'#a5733f'},
  reise:{top:'#3f86c9',leg:'#6b5a44',skin:'#f3cba8',bag:'#d0342c'},job:{top:'#f4f1ea',leg:'#33363f',skin:'#f3cba8',bag:'#5b4a3a'},karriere:{top:'#33405f',leg:'#33363f',skin:'#f3cba8',bag:'#8a5d31'},liebe:{top:'#c9527a',leg:'#33405f',skin:'#f3cba8'},eltern:{top:'#ffcc00',leg:'#34506b',skin:'#f3cba8'},rente:{top:'#6b8f5a',leg:'#5b4a3a',skin:'#efc6a4'},gross:{top:'#7a5b8a',leg:'#4c4c48',skin:'#ecc3a2'},
  mama:{hair:'#5a3a24',top:'#d8574a',leg:'#4b4a66',skin:'#f3cba8',lang:1},papa:{hair:'#7a5a34',top:'#3f7fa8',leg:'#3a3f4a',skin:'#eebf97'},opa:{hair:'#c9c5c0',top:'#6b7d5a',leg:'#4c4c48',skin:'#ecbf9b'},oma:{hair:'#dcd8d2',top:'#8f5a9a',leg:'#4a4354',skin:'#efc6a4',bun:1},
@@ -32,7 +32,7 @@ function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.
 const picture=(k,c='pic')=>DICT[k].pic?`<span class="${c}">${DICT[k].pic}</span>`:'';
 const card=k=>`<div class="reveal">${picture(k)}<b data-w="${esc(k)}" class="z">${wordHTML(k)}</b><button class="ic" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button><p>${esc(mean(k))}</p>${DICT[k].pl?`<p class="mute de">die ${esc(DICT[k].pl)}</p>`:''}</div>`;
 const line=(s,cls='')=>`<div class="line ${cls}">${s}</div>`;
-async function intro(k){met(k);sayNow(wordTxt(k));G.sk[k].in=1;G.fresh++;await tell(card(k)+`<div class="say"><p>${de(DICT[k].ex[0])}</p>${enBtn(DICT[k].ex[1],DICT[k].ex[0])}</div>`)}
+async function intro(k){met(k);sayNow(wordTxt(k));newWord(k);await tell(card(k)+`<div class="say"><p>${de(DICT[k].ex[0])}</p>${enBtn(DICT[k].ex[1],DICT[k].ex[0])}</div>`)}
 /* Every word until it was right once; a missed one comes back after two others. */
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const k=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,k);if(unmet(k)){await intro(k);again();continue}
   if(await test(k)){if(!bad.has(k)){credit(k);need('mood',2)}}else{bad.add(k);miss(k);again()}save();hud()}}
@@ -69,18 +69,18 @@ function wordGame(k){const n=G.sk[k]?.ok||0,e=DICT[k];if(!n)return e.pic?wordToP
  const T=[gapTest,e.pic&&Math.random()<.6?picToWord:meanToWord];if(e.g&&!e.only)T.push(askArticle);if(n>1&&e.pl&&e.pl!=k)T.push(askPlural);return any(T)(k)}
 
 /* ---------- days ---------- */
-function plan(){if(G.req||!G.seenIntro||paused)return;G.req=G.stage=='baby'?babyNext():grownNext();if(G.stage=='baby')sayNow(G.req.de);hud();save()}
+function plan(){if(G.req||!G.seenIntro||paused)return;if(recapDue())return recapScene().then(()=>planSoon());G.req=G.stage=='baby'?babyNext():grownNext();if(G.stage=='baby')sayNow(G.req.de);hud();save()}
 const planSoon=(ms=500)=>setTimeout(plan,ms*PACE);
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req?.k==k){used(G.req.de);G.req=null}hud();planSoon()}
 const wordList=L=>`<div class="wl">${L.map(rowOf).join('')}</div>`;
-async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.sk[k]?.in),p=prog();art('night');await tell(`<h2>${qde(W('Gute Nacht!'))}</h2><div class="prog"><b>${p.n}</b> ${t('of %1 words read without help',p.all)}<i><u style="width:${p.part*100}%"></u></i></div>${L.length?`<h3>${t('New today')}</h3>${wordList(L)}`:''}`,t('Sleep'));
+async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.rec.includes(k)),p=prog();art('night');await tell(`<h2>${qde(W('Gute Nacht!'))}</h2><div class="prog"><b>${p.n}</b> ${t('of %1 words read without help',p.all)}<i><u style="width:${p.part*100}%"></u></i></div>${L.length?`<h3>${t('New today')}</h3>${wordList(L)}`:''}`,t('Sleep'));
  Object.assign(G,{newd:[],fresh:0,d:G.d+1,energy:100,food:clamp(G.food,45,100),t:480,todo:null,req:null,wx:Math.random()<.2?'rain':'sun'});save();planSoon()}
 /* The share of a place's games not played yet: errands lead there first. */
 const unplayed=p=>p.play.filter(g=>!G.fun[g]).length/p.play.length;
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.filter(learned).length/w.length};
 function grownReq(k){const S=stage(),a=S.lines[k]&&k!='home'?S.lines[k]:k=='mile'?S.mile.ask:S.place[k].ask;return {k,at:k=='mile'?S.mile.at:S.place[k]?k:'home',who:a[0],de:a[1],en:a[2]}}
 function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');if(festDue())return festReq();
- if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-.4*unplayed(S.place[k]),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
+ if(!G.todo){const S=stage();G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-.8*unplayed(S.place[k]),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('work')}return grownReq(G.todo[0]||'sleep')}
 function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
 
 /* A visit: some words of the place, one of its games, then something about life there. */
