@@ -14,7 +14,7 @@ Object.assign(PLAY,{
    for(const [i,v] of P.entries()){if(!v.m)continue;const now=P.map((p,j)=>j).filter(j=>have[j]),cell=(j,n)=>`<span class="tok">${P[j].t==','?',':qde(n||i==0&&!have[0]&&j?P[j].t:cap(P[j].t))}</span>`,right=now.filter(j=>j<i).length;ANS=right;
     const a=await ask(top(),[...now,-1].map((_,n)=>{const comma=j=>P[j]?.t==',';return ['',n,'tile',n?(comma(now[n])?'<span class="nb">':'')+cell(now[n-1],n-1)+(comma(now[n-1])?'</span>':''):'']}),{cls:'build',tail:`<span class="tok">${end}</span>`,bar:`<div class="tile loose de" lang="de">${esc(i?v.t:v.t.toLowerCase())}</div>`});
     if(a!=right){await mark(false,full+`<p class="hint">${mixed(verbRule(P,i,end))}</p>`);return false}have[i]=true;await mark(true)}
-   used(s);await tell(EX(s,en),t('Next'));return true};
+   used(s);sayNow(s);await tell(EX(s,en),t('Next'));return true};
   /* Three verbs to place, then a sentence with its verb missing and two whole ones. */
   const n=G.fun['order '+k]?.n||0,B=shuffle(DATA.bau[k]),full=async b=>{if(n&&writes()){const r=await bauWrite(b);if(r!==null)return r;enOpen=''}return bauTap(b)};
   return series([...all.slice(0,3).map(x=>()=>build(x)),()=>bauGap(B[0]),()=>full(B[1]),()=>full(B[2])],f=>f())},
@@ -33,16 +33,16 @@ Object.assign(PLAY,{
    for(let n=0;n<4&&S.hearts;){const c=await catchOne(S,`<div class="line"><span class="g-${g}">${g}</span></div><p class="mid mute">${n} / 4</p>`);if(S.good(c)){n++;S.n++;credit(c);S.fx={s:`${g} ${c}`,t:.8}}else{bad++;S.hearts--;miss(c);S.fx={s:`${DICT[c].g} ${c}`,bad:1,t:1.4}}}S.v+=6}
   $('scene').classList.remove('close-up','arcade');art('fall',null,S);await tell(`<div class="reveal"><b>${S.n} / 12</b></div>`);return setTempo('fall',clamp((S.n-bad)/12,0,1))},
  /* An egg hunt: the preposition says which one is meant. */
- async eggs(){$('scene').classList.add('close-up');const left=Object.keys(EGGS),n=await series(shuffle(left).slice(0,6),async k=>{const s=W('Ein Ei liegt ')+EGGS[k][2]+'.',en=`There is an egg ${EGGS[k][3]}.`;ANS=k;art('eggs',null,{left});const a=await askArt(EN(s,en),(x,y,W1,H)=>nearest(left.map(q=>[q,...eggAt(q,W1,H)]),x,y,110*Math.min(1,W1/400)));if(a==k)used(s);else await tell(EX(s,en));left.splice(left.indexOf(k),1);art('eggs',null,{left});if(a==k)await stay();return a==k});return n},
+ async eggs(){$('scene').classList.add('close-up');const left=Object.keys(EGGS),n=await series(shuffle(left).slice(0,6),async k=>{const s=W('Ein Ei liegt ')+EGGS[k][2]+'.',en=`There is an egg ${EGGS[k][3]}.`;ANS=k;art('eggs',null,{left});const a=await askArt(EN(s,en),(x,y,W1,H)=>nearest(left.map(q=>[q,...eggAt(q,W1,H)]),x,y,110*Math.min(1,W1/400)));if(a==k)used(s);else await tell(EX(s,en));left.splice(left.indexOf(k),1);art('eggs',null,{left});if(a==k){after(s);await stay()}return a==k});return n},
  /* Hear a sentence and put it down. */
  async dictation(){const i=ORDER.indexOf(G.stage),W1=ORDER.slice(Math.max(0,i-1),i+1).flatMap(s=>stageWords(s)),count=k=>DICT[k].ex[0].split(' ').length,own=W1.filter(k=>count(k)>2&&count(k)<8&&!unmet(k)),L=pickWords(own.length>7?own:W1.filter(k=>count(k)<7),4);
   return series(L,async k=>{const [s,en]=DICT[k].ex,words=s.replace(/[.!?]$/,'').replace(/[,:!]/g,'').split(' '),extra=three('',shuffle(W1).flatMap(q=>DICT[q].ex[0].replace(/[.,!?:]/g,'').split(' ').slice(1)).filter(x=>!words.includes(x)),x=>x,2),end=`<div class="say"><p>${de(s)}</p><span class="ens">${esc(t(en))}</span></div>`;sayNow(s);
-   const top=earHTML(s),ok=await writeOr(k,.9,()=>write(top,words.join(' '),{why:end}),()=>sequence(top,words,end,x=>x,extra));if(ok){used(s);credit(k)}return ok})},
+   const top=earHTML(s),ok=await writeOr(k,.9,()=>write(top,words.join(' '),{why:end}),()=>sequence(top,words,end,x=>x,extra,s));if(ok){used(s);credit(k)}return ok})},
  /* Who or what is speaking? One clue after another. */
  async who(k){const all=DATA.riddle[k];return series(shuffle(all).slice(0,4),async r=>{const L=shuffle([r,...three(r,all.filter(x=>x!=r),x=>x.w,5)]);let n=1,ok=true;const clues=m=>`<div class="say">${r.clues.slice(0,m).map(c=>`<p>${de(c[0])}</p>`).join('')}${enBtn(r.clues.slice(0,m).map(c=>t(c[1])).join(' '),r.clues[m-1][0],1)}</div>`;
    for(;;){ANS=L.find(x=>x==r);const a=await ask(clues(n),L.map(x=>[`${picture(x.w,'pt mid')}<small class="de">${esc(x.w)}</small>`,x,'tile']),{cls:'by3 whos',bar:n<4?`<button class="btn wide ghost" data-next>${t('Another clue')}</button>`:''});
     if(!a){n++;continue}if(a==r)break;ok=false;await mark(false);L.splice(L.indexOf(a),1);n=Math.min(4,n+1)}
-   for(const c of r.clues.slice(0,n))used(c[0]);credit(r.w);await tell(card(r.w),t('Next'));return ok})},
+   for(const c of r.clues.slice(0,n))used(c[0]);credit(r.w);sayNow(DICT[r.w]?wordTxt(r.w):r.w);await tell(card(r.w),t('Next'));return ok})},
  /* A small case: read what they say and what was found, then name the one whose story does not fit. */
  async tatort(){const L=DATA.file,F=L[(G.fun.tatort?.n||0)%L.length],head=`<h2 class="mid">${de(F.de)}</h2>`,seen=new Set,items=[...F.who.map(w=>({pic:w[1],n:w[0],s:w[2],en:w[3]})),...F.clues.map((c,i)=>({pic:'🔎',n:W('Spur')+' '+(i+1),s:c[0],en:c[1]}))];art('board',null,F);
   await tell(head+EN(...F.crime),t('Next'));
@@ -69,7 +69,7 @@ Object.assign(PLAY,{
  async countdown(){const L=[10,9,8,7,6,5,4,3,2,1],mix=shuffle(L),off=new Set;let bad=0;for(const n of L){ANS=n;for(;;){const a=await ask(line(off.size?plain(numDe(n+1)+' …'):'🕛'),mix.filter(x=>!off.has(x)).map(x=>[plain(numDe(x)),x,'tile']),{cls:'by3 words'});if(a==n)break;bad++;await mark(false)}off.add(n)}
   const p=tell(line(qde(W('Frohes neues Jahr!'))));await flames(2.6);await p;return bad<3?1:.6},
  /* The Advent calendar: find the door from its number in words. */
- async doors(){const D=shuffle(Array.from({length:24},(_,i)=>i+1)),open=new Map,gifts=shuffle(['🍫','🧸','⭐','🥨','🎁','🍪','🛷','🧣','🔔']);return series(shuffle([rnd(12)+1,13+rnd(7),20,21,22,23]).slice(0,4).concat(24),async n=>{const s=`${W('Öffne die Nummer')} ${numDe(n)}!`,row=()=>D.map(d=>[open.has(d)?open.get(d):`<b>${d}</b>`,d,'tile']);ANS=n;const a=await ask(EN(s,`Open number ${n}!`),row(),{cls:'doors'});if(a!=n)return mark(false,EX(s,`Open number ${n}!`)+line(n));open.set(n,n==24?'🎄':gifts.pop());used(s);ask(EN(s,`Open number ${n}!`),row(),{cls:'doors',leave:false});askRes=null;await wait(700);return true})}
+ async doors(){const D=shuffle(Array.from({length:24},(_,i)=>i+1)),open=new Map,gifts=shuffle(['🍫','🧸','⭐','🥨','🎁','🍪','🛷','🧣','🔔']);return series(shuffle([rnd(12)+1,13+rnd(7),20,21,22,23]).slice(0,4).concat(24),async n=>{const s=`${W('Öffne die Nummer')} ${numDe(n)}!`,row=()=>D.map(d=>[open.has(d)?open.get(d):`<b>${d}</b>`,d,'tile']);ANS=n;const a=await ask(EN(s,`Open number ${n}!`),row(),{cls:'doors'});if(a!=n)return mark(false,EX(s,`Open number ${n}!`)+line(n));open.set(n,n==24?'🎄':gifts.pop());used(s);ask(EN(s,`Open number ${n}!`),row(),{cls:'doors',leave:false});after(s);await stay();return true})}
 });
 const CHORES=[['🛁',W('putzt @ das Bad'),W('putzt das Bad'),'cleaning the bathroom'],['🍳',W('putzt @ die Küche'),W('putzt die Küche'),'cleaning the kitchen'],['🗑️',W('bringt @ den Müll raus'),W('bringt den Müll raus'),'taking out the rubbish'],['🧹',W('kehrt @ die Treppe'),W('kehrt die Treppe'),'sweeping the stairs'],['🛒',W('kauft @ das Klopapier'),W('kauft das Klopapier'),'buying the toilet paper']];
 

@@ -82,7 +82,7 @@ PLAY.spy=async()=>{const N=8,look=rnd(SPYWALL.length),used1=new Set();let i=0,ro
   let q;for(let g=0;g<9&&!(q=spyClue(room,now<2?1:now<5?2:3,used1));g++)room=spyRoom();const {o,L}=q,S=L.map(x=>spySay(...x)),list=S.filter((_,i)=>L[i][0]!='p').map(x=>x[0]),where=S.find((_,i)=>L[i][0]=='p'),said=list.length>1?list.slice(0,-1).join(', ')+' '+W('und')+' '+list.at(-1):list[0],s=(now<2?W('Ich sehe was, was du nicht siehst, und das ist'):W('Es ist'))+` ${said}.`+(where?` ${W('Es ist')} ${where[0]}.`:''),en=S.map(x=>x[1]).join(' ');for(const x of L)used1.add(x[1]);used1.add(o.w);
   const fresh=L.filter(x=>x[0]!='p'&&!seen(x[1])).map(x=>x[1]);if(fresh.length)await meet(fresh);enOpen='';
   $('scene').classList.add('close-up');show();ANS=o;const a=await askArt(`<div class="say"><p>${de(s)}</p>${enBtn(en,now<2?s:'',1)}</div>`,(x,y,W1,H)=>nearest(spyAt(W1,H).map((p,j)=>[room[j],p.x,p.y]),x,y,W1/7)),ok=a==o;show(o,true);
-  if(ok){for(const x of L)if(x[0]!='p')credit(x[1]);credit(o.w);await stay(readTime(s))}else{miss(o.w);await tell(`<div class="say"><p>${de(s)}</p><span class="ens">${esc(en)}</span></div>`+card(o.w))}return ok})};
+  if(ok){for(const x of L)if(x[0]!='p')credit(x[1]);credit(o.w);after(s);await stay()}else{miss(o.w);await tell(`<div class="say"><p>${de(s)}</p><span class="ens">${esc(en)}</span></div>`+card(o.w))}return ok})};
 
 /* ---------- escape room ----------
    A locked room, made anew each time. Notes say where to look; the digits of the code come from what they ask and from the room itself.
