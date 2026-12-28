@@ -51,6 +51,10 @@ function openWord(k,form){trail=[];if(k[0]!='#'&&!quiet&&!inBook){const s=skill(
 function peek(k){if(onCard)trail.push(onCard);drawCard(k);hist()}
 const closeWord=()=>{$('pop').classList.remove('on');onCard=null;trail=[]};
 const cardUp=()=>{if(!trail.length)return closeWord();drawCard(trail.pop())};
+/* Outside the card lies a veil, so a tap there closes the card and nothing else. On a phone the card can also be pushed down. */
+{const P=$('pop');let y0=null,dy=0;const end=()=>{if(y0==null)return;y0=null;P.style.transition='translate .16s';P.style.translate='';if(dy>70)closeWord();dy=0};
+ P.addEventListener('touchstart',e=>{y0=e.touches.length==1&&P.scrollTop<=0?e.touches[0].clientY:null;dy=0;P.style.transition=''},{passive:true});
+ P.addEventListener('touchmove',e=>{if(y0==null)return;const d=e.touches[0].clientY-y0;if(!dy&&d<-4){y0=null;return}if(d<8&&!dy)return;dy=Math.max(1,d);P.style.translate=`0 ${dy}px`;if(e.cancelable)e.preventDefault()},{passive:false});P.addEventListener('touchend',end);P.addEventListener('touchcancel',()=>{dy=0;end()})}
 let inBook=false;
 document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),p=e.target.closest('[data-peek]'),z=e.target.closest('.z[data-w]'),stop=()=>{e.stopPropagation();e.preventDefault()};
  if(p){stop();if(!pop)closeWord();return peek(p.dataset.peek)}

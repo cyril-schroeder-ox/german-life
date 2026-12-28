@@ -60,6 +60,9 @@ function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
 addEventListener('popstate',()=>{if($('pop').classList.contains('on')){cardUp();return hist()}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();return hist()}closeAll();if($('scene').classList.contains('on'))hist();return}
  if($('scene').classList.contains('on')){if(!$('leave').hidden)$('leave').click();else hist()}});
 
+/* Escape closes the word, then the panel. A game is only left with its button. */
+addEventListener('keydown',e=>{if(e.key!='Escape'||e.isComposing)return;if($('pop').classList.contains('on'))closeWord();else if($('sheet').querySelector('.close')?.offsetWidth){if(sheetUp)sheetUp();else closeAll()}else return;e.preventDefault()});
+
 /* ---------- scene pictures ---------- */
 function bust(c,x,y,s,L){c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=L.top;c.beginPath();c.moveTo(-46,60);c.quadraticCurveTo(-44,18,-14,14);c.lineTo(14,14);c.quadraticCurveTo(44,18,46,60);c.fill();if(L.apron){c.fillStyle=L.apron;c.beginPath();c.moveTo(-20,60);c.lineTo(-15,26);c.lineTo(15,26);c.lineTo(20,60);c.fill()}
  c.fillStyle=L.skin;c.fillRect(-9,2,18,18);c.fillStyle='rgba(120,60,30,.18)';c.fillRect(-9,8,18,6);if(L.lang){c.fillStyle=L.hair;c.beginPath();c.roundRect(-33,-34,66,58,18);c.fill();c.fillStyle=L.skin;c.fillRect(-9,2,18,18)}if(L.bun){c.fillStyle=L.hair;c.beginPath();c.arc(-2,-52,12,0,7);c.fill()}c.fillStyle=L.skin;c.beginPath();c.ellipse(0,-16,25,27,0,0,7);c.fill();c.beginPath();c.arc(-25,-13,5,0,7);c.arc(25,-13,5,0,7);c.fill();
