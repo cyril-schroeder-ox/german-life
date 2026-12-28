@@ -22,7 +22,7 @@ async function write(top,right,{also=[],why='',strict,first='',text}={}){const F
  let v;try{v=await new Promise((res,rej)=>{askRes={rows:[],write:res,pick(){},next(){},leave:()=>rej(LEFT)}})}catch(e){F.hidden=true;roomForKeys();throw e}
  if(v===null){F.hidden=true;roomForKeys();return null}
  const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];
- if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);await wait(n<2?1500:550);return true}
+ if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);await stay(readTime(B.innerText)+(n<2?900:0));return true}
  F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
 /* Written when it is time for that, otherwise tapped. */
 async function writeOr(k,f,w,tap){if(canWrite(k)&&writes(f)){const r=await w();if(r!==null)return r;enOpen=''}return tap()}

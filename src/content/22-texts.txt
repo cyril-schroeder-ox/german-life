@@ -50,17 +50,17 @@ read teen
 Der Zauberlehrling ist ein Gedicht von Goethe. Der Meister ist nicht da. Sein Schüler macht einen Besen lebendig, der Wasser holt. Aber dann vergisst er das Wort, das den Besen stoppt. Bald steht das ganze Haus unter Wasser. | The Sorcerer's Apprentice is a poem by Goethe. The master is away. His pupil brings a broom to life to fetch water. But then he forgets the word that stops the broom. Soon the whole house is under water.
 ? Wer hat das Gedicht geschrieben? | Who wrote the poem? | Goethe | der Meister | der Schüler
 ? Was holt der Besen? | What does the broom fetch? | Wasser | Brot | ein Buch
-? Was ist das Problem? | What is the problem? | Der Schüler hat das Wort vergessen. | Das Haus brennt. | Der Meister ist krank.
+? Was ist das Problem? | What is the problem? | Der Schüler hat das Wort vergessen. | Der Meister hat das Wort vergessen. | Der Schüler hat den Besen vergessen.
 - Um 1450 hat Johannes Gutenberg in Mainz den Buchdruck erfunden. Vorher musste man jedes Buch mit der Hand schreiben. Danach wurden Bücher billiger, und mehr Menschen lernten lesen. | Around 1450 Johannes Gutenberg invented printing in Mainz. Before that every book had to be written by hand. Afterwards books became cheaper and more people learned to read.
 ? Wo lebte Gutenberg? | Where did Gutenberg live? | in Mainz | in Berlin | in Wien
-? Was war vorher so schwierig? | What was so difficult before? | Man schrieb Bücher mit der Hand. | Niemand hatte Zeit. | Es gab kein Papier.
+? Was war vorher so schwierig? | What was so difficult before? | Man schrieb Bücher mit der Hand. | Man schrieb keine Bücher. | Man schrieb Bücher mit der Maschine.
 read film
 Heute im Kino: Der Schuh des Manitu, eine Komödie von 2001. Beginn: 20 Uhr 15. Der Film ist ab sechs Jahren. Am Dienstag kosten alle Karten nur sechs Euro. | Today at the cinema: Manitou's Shoe, a comedy from 2001. Starts at 8.15 pm. The film is for age six and over. On Tuesdays all tickets cost only six euros.
 ? Wann ist die Karte billig? | When is the ticket cheap? | am Dienstag | am Sonntag | um 20 Uhr
 ? Was für ein Film ist das? | What kind of film is it? | eine Komödie | ein Krimi | ein Horrorfilm
 read uni
 Liebe{lieb} Studierende, die Vorlesung am Donnerstag fällt leider aus, weil ich krank bin. Wir sehen uns nächste Woche. Bitte lesen Sie bis dahin Kapitel drei. Mit freundlichen Grüßen, Prof. Weiß | Dear students, Thursday's lecture is unfortunately cancelled because I am ill. See you next week. Please read chapter three by then. Kind regards, Prof. Weiß
-? Warum gibt es keine Vorlesung? | Why is there no lecture? | Die Professorin ist krank. | Es sind Ferien. | Der Hörsaal ist zu klein.
+? Warum gibt es keine Vorlesung? | Why is there no lecture? | Die Professorin ist krank. | Die Studierenden sind krank. | Die Professorin ist im Urlaub.
 ? Was sollen die Studenten tun? | What should the students do? | Kapitel drei lesen | eine E-Mail schreiben | am Donnerstag kommen
 - WG-Zimmer frei! 14 Quadratmeter, 420 Euro warm, ab ersten April. Wir sind zwei Frauen und ein Mann und kochen gern zusammen. Keine Haustiere. Ruf uns an! | Room in a shared flat! 14 square metres, 420 euros including heating, from the first of April. We are two women and a man and like cooking together. No pets. Call us!
 ? Wie viele Leute wohnen dort schon? | How many people live there already? | drei | zwei | vier
@@ -73,7 +73,7 @@ Berlin ist die Hauptstadt von Deutschland. Von 1961 bis 1989 stand eine Mauer mi
 ? Was sagt man in Hamburg? | What do people say in Hamburg? | Moin | Servus | Grüezi
 ? Wann ist der Fischmarkt? | When is the fish market? | am Sonntagmorgen | am Montagabend | jeden Tag
 - In Wien sitzt man gern stundenlang im Kaffeehaus. Zum Kaffee bekommt man immer ein Glas Wasser. Wer eine Melange bestellt, bekommt einen Kaffee mit viel Milch. | In Vienna people like to sit in the coffee house for hours. You always get a glass of water with your coffee. If you order a Melange, you get a coffee with a lot of milk.
-? Was ist eine Melange? | What is a Melange? | ein Kaffee mit Milch | ein Kuchen | ein Glas Wein
+? Was ist eine Melange? | What is a Melange? | ein Kaffee mit Milch | ein Kaffee mit Schnaps | ein Tee mit Milch
 ? Was bekommt man zum Kaffee? | What do you get with your coffee? | ein Glas Wasser | eine Zeitung | ein Stück Torte
 - In Zürich spricht man Schweizerdeutsch. „Grüezi“ heißt guten Tag, und das Fahrrad ist ein „Velo“. Geschrieben wird auf Hochdeutsch, aber ohne ß. Man bezahlt mit Franken, nicht mit Euro. | In Zurich they speak Swiss German. "Grüezi" means good day, and a bicycle is a "Velo". Writing is in standard German, but without ß. You pay in francs, not in euros.
 ? Was ist ein Velo? | What is a Velo? | ein Fahrrad | ein Brot | ein Zug
@@ -112,7 +112,7 @@ Am Abend des fünften Dezember putzen die Kinder ihre Schuhe und stellen sie vor
 read notes
 Emma soll dreimal am Tag nach dem Essen fünf Tropfen nehmen. Bitte viel trinken und im Bett bleiben. Wenn das Fieber nach drei Tagen nicht weg ist, kommen Sie bitte wieder. | Emma should take five drops three times a day after meals. Please drink a lot and stay in bed. If the temperature has not gone after three days, please come back.
 ? Wann nimmt Emma die Tropfen? | When does Emma take the drops? | nach dem Essen | vor dem Essen | in der Nacht
-? Wann soll sie wiederkommen? | When should she come back? | wenn sie noch Fieber hat | morgen | nie
+? Wann soll sie wiederkommen? | When should she come back? | wenn sie noch Fieber hat | wenn sie kein Fieber hat | wenn sie noch Hunger hat
 read letter
 Liebe{lieb} Eltern, am Freitag macht die Klasse 2b einen Ausflug in den Wald. Bitte geben Sie Ihrem Kind Gummistiefel, eine Regenjacke und ein Pausenbrot mit. Wir sind um 13 Uhr zurück. | Dear parents, on Friday class 2b is going on a trip to the forest. Please give your child wellington boots, a rain jacket and a packed lunch. We will be back at 1 pm.
 ? Wohin fährt die Klasse? | Where is the class going? | in den Wald | in den Zoo | ans Meer
@@ -127,7 +127,7 @@ Wir haben im Wald Steinpilze gefunden! Aber Vorsicht: Der Fliegenpilz ist schön
 ? Wen kann man fragen? | Whom can you ask? | einen Pilzberater | den Förster | die Polizei
 read news
 Am 9. November 1989 öffnete die DDR ihre Grenze. In der Nacht tanzten die Menschen auf der Berliner Mauer. Fremde Leute umarmten sich. Ein Jahr später war Deutschland wieder ein Land. | On 9 November 1989 the GDR opened its border. That night people danced on the Berlin Wall. Strangers hugged each other. A year later Germany was one country again.
-? Was machten die Menschen in der Nacht? | What did the people do that night? | Sie tanzten auf der Mauer. | Sie schliefen. | Sie bauten eine Mauer.
+? Was machten die Menschen in der Nacht? | What did the people do that night? | Sie tanzten auf der Mauer. | Sie schliefen auf der Mauer. | Sie tanzten auf dem Bahnhof.
 ? Wann war Deutschland wieder ein Land? | When was Germany one country again? | ein Jahr später | 1989 | zehn Jahre später
 - Das Wetter für morgen: Im Norden regnet es, und es wird windig. Im Süden scheint die Sonne bei 24 Grad. In den Alpen gibt es am Abend Gewitter. | Tomorrow's weather: in the north it will rain and become windy. In the south the sun will shine at 24 degrees. There will be thunderstorms in the Alps in the evening.
 ? Wo scheint die Sonne? | Where will the sun shine? | im Süden | im Norden | nirgends
@@ -140,7 +140,7 @@ Es war einmal ein kleines Mädchen, das trug immer eine rote Kappe. Es brachte d
 ? Wohin wollten die Tiere? | Where did the animals want to go? | nach Bremen | nach Berlin | nach Hause
 ? Warum liefen die Räuber weg? | Why did the robbers run away? | wegen des Lärms | weil es regnete | wegen der Polizei
 - Hänsel und Gretel gingen durch den dunklen Wald. Sie kamen an ein Haus aus Brot und Kuchen. Da wohnte eine Hexe. Sie sperrte Hänsel ein und wollte ihn essen. Aber Gretel stieß die Hexe in den Ofen, und die Kinder liefen nach Hause. | Hansel and Gretel walked through the dark forest. They came to a house made of bread and cake. A witch lived there. She locked Hansel up and wanted to eat him. But Gretel pushed the witch into the oven, and the children ran home.
-? Woraus war das Haus? | What was the house made of? | aus Brot und Kuchen | aus Holz | aus Eis
+? Woraus war das Haus? | What was the house made of? | aus Brot und Kuchen | aus Holz und Stein | aus Brot und Käse
 ? Wer war am Ende im Ofen? | Who was in the oven in the end? | die Hexe | Hänsel | der Kuchen
 - Eine Müllerstochter sollte Stroh zu Gold machen. Ein kleiner Mann half ihr, aber er wollte dafür ihr erstes Kind. „Nur wenn du meinen Namen weißt, darfst du dein Kind behalten“, sagte er. In der Nacht tanzte er um das Feuer und sang: „Ach, wie gut, dass niemand weiß{wissen}, dass ich Rumpelstilzchen heiß!“ | A miller's daughter was supposed to turn straw into gold. A little man helped her, but in return he wanted her first child. "Only if you know my name may you keep your child," he said. At night he danced around the fire and sang: "Oh, how good that nobody knows that my name is Rumpelstiltskin!"
 ? Wie heißt der kleine Mann? | What is the little man called? | Rumpelstilzchen | Hänsel | Müller
@@ -157,125 +157,125 @@ Am Ostersonntag verstecken die Eltern bunte Eier und Schokolade im Garten. Die K
 chat lena | freundin
 Hey! Was machst du heute? | Hey! What are you doing today?
 = Nichts Besonderes. Und du? | Nothing special. And you?
-x Ich bin 1,70 Meter groß. | I am 1.70 metres tall.
-x Danke, gleichfalls! | Thanks, same to you!
+x Nichts Besonderes. Und tschüss! | Nothing special. And bye!
+x Etwas Besonderes? Wer bist du? | Something special? Who are you?
 Mir ist langweilig. Kommst du vorbei? | I am bored. Are you coming over?
 = Klar, ich bin in einer halben Stunde da! | Sure, I will be there in half an hour!
-x Nein, der Bus ist gelb. | No, the bus is yellow.
-x Gute Besserung! | Get well soon!
+x Klar, ich war vor einer halben Stunde da! | Sure, I was there half an hour ago!
+x Klar, du bist in einer halben Stunde da! | Sure, you will be there in half an hour!
 Super! Bringst du Chips mit? | Great! Will you bring crisps?
 = Mach ich. Bis gleich! | Will do. See you in a moment!
-x Ich habe keine Schwester. | I don't have a sister.
-x Es ist Dienstag. | It is Tuesday.
+x Mach ich nicht. Bis gleich! | I won't. See you in a moment!
+x Mach ich. Bis nächstes Jahr! | Will do. See you next year!
 chat wg | emre
 Wer hat meinen Käse gegessen?! | Who ate my cheese?!
 = Oh, das war ich. Tut mir leid! | Oh, that was me. I'm sorry!
-x Der Käse ist gelb. | The cheese is yellow.
-x Herzlichen Glückwunsch! | Congratulations!
+x Oh, das warst du. Tut mir leid! | Oh, that was you. I'm sorry!
+x Oh, das war ich. Tut mir weh! | Oh, that was me. It hurts!
 Schon wieder! Du bist diese Woche übrigens mit Putzen dran. | Again! By the way, it is your turn to clean this week.
 = Okay, ich putze heute Abend das Bad. | OK, I will clean the bathroom tonight.
-x Ich fahre gern Zug. | I like going by train.
-x Das Bad kostet drei Euro. | The bathroom costs three euros.
+x Okay, ich koche heute Abend die Suppe. | OK, I will cook the soup tonight.
+x Okay, du putzt heute Abend das Bad. | OK, you will clean the bathroom tonight.
 Danke! Und kaufst du mir neuen Käse? | Thanks! And will you buy me new cheese?
 = Versprochen! | Promise!
-x Guten Appetit! | Enjoy your meal!
-x Nein, ich heiße nicht Käse. | No, my name is not Cheese.
+x Verboten! | Forbidden!
+x Verloren! | Lost!
 chat alex | alex
 Hallo, hier ist Alex von der Party! | Hi, this is Alex from the party!
 = Hallo Alex! Schön, dass du schreibst! | Hi Alex! Nice of you to write!
-x Sehr geehrter Herr Alex! | Dear Mr Alex!
-x Ich kenne keine Partys. | I don't know any parties.
+x Hallo Alex! Schade, dass du schreibst! | Hi Alex! A pity that you are writing!
+x Hallo Alex! Schön, dass du schläfst! | Hi Alex! Nice that you are asleep!
 Hast du am Freitag schon etwas vor? | Do you already have plans for Friday?
 = Noch nicht. Was schlägst du vor? | Not yet. What do you suggest?
-x Freitag ist nach Donnerstag. | Friday is after Thursday.
-x Ich war gestern krank. | I was ill yesterday.
+x Noch nicht. Was hast du vergessen? | Not yet. What did you forget?
+x Noch nicht. Wo warst du gestern? | Not yet. Where were you yesterday?
 Wollen wir zusammen essen gehen? Um sieben? | Shall we go out for dinner? At seven?
 = Sehr gern! Ich freue mich. | I'd love to! I'm looking forward to it.
-x Sieben ist eine Zahl. | Seven is a number.
-x Ich esse nie. | I never eat.
+x Sehr gern! Ich ärgere mich. | I'd love to! I'm annoyed.
+x Leider nein! Ich freue mich. | Sorry, no! I'm looking forward to it.
 chat love | alex
 Guten Morgen, mein Schatz! Hast du gut geschlafen? | Good morning, my darling! Did you sleep well?
 = Ja, aber ich habe dich vermisst. | Yes, but I missed you.
-x Ja, das Bett ist aus Holz. | Yes, the bed is made of wood.
-x Um sechzehn Uhr. | At four in the afternoon.
+x Ja, aber ich habe dich vergessen. | Yes, but I forgot you.
+x Nein, aber ich habe gut geschlafen. | No, but I slept well.
 Ich dich auch! Ich hole dich nach der Arbeit ab, ja? | I missed you too! I'll pick you up after work, OK?
 = Das ist lieb von dir! Ich bin um fünf fertig. | That's sweet of you! I finish at five.
-x Die Arbeit ist im Büro. | Work is in the office.
-x Prost! | Cheers!
+x Das ist lieb von dir! Ich war gestern fertig. | That's sweet of you! I finished yesterday.
+x Das ist lieb von dir! Ich habe um fünf Hunger. | That's sweet of you! I'm hungry at five.
 Dann habe ich eine Überraschung für dich … | Then I have a surprise for you …
 = Jetzt bin ich aber neugierig! | Now I'm curious!
-x Ich mag keine Überraschungen, danke. Tschüss für immer. | I don't like surprises, thanks. Goodbye forever.
-x Das Wetter ist morgen gut. | The weather will be good tomorrow.
+x Jetzt bin ich aber satt! | Now I'm full!
+x Jetzt bin ich aber krank! | Now I'm ill!
 chat enkel | paul
 Oma, Opa, seid ihr da? 🙂 | Grandma, Grandpa, are you there? 🙂
 = Ja, mein Schatz! Wie war die Schule? | Yes, darling! How was school?
-x Wir sind im Jahr 1970. | We are in the year 1970.
-x Mit freundlichen Grüßen | Kind regards
+x Ja, mein Schatz! Wie war die Hochzeit? | Yes, darling! How was the wedding?
+x Nein, mein Schatz! Wie war die Schule? | No, darling! How was school?
 Gut! Ich habe eine Eins in Mathe! | Good! I got a one in maths!
 = Wir sind so stolz auf dich! | We are so proud of you!
-x Das tut mir leid, vielleicht nächstes Mal. | I am sorry, maybe next time.
-x Eins ist eine kleine Zahl. | One is a small number.
+x Wir sind so böse auf dich! | We are so angry with you!
+x Ihr seid so stolz auf uns! | You are so proud of us!
 Darf ich am Wochenende bei euch schlafen? | May I sleep at your place at the weekend?
 = Natürlich! Es gibt Pfannkuchen. | Of course! There will be pancakes.
-x Das Bett schläft schon. | The bed is already asleep.
-x Am Wochenende ist Montag. | At the weekend it is Monday.
+x Natürlich nicht! Es gibt Pfannkuchen. | Of course not! There will be pancakes.
+x Natürlich! Es gab Pfannkuchen. | Of course! There were pancakes.
 
 reply coach
 trainer | Wir liegen null zu eins zurück! | We are nil one down!
 = Kein Problem, wir schaffen das! | No problem, we can do it!
-x Null ist meine Lieblingszahl. | Zero is my favourite number.
-x Ich habe schon gegessen. | I have already eaten.
+x Kein Problem, wir vergessen das! | No problem, we will forget it!
+x Kein Problem, wir gewinnen schon! | No problem, we are already winning!
 trainer | Warum kommst du so spät? | Why are you so late?
 = Tut mir leid, der Bus hatte Verspätung. | Sorry, the bus was late.
-x Ja, um vier Uhr. | Yes, at four.
-x Vielen Dank! | Thank you very much!
+x Tut mir leid, der Bus hatte Hunger. | Sorry, the bus was hungry.
+x Tut mir leid, der Bus war pünktlich. | Sorry, the bus was on time.
 trainer | Hast du dir wehgetan? | Did you hurt yourself?
 = Ja, mein Fuß tut weh. | Yes, my foot hurts.
-x Nein, das Tor ist weiß. | No, the goal is white.
-x Bis morgen! | See you tomorrow!
+x Ja, mein Fuß ist gesund. | Yes, my foot is healthy.
+x Nein, mein Fuß tut weh. | No, my foot hurts.
 reply teen
 freund | Ich habe die Prüfung nicht geschafft. | I didn't pass the exam.
 = Oh nein, das tut mir leid! | Oh no, I'm sorry!
-x Herzlichen Glückwunsch! | Congratulations!
-x Guten Appetit! | Enjoy your meal!
+x Oh ja, das freut mich! | Oh yes, I'm pleased!
+x Oh nein, das tut mir gut! | Oh no, that does me good!
 freundin | Ich habe heute Geburtstag! | It's my birthday today!
 = Alles Gute zum Geburtstag! | Happy birthday!
-x Gute Besserung! | Get well soon!
-x Bis gestern! | Until yesterday!
+x Alles Gute zur Hochzeit! | All the best for your wedding!
+x Alles Gute zum Muttertag! | Happy Mother's Day!
 freund | Kommst du mit in die Stadt? | Are you coming into town?
 = Ja, gern! Wann treffen wir uns? | Yes, I'd like to! When shall we meet?
-x Die Stadt ist alt. | The town is old.
-x Ich heiße Stadt. | My name is Town.
+x Ja, gern! Wann haben wir uns getroffen? | Yes, I'd like to! When did we meet?
+x Nein, danke! Wann treffen wir uns? | No, thanks! When shall we meet?
 reply help
 apotheker | Was fehlt Ihnen? | What is wrong with you?
 = Ich habe seit gestern Kopfschmerzen. | I have had a headache since yesterday.
-x Mir fehlen zehn Euro. | I am ten euros short.
-x Danke, nichts mehr. | Thanks, nothing more.
+x Ich habe seit gestern Urlaub. | I have been on holiday since yesterday.
+x Ich hatte früher nie Kopfschmerzen. | I never used to have headaches.
 apotheker | Nehmen Sie schon andere Medikamente? | Are you already taking other medicines?
 = Nein, im Moment nicht. | No, not at the moment.
-x Ja, ein Brötchen, bitte. | Yes, a bread roll, please.
-x Ich nehme den Bus. | I am taking the bus.
+x Ja, im Moment nicht. | Yes, not at the moment.
+x Nein, im Sommer nicht. | No, not in summer.
 apotheker | Haben Sie ein Rezept vom Arzt? | Do you have a prescription from the doctor?
 = Ja, hier bitte. | Yes, here you are.
-x Ja, für Pfannkuchen. | Yes, for pancakes.
-x Der Arzt ist nett. | The doctor is nice.
+x Ja, hier rechts. | Yes, here on the right.
+x Nein, hier bitte. | No, here you are.
 reply doctor
 arzt | Wo tut es weh? | Where does it hurt?
 = Hier, im Rücken. | Here, in my back.
+x Hier, im Regal. | Here, on the shelf.
 x Dort, im Supermarkt. | There, in the supermarket.
-x Um neun Uhr. | At nine.
 arzt | Seit wann haben Sie Schmerzen? | How long have you been in pain?
 = Seit drei Tagen. | For three days.
 x In drei Tagen. | In three days.
-x Drei Euro. | Three euros.
+x Für drei Tage. | For three days, from now.
 arzt | Machen Sie bitte den Mund auf und sagen Sie „Ah“! | Please open your mouth and say "ah"!
 = Ah! | Ah!
 x Oh, vielen Dank! | Oh, thank you very much!
 x Ich möchte zahlen. | I would like to pay.
 arzt | Ich schreibe Sie bis Freitag krank. | I am signing you off sick until Friday.
 = Danke, dann bleibe ich zu Hause. | Thank you, then I will stay at home.
-x Schreiben Sie bitte schöner. | Please write more neatly.
-x Freitag ist mein Hund. | Friday is my dog.
+x Danke, dann gehe ich ins Büro. | Thank you, then I will go to the office.
+x Danke, dann bleiben Sie zu Hause. | Thank you, then you will stay at home.
 reply smalltalk
 kellner | Zusammen oder getrennt? | Together or separately?
 = Getrennt, bitte. | Separately, please.
@@ -283,21 +283,21 @@ x Wir sind seit einem Jahr zusammen. | We have been together for a year.
 x Mit Milch, bitte. | With milk, please.
 kellner | Das macht 18 Euro 50. | That is 18 euros 50.
 = Zwanzig, stimmt so. | Twenty, keep the change.
-x Das macht nichts. | That doesn't matter.
-x Ich bin vierzig. | I am forty.
+x Zwanzig, stimmt nicht. | Twenty, that's not right.
+x Zehn, stimmt so. | Ten, keep the change.
 emre | Und, wie läuft's im neuen Job? | So, how's the new job going?
 = Ganz gut, aber viel Arbeit. | Quite well, but a lot of work.
-x Er läuft nach Hause. | He is walking home.
-x Zu Fuß. | On foot.
+x Ganz gut, aber kein Zucker. | Quite well, but no sugar.
+x Ganz schlecht, aber viel Glück! | Very badly, but good luck!
 reply date
 alex | Du siehst heute toll aus! | You look great today!
 = Danke, du auch! | Thank you, so do you!
-x Ich sehe nichts. | I can't see anything.
-x Ja, die Ampel ist rot. | Yes, the light is red.
+x Danke, ich auch! | Thank you, so do I!
+x Danke, nichts mehr! | Thanks, nothing more!
 alex | Wollen wir uns wiedersehen? | Shall we see each other again?
 = Ja, sehr gern! | Yes, I'd love to!
-x Auf Wiedersehen für immer. | Goodbye forever.
-x Ich trage eine Brille. | I wear glasses.
+x Ja, sehr teuer! | Yes, very expensive!
+x Nein, sehr gern! | No, I'd love to!
 alex | Was machst du gern in deiner Freizeit? | What do you like doing in your free time?
 = Ich lese gern und gehe wandern. | I like reading and I go hiking.
 x Ich habe keine Uhr. | I don't have a watch.
@@ -305,42 +305,42 @@ x Das macht zehn Euro. | That is ten euros.
 reply inlaws
 gisela | Schmeckt es Ihnen nicht? | Don't you like it?
 = Doch, es schmeckt sehr gut! | Yes I do, it tastes very good!
-x Ja, es schmeckt nicht. | Yes, it does not taste good.
-x Nein, danke für die Blumen. | No, thanks for the flowers.
+x Doch, es schmeckt sehr schlecht! | Yes, it tastes very bad!
+x Nein, es schmeckt mir nicht! | No, I don't like it!
 gisela | Möchten Sie noch ein Stück Kuchen? | Would you like another piece of cake?
 = Sehr gern, er ist wirklich lecker. | I'd love to, it is really delicious.
-x Der Kuchen ist mein Stück. | The cake is my piece.
-x Um Gottes willen, nein! | For heaven's sake, no!
+x Sehr gern, er ist wirklich schlecht. | I'd love to, it is really bad.
+x Nein danke, er ist wirklich nett. | No thanks, he is really nice.
 gisela | Wollen wir nicht „du“ sagen? Ich bin die Gisela. | Shouldn't we say "du"? I'm Gisela.
 = Gern! Ich freue mich, Gisela! | I'd like that! I'm pleased, Gisela!
-x Nein, Sie sind Frau Sommer. | No, you are Ms Sommer.
-x Du, Gisela, wie alt bist du? | Hey Gisela, how old are you?
+x Gern! Ich freue mich, Frau Gisela! | I'd like that! I'm pleased, Ms Gisela!
+x Nein! Ich ärgere mich, Gisela! | No! I'm annoyed, Gisela!
 reply kita
 erzieherin | Emma hat heute nicht geschlafen. | Emma didn't have a nap today.
 = Dann geht sie heute früh ins Bett. | Then she will go to bed early tonight.
-x Ich habe gut geschlafen, danke. | I slept well, thanks.
-x Guten Morgen! | Good morning!
+x Dann geht sie heute früh ins Kino. | Then she will go to the cinema early today.
+x Dann geht sie heute spät ins Bett. | Then she will go to bed late tonight.
 erzieherin | Wer holt Emma heute ab? | Who is picking Emma up today?
 = Heute kommt ihre Oma. | Her grandma is coming today.
-x Emma holt den Ball. | Emma is fetching the ball.
-x Sie ist drei Jahre alt. | She is three years old.
+x Gestern kam ihre Oma. | Her grandma came yesterday.
+x Heute kocht ihre Oma. | Her grandma is cooking today.
 erzieherin | Emma braucht noch Hausschuhe. | Emma still needs slippers.
 = Ich bringe morgen welche mit. | I will bring some tomorrow.
-x Unser Haus ist klein. | Our house is small.
-x Schuhe sind teuer. Tschüss! | Shoes are expensive. Bye!
+x Ich ziehe morgen welche an. | I will put some on tomorrow.
+x Ich bringe morgen Kuchen mit. | I will bring cake tomorrow.
 reply paed
 aerztin | Hat Emma etwas gegessen? | Has Emma eaten anything?
 = Nein, seit gestern nichts. | No, nothing since yesterday.
-x Ja, ich habe Hunger. | Yes, I am hungry.
-x Emma ist im Kindergarten. | Emma is at nursery.
+x Nein, seit gestern alles. | No, everything since yesterday.
+x Ja, seit gestern nichts. | Yes, nothing since yesterday.
 aerztin | Wie hoch ist das Fieber? | How high is her temperature?
 = 38,5 Grad. | 38.5 degrees.
-x Zwei Meter hoch. | Two metres high.
-x Es ist Juni. | It is June.
+x 38,5 Euro. | 38.5 euros.
+x 38,5 Meter. | 38.5 metres.
 aerztin | Sie braucht jetzt viel Ruhe. | She needs a lot of rest now.
 = Gut, wir bleiben zu Hause. | Good, we will stay at home.
-x Wir gehen ins Schwimmbad. | We are going to the pool.
-x Ich bin ruhig. | I am calm.
+x Gut, wir gehen ins Schwimmbad. | Good, we will go to the pool.
+x Gut, wir bleiben im Kino. | Good, we will stay at the cinema.
 
 song martin | Laterne, Laterne | Lantern, lantern
 Laterne, Laterne, Sonne, Mond und Sterne! | Lantern, lantern, sun, moon and stars!
@@ -385,14 +385,14 @@ read stairs
 ? Was will Jonas? | What does Jonas want? | sein Fahrrad | ein rotes Auto | eine neue Wohnung
 ? Wo wohnt der Dieb? | Where does the thief live? | im zweiten Stock | im Keller | bei Jonas
 - Liebe Nachbarn! Am Samstag feiern wir ab 20 Uhr Geburtstag. Es kann etwas lauter werden. Kommt doch vorbei und trinkt ein Glas mit uns! Eure WG aus dem dritten Stock | Dear neighbours! On Saturday we are celebrating a birthday from 8 pm. It may get a little louder. Do come by and have a glass with us! Your flat share on the third floor
-? Warum schreibt die WG diesen Zettel? | Why does the flat share write this note? | weil es am Samstag laut wird | weil sie ausziehen | weil jemand krank ist
+? Warum schreibt die WG diesen Zettel? | Why does the flat share write this note? | weil es am Samstag laut wird | weil es am Sonntag laut wird | weil es am Samstag kalt wird
 ? Was sollen die Nachbarn machen? | What should the neighbours do? | mitfeiern | die Polizei rufen | leise sein
 - Wer war das?! Der Papiermüll gehört NICHT in die Biotonne. Wir haben es jetzt schon dreimal gesagt. Beim nächsten Mal liegt der Müll vor Ihrer Tür. Mit freundlichen Grüßen, die Hausgemeinschaft | Who was that?! Paper does NOT go in the organic waste bin. We have said it three times now. Next time the rubbish will be outside your door. Kind regards, the residents
-? Was war falsch? | What was wrong? | Papier in der Biotonne | eine Pizza im Treppenhaus | zu laute Musik
-? Was passiert beim nächsten Mal? | What happens next time? | Der Müll kommt vor die Tür. | Es gibt Kuchen. | Der Vermieter lacht.
+? Was war falsch? | What was wrong? | Papier in der Biotonne | Papier im Treppenhaus | Glas in der Biotonne
+? Was passiert beim nächsten Mal? | What happens next time? | Der Müll kommt vor die Tür. | Der Müll kommt in den Keller. | Das Fahrrad kommt vor die Tür.
 - An den lieben Menschen, der jede Nacht um zwei Uhr Klavier spielt: Sie spielen wirklich schön. Aber ich muss um sechs aufstehen. Geht es auch am Nachmittag? Danke! Frau Wolf, erster Stock | To the dear person who plays the piano at two every night: you really play beautifully. But I have to get up at six. Would the afternoon work too? Thank you! Mrs Wolf, first floor
-? Was stört Frau Wolf? | What bothers Mrs Wolf? | die Musik in der Nacht | der Hund | das Licht im Keller
-? Was schlägt sie vor? | What does she suggest? | am Nachmittag zu spielen | auszuziehen | mehr zu üben
+? Was stört Frau Wolf? | What bothers Mrs Wolf? | die Musik in der Nacht | die Musik am Nachmittag | das Licht in der Nacht
+? Was schlägt sie vor? | What does she suggest? | am Nachmittag zu spielen | am Morgen zu spielen | am Nachmittag zu schlafen
 - Diese Woche ist Familie Kaya mit der Treppe dran. Letzte Woche war niemand dran, und genau so sieht es hier aus. Der Besen steht im Keller. Er beißt nicht. | This week it is the Kaya family's turn to do the stairs. Last week it was nobody's turn, and that is exactly what it looks like here. The broom is in the cellar. It does not bite.
 ? Wer muss diese Woche die Treppe putzen? | Who has to clean the stairs this week? | Familie Kaya | der Hund | niemand
 ? Wo ist der Besen? | Where is the broom? | im Keller | auf dem Balkon | im Supermarkt
@@ -409,74 +409,74 @@ Zu verschenken! | Free to a good home! | 🎁 You may take it | 💶 It is for s
 chat team | emre
 Morgen! Der Kunde möchte das Ergebnis schon am Mittwoch haben. 😱 | Morning! The client wants to have the result by Wednesday. 😱
 = Okay, was müssen wir dafür noch erledigen? | OK, what do we still have to get done for that?
-x Mittwoch kommt nach Dienstag. | Wednesday comes after Tuesday.
-x Der Kunde ist ein Mann. | The client is a man.
+x Okay, was haben wir dafür schon bezahlt? | OK, what have we already paid for that?
+x Okay, wen müssen wir dafür noch anrufen? Den Arzt? | OK, who do we still have to call for that? The doctor?
 Der Praktikant ist krank, und ich bin allein. | The intern is ill, and I am on my own.
 = Ich helfe dir. Welchen Teil soll ich machen? | I'll help you. Which part should I do?
-x Allein ist es am schönsten. | It's nicest alone.
-x Gute Besserung, Emre! | Get well soon, Emre!
+x Ich helfe dir. Welchen Zug soll ich nehmen? | I'll help you. Which train should I take?
+x Ich helfe dir nicht. Welchen Teil soll ich machen? | I won't help you. Which part should I do?
 Danke! Du könntest die Zahlen prüfen. Bis heute Abend? | Thanks! You could check the figures. By tonight?
 = Bis fünf schaffe ich das. Dann ist aber Feierabend! | I can do that by five. But then it's time to go home!
-x Zahlen sind Freunde. | Figures are friends.
-x Ich hätte gern zwei Brötchen. | I would like two rolls.
+x Bis fünf schaffe ich das nicht. Dann ist aber Feierabend! | I can't do that by five. But then it's time to go home!
+x Bis Freitag schaffe ich das. Dann ist aber Feierabend! | I can do that by Friday. But then it's time to go home!
 
 reply interview
 bankerin | Erzählen Sie mir etwas über sich! | Tell me something about yourself!
 = Gern. Ich arbeite seit fünf Jahren in einem Büro und leite gern Projekte. | Gladly. I have worked in an office for five years and like leading projects.
-x Nein, das ist privat. | No, that's private.
-x Ich bin im Mai geboren, an einem Dienstag. | I was born in May, on a Tuesday.
+x Gern. Ich schlafe seit fünf Jahren in einem Büro und esse gern Projekte. | Gladly. I have slept in an office for five years and like eating projects.
+x Gern. Ich arbeite seit fünf Jahren in einem Büro und komme gern zu spät. | Gladly. I have worked in an office for five years and like being late.
 bankerin | Was sind Ihre Stärken? | What are your strengths?
 = Ich bleibe ruhig, auch wenn es stressig wird. | I stay calm, even when it gets stressful.
-x Ich kann vierzehn Stunden schlafen. | I can sleep for fourteen hours.
-x Ihr Büro ist sehr stark. | Your office is very strong.
+x Ich bleibe zu Hause, wenn es stressig wird. | I stay at home when it gets stressful.
+x Ich werde laut, wenn es stressig wird. | I get loud when it gets stressful.
 bankerin | Und was ist Ihre größte Schwäche? | And what is your greatest weakness?
 = Ich sage zu oft Ja. Daran arbeite ich gerade. | I say yes too often. I am working on that at the moment.
-x Schokolade. Und Sie? | Chocolate. And you?
-x Ich habe keine Schwächen. Nur die anderen. | I have no weaknesses. Only the others do.
+x Ich sage immer Nein. Daran arbeite ich nicht. | I always say no. I am not working on that.
+x Ich komme zu oft zu spät. Daran arbeite ich nicht. | I am late too often. I am not working on that.
 bankerin | Wie viel möchten Sie verdienen? | How much would you like to earn?
 = Ich stelle mir 48 000 Euro im Jahr vor. | I have 48,000 euros a year in mind.
-x Alles, was Sie haben. | Everything you have.
-x Ich verdiene Respekt! | I deserve respect!
+x Ich stelle mir 48 Euro im Jahr vor. | I have 48 euros a year in mind.
+x Ich stelle mir 48 000 Euro am Tag vor. | I have 48,000 euros a day in mind.
 bankerin | Haben Sie noch Fragen an uns? | Do you have any questions for us?
 = Ja. Wie sieht ein normaler Tag in Ihrem Team aus? | Yes. What does a normal day in your team look like?
-x Wann ist Feierabend? | When is home time?
-x Nein, tschüss! | No, bye!
+x Ja. Wie sieht ein normaler Hund in Ihrem Team aus? | Yes. What does a normal dog in your team look like?
+x Nein. Wie sah Ihr Urlaub in diesem Jahr aus? | No. What was your holiday like this year?
 
 reply coffee
 emre | Hast du schon gehört? Frau Sommer wird befördert! | Have you heard? Ms Sommer is being promoted!
 = Echt? Das freut mich für sie! | Really? I'm pleased for her!
-x Ja, sie ist im Sommer geboren. | Yes, she was born in summer.
-x Gute Besserung! | Get well soon!
+x Echt? Das tut mir leid für sie! | Really? I'm sorry for her!
+x Echt? Das freut mich nicht! | Really? I'm not pleased!
 becker | Na, wie war Ihr Wochenende? | So, how was your weekend?
 = Schön, danke! Wir waren wandern. Und Ihres? | Nice, thanks! We went hiking. And yours?
-x Es hatte zwei Tage. | It had two days.
-x Mit freundlichen Grüßen | Kind regards
+x Schön, danke! Wir gehen wandern. Und Ihres? | Nice, thanks! We are going hiking. And yours?
+x Schön, danke! Wir waren wandern. Und dein Hund? | Nice, thanks! We went hiking. And your dog?
 bankerin | Wollen wir uns nicht duzen? Ich bin die Julia. | Shall we not say du? I'm Julia.
 = Sehr gern! Dann sage ich ab jetzt Julia. | I'd love to! Then from now on I'll say Julia.
-x Nein, Frau Sommer, das wollen Sie nicht. | No, Ms Sommer, you don't want that.
-x Guten Tag, Frau Julia Sommer! | Good day, Ms Julia Sommer!
+x Sehr gern! Dann sage ich ab jetzt Frau Sommer. | I'd love to! Then from now on I'll say Ms Sommer.
+x Sehr gern! Dann sage ich ab jetzt nichts. | I'd love to! Then from now on I'll say nothing.
 emre | Die Kaffeemaschine ist schon wieder kaputt! | The coffee machine is broken again!
 = Oh nein! Dann gehen wir eben zum Bäcker. | Oh no! Then we'll just go to the bakery.
-x Prima, dann schlafen alle besser. | Great, then everybody will sleep better.
-x Sie hat Urlaub. | She is on holiday.
+x Oh nein! Dann gehen wir eben zum Zahnarzt. | Oh no! Then we'll just go to the dentist.
+x Oh ja! Dann kommt eben der Bäcker. | Oh yes! Then the baker will just come.
 
 read tax
 - Sehr geehrte Damen und Herren, Ihre Steuererklärung für das letzte Jahr fehlt noch. Bitte schicken Sie uns die Formulare und alle Belege bis zum 31. Juli. Wenn Sie mehr Zeit brauchen, schreiben Sie uns bitte vorher. Mit freundlichen Grüßen, Ihr Finanzamt | Dear Sir or Madam, your tax return for last year is still missing. Please send us the forms and all receipts by 31 July. If you need more time, please write to us beforehand. Kind regards, your tax office
 ? Was fehlt dem Finanzamt? | What is the tax office missing? | die Steuererklärung | der Pass | das Gehalt
-? Was macht man, wenn man mehr Zeit braucht? | What do you do if you need more time? | Man schreibt vorher einen Brief. | Man wartet einfach. | Man bezahlt im August.
+? Was macht man, wenn man mehr Zeit braucht? | What do you do if you need more time? | Man schreibt vorher einen Brief. | Man schreibt nachher einen Brief. | Man bezahlt vorher hundert Euro.
 - Ihr Bescheid: Sie haben im letzten Jahr 8 200 Euro Steuern bezahlt. Sie müssen nur 7 350 Euro bezahlen. Wir überweisen Ihnen 850 Euro auf Ihr Konto. | Your notice: last year you paid 8,200 euros in tax. You only have to pay 7,350 euros. We will transfer 850 euros to your account.
 ? Wer bekommt Geld? | Who gets money? | Sie | das Finanzamt | die Bank
 ? Wie viel Geld ist es? | How much money is it? | 850 Euro | 8 200 Euro | 7 350 Euro
 - Liebe Kollegen, wer mit dem Fahrrad zur Arbeit fährt, bekommt genauso viel Geld zurück wie mit dem Auto. Man rechnet nur die Kilometer von der Wohnung zum Büro, nicht den Weg zurück. Eure Julia | Dear colleagues, whoever cycles to work gets back just as much money as by car. You only count the kilometres from home to the office, not the way back. Yours, Julia
-? Wer bekommt mehr zurück? | Who gets more back? | Es ist für alle gleich. | wer mit dem Auto fährt | wer zu Hause bleibt
-? Welchen Weg rechnet man? | Which way do you count? | nur den Weg zum Büro | den Weg hin und zurück | den Weg in den Urlaub
+? Wer bekommt mehr zurück? | Who gets more back? | Alle bekommen genauso viel. | Leute mit Auto bekommen mehr. | Leute mit Fahrrad bekommen mehr.
+? Welchen Weg rechnet man? | Which way do you count? | nur den Weg zum Büro | nur den Weg nach Hause | den Weg hin und zurück
 
 read outing
 - Einladung zum Betriebsausflug! Wir treffen uns am Freitag um neun Uhr am Bahnhof. Bitte bringt gute Schuhe und eine Jacke mit. Das Essen bezahlt die Firma. Wer kein Fleisch isst, sagt bitte Emre Bescheid. | Invitation to the works outing! We are meeting at the station at nine on Friday. Please bring good shoes and a jacket. The company is paying for the food. If you do not eat meat, please tell Emre.
 ? Wo trifft man sich? | Where do they meet? | am Bahnhof | im Büro | am See
 ? Wer bezahlt das Essen? | Who pays for the food? | die Firma | Emre | jeder für sich
 - Der Ausflug war toll! Erst sind wir mit dem Boot gefahren, dann hat es geregnet, und der Chef ist ins Wasser gefallen. Danach haben wir im Restaurant gegessen. Der Chef hat im Bademantel eine Rede gehalten. | The outing was great! First we went by boat, then it rained, and the boss fell into the water. After that we ate at a restaurant. The boss gave a speech in a bathrobe.
-? Was ist dem Chef passiert? | What happened to the boss? | Er ist ins Wasser gefallen. | Er hat den Bus verpasst. | Er hat sein Boot verkauft.
+? Was ist dem Chef passiert? | What happened to the boss? | Er ist ins Wasser gefallen. | Er ist vom Fahrrad gefallen. | Er ist im Wasser geschwommen.
 ? Was hat er beim Essen getragen? | What did he wear during the meal? | einen Bademantel | einen Anzug | einen Helm
 
 signs tax
@@ -489,47 +489,47 @@ Kasse: nur Kartenzahlung | Cash desk: card payment only | 💳 No cash | 💶 Ca
 reply taxi
 taxi | Sind Sie zum ersten Mal hier? | Are you here for the first time?
 = Ja, und die Stadt gefällt mir sehr. | Yes, and I like the city very much.
-x Ja, ich habe zwei Koffer. | Yes, I have two suitcases.
-x Nein, danke, ich bin satt. | No thanks, I'm full.
+x Nein, und die Stadt gefällt mir nicht. | No, and I don't like the city.
+x Ja, und die Suppe schmeckt mir sehr. | Yes, and I like the soup very much.
 taxi | Woher kommen Sie denn? | So where are you from?
 = Ich komme aus Mexiko. | I come from Mexico.
-x Ich komme gleich. | I'm coming in a moment.
-x Ich fahre nach Hause. | I'm going home.
+x Ich fahre nach Mexiko. | I'm going to Mexico.
+x Ich komme gleich nach Hause. | I'm coming home in a moment.
 taxi | Haben Sie Gepäck für den Kofferraum? | Do you have luggage for the boot?
 = Ja, diesen Koffer, bitte. | Yes, this suitcase, please.
-x Ja, ich sitze gern vorne. | Yes, I like sitting in front.
-x Nein, das Wetter ist schlecht. | No, the weather is bad.
+x Ja, diesen Kuchen, bitte. | Yes, this cake, please.
+x Nein, diesen Koffer, bitte. | No, this suitcase, please.
 taxi | Heute ist viel Verkehr, was? | A lot of traffic today, isn't there?
 = Stimmt. Zum Glück habe ich noch Zeit. | True. Luckily I still have time.
-x Nein, ich trinke keinen Kaffee. | No, I don't drink coffee.
-x Das macht zwanzig Euro. | That's twenty euros.
+x Stimmt. Zum Glück habe ich noch Hunger. | True. Luckily I am still hungry.
+x Stimmt nicht. Zum Glück habe ich noch Kaffee. | Not true. Luckily I still have coffee.
 taxi | Ist Ihnen zu warm? Ich kann das Fenster öffnen. | Are you too warm? I can open the window.
 = Ja, das wäre nett. | Yes, that would be nice.
-x Ja, das Fenster kommt aus Berlin. | Yes, the window comes from Berlin.
-x Nein, ich bin zwei Jahre alt. | No, I'm two years old.
+x Ja, das wäre teuer. | Yes, that would be expensive.
+x Nein, das wäre nett. | No, that would be nice.
 taxi | Haben Sie es eilig? | Are you in a hurry?
 = Ja, mein Zug fährt in zwanzig Minuten. | Yes, my train leaves in twenty minutes.
-x Nein, ich habe ein Ei. | No, I have an egg.
-x Ja, ich habe es gegessen. | Yes, I ate it.
+x Ja, mein Zug fährt in zwanzig Tagen. | Yes, my train leaves in twenty days.
+x Nein, mein Zug fährt in zwei Minuten. | No, my train leaves in two minutes.
 taxi | Stört Sie die Musik? | Does the music bother you?
 = Nein, gar nicht. Das Lied ist schön. | No, not at all. It's a lovely song.
-x Ja, ich spiele am Samstag Fußball. | Yes, I play football on Saturday.
-x Nein, ich nehme den Bus. | No, I'm taking the bus.
+x Nein, gar nicht. Das Lied ist zu laut. | No, not at all. The song is too loud.
+x Ja, sehr. Das Lied ist schön. | Yes, very much. It's a lovely song.
 taxi | Sind Sie schon angeschnallt? | Have you got your seat belt on?
 = Moment. Ja, jetzt. | One moment. Yes, now.
-x Ja, ich habe angerufen. | Yes, I phoned.
-x Nein, links, bitte. | No, left, please.
+x Moment. Ja, gestern. | One moment. Yes, yesterday.
+x Moment. Nein, links. | One moment. No, left.
 
 reply taxizahlen
 taxi | Zahlen Sie bar oder mit Karte? | Are you paying cash or by card?
 = Mit Karte, bitte. | By card, please.
-x Mit Zucker, bitte. | With sugar, please.
-x Mit dem Fahrrad, bitte. | By bike, please.
+x Mit Käse, bitte. | With cheese, please.
+x Ohne Karte, bitte. | Without a card, please.
 taxi | Brauchen Sie eine Quittung? | Do you need a receipt?
 = Ja, bitte, für die Arbeit. | Yes, please, for work.
 x Ja, bitte, mit Senf. | Yes, please, with mustard.
-x Nein, ich brauche einen Arzt. | No, I need a doctor.
+x Nein, danke, für die Arbeit. | No thanks, for work.
 taxi | So, da sind wir. Vergessen Sie Ihren Schirm nicht! | Here we are. Don't forget your umbrella!
 = Oh, danke! Einen schönen Tag noch! | Oh, thank you! Have a nice day!
-x Oh, danke! Es regnet drei Euro. | Oh, thank you! It's raining three euros.
-x Guten Appetit! | Enjoy your meal!
+x Oh, danke! Einen schönen Mantel noch! | Oh, thank you! Have a nice coat!
+x Oh, nein! Eine gute Nacht noch! | Oh, no! Have a good night!

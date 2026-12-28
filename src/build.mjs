@@ -42,7 +42,7 @@ for(const [k,P] of Object.entries(C.teile)){if(!DICT[k])problems.push(`parts: no
 for(const k of C.ganz)if(!DICT[k])problems.push(`parts: no entry ${k}`);
 for(const k in DICT)if(DICT[k].v?.[0]&&!C.prefix[DICT[k].v[0]])problems.push(`parts: no meaning for the prefix of ${k}`);
 for(const o of C.schatz){if(!DICT[o.k]?.g)problems.push(`treasure hunt: no noun ${o.k}`);for(const x of o.L)de(x[0],'schatz')}
-for(const o of C.akzent)for(const x of o.L)de(x[1],'akzent');
+for(const o of C.akzent)for(const x of o.L)for(const s of [x[1],...x.slice(4)])de(s,'akzent');
 for(const k of C.saga){if(k.P.length!=7)throw Error(`saga ${k.de}: seven pages expected`);de(k.de,'saga');for(const p of k.P)de(p[1],'saga')}
 for(const d of C.dialog){for(const x of d.L)de(x[0].slice(1),'dialog');for(const q of d.q)for(const x of [q[0],...q.slice(2)])de(x,'dialog')}
 for(const f of C.families)for(const v of f.v)if(!DICT[v]?.v)problems.push('families: no verb '+v);

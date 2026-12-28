@@ -169,7 +169,7 @@ dialog rente | 🩰 | gisela | heinz
 ♂ Ich kann doch gar nicht tanzen! | But I can't dance at all!
 ♀ Deshalb ist es ja ein Kurs für Anfänger. | That is why it is a class for beginners.
 ♂ Na gut, aber nur einmal. | All right, but only once.
-? Kommt der Mann mit? | Is the man coming? | Ja, aber nur einmal. | Nein, er hat keine Zeit. | Ja, jede Woche.
+? Kommt der Mann mit? | Is the man coming? | Ja, aber nur einmal. | Nein, nicht einmal. | Ja, aber nur am Sonntag.
 dialog gross | 📖 | oma | paul
 ♂ Oma, wie war es, als du klein warst? | Grandma, what was it like when you were little?
 ♀ Wir hatten keinen Fernseher. Wir haben immer draußen gespielt. | We had no television. We always played outside.

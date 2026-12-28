@@ -1,7 +1,9 @@
 /* ---------- German on the page ---------- */
 /* Text → tappable words. en is the translation, for screen readers left out and shown by the EN button of talk(). */
-function de(s){return `<span class="de" lang="de">`+parseDe(s).map(x=>{if(!x.word)return esc(x.t);if(!x.w){console.warn('no entry: '+x.t);return esc(x.t)}met(x.w);
- return `<span class="z ${isNew(x.w)?'new':''}" data-w="${esc(x.w)}" data-f="${esc(x.t)}">${esc(x.t)}</span>`}).join('')+'</span>'}
+function de(s){return `<span class="de" lang="de">`+parseDe(s).map(x=>{if(!x.word)return esc(x.t);if(!x.w){console.warn('no entry: '+x.t);return esc(x.t)}const u=!seen(x.w);if(u&&!LEARN.has(x.w))G.seen[x.w]=1;met(x.w);
+ return `<span class="z ${isNew(x.w)?'new':''}" ${u?'data-u':''} data-w="${esc(x.w)}" data-f="${esc(x.t)}">${esc(x.t)}</span>`}).join('')+'</span>'}
+/* The words of these answers that were never seen before; what stands in the question is known by then. A name needs no explanation. */
+function unseenIn(rows){const d=document.createElement('template'),L=new Set;d.innerHTML=rows.map(r=>r[0]+(r[3]||'')).join(' ');for(const e of d.content.querySelectorAll('.de')){if(e.querySelector('[data-w]'))e.querySelectorAll('[data-u]').forEach(z=>L.add(z.dataset.w));else if(!e.parentNode.closest?.('.de'))for(const x of parseDe(e.textContent))if(x.w&&!seen(x.w))L.add(x.w)}return [...L].filter(k=>k[0]!='#'&&mean(k)!=k)}
 /* German shown without counting it as met. */
 const qde=s=>{const q=quiet;quiet=true;try{return de(s)}finally{quiet=q}};
 const plain=s=>`<span class="de" lang="de">${esc(s)}</span>`;

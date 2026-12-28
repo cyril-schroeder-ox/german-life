@@ -1,38 +1,38 @@
-# Where somebody comes from: what they say | the same in standard German | English | what gives it away
+# Where somebody comes from: what they say | the same in standard German | English | what gives it away | three sentences that are close but wrong
 # akzent key | town | longitude latitude
 
 akzent hh | Hamburg | 10 53.55
-Moin! Ich nehm ein Rundstück mit Butter. | Hallo! Ich nehme ein Brötchen mit Butter. | Hello! I'll have a roll with butter. | _Moin_ at any time of day, and _Rundstück_ for a roll: the north, and Hamburg above all.
-Wat mutt, dat mutt. | Was sein muss, muss sein. | What must be done must be done. | _Wat_, _dat_ and _mutt_ are Low German, the old language of the north.
-So ein Schietwetter heute, min Deern! | So ein schlechtes Wetter heute, mein Mädchen! | Such bad weather today, my girl! | _Schietwetter_ and _Deern_ (girl) belong to the coast.
+Moin! Ich nehm ein Rundstück mit Butter. | Hallo! Ich nehme ein Brötchen mit Butter. | Hello! I'll have a roll with butter. | _Moin_ at any time of day, and _Rundstück_ for a roll: the north, and Hamburg above all. | Hallo! Ich nehme einen Kuchen mit Butter. | Tschüss! Ich nehme ein Brötchen mit Butter. | Hallo! Ich nehme ein Brötchen ohne Butter.
+Wat mutt, dat mutt. | Was sein muss, muss sein. | What must be done must be done. | _Wat_, _dat_ and _mutt_ are Low German, the old language of the north. | Was sein kann, kann sein. | Wer gehen muss, muss gehen. | Was sein muss, darf nicht sein.
+So ein Schietwetter heute, min Deern! | So ein schlechtes Wetter heute, mein Mädchen! | Such bad weather today, my girl! | _Schietwetter_ and _Deern_ (girl) belong to the coast. | So ein schönes Wetter heute, mein Mädchen! | So ein schlechtes Wetter heute, mein Junge! | So ein schlechtes Essen heute, mein Mädchen!
 akzent be | Berlin | 13.4 52.5
-Ick hab dit nich jesehen, wa? | Ich habe das nicht gesehen, oder? | I didn't see that, did I? | _Ick_, _dit_ and a _j_ for _g_: Berlin.
-Ick nehm zwee Schrippen. | Ich nehme zwei Brötchen. | I'll take two rolls. | _Schrippe_ is the Berlin roll, and _zwei_ becomes _zwee_.
-Kieke ma, dit is janz jut! | Guck mal, das ist ganz gut! | Look, that is quite good! | _Janz jut_: in Berlin _g_ often sounds like _j_.
+Ick hab dit nich jesehen, wa? | Ich habe das nicht gesehen, oder? | I didn't see that, did I? | _Ick_, _dit_ and a _j_ for _g_: Berlin. | Ich habe dich nicht gesehen, oder? | Ich habe das nicht gegessen, oder? | Du hast das nicht gesehen, oder?
+Ick nehm zwee Schrippen. | Ich nehme zwei Brötchen. | I'll take two rolls. | _Schrippe_ is the Berlin roll, and _zwei_ becomes _zwee_. | Ich nehme drei Brötchen. | Ich nehme zwei Würste. | Ich backe zwei Brötchen.
+Kieke ma, dit is janz jut! | Guck mal, das ist ganz gut! | Look, that is quite good! | _Janz jut_: in Berlin _g_ often sounds like _j_. | Guck mal, das ist ganz neu! | Hör mal, das ist ganz gut! | Guck mal, das ist nicht gut!
 akzent koe | Köln | 6.95 50.95
-Et kütt, wie et kütt. | Es kommt, wie es kommt. | What comes, comes. | _Et_ for _es_ and _kütt_ for _kommt_: a rule of life in Cologne.
-Et hätt noch immer jot jejange. | Es ist noch immer gut gegangen. | It has always turned out well so far. | Another rule of life from Cologne: _jot jejange_ is _gut gegangen_.
-Kölle Alaaf! Drink doch ene met! | Es lebe Köln! Trink doch einen mit! | Long live Cologne! Have a drink with us! | _Alaaf_ is the call of the Cologne carnival.
+Et kütt, wie et kütt. | Es kommt, wie es kommt. | What comes, comes. | _Et_ for _es_ and _kütt_ for _kommt_: a rule of life in Cologne. | Er kommt, wann er kommt. | Es kostet, was es kostet. | Es geht, wie es geht.
+Et hätt noch immer jot jejange. | Es ist noch immer gut gegangen. | It has always turned out well so far. | Another rule of life from Cologne: _jot jejange_ is _gut gegangen_. | Es ist noch nie gut gegangen. | Es ist noch immer kalt gewesen. | Er ist noch immer nicht gegangen.
+Kölle Alaaf! Drink doch ene met! | Es lebe Köln! Trink doch einen mit! | Long live Cologne! Have a drink with us! | _Alaaf_ is the call of the Cologne carnival. | Es lebe Köln! Iss doch einen mit! | Es lebe Berlin! Trink doch einen mit! | Es lebe Köln! Trink doch nicht so viel!
 akzent le | Leipzig | 12.4 51.35
-Nu, das is awer scheene! | Ja, das ist aber schön! | Yes, that is lovely! | _Nu_ means _ja_ in Saxony, and _schön_ sounds like _scheene_.
-Ä Schälchen Heeßen, bidde! | Einen Kaffee, bitte! | A coffee, please! | _Schälchen Heeßer_, a little bowl of something hot, is Saxon for coffee.
-Ei verbibbsch, das gloob ich nich! | Ach du meine Güte, das glaube ich nicht! | Goodness me, I don't believe it! | _Ei verbibbsch_ is the Saxon cry of surprise.
+Nu, das is awer scheene! | Ja, das ist aber schön! | Yes, that is lovely! | _Nu_ means _ja_ in Saxony, and _schön_ sounds like _scheene_. | Nein, das ist aber schön! | Ja, das ist aber teuer! | Ja, das ist nicht schön!
+Ä Schälchen Heeßen, bidde! | Einen Kaffee, bitte! | A coffee, please! | _Schälchen Heeßer_, a little bowl of something hot, is Saxon for coffee. | Einen Tee, bitte! | Einen Kuchen, bitte! | Eine Suppe, bitte!
+Ei verbibbsch, das gloob ich nich! | Ach du meine Güte, das glaube ich nicht! | Goodness me, I don't believe it! | _Ei verbibbsch_ is the Saxon cry of surprise. | Ach du meine Güte, das glaube ich gern! | Ach du meine Güte, das kaufe ich nicht! | Ach du meine Güte, das weiß ich nicht!
 akzent ff | Frankfurt | 8.7 50.1
-Ei Gude, wie? | Hallo, wie geht's? | Hello, how are you? | _Ei Gude_ is how people greet each other in Hesse.
-Mir trinke noch en Äppelwoi. | Wir trinken noch einen Apfelwein. | We'll have another apple wine. | _Äppelwoi_ is the drink of Frankfurt, poured from a blue and grey jug.
+Ei Gude, wie? | Hallo, wie geht's? | Hello, how are you? | _Ei Gude_ is how people greet each other in Hesse. | Hallo, wo wohnst du? | Tschüss, bis morgen! | Hallo, wer ist da?
+Mir trinke noch en Äppelwoi. | Wir trinken noch einen Apfelwein. | We'll have another apple wine. | _Äppelwoi_ is the drink of Frankfurt, poured from a blue and grey jug. | Wir trinken noch einen Kaffee. | Wir trinken keinen Apfelwein. | Wir kaufen noch einen Apfelwein.
 akzent st | Stuttgart | 9.2 48.8
-Schaffe, schaffe, Häusle baue! | Arbeiten, arbeiten, ein Haus bauen! | Work, work, build a house! | _Schaffe_ for working and _-le_ for small things: Swabia.
-I han koi Zeit. | Ich habe keine Zeit. | I have no time. | _I han_ and _koi_ are Swabian. In Zurich it would be _Ich ha kei Ziit_.
-Des isch a netts Häusle, gell? | Das ist ein nettes kleines Haus, oder? | That is a nice little house, isn't it? | The ending _-le_ makes things small: _Häusle_, _Mädle_.
+Schaffe, schaffe, Häusle baue! | Arbeiten, arbeiten, ein Haus bauen! | Work, work, build a house! | _Schaffe_ for working and _-le_ for small things: Swabia. | Arbeiten, arbeiten, ein Auto kaufen! | Schlafen, schlafen, ein Haus bauen! | Arbeiten, arbeiten, ein Haus verkaufen!
+I han koi Zeit. | Ich habe keine Zeit. | I have no time. | _I han_ and _koi_ are Swabian. In Zurich it would be _Ich ha kei Ziit_. | Ich habe keine Lust. | Ich habe viel Zeit. | Ich habe kein Geld.
+Des isch a netts Häusle, gell? | Das ist ein nettes kleines Haus, oder? | That is a nice little house, isn't it? | The ending _-le_ makes things small: _Häusle_, _Mädle_. | Das ist ein nettes kleines Kind, oder? | Das ist ein nettes großes Haus, oder? | Das ist ein altes kleines Haus, oder?
 akzent mu | München | 11.6 48.15
-A Maß und a Brezn, bittschön! | Einen Liter Bier und eine Brezel, bitte! | A litre of beer and a pretzel, please! | _Maß_ and _Brezn_: Bavaria.
-Ja mei, des passt scho. | Ach, das ist schon in Ordnung. | Oh well, it's all right. | _Ja mei_ and _passt scho_ answer nearly everything in Bavaria.
-Mogst a Weißwurscht? | Möchtest du eine Weißwurst? | Would you like a white sausage? | _Mogst_ for _möchtest du_, and Weißwurst for breakfast: Munich.
+A Maß und a Brezn, bittschön! | Einen Liter Bier und eine Brezel, bitte! | A litre of beer and a pretzel, please! | _Maß_ and _Brezn_: Bavaria. | Einen Liter Bier und eine Wurst, bitte! | Einen Liter Milch und eine Brezel, bitte! | Einen Liter Bier und einen Salat, bitte!
+Ja mei, des passt scho. | Ach, das ist schon in Ordnung. | Oh well, it's all right. | _Ja mei_ and _passt scho_ answer nearly everything in Bavaria. | Ach, das ist noch nicht in Ordnung. | Ach, das ist schon sehr teuer. | Ach, das ist schon kaputt.
+Mogst a Weißwurscht? | Möchtest du eine Weißwurst? | Would you like a white sausage? | _Mogst_ for _möchtest du_, and Weißwurst for breakfast: Munich. | Möchtest du eine Brezel? | Brauchst du eine Weißwurst? | Möchtest du einen Weißwein?
 akzent wi | Wien | 16.4 48.2
-Eine Melange, bitte, und einen Topfenstrudel! | Einen Milchkaffee, bitte, und einen Quarkstrudel! | A milky coffee, please, and a curd strudel! | _Melange_ is a Viennese coffee, and _Topfen_ is Austrian for _Quark_.
-Brauchen S' ein Sackerl? | Brauchen Sie eine Tüte? | Do you need a bag? | _Sackerl_: the ending _-erl_ is Austrian.
-Heuer sind die Paradeiser gut. | Dieses Jahr sind die Tomaten gut. | The tomatoes are good this year. | _Paradeiser_ for tomatoes is what people say in and around Vienna.
+Eine Melange, bitte, und einen Topfenstrudel! | Einen Milchkaffee, bitte, und einen Quarkstrudel! | A milky coffee, please, and a curd strudel! | _Melange_ is a Viennese coffee, and _Topfen_ is Austrian for _Quark_. | Einen Milchkaffee, bitte, und einen Apfelstrudel! | Einen Apfelsaft, bitte, und einen Quarkstrudel! | Einen schwarzen Tee, bitte, und einen Quarkstrudel!
+Brauchen S' ein Sackerl? | Brauchen Sie eine Tüte? | Do you need a bag? | _Sackerl_: the ending _-erl_ is Austrian. | Brauchen Sie einen Schirm? | Brauchen Sie eine Quittung? | Haben Sie eine Tüte?
+Heuer sind die Paradeiser gut. | Dieses Jahr sind die Tomaten gut. | The tomatoes are good this year. | _Paradeiser_ for tomatoes is what people say in and around Vienna. | Dieses Jahr sind die Kartoffeln gut. | Heute Abend sind die Tomaten gut. | Dieses Jahr sind die Tomaten teuer.
 akzent zh | Zürich | 8.55 47.4
-Grüezi mitenand! | Guten Tag zusammen! | Good day, everyone! | _Grüezi_ is the greeting of Zurich and the north-east of Switzerland.
-Mir gönd mit em Velo. | Wir fahren mit dem Fahrrad. | We are going by bike. | _Velo_ is the Swiss word for a bicycle.
-Es Gipfeli und en Kafi, bitte! | Ein Croissant und einen Kaffee, bitte! | A croissant and a coffee, please! | _Gipfeli_: the ending _-li_ is Swiss.
+Grüezi mitenand! | Guten Tag zusammen! | Good day, everyone! | _Grüezi_ is the greeting of Zurich and the north-east of Switzerland. | Gute Nacht zusammen! | Auf Wiedersehen zusammen! | Guten Appetit zusammen!
+Mir gönd mit em Velo. | Wir fahren mit dem Fahrrad. | We are going by bike. | _Velo_ is the Swiss word for a bicycle. | Wir fahren mit dem Auto. | Wir fahren mit dem Bus. | Ihr fahrt mit dem Fahrrad.
+Es Gipfeli und en Kafi, bitte! | Ein Croissant und einen Kaffee, bitte! | A croissant and a coffee, please! | _Gipfeli_: the ending _-li_ is Swiss. | Ein Croissant und einen Tee, bitte! | Ein Eis und einen Kaffee, bitte! | Ein Croissant und einen Saft, bitte!

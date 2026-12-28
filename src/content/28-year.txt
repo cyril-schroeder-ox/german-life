@@ -18,7 +18,7 @@ word | die Karte, Karten | card | 💌
 word | der Strauß, Sträuße | bunch of flowers | 💐
 word | das Herz, Herzen | heart | ❤️
 ? Was fehlt auf der Karte? | What is missing on the card? | der Name | das Herz | die Farbe
-? Dein Freund bringt dir Blumen. Was sagst du? | Your friend brings you flowers. What do you say? | Oh, wie schön! Vielen Dank! | Gute Besserung! | Herein!
+? Dein Freund bringt dir Blumen. Was sagst du? | Your friend brings you flowers. What do you say? | Oh, wie schön! Vielen Dank! | Oh, wie schade! Vielen Dank! | Oh, wie schön! Gute Besserung!
 ? Wie viele Rosen soll man schenken? | How many roses should you give? | fünf oder sieben | genau dreizehn | keine
 note | Valentine's Day came to Germany after 1950 and is a day for couples, not for classmates. Flowers come in odd numbers, and you take off the paper before you hand them over. Red roses mean love, so don't bring them to your boss.
 
@@ -28,8 +28,8 @@ word | der Maibaum, Maibäume | maypole | 🎀
 word | das Feuer, Feuer | fire | 🔥
 word | der Wagen, Wagen | wagon, car | 🛒
 word | der Frühling, - | spring | 🌷
-? Warum haben am 1. Mai alle frei? | Why does everybody have the day off on 1 May? | Es ist der Tag der Arbeit. | Es ist zu kalt. | Es ist immer ein Sonntag.
-? Was steht mitten im Dorf? | What stands in the middle of the village? | ein hoher Baum mit bunten Bändern | ein Bett | ein Flugzeug
+? Warum haben am 1. Mai alle frei? | Why does everybody have the day off on 1 May? | Es ist der Tag der Arbeit. | Es ist der Tag der Mütter. | Es ist der erste Tag im Sommer.
+? Was steht mitten im Dorf? | What stands in the middle of the village? | ein hoher Baum mit bunten Bändern | ein kleiner Baum mit bunten Bändern | ein hoher Baum mit roten Äpfeln
 ? Was machen die Leute in der Nacht davor? | What do people do the night before? | Sie tanzen. | Sie putzen das Bad. | Sie schreiben eine Prüfung.
 note | The evening before 1 May people „tanzen in den Mai“ around bonfires, and villages put up a maypole. In the Rhineland a young man sets a birch with ribbons in front of the house of the woman he loves, in leap years it is the other way round. 1 May itself is „Tag der Arbeit“, with trade union marches in the morning and hikes with a hand cart full of drinks in the afternoon.
 
@@ -41,7 +41,7 @@ word | die Blume, Blumen | flower | 🌼
 word | das Gedicht, Gedichte | poem | 📜
 ? Warum sollst du leise sein? | Why should you be quiet? | Mama schläft noch. | Das Baby liest. | Es regnet.
 ? Was macht ihr für Mama? | What are you making for Mum? | Frühstück im Bett | eine Prüfung | einen Schneemann
-? Was sagst du zu Mama? | What do you say to Mum? | Alles Liebe zum Muttertag! | Schönen Feierabend! | Der Nächste, bitte!
+? Was sagst du zu Mama? | What do you say to Mum? | Alles Liebe zum Muttertag! | Alles Gute zum Geburtstag! | Alles Gute für die Prüfung!
 note | Mother's Day is the second Sunday in May. Small children bring a poem or a painted card home from nursery, big ones phone. It is one of the few Sundays on which flower shops may open. Fathers have their own day: Ascension, always a Thursday, when groups of men pull a cart of beer through the countryside.
 
 fest pfingsten | Pfingsten | Pentecost | ⛺ | sieben Wochen nach Ostern | #8fcbe0
@@ -51,7 +51,7 @@ word | der See, Seen | lake | 🏞️
 word | der Ochse, Ochsen | ox | 🐂
 word | der Stau, Staus | traffic jam | 🚗
 ? Wie lange habt ihr frei? | How long do you have off? | drei Tage | drei Stunden | drei Wochen
-? Wo schlaft ihr? | Where do you sleep? | im Zelt am See | im Hotel | im Auto
+? Wo schlaft ihr? | Where do you sleep? | im Zelt am See | im Hotel am See | im Zelt am Meer
 ? Was gibt es an Pfingsten auf der Autobahn? | What is there on the motorway at Pentecost? | einen langen Stau | viel Schnee | gar keine Autos
 note | Pentecost is seven weeks after Easter, and the Monday is a holiday too. Half the country drives off for the long weekend. An old custom in the south leads an ox decorated with flowers to the summer meadow. Someone who is overdressed is still „geschmückt wie ein Pfingstochse“.
 
@@ -72,8 +72,8 @@ word | die Mauer, Mauern | wall | 🧱
 word | die Grenze, Grenzen | border | 🚧
 word | die Fahne, Fahnen | flag | 🇩🇪
 word | das Land, Länder | country | 🗺️
-? Was feiert man an diesem Tag? | What is celebrated on this day? | Ost und West sind wieder ein Land. | Der Sommer ist da. | Die Schule fängt an.
-? Was hat das Land früher geteilt? | What used to divide the country? | eine Grenze mit einer Mauer | ein großer See | der Rhein
+? Was feiert man an diesem Tag? | What is celebrated on this day? | Ost und West sind wieder ein Land. | Ost und West sind zwei Länder. | Nord und Süd sind wieder ein Land.
+? Was hat das Land früher geteilt? | What used to divide the country? | eine Grenze mit einer Mauer | ein Fluss mit einer Brücke | eine Straße mit einer Mauer
 ? Was ist an einem Feiertag geschlossen? | What is closed on a holiday? | die Geschäfte | die Augen | der Himmel
 note | On 3 October 1990 East and West Germany became one country again. The big celebration moves to a different city every year. The Wall fell on 9 November, but that date also carries the memory of the pogrom of 1938, so the quieter day was chosen. It is the only holiday made by a law of the whole country.
 

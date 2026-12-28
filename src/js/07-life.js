@@ -37,26 +37,28 @@ async function intro(k){met(k);sayNow(wordTxt(k));newWord(k);await tell(card(k)+
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const k=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,k);if(unmet(k)){await intro(k);again();continue}
   if(await test(k)){if(!bad.has(k)){credit(k);need('mood',2)}}else{bad.add(k);miss(k);again()}save();hud()}}
 /* Marks the chosen answer; a wrong one is followed by the explanation. */
-async function mark(ok,extra){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');await wait(ok?(showHeard()?1100:450):300);if(!ok&&extra)await tell(extra);return ok}
+async function mark(ok,extra,ms){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');if(ok){showHeard();await(ms==null?stay():stay(ms))}else await wait(400);if(!ok&&extra)await tell(extra);return ok}
 /* Three other values that differ from the first and from each other in what the player sees. */
 const three=(k,pool,key=x=>x,n=3)=>{const seen=new Set([key(k)]);return shuffle(pool).filter(x=>{const v=key(x);if(!v||seen.has(v))return false;seen.add(v);return true}).slice(0,n)};
+/* Wrong answers for a word: from its group, then any word of its kind, always words already seen; only when there are not two of those yet, new ones. */
+const others=(k,pool,key=x=>x,ok=()=>true,n=3)=>{const out=[],has=new Set([key(k)]),add=(L,max)=>{for(const x of shuffle(L)){if(out.length>=max)return;const v=x!=k&&ok(x)&&key(x);if(v&&!has.has(v)){has.add(v);out.push(x)}}};add(pool.filter(seen),n);add(Object.keys(G.sk).filter(x=>DICT[x]&&LEARN.has(x)&&seen(x)&&kindOf(x)==kindOf(k)),n);add(pool,Math.min(2,n));return out};
 const tiles=(L,html)=>L.map(x=>[html(x),x,'tile']);
 const kindOf=k=>DICT[k].g?'n':DICT[k].v?'v':'o';
 /* Distractors: the same group, then the same stage, then any stage word of the same kind. */
 const poolFor=k=>{const S=STAGES[ORDER.find(s=>stageWords(s).includes(k))||G.stage],g=Object.values(S.words).find(g=>g.includes(k))||[],same=x=>x!=k&&kindOf(x)==kindOf(k),a=g.filter(same);return a.length>3?a:[...a,...stageWords(S.k).filter(same)]};
 const askWord=async(k,top,L,html,cls)=>{ANS=k;const a=await ask(top,tiles(shuffle([k,...L]),html),{cls});return mark(a==k,card(k))};
-const wordToPic=(k,pool=poolFor(k),top=line(wordHTML(k)))=>askWord(k,top,three(k,pool.filter(x=>DICT[x].pic),x=>DICT[x].pic),x=>picture(x,'pt'),'pics');
-const picToWord=(k,pool=poolFor(k))=>askWord(k,line(picture(k)),three(k,pool.filter(x=>DICT[x].pic!=DICT[k].pic),x=>x),wordHTML,'pics words');
-const wordToMean=k=>askWord(k,line(wordHTML(k)),three(k,poolFor(k),mean1),x=>esc(mean1(x)),'opts');
+const wordToPic=(k,pool=poolFor(k),top=line(wordHTML(k)))=>askWord(k,top,others(k,pool,x=>DICT[x].pic),x=>picture(x,'pt'),'pics');
+const picToWord=(k,pool=poolFor(k))=>askWord(k,line(picture(k)),others(k,pool,x=>x,x=>DICT[x].pic!=DICT[k].pic&&mean1(x)!=mean1(k)),wordHTML,'pics words');
+const wordToMean=k=>askWord(k,line(wordHTML(k)),others(k,poolFor(k),mean1),x=>esc(mean1(x)),'opts');
 /* The first letter tells it from others with the same meaning. */
 const alike=k=>Object.keys(DICT).filter(x=>x!=k&&mean1(x)==mean1(k));
 const writeWord=(k,top)=>write(top,k,{first:k[0],why:card(k),also:[k,...alike(k)].flatMap(x=>DICT[x].g?[DICT[x].g+' '+x]:DICT[x].ref?['sich '+x]:[]).concat(alike(k))});
-const tapWord=k=>askWord(k,line(esc(mean1(k)),'sm'),three(k,poolFor(k).filter(x=>mean1(x)!=mean1(k)),x=>x),wordHTML,'pics words');
+const tapWord=k=>askWord(k,line(esc(mean1(k)),'sm'),others(k,poolFor(k),x=>x,x=>mean1(x)!=mean1(k)),wordHTML,'pics words');
 const meanToWord=k=>writeOr(k,k.length<16?1:0,()=>writeWord(k,(DICT[k].pic?picture(k,'pic sm mid'):'')+line(esc(mean1(k)),'sm')),()=>tapWord(k));
 /* The example sentence with the word taken out; both parts of a separable verb are taken out. */
 async function gapTest(k){const [s,en]=DICT[k].ex,P=parseDe(s),inIt=new Set(P.map(x=>x.w));let h='';if(k.includes(' '))h=qde(s).replace(new RegExp(k.split(' ').map(x=>`<span[^>]*>${x}</span>`).join(' ')),'<span class="blank"></span>');else h='<span class="de" lang="de">'+P.map(x=>!x.word?esc(x.t):x.w==k?'<span class="blank"></span>':`<span class="z" data-w="${esc(x.w)}" data-f="${esc(x.t)}">${esc(x.t)}</span>`).join('')+'</span>';
  const hits=P.filter(x=>x.w==k);if(hits.length==1&&canWrite(k)&&writes(.8)){const w=hits[0].t,r=await write(`<div class="say"><p>${h}</p>${enBtn(en)}</div>`,w,{first:w[0],text:s,also:[k],why:`<div class="say"><p>${de(s)}</p><span class="ens">${esc(t(en))}</span></div>`+card(k)});if(r!==null)return r;enOpen=''}
- ANS=k;const L=three(k,poolFor(k).filter(x=>!inIt.has(x)&&mean1(x)!=mean1(k)),x=>x),a=await ask(`<div class="say"><p>${h}</p>${enBtn(en)}</div>`,tiles(shuffle([k,...L]),wordHTML),{cls:'pics words'});if(a==k)used(s);return mark(a==k,`<div class="say"><p>${de(s)}</p><span class="ens">${esc(t(en))}</span></div>`+card(k))}
+ ANS=k;const L=others(k,poolFor(k),x=>x,x=>!inIt.has(x)&&mean1(x)!=mean1(k)),a=await ask(`<div class="say"><p>${h}</p>${enBtn(en)}</div>`,tiles(shuffle([k,...L]),wordHTML),{cls:'pics words'});if(a==k)used(s);return mark(a==k,`<div class="say"><p>${de(s)}</p><span class="ens">${esc(t(en))}</span></div>`+card(k))}
 const GEN={der:'der',die:'die',das:'das'};
 const askArticle=async k=>{await teach('gender');ANS=DICT[k].g;const a=await ask(line(`<span class="blank sm"></span> ${soft(k)}`)+picture(k,'pic sm mid'),['der','die','das'].map(x=>[`<span class="g-${x}">${x}</span>`,x,'tile']),{cls:'by3 arts'});return mark(a==ANS,card(k)+ruleFor(k))};
 /* Endings that give the gender away. */
@@ -72,7 +74,7 @@ function wordGame(k){const n=G.sk[k]?.ok||0,e=DICT[k];if(!n)return e.pic?wordToP
 function plan(){if(G.req||!G.seenIntro||paused)return;if(recapDue())return recapScene().then(()=>planSoon());G.req=G.stage=='baby'?babyNext():grownNext();if(G.stage=='baby')sayNow(G.req.de);hud();save()}
 const planSoon=(ms=500)=>setTimeout(plan,ms*PACE);
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req?.k==k){used(G.req.de);G.req=null}hud();planSoon()}
-const wordList=L=>`<div class="wl">${L.map(rowOf).join('')}</div>`;
+const wordList=L=>`<div class="wl">${L.map(k=>rowOf(k)).join('')}</div>`;
 async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.rec.includes(k)),p=prog();art('night');await tell(`<h2>${qde(W('Gute Nacht!'))}</h2><div class="prog"><b>${p.n}</b> ${t('of %1 words read without help',p.all)}<i><u style="width:${p.part*100}%"></u></i></div>${L.length?`<h3>${t('New today')}</h3>${wordList(L)}`:''}`,t('Sleep'));
  Object.assign(G,{newd:[],fresh:0,d:G.d+1,energy:100,food:clamp(G.food,45,100),t:480,todo:null,req:null,wx:Math.random()<.2?'rain':'sun'});save();planSoon()}
 /* The share of a place's games not played yet: errands lead there first. */
