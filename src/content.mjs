@@ -2,12 +2,12 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],satz:{},gast:[],antwort:[],muster:[],wendung:[],text:[],klemme:[],eigen:[],tier:[],bedarf:[],befehl:[],versteck:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],krank:[],heft:[],erklaer:[],klasse:[],satz:{},gast:[],antwort:[],muster:[],wendung:[],text:[],klemme:[],eigen:[],tier:[],bedarf:[],befehl:[],versteck:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
   const need=(a,k)=>a.length<k?fail(`${k} columns expected`):a;
-  const m=/^([a-z]+)(?: ([a-z0-9]+))?(?: \|(.*))?$/.exec(l),[,cmd,key,rest]=m||[],R=rest!=null?cut(rest):[];
+  const m=/^([a-z]+)(?: ([a-z0-9_]+))?(?: \|(.*))?$/.exec(l),[,cmd,key,rest]=m||[],R=rest!=null?cut(rest):[];
   /* section heads */
   if(cmd=='stage'&&key){S={k:key,de:R[0],en:R[1],pic:R[2],lines:{},meals:[],place:{},mile:null,words:{},group:{}};C.stages.push(S);P=null;add=null;continue}
   if(S&&add==null||cmd&&S&&['hello','home','eat','sleep','work','few','recall','meal','place','mile'].includes(cmd)&&(rest!=null)){
@@ -68,6 +68,11 @@ export function readContent(dir){
     if(h=='!'){need(a,2);ch={k:'!',de:c[0],en:c[1],O:[]};O.L.push(ch);return}
     if(h=='-'){need(a,3);ch.O.push({de:c[0],en:c[1],fx:c[2],...(c[3]?{re:c[3],ren:c[4]||fail('English of the reaction')}:{})});return}
     const m=/^(\*|[a-z]+): (.*)$/.exec(a[0]);if(!m)fail('not understood');need(a,2);O.L.push({k:'say',who:m[1],de:m[2],en:a[1],...(a[2]?{fx:a[2]}:{})})};continue}
+  /* The doctor's and the teacher's work, 48-beruf.txt. */
+  if(l.startsWith('krankheit ')){const [n,en,m,z,h]=need(cut(l.slice(10)),5),O={w:wordKey(n),de:n,en,m,n:+z,h,a:{}};C.krank.push(O);add=a=>{need(a,3);O.a[a[0]]=a.slice(1)};continue}
+  if(l=='heft'){add=a=>{const m=/\[(.+)>(.+)\]/.exec(a[0]);need(a,2);C.heft.push({s:a[0].replace(/\[(.+)>(.+)\]/,'$2'),bad:m?m[1]:'',i:m?a[0].slice(0,m.index).split(' ').length-1:-1,en:a[1],why:a[2]||''})};continue}
+  if(l=='erklaer'){add=a=>C.erklaer.push(need(a,3));continue}
+  if(l=='klasse'){add=a=>C.klasse.push(need(a,6));continue}
   if(l=='umgang'){add=a=>C.umgang.push(need(a,6));continue}
   if(l=='flohmarkt'){add=a=>{need(a,11);C.flohmarkt.push({w:wordKey(a[0]),pic:a[1],eur:+a[2],de:a[3],en:a[4],a:[a.slice(5,7),a.slice(7,9),a.slice(9,11)]})};continue}
   if(l=='cv'){add=a=>C.cv.push(need(a,3));continue}

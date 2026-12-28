@@ -290,7 +290,7 @@ Emre | a name
 Demir | a surname
 Gisela | a name
 Helga | a name
-Ben | a name
+Ben | a name | Bens
 Tim | a name
 Peter | a name
 Bello | a typical name for a dog
@@ -1121,7 +1121,7 @@ persönlich | personal
 die Daten, pl | data, details
 das Hobby, Hobbys | hobby
 Heinz | Heinz (name)
-Mia | Mia (name)
+Mia | a name | Mias
 das Klopapier, - | toilet paper
 das Dach, Dächer | roof
 der Stein, Steine | stone
@@ -1357,7 +1357,7 @@ Karl | a name | Karls
 Rosa | a name | Rosas
 Grete | a name, short for Margarete
 Margarete | a name
-Mia | a name
+Mia | a name | Mias
 Frieda | a name
 Willi | a name
 Krümel | the name of the cat; crumb

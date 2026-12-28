@@ -1,0 +1,713 @@
+# Work: days of work experience as a teenager (probe_…), then the doctor (arzt…) and the teacher (schule…), each with a visit in retirement (besuch_…).
+# The format stands in 41-cafe.txt. mag+2 is how much the player liked a profession.
+
+satz probe | Heute hast du Schnuppertag. Komm kurz nach Hause, ich habe dir etwas eingepackt! | Today is your taster day at work. Come home for a moment, I've packed you something!
+satz probe | Heute darfst du in einen neuen Beruf hineinschauen. Komm vorher kurz nach Hause! | Today you may have a look at a new profession. Come home for a moment first!
+satz richtung | Weißt du schon, in welche Richtung du gehen willst? Komm heim, dann reden wir. | Do you know yet which direction you want to go in? Come home and we'll talk.
+satz richtung_frage | Du hast in viele Berufe hineingeschaut. Was willst du nun lernen? | You have had a look at many professions. What do you want to study now?
+satz richtung_gut | Eine gute Wahl! Und wenn es doch nicht passt, änderst du es wieder. | A good choice! And if it doesn't suit you after all, you'll change it again.
+satz wahl_arzt | in einer Arztpraxis arbeiten | work in a doctor's practice
+satz wahl_arzt | zuhören, untersuchen, helfen | listening, examining, helping
+satz wahl_arzt | Doktor Hoffmann sucht jemanden für seine Praxis. Er freut sich auf dich. | Doctor Hoffmann is looking for somebody for his practice. He's looking forward to you.
+satz wahl_schule | Kinder unterrichten | teach children
+satz wahl_schule | Unterricht, Hefte, Eltern, Ausflüge | lessons, exercise books, parents, outings
+satz wahl_schule | Weißt du, wer jetzt die Lindenschule leitet? Frau Schneider, deine alte Lehrerin! | Do you know who runs the Linden School now? Frau Schneider, your old teacher!
+satz auf_arzt | In der Praxis warten Patienten auf dich. | There are patients waiting for you at the practice.
+satz auf_schule | In der Schule wartet die 3b auf dich. | Class 3b is waiting for you at school.
+satz besuch | Komm schnell nach Hause, du hast Besuch von früher! | Come home quickly, you have visitors from the old days!
+
+folge probe_arzt | 🩺 | Ein Tag in der Arztpraxis | A day at the doctor's
+bild room 🩺 💊 | arzt
+arzt: Willkommen! Zuerst waschen wir uns die Hände. Und dann hören wir zu. | Welcome! First we wash our hands. And then we listen.
+arzt: Die meisten Leute erzählen mir selbst, was ihnen fehlt. Ich muss nur gut fragen. | Most people tell me themselves what is wrong with them. I only have to ask well.
+? Was ist für Doktor Hoffmann am wichtigsten? | What matters most to Doctor Hoffmann? | gut zuhören | gut schreiben | schnell reden
+bild room 🧸 🤒 | emma
+emma: Ich will keine Spritze! Ich bin gar nicht krank! | I don't want an injection! I'm not ill at all!
+? Was sagst du zu dem Kind? | What do you say to the child? | Keine Spritze, ich schaue nur in deinen Mund. | Eine Spritze, dann schaue ich in deinen Mund. | Keine Angst, ich schaue nur in deine Tasche.
+emma: Aaah … War das alles? Das hat ja gar nicht wehgetan! | Aaah … Was that all? That didn't hurt at all!
+! Möchtest du später in einer Praxis arbeiten? | Would you like to work in a practice one day?
+- Ja, ich möchte Menschen helfen. | Yes, I want to help people. | mag+2 | Dann lern fleißig. Ich warte auf dich! | Then study hard. I'll be waiting for you!
+- Vielleicht. Ich weiß es noch nicht. | Maybe. I don't know yet. | mag+1 | Lass dir Zeit. | Take your time.
+- Nein, ich kann kein Blut sehen. | No, I can't stand the sight of blood. | mag-1 | Das geht vielen so. | Many people feel like that.
+
+folge probe_schule | 🍎 | Ein Tag in der Grundschule | A day at primary school
+bild room 🍎 📐 | lehrerin
+lehrerin: Schön, dass du da bist! Heute hilfst du mir in der ersten Klasse. | Nice that you're here! Today you're helping me in the first year.
+*: Im Klassenzimmer sind fünfundzwanzig Kinder, und alle reden gleichzeitig. | There are twenty-five children in the classroom, and all of them are talking at once.
+? Was machst du zuerst? | What do you do first? | Ich warte, bis alle leise sind. | Ich warte, bis alle laut sind. | Ich gehe, bis alle leise sind.
+bild room 🍎 📐 | paul
+paul: Warum sind drei Äpfel und zwei Äpfel fünf Äpfel? | Why are three apples and two apples five apples?
+? Wie erklärst du es ihm? | How do you explain it to him? | Wir zählen die Äpfel zusammen. | Wir zahlen die Äpfel zusammen. | Wir essen die Äpfel zusammen.
+paul: Eins, zwei, drei, vier, fünf! Ach so! | One, two, three, four, five! Oh, I see!
+! Möchtest du später Kinder unterrichten? | Would you like to teach children one day?
+- Ja! „Ach so!“ ist das schönste Wort der Welt. | Yes! "Oh, I see!" are the nicest words in the world. | mag+2
+- Manchmal ja, manchmal nein. | Sometimes yes, sometimes no. | mag+1
+- Nein, das ist mir zu laut. | No, that's too loud for me. | mag-1
+
+folge probe_cafe | ☕ | Ein Tag im Café | A day in a café
+bild room ☕ 🍰 | wirt
+wirt: Heute ist viel los. Kannst du die Bestellungen aufnehmen? | It's busy today. Can you take the orders?
+> Tisch 2: ein Tee mit Zitrone, ein Stück Apfelkuchen | Table 2: a tea with lemon, a piece of apple cake
+> Tisch 5: zwei Kaffee ohne Zucker | Table 5: two coffees without sugar
+? Was möchte Tisch fünf? | What would table five like? | zwei Kaffee ohne Zucker | zwei Kaffee mit Zucker | einen Kaffee ohne Zucker
+*: Ein Gast steht auf. Er sieht nicht glücklich aus. | A customer gets up. He doesn't look happy.
+? „Ich warte schon seit zwanzig Minuten!“ Was sagst du? | "I've been waiting for twenty minutes!" What do you say? | Entschuldigung, ich bringe es sofort. | Entschuldigung, ich bringe es morgen. | Entschuldigung, ich trinke es sofort.
+wirt: Gut gemacht! Hier, zwanzig Euro und ein Stück Kuchen für dich. | Well done! Here, twenty euros and a piece of cake for you.
+! Möchtest du später ein eigenes Café haben? | Would you like to have a café of your own one day?
+- Ja, den Namen weiß ich schon! | Yes, I already know its name! | mag+2 | Dann komme ich zu dir zum Frühstück. | Then I'll come to yours for breakfast.
+- Vielleicht, aber das ist viel Arbeit. | Maybe, but that's a lot of work. | mag+1 | Stimmt. Aber es wird nie langweilig. | True. But it never gets boring.
+- Nein, ich bin lieber Gast. | No, I'd rather be a guest. | mag-1 | Gäste brauchen wir auch! | We need guests, too!
+
+folge probe_zeitung | 📰 | Ein Tag bei der Zeitung | A day at the newspaper
+bild room 📰 📷 | wolf
+wolf: Die Schulkatze ist weg! Frag die Leute und schreib eine kurze Nachricht für uns. | The school cat is gone! Ask people and write a short news item for us.
+bild room 🐟 🐈 | koch
+koch: Die Katze? Gestern Mittag hat sie hier noch Fisch gefressen. Dann kam der Regen. | The cat? She was still eating fish here at noon yesterday. Then the rain came.
+? Wann hat der Koch die Katze zuletzt gesehen? | When did the cook last see the cat? | gestern Mittag | heute Mittag | gestern Abend
+bild room 🚪 🌧️ | lehrerin
+lehrerin: Als es geregnet hat, habe ich die Kellertür zugemacht. | When it was raining, I shut the cellar door.
+? Wo ist die Katze wohl? | Where is the cat, probably? | im Keller | im Garten | in der Küche
+*: Du machst die Kellertür auf. Die Katze liegt in einer alten Kiste, und neben ihr liegen vier kleine Katzen. | You open the cellar door. The cat is lying in an old box, and beside her there are four kittens.
+wolf: Das kommt auf die erste Seite! | That goes on the front page!
+! Möchtest du später für eine Zeitung schreiben? | Would you like to write for a newspaper one day?
+- Ja, ich stelle gern Fragen. | Yes, I like asking questions. | mag+2 | Das habe ich gemerkt! | I've noticed!
+- Ja, wenn es immer kleine Katzen gibt. | Yes, if there are always kittens. | mag+1 | Das kann ich nicht versprechen. | I can't promise that.
+- Nein, ich schreibe nicht so gern. | No, I don't like writing that much. | mag-1 | Dann mach du die Fotos! | Then you take the photos!
+
+folge probe_bau | 📐 | Ein Tag im Architekturbüro | A day at the architects' office
+bild room 📐 🏗️ | prof
+prof: Hier entsteht eine neue Bücherei. Schau dir den Plan an. Fehlt da etwas? | A new library is being built here. Look at the plan. Is anything missing?
+> Erdgeschoss: Eingang, vier Tische, drei Regale | Ground floor: entrance, four tables, three shelves
+> Erster Stock: sechs Regale, zwei Tische, Toiletten | First floor: six shelves, two tables, toilets
+? Was fehlt auf dem Plan? | What is missing on the plan? | die Treppe | der Eingang | die Toiletten
+prof: Richtig! Ohne Treppe kommt niemand nach oben. Und wer im Rollstuhl sitzt? | Right! Without stairs nobody gets upstairs. And what about people in wheelchairs?
+? Was braucht das Haus noch? | What else does the building need? | einen Aufzug | einen Ausflug | eine zweite Treppe
+! Möchtest du später Häuser planen? | Would you like to design buildings one day?
+- Ja, ich plane das höchste Haus der Welt! | Yes, I'll design the tallest building in the world! | mag+2 | Fang mit einem an, in dem man gern wohnt. | Start with one that people like living in.
+- Vielleicht, ich zeichne gern. | Maybe, I like drawing. | mag+1 | Dann zeichne jeden Tag ein bisschen. | Then draw a little every day.
+- Nein, das ist mir zu viel Mathe. | No, that's too much maths for me. | mag-1 | Ja, rechnen muss man schon. | Yes, you do have to do sums.
+
+folge probe_buero | 📎 | Ein Tag in Papas Büro | A day at Dad's office
+bild room 📎 🖨️ | papa
+papa: Heute bist du mein Kollege. Kopier das bitte dreimal: einmal für Frau Wolf, zweimal für mich. | Today you're my colleague. Please copy this three times: once for Ms Wolf, twice for me.
+? Wie viele Kopien bekommt Papa? | How many copies does Dad get? | zwei | drei | eine
+bild room 📎 ☎️ | becker
+becker: Guten Tag, Becker hier. Sag deinem Vater bitte, dass ich schon um drei komme und nicht erst um vier. | Hello, Becker speaking. Please tell your father that I'm coming at three already and not at four.
+? Was sagst du zu Papa? | What do you tell Dad? | Herr Becker kommt eine Stunde früher. | Herr Becker kommt eine Stunde später. | Herr Becker kommt eine Woche früher.
+bild room 📎 🖨️ | papa
+papa: Um drei? Das ist ja in zehn Minuten! Danke, das war wichtig. | At three? That's in ten minutes! Thanks, that was important.
+! Möchtest du später in einem Büro arbeiten? | Would you like to work in an office one day?
+- Ja, ich organisiere gern. | Yes, I like organising. | mag+2 | Dann bekommst du irgendwann meinen Schreibtisch. | Then you'll get my desk one day.
+- Ja, wenn die Kollegen nett sind. | Yes, if the colleagues are nice. | mag+1 | Das ist wirklich das Wichtigste. | That really is the most important thing.
+- Nein, ich will nicht den ganzen Tag sitzen. | No, I don't want to sit all day. | mag-1 | Das habe ich früher auch gesagt. | I used to say that, too.
+
+folge arzt1 | 🏥 | Der weiße Kittel | The white coat
+bild room 🏥 📋 | arzt
+arzt: Da bist du ja wieder! Damals warst du einen Tag hier, jetzt hoffentlich länger. | There you are again! Back then you were here for a day, now for longer, I hope.
+arzt: Merk dir drei Dinge: erst fragen, dann untersuchen, und ganz am Ende ein Rezept schreiben. | Remember three things: first ask, then examine, and only at the very end write a prescription.
+? Was kommt zuletzt? | What comes last? | das Rezept | die Frage | die Untersuchung
+= patient 2
+bild room 🏥 ☕ | meryem
+meryem: Hallo, ich bin Meryem. Ohne mich findest du hier nicht einmal den Kaffee. Willst du eine Tasse? | Hi, I'm Meryem. Without me you won't even find the coffee here. Would you like a cup?
+! Was antwortest du? | What do you answer?
+- Sehr gern! Und danke für deine Hilfe. | I'd love one! And thank you for your help. | meryem+2 ruf+3 | Endlich jemand, der Danke sagt! | At last somebody who says thank you!
+- Danke, ich habe selbst Tee dabei. | Thanks, I've brought tea myself. | meryem+1 | Tee? Na, das wird sich ändern. | Tea? Well, that will change.
+bild room 🏥 📋 | arzt
+arzt: Für den ersten Tag war das sehr ordentlich. Morgen kommt ein schwieriger Fall. | For a first day that was very decent. A difficult case is coming tomorrow.
+
+folge arzt2 | 🎒 | Mias Bauchweh | Mia's tummy ache
+bild room 🎒 🏥 | miamama
+miamama: Meine Tochter hat jeden Morgen Bauchschmerzen. Wir haben schon drei Medikamente probiert, und keins hat geholfen. | My daughter has a stomach ache every morning. We've tried three medicines already, and none of them helped.
+bild room 🎒 🏥 | mia
+mia: Jetzt … ist es schon ein bisschen besser. | Now … it's a little better already.
+> Montag: morgens Schmerzen, mittags keine | Monday: pain in the morning, none at noon
+> Mittwoch: morgens Schmerzen, mittags keine | Wednesday: pain in the morning, none at noon
+> Freitag: morgens starke Schmerzen, Mathearbeit | Friday: severe pain in the morning, maths test
+> Samstag und Sonntag: keine Schmerzen | Saturday and Sunday: no pain
+? Was fällt dir auf? | What do you notice? | Ohne Schule tut nichts weh. | Ohne Schule tut alles weh. | Ohne Medikamente tut alles weh.
+! Mit wem möchtest du zuerst sprechen? | Who do you want to talk to first?
+- mit Mia allein | with Mia alone | allein mia+2 | Gut, ich warte draußen. | All right, I'll wait outside.
+- noch einmal mit der Mutter | with her mother once more | mia+1 | Ich weiß nur, dass sie nicht mehr gern in die Schule geht. | I only know that she no longer likes going to school.
+( allein
+bild room 🎒 🧸 | mia
+mia: Du sagst es nicht weiter, oder? In meiner Klasse lachen sie, weil ich so langsam spreche. | You won't tell anybody, will you? They laugh in my class because I speak so slowly.
+? Was antwortest du? | What do you answer? | Wenn du willst, sagen wir es deiner Mama zusammen. | Wenn du nicht willst, sage ich es deiner Mama allein. | Wenn du willst, sagen wir es deiner Klasse zusammen.
+mia: Zusammen … Ja. Zusammen geht es. | Together … Yes. Together I can do it.
+)
+( !allein
+*: Alle Werte sind normal. Mia schaut dich an, als ob sie etwas sagen wollte. Aber sie schweigt. | All the results are normal. Mia looks at you as if she wanted to say something. But she stays silent.
+)
+bild room 🏥 📋 | arzt
+arzt: Manchmal tut der Bauch weh, weil das Herz traurig ist. Das steht in keinem Buch. | Sometimes the tummy hurts because the heart is sad. You won't find that in any book.
+
+folge arzt3 | 🌙 | Der Nachtdienst | The night shift
+bild room 🌙 🏥 | meryem
+meryem: Heute Nacht sind nur wir zwei da. Und draußen regnet es, als ob die Welt untergeht. | There are only the two of us tonight. And outside it's raining as if the world were ending.
+= patient 2 nacht
+*: Um zwei Uhr nachts läuft ein Mann herein. Seine Jacke ist ganz nass. | At two in the morning a man runs in. His jacket is soaking wet.
+bild room 🌙 🚗 | vater
+vater: Schnell, bitte! Meine Frau bekommt ein Kind, und unser Auto ist kaputt! Es steht fünfhundert Meter von hier! | Quick, please! My wife is having a baby, and our car has broken down! It's five hundred metres from here!
+? Was machst du zuerst? | What do you do first? | Ich nehme die Tasche und laufe mit. | Ich nehme die Tasche und warte hier. | Ich nehme die Tasche und gehe nach Hause.
+? „Mir ist kalt, und ich habe Angst“, sagt die Frau. Was sagst du? | "I'm cold and I'm scared," says the woman. What do you say? | Wir sind da. Atmen Sie ganz ruhig. | Wir sind weg. Atmen Sie ganz ruhig. | Wir sind da. Atmen Sie ganz schnell.
+*: Um zehn nach drei hört der Regen auf. Aus dem Auto hört man ein Baby schreien. | At ten past three the rain stops. A baby can be heard crying from the car.
+vater: Ein Mädchen! Wie heißen Sie? Wir möchten sie nach Ihnen nennen! | A girl! What's your name? We'd like to name her after you!
+! Was schlägst du vor? | What do you suggest?
+- Nennen Sie sie Luna, wegen der Nacht. | Call her Luna, because of the night. | luna ruf+5 | Luna! Der Name passt wirklich. | Luna! That name really fits.
+- Bedanken Sie sich lieber bei Meryem! | Better thank Meryem! | babymeryem meryem+3 ruf+3 | Dann heißt sie Meryem! | Then her name is Meryem!
+
+folge arzt4 | ⚠️ | Ein Fehler | A mistake
+bild room ⚠️ 💊 | meryem
+meryem: Herr Lorenz von heute Morgen ist wieder da. Sein Gesicht ist ganz rot. | Mr Lorenz from this morning is back. His face is all red.
+> Name: Jürgen Lorenz, 46 Jahre | Name: Jürgen Lorenz, aged 46
+> Beschwerden: Fieber, Halsschmerzen | Complaints: fever, sore throat
+> Allergien: Penizillin | Allergies: penicillin
+> Verschrieben: Penizillin, dreimal täglich | Prescribed: penicillin, three times a day
+? Was ist falsch gelaufen? | What went wrong? | Er verträgt dieses Medikament nicht. | Er verträgt dieses Medikament gut. | Er kennt dieses Medikament nicht.
+*: Du hast das Rezept selbst geschrieben. Die dritte Zeile hast du nicht gelesen. | You wrote the prescription yourself. You didn't read the third line.
+? Was machst du sofort? | What do you do at once? | Er darf das Medikament nicht mehr nehmen. | Er muss das Medikament noch einmal nehmen. | Er darf das Medikament nicht mehr sehen.
+bild room ⚠️ 🏥 | lorenz
+lorenz: Was ist nur mit mir los? Heute Morgen war es nicht so schlimm. | What on earth is wrong with me? It wasn't this bad this morning.
+! Was sagst du ihm? | What do you tell him?
+- Das war mein Fehler. Es tut mir sehr leid. | That was my mistake. I'm very sorry. | ehrlich ruf+8 | Danke, dass Sie es mir sagen. Beim nächsten Mal passen Sie besser auf, ja? | Thank you for telling me. You'll be more careful next time, won't you?
+- Vielleicht haben Sie etwas Falsches gegessen. | Perhaps you ate something wrong. | gelogen ruf-10 | Aber ich habe heute noch gar nichts gegessen! | But I haven't eaten anything today!
+bild room ⚠️ 🏥 | arzt
+( ehrlich
+arzt: Ich habe davon gehört. Ein Rezept schreibt man schnell. „Es war mein Fehler“ zu sagen, dauert manchmal ein ganzes Leben. | I heard about it. A prescription is quickly written. Saying "it was my mistake" sometimes takes a whole life.
+)
+( gelogen
+arzt: Ich habe die Akte gelesen. Morgen rufst du ihn an und sagst ihm die Wahrheit. Auch das gehört zum Beruf. | I've read the file. Tomorrow you'll call him and tell him the truth. That's part of the job, too.
+)
+? Was fragst du ab jetzt immer vor dem Rezept? | What will you always ask before a prescription from now on? | Vertragen Sie alle Medikamente? | Bezahlen Sie alle Medikamente? | Verstehen Sie alle Medikamente?
+
+folge arzt5 | 🌊 | Post von der Insel | Mail from the island
+bild room 🌊 ✉️ | arzt
+arzt: Auf einer kleinen Insel in der Nordsee gibt es seit drei Jahren keinen Arzt mehr. Lies mal diesen Brief! | On a small island in the North Sea there hasn't been a doctor for three years. Have a look at this letter!
+> Liebe Praxis, auf unserer Insel wohnen achtzig Leute. Die meisten sind alt, und ein paar sind so wie ich noch Kinder. | Dear practice, eighty people live on our island. Most of them are old, and a few are still children like me.
+> Das Schiff fährt nur einmal am Tag. Wenn Sturm ist, fährt es gar nicht. | The boat only goes once a day. When there's a storm, it doesn't go at all.
+> Im letzten Winter war mein Opa krank, und der Hubschrauber konnte nicht landen. Zum Glück geht es ihm wieder gut. | Last winter my grandpa was ill, and the helicopter couldn't land. Luckily he's well again.
+> Wir können nicht viel bezahlen, aber es gibt Fisch und Kuchen. Bitte kommen Sie! Fiete, zwölf Jahre | We can't pay much, but there's fish and cake. Please come! Fiete, aged twelve
+? Warum brauchen sie einen Arzt? | Why do they need a doctor? | Bei Sturm kommt niemand auf die Insel. | Bei Sonne kommt niemand auf die Insel. | Bei Sturm kommen alle auf die Insel.
+*: Zwei Tage später stehst du mit Meryem auf dem Schiff. Es riecht nach Salz. | Two days later you're standing on the boat with Meryem. It smells of salt.
+= patient 2 insel
+bild room 🌊 🐟 | fiete
+fiete: Hier, ein Fisch für dich! Wenn ich groß bin, werde ich auch Arzt. Aber hier, auf der Insel. | Here, a fish for you! When I grow up, I'll be a doctor, too. But here, on the island.
+! Was gibst du ihm? | What do you give him?
+- mein altes Stethoskop | my old stethoscope | fiete+3 geschenk | Echt? Damit höre ich jeden Abend Opas Herz ab! | Really? I'll listen to Grandpa's heart with it every evening!
+- meine Adresse | my address | fiete+2 briefe | Dann schreibe ich dir jeden Monat! | Then I'll write to you every month!
+
+folge arzt6 | 🩻 | Der kranke Doktor | The sick doctor
+bild room 🩻 🏥 | meryem
+meryem: Hast du Doktor Hoffmann gesehen? Er hat zwei Namen vergessen, und seine Hände zittern. | Have you seen Doctor Hoffmann? He's forgotten two names, and his hands are shaking.
+bild room 🩻 🏥 | arzt
+arzt: Mir geht es gut, ich habe nur schlecht geschlafen. Geh ruhig wieder an die Arbeit. | I'm fine, I just slept badly. Do go back to work.
+! Was tust du? | What do you do?
+- Erst fragen, dann untersuchen. Setzen Sie sich! | First ask, then examine. Sit down! | gesagt ruf+3 | Das hast du leider zu gut gelernt. Na gut, ich sitze. | You've learned that too well, I'm afraid. All right, I'm sitting.
+- Dann gehen Sie heute bitte früher nach Hause. | Then please go home earlier today. | gewartet | Ja, ja. Morgen ist alles wieder gut. | Yes, yes. Everything will be fine tomorrow.
+( gewartet
+*: Drei Tage später fällt Doktor Hoffmann auf der Treppe hin. Jetzt darfst du ihn untersuchen. | Three days later Doctor Hoffmann falls on the stairs. Now he lets you examine him.
+)
+> Patient: Werner Hoffmann, 68 Jahre | Patient: Werner Hoffmann, aged 68
+> Blutdruck zu hoch, Herz zu schnell | Blood pressure too high, heart too fast
+> Arbeitet zwölf Stunden am Tag, seit drei Monaten kein freier Tag | Works twelve hours a day, no day off for three months
+? Was braucht Doktor Hoffmann am meisten? | What does Doctor Hoffmann need most? | Ruhe | Arbeit | Kaffee
+arzt: Einen ganzen Monat zu Hause? Und meine Patienten? | A whole month at home? And my patients?
+? Was sagst du? | What do you say? | Ich kümmere mich um sie. | Sie kümmert sich um mich. | Ich ärgere mich über sie.
+arzt: Vierzig Jahre lang war ich der Arzt, und heute bin ich zum ersten Mal der Patient. Man hat ja wirklich Angst, während man wartet. | For forty years I was the doctor, and today I'm the patient for the first time. One really is afraid while one waits.
+
+folge arzt7 | 📨 | Zwei Briefe | Two letters
+bild room 📨 🏥 | meryem
+meryem: Post für dich! Gleich zwei Briefe, und beide sehen wichtig aus. | Mail for you! Two letters at once, and both look important.
+> Sehr geehrte Damen und Herren, wir sind die größte Klinik der Stadt und haben viel Gutes über Sie gehört. | Dear Sir or Madam, we are the biggest hospital in the city and have heard many good things about you.
+> Bei uns verdienen Sie doppelt so viel, und Nachtdienst gibt es nicht. Unsere Geräte sind die neuesten im ganzen Land. | With us you will earn twice as much, and there are no night shifts. Our equipment is the newest in the whole country.
+> Für jeden Patienten haben Sie allerdings nur acht Minuten, weil so viele Menschen zu uns kommen. | However, you have only eight minutes for each patient because so many people come to us.
+> Bitte antworten Sie uns bis zum Ende des Monats. | Please reply by the end of the month.
+? Was ist in der Klinik nicht so gut? | What isn't so good at the hospital? | Man hat wenig Zeit für die Patienten. | Man hat wenig Geräte für die Patienten. | Man hat wenig Geld für den Nachtdienst.
+> Hallo, hier schreibt dir Werner Hoffmann. Ich war einen Monat zu Hause, habe gelesen und mit meinem Enkel gespielt. | Hello, this is Werner Hoffmann writing to you. I've been at home for a month, reading and playing with my grandson.
+> Erst jetzt habe ich gemerkt, dass vor meinem Fenster ein Kirschbaum steht. Er blüht seit zwanzig Jahren, und ich war nie da. | Only now have I noticed that there's a cherry tree in front of my window. It has been blossoming for twenty years, and I was never there.
+> Deshalb höre ich auf. Die Praxis braucht jemanden Neues, und ich habe sofort an dich gedacht. | That's why I'm stopping. The practice needs somebody new, and I thought of you at once.
+> Reich wirst du dort nicht, und das Dach ist undicht. Aber du kennst alle Patienten beim Namen, und sie kennen dich. | You won't get rich there, and the roof leaks. But you know all the patients by name, and they know you.
+? Was wünscht sich Doktor Hoffmann? | What does Doctor Hoffmann wish for? | Du sollst seine Praxis übernehmen. | Du sollst sein Dach reparieren. | Du sollst seinen Enkel übernehmen.
+! Wofür entscheidest du dich? | What do you decide on?
+- Ich bleibe und übernehme die Praxis. | I'll stay and take over the practice. | bleibt ruf+6 | Juhu! Dann kaufe ich als Erstes einen Eimer. Es regnet nämlich wieder herein. | Hooray! Then the first thing I'll buy is a bucket. The rain is coming in again, you see.
+- Ich gehe in die Klinik und lerne etwas Neues. | I'll go to the hospital and learn something new. | klinik | Du wirst mir fehlen. Vergiss uns nicht! | I'll miss you. Don't forget us!
+
+folge arzt8 | 🌱 | Zehn Jahre später | Ten years later
+bild room 🌱 🏥 | meryem
+( bleibt
+meryem: Guten Morgen, Chef! Heute fangen zwei junge Ärzte bei uns an. | Good morning, boss! Two young doctors are starting here today.
+)
+( klinik
+meryem: Rate, wer jetzt auch in der Klinik arbeitet! Ich! Und heute fangen zwei junge Ärzte an. | Guess who works at the hospital now, too! Me! And two young doctors are starting today.
+)
+bild room 🌱 🏥 | miagross
+miagross: Kennen Sie mich noch? Ich bin Mia, die mit dem Bauchweh. Ich spreche immer noch langsam. Aber die Patienten sagen, dass sie mich gut verstehen. | Do you remember me? I'm Mia, the one with the tummy ache. I still speak slowly. But the patients say that they understand me well.
+? Was ist gut daran, dass Mia langsam spricht? | What is good about Mia speaking slowly? | Alle verstehen sie besser. | Alle verstehen sie schlechter. | Alle sprechen jetzt besser.
+bild room 🌱 🌊 | fietegross
+( geschenk
+fietegross: Moin! Ich bin Fiete. Erkennen Sie das Stethoskop wieder? Ich benutze es seit zehn Jahren. | Hello! I'm Fiete. Do you recognise the stethoscope? I've been using it for ten years.
+)
+( briefe
+fietegross: Moin! Ich bin Fiete. Ich habe Ihnen hundertzwanzig Briefe geschrieben. Heute bringe ich mich selbst! | Hello! I'm Fiete. I've written you a hundred and twenty letters. Today I'm delivering myself!
+)
+fietegross: Wenn ich fertig bin, gehe ich zurück auf die Insel. Dann ist dort endlich wieder ein Arzt. | When I've finished, I'm going back to the island. Then there will finally be a doctor there again.
+= patient 2
+bild room 🌱 🏥 | arzt
+arzt: Ich wollte nur meinen Blutdruck messen lassen. Und, wie machen sich die zwei? | I only wanted to have my blood pressure taken. So, how are the two of them doing?
+! Was sagst du den beiden zum Schluss? | What do you tell the two of them in the end?
+- Erst fragen, dann untersuchen, dann das Rezept. | First ask, then examine, then the prescription. | ende1 | Diesen Satz kenne ich doch irgendwoher. | I know that sentence from somewhere.
+- Wer einen Fehler macht, sagt es. | Whoever makes a mistake says so. | ende2 | Das ist das Schwerste und das Wichtigste. | That's the hardest thing and the most important.
+
+folge besuch_arzt | 🩺 | Besuch aus der Praxis | Visitors from the practice
+bild room 🩺 ☕ | meryem
+meryem: Lange nicht gesehen! Du bist zwar in Rente, aber vergessen haben wir dich nicht. | Long time no see! You may be retired, but we haven't forgotten you.
+( bleibt
+meryem: Das Dach ist jetzt dicht. Aber den Eimer von damals haben wir behalten. | The roof is sealed now. But we've kept the bucket from back then.
+)
+( klinik
+meryem: In der Klinik hängt immer noch dein Foto. Direkt neben dem Aufzug. | Your photo is still up at the hospital. Right beside the lift.
+)
+bild room 🩺 🐟 | fietegross
+fietegross: Ich komme direkt vom Schiff und habe Fisch dabei. Auf der Insel gibt es jetzt sogar zwei Praxen! | I've come straight from the boat and brought fish. There are even two practices on the island now!
+? Wie ist es heute auf der Insel? | What's it like on the island today? | Es gibt mehr Ärzte als früher. | Es gibt weniger Ärzte als früher. | Es gibt mehr Ärzte als Fische.
+bild room 🩺 📷 | miagross
+( luna
+miagross: Und da ist noch jemand, der Sie sehen will: Luna! Sie fängt im Herbst an zu studieren. | And there's somebody else who wants to see you: Luna! She's starting university in the autumn.
+)
+( babymeryem
+miagross: Und da ist noch jemand, der Sie sehen will: die kleine Meryem aus dem Auto! Sie fängt im Herbst an zu studieren. | And there's somebody else who wants to see you: little Meryem from the car! She's starting university in the autumn.
+)
+miagross: Und was wohl? Raten Sie mal! | And what will she study? Have a guess!
+! Was sagst du zu deinen Gästen? | What do you say to your guests?
+- Es war oft anstrengend, aber ich würde alles wieder so machen. | It was often tiring, but I'd do everything the same again. | froh | Wir auch. Prost! | So would we. Cheers!
+- Setzt euch erst einmal. Wer von euch hat schlecht geschlafen? | Sit down first. Which of you has slept badly? | froh | Einmal Arzt, immer Arzt! | Once a doctor, always a doctor!
+
+folge schule1 | 🏫 | Die 3b | Class 3b
+bild room 🏫 🍎 | lehrerin
+lehrerin: Ich kann es kaum glauben! Früher hast du hier in der ersten Reihe gesessen, und jetzt bist du meine Kollegin oder mein Kollege. | I can hardly believe it! You used to sit here in the front row, and now you're my colleague.
+lehrerin: Du bekommst die 3b. Sechsundzwanzig Kinder, und jedes ist anders. | You're getting class 3b. Twenty-six children, and each one is different.
+> Ben: redet gern und viel, vergisst oft seine Hausaufgaben | Ben: likes to talk, and a lot, often forgets his homework
+> Lotte: sagt fast nie etwas, schreibt wunderschöne Geschichten | Lotte: hardly ever says anything, writes beautiful stories
+> Karim: sehr gut in Mathe, kommt jeden Tag zehn Minuten zu spät | Karim: very good at maths, comes ten minutes late every day
+? Wer rechnet gut, ist aber nie pünktlich? | Who is good at sums, but never on time? | Karim | Ben | Lotte
+bild room 🏫 🍎 | ben
+ben: Haben Sie einen Hund? Können Sie Fußball spielen? Wie alt sind Sie? | Do you have a dog? Can you play football? How old are you?
+! Was antwortest du Ben? | What do you answer Ben?
+- Immer nur eine Frage, dann bekommst du drei Antworten. | One question at a time, then you'll get three answers. | ben+1 ruf+3 | Okay! Erste Frage: Haben Sie einen Hund? | OK! First question: do you have a dog?
+- Frag mich in der Pause. Jetzt fangen wir an. | Ask me at break. We're starting now. | ruf+2 | Na gut. In der Pause habe ich aber zehn Fragen! | All right. But at break I'll have ten questions!
+= stunde 3
+
+folge schule2 | ⏰ | Zehn nach acht | Ten past eight
+bild room ⏰ 🏫 | karim
+*: Um zehn nach acht geht leise die Tür auf. Karim kommt herein, seine Schuhe sind voller Schnee. | At ten past eight the door opens softly. Karim comes in, his shoes covered in snow.
+karim: Entschuldigung. Ich habe verschlafen. | Sorry. I overslept.
+! Was machst du? | What do you do?
+- Ich rede nach der Stunde allein mit ihm. | I'll talk to him alone after the lesson. | karim+2 gefragt | Also … eigentlich bringe ich morgens meine kleine Schwester in den Kindergarten. | Well … actually I take my little sister to nursery in the mornings.
+- Ich rufe seine Familie an. | I'll call his family. | karim+1 angerufen
+( angerufen
+bild room ⏰ ☎️ | karimoma
+karimoma: Hallo, hier ist Karims Oma. Seine Eltern müssen schon um fünf zur Arbeit. Deshalb bringt Karim seine Schwester in den Kindergarten. | Hello, this is Karim's grandma. His parents have to go to work at five. That's why Karim takes his sister to nursery.
+)
+? Warum kommt Karim zu spät? | Why does Karim come late? | Er bringt seine Schwester weg. | Er bringt seine Eltern weg. | Er bringt seine Schwester mit.
+> 6:30 Uhr: Karim macht Frühstück für seine Schwester. | 6.30: Karim makes breakfast for his sister.
+> 7:10 Uhr: Sie gehen zusammen los. | 7.10: They set off together.
+> 7:50 Uhr: Sie warten vor dem Kindergarten. Er macht erst um acht Uhr auf. | 7.50: They wait outside the nursery. It doesn't open until eight o'clock.
+> 8:10 Uhr: Karim kommt in der Schule an. | 8.10: Karim arrives at school.
+? Was würde Karim helfen? | What would help Karim? | Der Kindergarten macht früher auf. | Der Kindergarten macht später auf. | Der Kindergarten macht früher zu.
+bild room 🏫 🍎 | lehrerin
+lehrerin: Ich habe mit dem Kindergarten telefoniert. Ab morgen lassen sie die beiden schon um Viertel vor acht hinein. | I've been on the phone to the nursery. From tomorrow they'll let the two of them in at a quarter to eight.
+= stunde 2
+
+folge schule3 | 📓 | Der gleiche Fehler | The same mistake
+bild room 📓 🖍️ | lehrerin
+lehrerin: Hier sind die Hefte von gestern. Lies genau, manche Fehler verstecken sich gut. | Here are the exercise books from yesterday. Read carefully, some mistakes hide well.
+= hefte 4
+> Ben: Am Sonntag war ich mit mein Papa im Park. Wir haben drei Enten gefüttert. | Ben: On Sunday I was in the park with my dad. We fed three ducks. (with one mistake)
+> Karim: Am Sonntag war ich mit meiner Schwester zu Hause. Wir haben eine Höhle gebaut. | Karim: On Sunday I was at home with my sister. We built a den.
+> Lotte: Am Sonntag war ich mit mein Papa im Park. Wir haben drei Enten gefüttert. | Lotte: On Sunday I was in the park with my dad. We fed three ducks. (with one mistake)
+? Was ist komisch? | What is strange? | Zwei Kinder haben den gleichen Fehler. | Zwei Kinder haben den gleichen Papa. | Drei Kinder haben den gleichen Fehler.
+? Wie heißt es richtig? | What is the correct form? | mit meinem Papa | mit meinen Papa | mit meiner Papa
+bild room 📓 🖍️ | ben
+ben: Das war ich! Ich hatte mein Heft vergessen, und da hat Lotte mir ihres gegeben. Sie ist nicht schuld. | That was me! I'd forgotten my exercise book, and so Lotte gave me hers. It isn't her fault.
+! Was sagst du? | What do you say?
+- Danke, dass du ehrlich bist. Schreib bitte deine eigene Geschichte. | Thank you for being honest. Please write your own story. | ben+2 ruf+4 | Dann schreibe ich von meinem Sturz in den Teich! | Then I'll write about falling into the pond!
+- Schreib zehnmal: „Ich schreibe nicht ab.“ | Write ten times: "I don't copy." | ruf-3 streng | Zehnmal? Oh Mann. | Ten times? Oh man.
+( streng
+*: Am nächsten Tag hat er es wirklich zehnmal geschrieben. Ganz unten steht: „Jetzt tut mir die Hand weh.“ | The next day he really has written it ten times. At the very bottom it says: "Now my hand hurts."
+)
+
+folge schule4 | 👪 | Der Elternabend | Parents' evening
+bild room 👪 🏫 | lehrerin
+lehrerin: Heute Abend kommen die Eltern. Mein Rat: Erzähl zuerst etwas Schönes, dann erst das Problem. | The parents are coming this evening. My advice: say something nice first, and only then the problem.
+bild room 👪 ☕ | bensvater
+bensvater: Guten Abend, ich bin der Vater von Ben. Was hat er denn diesmal angestellt? | Good evening, I'm Ben's father. What has he been up to this time?
+? Was sagst du zuerst? | What do you say first? | Ben ist freundlich, alle mögen ihn. | Ben ist freundlich, aber niemand mag ihn. | Ben ist laut, niemand mag ihn.
+bensvater: Wirklich? Das höre ich zum ersten Mal. Und die Hausaufgaben? | Really? That's the first time I've heard that. And his homework?
+? Wie sagst du es höflich? | How do you put it politely? | Könnten Sie abends kurz in seine Tasche schauen? | Können Sie nie in seine Tasche schauen? | Könnten Sie abends kurz seine Tasche verstecken?
+bild room 👪 ☕ | lottesmama
+lottesmama: Ich bin Lottes Mutter. Zu Hause redet sie den ganzen Tag. Warum sagt sie in der Schule nichts? | I'm Lotte's mother. At home she talks all day. Why doesn't she say anything at school?
+! Was antwortest du? | What do you answer?
+- Sie hört gut zu. Geben wir ihr etwas Zeit. | She's a good listener. Let's give her some time. | lotte+2 ruf+2 | Jetzt bin ich beruhigt. | Now I'm relieved.
+- Sie darf zuerst nur mit einem anderen Kind sprechen. | She may start by speaking to just one other child. | lotte+2 ruf+2 | Das ist eine gute Idee. Ben mag sie gern! | That's a good idea. She likes Ben a lot!
+bild room 👪 ☕ | karimoma
+karimoma: Entschuldigung, meine Augen sind schlecht. Könnten Sie mir Karims Zeugnis vorlesen? | Excuse me, my eyes are bad. Could you read Karim's report to me?
+> Mathematik: sehr gut. Deutsch: gut. | Mathematics: very good. German: good.
+> Karim ist klug und hilfsbereit. Er kümmert sich jeden Tag um seine Schwester und beschwert sich nie. | Karim is clever and helpful. He looks after his sister every day and never complains.
+? Welcher Satz stimmt? | Which sentence is true? | In Mathe ist er besser als in Deutsch. | In Deutsch ist er besser als in Mathe. | In Deutsch ist er so gut wie in Mathe.
+karimoma: Das haben Sie schön gelesen. Könnten Sie … den letzten Satz noch einmal lesen? | You read that beautifully. Could you … read the last sentence once more?
+
+folge schule5 | 🚌 | Der Ausflug | The outing
+bild room 🚌 🌳 | lehrerin
+lehrerin: Morgen fährt die 3b in den Zoo. Diesen Zettel bekommen die Eltern. | Class 3b is going to the zoo tomorrow. The parents get this note.
+> Wir treffen uns morgen um halb acht vor der Schule. Der Bus fährt um acht Uhr ab. | We meet outside the school at half past seven tomorrow. The bus leaves at eight o'clock.
+> Bitte geben Sie Ihrem Kind etwas zu trinken, ein Pausenbrot und eine Mütze mit. Handys bleiben zu Hause. | Please give your child something to drink, a packed lunch and a hat. Phones stay at home.
+> Um sechzehn Uhr sind wir zurück. Bei Regen fahren wir erst am nächsten Montag. | We'll be back at four p.m. If it rains, we'll go next Monday instead.
+? Wann sollen die Kinder da sein? | When should the children be there? | um halb acht | um acht | um halb neun
+? Und wenn es regnet? | And if it rains? | Dann fahren sie nächsten Montag. | Dann fahren sie jeden Montag. | Dann fahren sie am letzten Montag.
+*: Mittags zählst du bei den Pinguinen die Kinder: vierundzwanzig, fünfundzwanzig … Eins fehlt! | At noon you count the children by the penguins: twenty-four, twenty-five … One is missing!
+? Was fragst du zuerst? | What do you ask first? | Wo habt ihr sie zuletzt gesehen? | Wo habt ihr sie zuerst gesehen? | Wo habt ihr sie nie gesehen?
+bild room 🚌 🐧 | ben
+ben: Lotte ist weg! Sie trägt eine gelbe Jacke und einen blauen Rucksack. Eben war sie noch bei den Elefanten. | Lotte is gone! She's wearing a yellow jacket and a blue rucksack. She was by the elephants just now.
+? Was sagst du am Telefon zur Zooleitung? | What do you tell the zoo office on the phone? | Sie hat eine gelbe Jacke und einen blauen Rucksack. | Sie hat eine blaue Jacke und einen gelben Rucksack. | Sie hat eine gelbe Jacke, aber keinen Rucksack.
+bild room 🐘 📓 | lotte
+*: Hinter dem Elefantenhaus sitzt Lotte auf dem Boden und schreibt. | Lotte is sitting on the ground behind the elephant house, writing.
+lotte: Der alte Elefant ist traurig. Ich schreibe ihm eine Geschichte, damit er nicht allein ist. | The old elephant is sad. I'm writing him a story so that he isn't alone.
+! Was machst du? | What do you do?
+- Ich setze mich kurz zu ihr. Dann gehen wir zusammen zurück. | I'll sit with her for a moment. Then we'll go back together. | lotte+3 gesessen | Danke. Die Geschichte ist gleich fertig. | Thank you. The story is nearly finished.
+- Ich bin froh und ein bisschen böse. Alle haben sie gesucht! | I'm glad and a little cross. Everybody was looking for her! | lotte+1 | Tut mir leid. Ich habe die Zeit vergessen. | I'm sorry. I lost track of time.
+
+folge schule6 | 🎤 | Lotte liest vor | Lotte reads aloud
+bild room 🎤 📖 | lehrerin
+lehrerin: Nächste Woche ist der Vorlesewettbewerb. Wer liest für die 3b? | Next week is the reading competition. Who will read for 3b?
+bild room 🎤 📖 | ben
+ben: Lotte! Ihre Elefantengeschichte ist die beste, die ich kenne! | Lotte! Her elephant story is the best one I know!
+bild room 🎤 📖 | lotte
+lotte: Vor allen Leuten? Nein. Das kann ich nicht. | In front of everybody? No. I can't do that.
+! Was sagst du zu Lotte? | What do you say to Lotte?
+- Du musst nicht. Aber Ben kann neben dir stehen. | You don't have to. But Ben can stand beside you. | lotte+2 zuzweit | Neben mir? Dann … vielleicht. | Beside me? Then … maybe.
+- Lies erst nur mir vor, dann der Klasse. | Read it to me first, then to the class. | lotte+2 langsam | Nur dir? Gut. Das geht. | Only to you? All right. I can do that.
+> Es war einmal ein Elefant, der konnte alles behalten, was er je gehört hatte. | Once upon a time there was an elephant who could remember everything he had ever heard.
+> Jeden Abend erzählte er den anderen Tieren davon. Aber eines Tages fragte ihn eine Maus: Und wer erzählt dir etwas? | Every evening he told the other animals about it. But one day a mouse asked him: And who tells you anything?
+> Der Elefant schwieg lange. Dann setzte er sich hin, und die Maus fing an. | The elephant was silent for a long time. Then he sat down, and the mouse began.
+? Warum schweigt der Elefant? | Why is the elephant silent? | Ihm hat noch nie jemand etwas erzählt. | Er hat noch nie jemandem etwas erzählt. | Ihm hat jeden Abend jemand etwas erzählt.
+? Welches Wort passt zu der Maus? | Which word suits the mouse? | freundlich | frech | faul
+( zuzweit
+*: Ben steht neben ihr und hält das Mikrofon. Lottes Stimme ist leise, aber im ganzen Saal hört man jedes Wort. | Ben stands beside her and holds the microphone. Lotte's voice is quiet, but every word can be heard in the whole hall.
+)
+( langsam
+*: Lotte schaut nur dich an. Ihre Stimme ist leise, aber im ganzen Saal hört man jedes Wort. | Lotte looks only at you. Her voice is quiet, but every word can be heard in the whole hall.
+)
+bild room 🏆 🎤 | lotte
+lotte: Zweiter Platz! Und weißt du was? Es hat gar nicht wehgetan. | Second place! And you know what? It didn't hurt at all.
+
+folge schule7 | 📦 | Karim zieht um | Karim is moving
+bild room 📦 🏫 | karim
+karim: Wir ziehen nach Leipzig. Meine Eltern haben dort bessere Arbeit gefunden. Ich will aber nicht weg! | We're moving to Leipzig. My parents have found better work there. But I don't want to leave!
+? Warum zieht die Familie um? | Why is the family moving? | wegen der neuen Arbeit | wegen der neuen Schule | wegen der alten Wohnung
+! Was sagst du zu Karim? | What do you say to Karim?
+- Am ersten Tag ist es schwer. Am zehnten kennst du alle. | The first day is hard. By the tenth you'll know everybody. | karim+2 ruf+2 | Zehn Tage? So lange? | Ten days? That long?
+- Du darfst ruhig traurig sein. | It's all right to be sad. | karim+3 | Gut. Dann bin ich heute traurig und morgen wieder normal. | Good. Then I'll be sad today and normal again tomorrow.
+bild room 📦 🖍️ | ben
+ben: Wir brauchen ein Geschenk für Karim! Aber keins, das man kaufen kann. | We need a present for Karim! But not one that you can buy.
+! Was schlägst du vor? | What do you suggest?
+- Jedes Kind schreibt ihm eine Seite. Daraus machen wir ein Buch. | Each child writes him a page. We'll make a book out of them. | buch ruf+4 | Und auf meine Seite male ich einen Hund! | And I'll draw a dog on my page!
+- Jedes Kind nennt ihm eine Matheaufgabe. | Each child gives him a maths problem. | aufgaben ruf+4 | Dann freut er sich! Der ist nämlich komisch. | That will make him happy! He's funny like that, you know.
+= hefte 4
+*: Am letzten Tag ist Karim pünktlich. Zum ersten Mal ist er sogar zehn Minuten zu früh da. | On his last day Karim is on time. For the first time he's even ten minutes early.
+
+folge schule8 | 🎓 | Zehn Jahre später | Ten years later
+bild room 🎓 🏫 | lehrerin
+lehrerin: Ab Sommer bin ich in Rente. Die Schule braucht jemanden, der jeden Namen kennt. Ich habe da so eine Idee. | I'm retiring from the summer. The school needs somebody who knows every name. I've got an idea about that.
+! Übernimmst du die Leitung der Schule? | Will you take over running the school?
+- Ja, aber ich unterrichte weiter. | Yes, but I'll go on teaching. | leitung ruf+4 | Nichts anderes habe ich erwartet. Hier ist der Schlüssel, er klemmt ein bisschen. | I expected nothing else. Here's the key, it sticks a little.
+- Nein, ich bleibe bei meiner Klasse. | No, I'll stay with my class. | klasse ruf+4 | Das verstehe ich gut. Ich habe die Kinder auch immer vermisst. | I understand that well. I always missed the children, too.
+bild room 🎓 ⚽ | bengross
+bengross: Eine Frage: Haben Sie jetzt endlich einen Hund? Ich habe nämlich zwei. Ich bin Tierpfleger im Zoo geworden! | One question: do you finally have a dog now? I've got two, you see. I've become a zookeeper!
+bild room 🎓 📖 | lottegross
+( gesessen
+lottegross: Mein erstes Buch ist fertig. Auf der ersten Seite steht: Für jemanden, der sich zu mir gesetzt hat. | My first book is finished. On the first page it says: For somebody who sat down beside me.
+)
+( !gesessen
+lottegross: Mein erstes Buch ist fertig. Es handelt von einem Elefanten. Wollen Sie es als Erstes lesen? | My first book is finished. It's about an elephant. Would you like to be the first to read it?
+)
+? Was ist aus Lotte geworden? | What has become of Lotte? | Sie schreibt Bücher. | Sie verkauft Bücher. | Sie schreibt Rechnungen.
+> Aus Leipzig: Ich studiere jetzt Mathematik, und ich komme nie zu spät. Meine Schwester übrigens schon. Viele Grüße, Karim | From Leipzig: I'm studying mathematics now, and I'm never late. My sister is, by the way. Best wishes, Karim
+? Wer kommt heute zu spät? | Who is late nowadays? | Karims Schwester | Karims Lehrer | Karim selbst
+= stunde 3
+
+folge besuch_schule | 🍎 | Klassentreffen | Class reunion
+bild room 🍎 ☕ | bengross
+bengross: Überraschung! Die ganze 3b ist da, na ja, fast. Haben Sie Kuchen? Wie geht es Ihnen? Und wo ist der Hund? | Surprise! All of 3b is here, well, almost. Do you have any cake? How are you? And where is the dog?
+? Was hat sich bei Ben nicht geändert? | What hasn't changed about Ben? | Er fragt immer noch viel. | Er fragt nicht mehr viel. | Er vergisst immer noch viel.
+bild room 🍎 📖 | lottegross
+lottegross: Ich lese heute in der Lindenschule vor. Neben mir steht ein Mädchen, das fast nie etwas sagt. | I'm reading at the Linden School today. Beside me there'll be a girl who hardly ever says anything.
+( buch
+*: Aus Leipzig liegt ein altes Buch auf dem Tisch, von sechsundzwanzig Kindern geschrieben. Karim hat es all die Jahre behalten. | On the table there's an old book from Leipzig, written by twenty-six children. Karim has kept it all these years.
+)
+( aufgaben
+*: Aus Leipzig liegt ein Heft auf dem Tisch: sechsundzwanzig Matheaufgaben, alle gelöst. Nur bei Bens Aufgabe steht ein Fragezeichen. | On the table there's an exercise book from Leipzig: twenty-six maths problems, all solved. Only beside Ben's problem there's a question mark.
+)
+! Was sagst du zu deiner alten Klasse? | What do you say to your old class?
+- Ihr wart laut, und es war wunderbar. | You were loud, and it was wonderful. | froh | Wir sind immer noch laut! | We're still loud!
+- Setzt euch bitte. Wer hat seine Hausaufgaben dabei? | Sit down, please. Who has brought their homework? | froh | Äh … die liegen zu Hause. | Er … it's at home.
+
+# An illness: krankheit name | English | medicine | how often a day | when. Then the complaint, answers to the four questions, the book, the advice.
+krankheit die Erkältung | a cold | die Halstabletten | 3 | nach dem Essen
+klage | Mir tut der Hals weh, und meine Nase läuft. | My throat hurts, and my nose is running.
+wann | Seit vorgestern. Da bin ich in den Regen gekommen. | Since the day before yesterday. I got caught in the rain.
+fieber | Ein bisschen, 37,5 Grad. | A little, 37.5 degrees.
+essen | Nur eine Suppe, wie immer. | Just some soup, as always.
+schlaf | Schlecht, weil meine Nase zu ist. | Badly because my nose is blocked.
+buch | Halsweh, Schnupfen, kaum Fieber | sore throat, runny nose, hardly any fever
+rat | Trinken Sie viel heißen Tee. | Drink a lot of hot tea.
+
+krankheit die Grippe | the flu | die Fiebertropfen | 2 | nach dem Essen
+klage | Mir tut alles weh, und ich habe überhaupt keine Kraft. | Everything hurts, and I have no strength at all.
+wann | Gestern Abend, ganz plötzlich. | Last night, quite suddenly.
+fieber | Ja, 39,5 Grad! | Yes, 39.5 degrees!
+essen | Gar nichts. Ich habe keinen Hunger. | Nothing at all. I'm not hungry.
+schlaf | Ich schlafe den ganzen Tag. | I sleep all day.
+buch | der ganze Körper tut weh, plötzlich hohes Fieber | the whole body hurts, sudden high fever
+rat | Bleiben Sie eine Woche im Bett. | Stay in bed for a week.
+
+krankheit die Lebensmittelvergiftung | food poisoning | die Kohletabletten | 3 | vor dem Essen
+klage | Mir ist so schlecht! Ich habe Bauchschmerzen. | I feel so sick! I have a stomach ache.
+wann | Heute Morgen, gleich nach dem Aufstehen. | This morning, right after getting up.
+fieber | Nein, Fieber habe ich nicht. | No, I don't have a fever.
+essen | Muscheln, und sie haben komisch gerochen. | Mussels, and they smelled funny.
+schlaf | Ich musste in der Nacht dreimal aufstehen. | I had to get up three times during the night.
+buch | Bauchschmerzen und Übelkeit, etwas Schlechtes gegessen | stomach ache and nausea, ate something bad
+rat | Essen Sie heute nur trockenes Brot. | Eat only dry bread today.
+
+krankheit die Allergie | an allergy | die Allergietropfen | 1 | vor dem Schlafen
+klage | Meine Haut juckt, und ich habe überall rote Punkte. | My skin itches, and I have red spots everywhere.
+wann | Seit dem Besuch bei meiner Schwester. Sie hat zwei Katzen. | Since I visited my sister. She has two cats.
+fieber | Nein, 36,8 Grad. | No, 36.8 degrees.
+essen | Nichts Besonderes, nur Nudeln. | Nothing special, just pasta.
+schlaf | Kaum. Es juckt die ganze Nacht. | Hardly at all. It itches all night.
+buch | Haut juckt, rote Punkte, kein Fieber | itchy skin, red spots, no fever
+rat | Streicheln Sie keine Katzen mehr. | Don't stroke any more cats.
+
+krankheit die Schlafstörung | a sleep disorder | der Schlaftee | 1 | vor dem Schlafen
+klage | Ich bin den ganzen Tag müde und habe Kopfschmerzen. | I'm tired all day and have a headache.
+wann | Seit ich die neue Stelle habe. | Since I've had the new job.
+fieber | Nein, gar nicht. | No, not at all.
+essen | Wenig. Aber ich trinke sechs Tassen Kaffee am Tag. | Not much. But I drink six cups of coffee a day.
+schlaf | Um drei Uhr nachts bin ich noch wach. | At three in the morning I'm still awake.
+buch | nachts wach, am Tag müde, Kopfschmerzen | awake at night, tired by day, headaches
+rat | Trinken Sie nachmittags keinen Kaffee mehr. | Don't drink any more coffee in the afternoon.
+
+krankheit die Magenschmerzen | stomach pains | die Magentropfen | 2 | vor dem Essen
+klage | Immer wenn ich etwas esse, brennt mein Magen. | Whenever I eat something, my stomach burns.
+wann | Seit zwei Monaten ungefähr. | For about two months.
+fieber | Nein, das nicht. | No, not that.
+essen | Pommes und Currywurst. Frühstück lasse ich meistens weg. | Chips and currywurst. I usually skip breakfast.
+schlaf | Eigentlich ganz gut. | Quite well, actually.
+buch | Magen brennt nach dem Essen, isst fettig und nicht regelmäßig | stomach burns after meals, eats greasy food at irregular times
+rat | Essen Sie weniger Pommes und mehr Gemüse. | Eat fewer chips and more vegetables.
+
+krankheit die Verstauchung | a sprain | die Schmerztabletten | 2 | nach dem Essen
+klage | Mein Fuß ist ganz dick, und ich kann kaum laufen. | My foot is all swollen, and I can hardly walk.
+wann | Gestern beim Fußball. | Yesterday, playing football.
+fieber | Nein, nur Schmerzen. | No, only pain.
+essen | Zwei Teller Nudeln vor dem Spiel. | Two plates of pasta before the match.
+schlaf | Ich wache auf, wenn ich mich umdrehe. | I wake up when I turn over.
+buch | dick nach einem Unfall, Laufen tut weh | swollen after an accident, walking hurts
+rat | Spielen Sie zwei Wochen keinen Fußball. | Don't play football for two weeks.
+
+# Homework: [wrong>right] in the sentence, or no mistake | English | why
+heft
+Ich habe [ein>einen] Hund. | I have a dog. | der Hund: as an object _einen_.
+Das Buch liegt auf [den>dem] Tisch. | The book is on the table. | Where something is: dative.
+Wir [hat>haben] ein neues Auto. | We have a new car. | _wir haben_, _er hat_
+Gestern [habe>bin] ich ins Kino gegangen. | Yesterday I went to the cinema. | Going somewhere takes _sein_.
+Ich fahre mit [das>dem] Fahrrad. | I'm going by bike. | After _mit_ always the dative.
+Meine Oma [wohnen>wohnt] in Köln. | My grandma lives in Cologne. | _sie wohnt_, _wir wohnen_
+Das ist [mein>meine] Schwester. | That is my sister. | die Schwester: _meine_
+Ich bin größer [wie>als] mein Bruder. | I'm taller than my brother. | A difference takes _als_, _so groß wie_ is for equals.
+Wir gehen [in>ins] Kino. | We're going to the cinema. | Where to: accusative, _in das_ becomes _ins_.
+Er hat zwei [Kind>Kinder]. | He has two children. | More than one: _Kinder_.
+Ich [kann>kenne] deinen Bruder. | I know your brother. | Knowing a person is _kennen_.
+Ich gebe [die>der] Lehrerin mein Heft. | I give the teacher my exercise book. | To whom? Dative: _der Lehrerin_.
+Er hat das Fenster [aufmacht>aufgemacht]. | He opened the window. | The perfect puts “ge” in the middle.
+Ich habe [nicht>kein] Geld. | I have no money. | No with a noun is _kein_.
+Der Kuchen ist für [dir>dich]. | The cake is for you. | After _für_ always the accusative.
+Er freut sich [über>auf] morgen. | He is looking forward to tomorrow. | What is still to come: _sich freuen auf_.
+Ich gehe [zu>nach] Hause. | I'm going home. | Going home is _nach Hause_, being there _zu Hause_.
+Am Wochenende spielen wir im Garten. | At the weekend we play in the garden. | 
+Meine Schwester liest gern Bücher. | My sister likes reading books. | 
+Wir sind mit dem Zug gefahren. | We went by train. | 
+Heute scheint die Sonne. | The sun is shining today. | 
+Ich helfe meiner Mutter in der Küche. | I'm helping my mother in the kitchen. | 
+Der Hund hat unter dem Bett geschlafen. | The dog slept under the bed. | 
+
+# A word and what it means, in German
+erklaer
+mutig | Man hat Angst und macht es trotzdem. | You are afraid and do it anyway.
+der Nachbar | Er wohnt im Haus nebenan. | He lives in the house next door.
+pünktlich | Man kommt genau zur richtigen Zeit. | You come at exactly the right time.
+das Geheimnis | Das darf man niemandem erzählen. | You mustn't tell anybody this.
+geduldig | Man kann lange warten, ohne böse zu werden. | You can wait for a long time without getting cross.
+die Heimat | Dort ist man geboren und aufgewachsen. | You were born and grew up there.
+sparen | Man gibt sein Geld nicht aus, sondern hebt es auf. | You don't spend your money but keep it.
+neugierig | Man will immer alles wissen. | You always want to know everything.
+gemütlich | Man fühlt sich wohl, zum Beispiel auf dem Sofa. | You feel comfortable, for example on the sofa.
+gefährlich | Dabei kann man sich verletzen. | You can get hurt doing it.
+das Geschenk | Man gibt es jemandem, zum Beispiel zum Geburtstag. | You give it to somebody, for example on their birthday.
+der Feierabend | Dann ist die Arbeit für heute vorbei. | Then work is over for today.
+sich entschuldigen | Man sagt, dass es einem leidtut. | You say that you are sorry.
+der Umzug | Man bringt alle Möbel in eine andere Wohnung. | You take all the furniture to another flat.
+
+# What happens in class | English | what you say | English | wrong | wrong
+klasse
+Alle reden gleichzeitig. | Everybody is talking at once. | Seid bitte leise und hört mir zu! | Please be quiet and listen to me! | Seid bitte laut und hört mir zu! | Seid bitte leise und hört nicht zu!
+Die Kinder sollen Seite zwölf lesen. | The children should read page twelve. | Schlagt bitte Seite zwölf auf! | Please open your books at page twelve! | Schlagt bitte Seite zwanzig auf! | Schreibt bitte Seite zwölf ab!
+Ein Kind hat die Aufgabe nicht verstanden. | One child hasn't understood the task. | Kein Problem, ich erkläre es noch einmal. | No problem, I'll explain it once more. | Kein Problem, du erklärst es noch einmal. | Kein Problem, ich erkläre es nicht mehr.
+Die Antwort war richtig! | The answer was right! | Richtig, das hast du toll gemacht! | Right, you did that really well! | Falsch, das hast du toll gemacht! | Richtig, das hast du schlecht gemacht!
+Zwei Kinder streiten sich um einen Stift. | Two children are fighting over a pen. | Teilt ihn euch, einer nach dem anderen! | Share it, one after the other! | Nehmt ihn euch, beide auf einmal! | Teilt ihn euch, einer gegen den anderen!
+Es hat geklingelt, aber die Tafel ist noch voll. | The bell has rung, but the board is still full. | Wer wischt bitte die Tafel ab? | Who will wipe the board, please? | Wer nimmt bitte die Tafel mit? | Wer schreibt bitte die Tafel voll?
+Ein Kind rennt durch den Flur. | A child is running through the corridor. | Nicht rennen, bitte geh langsam! | No running, please walk slowly! | Nicht gehen, bitte renn langsam! | Nicht rennen, bitte steh langsam!
+Ein Kind weint in der Ecke. | A child is crying in the corner. | Was ist passiert? Kann ich dir helfen? | What happened? Can I help you? | Was ist passiert? Kannst du mir helfen? | Wer ist passiert? Kann ich dir helfen?
+
+satz wahl_zeitung | für eine Zeitung schreiben | write for a newspaper
+satz wahl_zeitung | Fragen stellen, Spuren folgen, schreiben | asking questions, following leads, writing
+satz wahl_zeitung | Frau Wolf leitet jetzt das Stadtblatt. Sie erinnert sich noch an deine Schulkatze! | Ms Wolf runs the Stadtblatt now. She still remembers your school cat!
+satz wahl_bau | Häuser planen | design buildings
+satz wahl_bau | zeichnen, rechnen, mit Kunden reden | drawing, doing sums, talking to clients
+satz wahl_bau | Professorin Weiß hat ein eigenes Büro. Dort fehlt noch jemand mit guten Augen. | Professor Weiß has an office of her own. Somebody with good eyes is still missing there.
+satz fach_cafe | Hotel und Gastronomie | hotel and catering
+satz fach_arzt | Medizin | medicine
+satz fach_schule | Lehramt | teacher training
+satz fach_zeitung | Journalismus | journalism
+satz fach_bau | Architektur | architecture
+satz fach_buero | Wirtschaft | business
+
+folge besuch_cafe | ☕ | Die Stammgäste | The regulars
+bild room ☕ 🍰 | emre
+emre: Weißt du noch, wie du damals die Tür zum ersten Mal aufgemacht hast? Ich hatte mehr Angst als du! | Do you remember opening the door for the first time back then? I was more scared than you!
+? Wer hatte am ersten Tag die meiste Angst? | Who was the most scared on the first day? | Emre | du | niemand
+( opaherbert
+*: Neben Emre sitzt Herbert. Er ist jetzt sehr alt, aber er hat seinen Lieblingsplatz nie gewechselt. | Herbert is sitting beside Emre. He's very old now, but he has never changed his favourite spot.
+)
+emre: Heute führen junge Leute das Café. Der Kaffee ist gut. Aber dein Kuchen fehlt allen. | Young people run the café today. The coffee is good. But everybody misses your cake.
+? Was vermissen die Gäste? | What do the customers miss? | deinen Kuchen | deinen Kaffee | deine Preise
+! Was machst du? | What do you do?
+- Ich schreibe ihnen mein Rezept auf. | I'll write my recipe down for them. | froh | Dann bleibt ein Stück von dir im Café. | Then a piece of you will stay in the café.
+- Ich backe jeden Freitag selbst einen. | I'll bake one myself every Friday. | froh | Das habe ich gehofft! Bis Freitag! | That's what I hoped! See you on Friday!
+
+glossary
+die Spritze, Spritzen | injection, syringe
+aaah | aah
+unterrichten | to teach
+auf·nehmen | to take down, to record
+die Schulkatze, Schulkatzen | school cat
+zuletzt | last, in the end
+die Kellertür, Kellertüren | cellar door
+das Architekturbüro, Architekturbüros | architects' office
+die Bücherei, Büchereien | public library
+der Rollstuhl, Rollstühle | wheelchair
+zeichnen | to draw | zeichne, zeichnet, gezeichnet
+kopieren | to copy
+die Kopie, Kopien | copy
+organisieren | to organise
+der Kittel, Kittel | white coat, overall
+die Untersuchung, Untersuchungen | examination
+die Bauchschmerzen, Bauchschmerzen | stomach ache
+die Mathearbeit, Mathearbeiten | maths test
+der Nachtdienst, Nachtdienste | night shift
+unter·gehen | to go down, to end
+sich bedanken | to say thank you
+die Halsschmerzen, Halsschmerzen | sore throat
+die Allergie, Allergien | allergy
+das Penizillin, - | penicillin
+verschreiben | to prescribe | verschreibt, verschrieb, verschrieben
+die Zeile, Zeilen | line of a text
+die Akte, Akten | file
+der Hubschrauber, Hubschrauber | helicopter
+landen | to land
+das Stethoskop, Stethoskope | stethoscope
+der Blutdruck, - | blood pressure
+die Klinik, Kliniken | hospital, clinic
+neueste | newest | neuesten, neuester, neuestes
+der Kirschbaum, Kirschbäume | cherry tree
+undicht | leaking
+juhu | hooray
+hundertzwanzig | a hundred and twenty
+irgendwoher | from somewhere
+anstrengend | tiring, hard work
+wunderschön | beautiful, wonderful
+die Höhle, Höhlen | den, cave
+schuld | to blame
+der Sturz, Stürze | fall
+der Teich, Teiche | pond
+zehnmal | ten times
+diesmal | this time
+an·stellen | to be up to something; to switch on
+die Mathematik, - | mathematics
+hilfsbereit | helpful
+die Zooleitung, Zooleitungen | the zoo's office
+das Elefantenhaus, Elefantenhäuser | elephant house
+der Vorlesewettbewerb, Vorlesewettbewerbe | reading competition
+die Elefantengeschichte, Elefantengeschichten | elephant story
+daraus | out of it, out of them
+die Matheaufgabe, Matheaufgaben | maths problem
+die Leitung, Leitungen | management; pipe, line
+klemmen | to stick, to be jammed
+der Tierpfleger, Tierpfleger | zookeeper
+handeln | to act; with von: to be about
+die Lindenschule, - | Linden School, lime tree school
+all | all
+lösen | to solve | löst, gelöst
+das Fragezeichen, Fragezeichen | question mark
+äh | er, um
+der Stammgast, Stammgäste | regular customer
+meiste | most
+der Schnuppertag, Schnuppertage | taster day at work
+hinein·schauen | to look in, to have a look
+heim | home
+das Stadtblatt, - | the name of a newspaper
+die Gastronomie, - | catering
+das Lehramt, - | teacher training, teaching profession
+der Journalismus, - | journalism
+die Architektur, - | architecture
+die Wirtschaft, - | business, the economy
+vorgestern | the day before yesterday
+das Halsweh, - | sore throat
+der Schnupfen, - | cold with a runny nose
+die Halstablette, Halstabletten | throat lozenge
+die Kraft, Kräfte | strength
+der Körper, Körper | body
+die Fiebertropfen, Fiebertropfen | fever drops
+die Muschel, Muscheln | mussel, shell
+die Übelkeit, - | nausea
+die Kohletablette, Kohletabletten | charcoal tablet, for a bad stomach
+die Haut, Häute | skin
+jucken | to itch
+die Allergietropfen, Allergietropfen | allergy drops
+der Schlaftee, Schlaftees | bedtime tea
+fettig | greasy
+regelmäßig | regular, regularly
+die Magentropfen, Magentropfen | stomach drops
+dick | thick, fat; swollen
+sich um·drehen | to turn round, to turn over
+die Schmerztablette, Schmerztabletten | painkiller
+auf·wachsen | to grow up
+sich verletzen | to hurt oneself
+leid·tun | to be sorry, to feel sorry | leidtut
+die Grippe, - | flu
+die Lebensmittelvergiftung, Lebensmittelvergiftungen | food poisoning
+die Schlafstörung, Schlafstörungen | sleep disorder
+die Magenschmerzen, Magenschmerzen | stomach pains
+die Verstauchung, Verstauchungen | sprain
+die Erkältung, Erkältungen | cold
+die Kräutertropfen, Kräutertropfen | herbal drops
+Meryem | a name
+Luna | a name
+Lorenz | a name
+Jürgen | a name
+Fiete | a name
+Werner | a name
+Schneider | a name
+Lotte | a name | Lottes
+Karim | a name | Karims
+geduldig | patient
+die Heimat, Heimaten | home, the place one comes from
