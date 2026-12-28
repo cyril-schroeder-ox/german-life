@@ -4,7 +4,6 @@
    as soon as there is a network again. Only the data saver of the phone holds this back: then a pack is loaded when it is needed. */
 const VOICE={base:window.claude?'audio/':'../german-life-audio/audio/',idx:null,packs:{},el:null,turn:0,have:0,busy:false},ACACHE='lebenslauf-audio';
 const spoken=s=>s.replace(/\{[^}]*\}/g,'').replace(/\s+/g,' ').trim();
-const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(16).padStart(8,'0')};
 /* What is ordered in a shop has too many combinations to record: it is put together from its parts. */
 const pieces=s=>{const z=s.match(/^(Es ist zwischen .+) (und .+)\.$/);if(z)return z.slice(1);const m=s.match(/^Ich hätte gern (.+?)(, bitte)?\.$/);return m?['Ich hätte gern',...m[1].split(/, | (?=und )/),...(m[2]?['bitte']:[])]:[s]};
 const acache=()=>window.caches?caches.open(ACACHE).catch(()=>null):null;
@@ -18,7 +17,7 @@ addEventListener('online',()=>voiceLoad());document.addEventListener('visibility
 /* Shown in the book until everything is on the phone. */
 const voiceLeft=()=>VOICE.idx&&VOICE.have<VOICE.idx.packs.length?t('Recordings: %1 of %2 on this device',VOICE.have,VOICE.idx.packs.length):'';
 function voicePack(f){return VOICE.packs[f]||=(async()=>{try{const c=await acache();let r=c&&await c.match(f);if(!r){r=await fetch(VOICE.base+f);if(!r.ok)throw 0;if(c)await c.put(f,r.clone()).catch(()=>{})}return await r.blob()}catch(e){delete VOICE.packs[f];return null}})()}
-async function clip(t){const e=VOICE.idx?.c[fnv(t)];if(!e)return null;const b=await voicePack(VOICE.idx.packs[e[0]].f);return b&&b.slice(e[1],e[1]+e[2],'audio/webm')}
+async function clip(t){const e=VOICE.idx?.c[fnv(t).toString(16).padStart(8,'0')];if(!e)return null;const b=await voicePack(VOICE.idx.packs[e[0]].f);return b&&b.slice(e[1],e[1]+e[2],'audio/webm')}
 const playClip=b=>new Promise((res,rej)=>{const a=VOICE.el||=new Audio(),u=URL.createObjectURL(b);a.src=u;a.preservesPitch=true;a.defaultPlaybackRate=a.playbackRate=VOICE.rate||1;a.onended=()=>{URL.revokeObjectURL(u);res()};a.onerror=rej;a.play().catch(rej)});
 /* ♀ or ♂ in front of a line of a conversation asks for that voice. */
 const hush=()=>{VOICE.turn++;VOICE.last=null;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}};
