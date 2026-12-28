@@ -16,12 +16,12 @@ function slip(a,b,strict){a=a.toLowerCase();b=b.toLowerCase();if(lookup(a)||look
 function judge(v,right,strict){const A=bareText(v).split(' '),B=bareText(right).split(' ');if(A.length!=B.length)return 0;let n=0;for(const [i,a] of A.entries()){const b=B[i];if(a==b||a.toLowerCase()==b.toLowerCase()&&(b==b.toLowerCase()||!i&&B.length>1))continue;if(ae(a)!=ae(b)){if(!slip(a,b,strict))return 0;n+=2}else n+=ae(b)==b.toLowerCase()&&a.toLowerCase()==b.toLowerCase()?1:0}
  return n>(B.length>5?4:2)?0:n?1:2}
 /* top holds a .blank that fills with what is written, word by word if there are several; without one the text is repeated below. first: letters given away. Resolves with true or false, or with null when the player would rather tap. */
-async function write(top,right,{also=[],why='',strict,first='',text}={}){const F=$('type'),B=$('body');if(!F.firstChild)writeForm();ANS=right;
+async function write(top,right,{also=[],why='',strict,first='',text,say=text}={}){const F=$('type'),B=$('body');if(!F.firstChild)writeForm();ANS=right;
  const blank=h=>/class="blank/.test(h),head=blank(top)?top:top+line('<span class="blank"></span>','sm');$('leave').hidden=false;B.innerHTML=head;hud();F.hidden=false;F.classList.remove('good');const I1=F.querySelector('input');I1.value='';
  const fill=(s,cls)=>{const E=[...B.querySelectorAll('.blank')],W1=E.length>1?s.split(' '):[s];E.forEach((e,i)=>{const x=i==E.length-1?W1.slice(i).join(' '):W1[i]||'';e.classList.toggle('live',!!x);if(cls)e.classList.add(...cls);e.textContent=x||(first&&first+' …')})},show=()=>fill(I1.value);show();I1.oninput=show;roomForKeys();I1.focus({preventScroll:true});
  let v;try{v=await new Promise((res,rej)=>{askRes={rows:[],write:res,pick(){},next(){},leave:()=>rej(LEFT)}})}catch(e){F.hidden=true;roomForKeys();throw e}
  if(v===null){F.hidden=true;roomForKeys();return null}
- const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];
+ const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];if(say)sayNow(say);
  if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);await stay(readTime(B.innerText)+(n<2?900:0));return true}
  F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
 /* Written when it is time for that, otherwise tapped. */
@@ -46,9 +46,11 @@ const verbDone=(k,f,ok)=>{const V=G.vb,x=k+' '+f;if(!ok)V[x]=2;else if(V[x]&&!--
 const missedVerbs=(f='')=>shuffle(Object.keys(G.vb)).filter(x=>DICT[x.slice(0,x.lastIndexOf(' '))]?.v).map(x=>[x.slice(0,x.lastIndexOf(' ')),x.slice(x.lastIndexOf(' ')+1)]).filter(x=>x[1].startsWith(f));
 const WEN=['ich','du','er','wir','ihr'];
 const verbCue=k=>`<p class="hint mid">${wordHTML(k)}</p><div class="mid">${enBtn(mean1(k),'',1)}</div>`;
+/* A verb form as it is heard: er ist gegangen, er stand auf, ihr kauft ein. */
+function verbSay(k,f){const [pre,...v]=DICT[k].v,end=pre?' '+pre:'';return f=='p'?`er ${v[8]?'ist':'hat'} ${v[7]}`:f=='s'?`er ${v[6]}${end}`:`${WEN[+f[1]]} ${v[+f[1]]}${end}`}
 async function verbForm(k,f){const [pre,...v]=DICT[k].v,b=k.slice(pre.length),st=b.replace(/e?n$/,''),end=pre?` … ${pre}`:'',one=(who,x)=>`<span class="de">${who} ${x}</span>`;let right,L,top,why,opt={html:plain,cls:'pics words'},also=[];
  if(f=='p'){const aux=x=>x?'ist':'hat',pp=v[7],s=v[8],reg=pre+'ge'+st+'t';right=`${aux(s)} ${pp}`;L=three(right,[`${aux(!s)} ${pp}`,`${aux(s)} ${reg}`,`${aux(s)} ${k}`,`${aux(!s)} ${k}`,`${aux(s)} ${pre}ge${b}`]);top=line(one('er','<span class="blank"></span>'),'sm')+verbCue(k);opt.html=x=>plain(x.replace(' ',' … '));
   why=line(one('er',`<b>${right}</b>`),'sm')+rowOf(k)+(s?`<p class="hint">${rich((/^(sein|bleiben|zurückbleiben|passieren)$/.test(k)?'This one takes _sein_: learn it by heart.':'Another place or another state: _sein_.'))}</p>`:'')}
  else if(f=='s'){right=v[6];L=three(right,[st+'te',v[2],v[7],st+'t','ge'+st+'t',b]);top=line(one('er','<span class="blank sm"></span>'+end),'sm')+`<p class="hint mid">${wordHTML(k)} · ${t('in a story')}</p><div class="mid">${enBtn(mean1(k),'',1)}</div>`;why=line(one('er',`<b>${esc(right)}</b>${end}`),'sm')+rowOf(k)}
  else{const i=+f[1],s=v[3].replace(/e?n$/,'');right=v[i];L=three(right,[...v.slice(0,5),s+'t',s+'st',s+'e',b]);top=line(one(WEN[i],'<span class="blank sm"></span>'+end),'sm')+verbCue(k);why=line(one(WEN[i],`<b>${esc(right)}</b>${end}`),'sm')+`<div class="cs">${rowOf(k)}</div>`}
- return verbDone(k,f,await writeOr(k,1.2,()=>write(top,right,{why,strict:1,also}),()=>pick(top,right,L,{...opt,why,met:1})))}
+ return verbDone(k,f,await writeOr(k,1.2,()=>write(top,right,{why,strict:1,also,say:verbSay(k,f)}),()=>pick(top,right,L,{...opt,why,met:1,say:verbSay(k,f)})))}

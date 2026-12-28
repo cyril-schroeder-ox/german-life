@@ -48,20 +48,24 @@ const tiles=(L,html)=>L.map(x=>[html(x),x,'tile']);
 const kindOf=k=>DICT[k].g?'n':DICT[k].v?'v':'o';
 /* Distractors: the same group, then the same stage, then any stage word of the same kind. */
 const poolFor=k=>{const S=STAGES[ORDER.find(s=>stageWords(s).includes(k))||G.stage],g=Object.values(S.words).find(g=>g.includes(k))||[],same=x=>x!=k&&kindOf(x)==kindOf(k),a=g.filter(same);return a.length>3?a:[...a,...stageWords(S.k).filter(same)]};
-const askWord=async(k,top,L,html,cls)=>{ANS=k;const a=await ask(top,tiles(shuffle([k,...L]),html),{cls});return mark(a==k,card(k))};
+/* After the answer the right one is heard, and every answer can be: a tap on it plays its German word, which stands beside a translation. */
+const wordSay=x=>DICT[x]?wordTxt(x):'';
+function aloud(s){if(s)sayNow(s);for(const b of document.querySelectorAll('#body .rows>.tile')){const w=wordSay(lastRows[b.dataset.i]?.[1]);if(!w)continue;b.dataset.say=w;b.insertAdjacentHTML('beforeend',`<span class="ohr">${b.closest('.opts')&&!b.querySelector('.de')?`<small class="de" lang="de">${esc(w)}</small>`:''}${I.spk}</span>`)}}
+const chosen=x=>DICT[x]?`<div class="chosen">✗ ${rowOf(x)}<button class="ic" data-say="${esc(wordTxt(x))}" aria-label="${t('Listen')}">${I.spk}</button></div>`:'';
+const askWord=async(k,top,L,html,cls,heard)=>{ANS=k;const a=await ask(top,tiles(shuffle([k,...L]),html),{cls}),ok=a==k;aloud(ok&&heard?'':wordTxt(k));return mark(ok,card(k)+(ok?'':chosen(a)))};
 const wordToPic=(k,pool=poolFor(k),top=line(wordHTML(k)))=>askWord(k,top,others(k,pool,x=>DICT[x].pic),x=>picture(x,'pt'),'pics');
 const picToWord=(k,pool=poolFor(k))=>askWord(k,line(picture(k)),others(k,pool,x=>x,x=>DICT[x].pic!=DICT[k].pic&&mean1(x)!=mean1(k)),wordHTML,'pics words');
 const wordToMean=k=>askWord(k,line(wordHTML(k)),others(k,poolFor(k),mean1),x=>esc(mean1(x)),'opts');
 /* The first letter tells it from others with the same meaning. */
 const alike=k=>Object.keys(DICT).filter(x=>x!=k&&mean1(x)==mean1(k));
-const writeWord=(k,top)=>write(top,k,{first:k[0],why:card(k),also:[k,...alike(k)].flatMap(x=>DICT[x].g?[DICT[x].g+' '+x]:DICT[x].ref?['sich '+x]:[]).concat(alike(k))});
+const writeWord=(k,top)=>write(top,k,{first:k[0],say:wordTxt(k),why:card(k),also:[k,...alike(k)].flatMap(x=>DICT[x].g?[DICT[x].g+' '+x]:DICT[x].ref?['sich '+x]:[]).concat(alike(k))});
 const tapWord=k=>askWord(k,line(esc(mean1(k)),'sm'),others(k,poolFor(k),x=>x,x=>mean1(x)!=mean1(k)),wordHTML,'pics words');
 const meanToWord=k=>writeOr(k,k.length<16?1:0,()=>writeWord(k,(DICT[k].pic?picture(k,'pic sm mid'):'')+line(esc(mean1(k)),'sm')),()=>tapWord(k));
 /* The example sentence with the word taken out; both parts of a separable verb are taken out. */
 async function gapTest(k){const [s,en]=DICT[k].ex,P=parseDe(s),inIt=new Set(P.map(x=>x.w));let h='';if(k.includes(' '))h=qde(s).replace(new RegExp(k.split(' ').map(x=>`<span[^>]*>${x}</span>`).join(' ')),'<span class="blank"></span>');else h='<span class="de" lang="de">'+P.map(x=>!x.word?esc(x.t):x.w==k?'<span class="blank"></span>':`<span class="z" data-w="${esc(x.w)}" data-f="${esc(x.t)}">${esc(x.t)}</span>`).join('')+'</span>';
- const hits=P.filter(x=>x.w==k);if(hits.length==1&&canWrite(k)&&writes(.8)){const w=hits[0].t,r=await write(`<div class="say"><p>${h}</p>${enBtn(en)}</div>`,w,{first:w[0],text:s,also:[k],why:`<div class="say"><p>${de(s)}</p><span class="ens">${esc(t(en))}</span></div>`+card(k)});if(r!==null)return r;enOpen=''}
- ANS=k;const L=others(k,poolFor(k),x=>x,x=>!inIt.has(x)&&mean1(x)!=mean1(k)),a=await ask(`<div class="say"><p>${h}</p>${enBtn(en)}</div>`,tiles(shuffle([k,...L]),wordHTML),{cls:'pics words'});if(a==k)used(s);return mark(a==k,`<div class="say"><p>${de(s)}</p><span class="ens">${esc(t(en))}</span></div>`+card(k))}
-const askArticle=async k=>{await teach('gender');ANS=DICT[k].g;const a=await ask(line(`<span class="blank sm"></span> ${soft(k)}`)+picture(k,'pic sm mid'),['der','die','das'].map(x=>[`<span class="g-${x}">${x}</span>`,x,'tile']),{cls:'by3 arts'});return mark(a==ANS,card(k)+ruleFor(k))};
+ const hits=P.filter(x=>x.w==k);if(hits.length==1&&canWrite(k)&&writes(.8)){const w=hits[0].t,r=await write(`<div class="say"><p>${h}</p>${enBtn(en)}</div>`,w,{first:w[0],text:s,also:[k],why:EX(s,en)+card(k)});if(r!==null)return r;enOpen=''}
+ ANS=k;const L=others(k,poolFor(k),x=>x,x=>!inIt.has(x)&&mean1(x)!=mean1(k)),a=await ask(`<div class="say"><p>${h}</p>${enBtn(en)}</div>`,tiles(shuffle([k,...L]),wordHTML),{cls:'pics words'});if(a==k)used(s);aloud(s);return mark(a==k,EX(s,en)+card(k)+(a==k?'':chosen(a)))}
+const askArticle=async k=>{await teach('gender');ANS=DICT[k].g;const a=await ask(line(`<span class="blank sm"></span> ${soft(k)}`)+picture(k,'pic sm mid'),['der','die','das'].map(x=>[`<span class="g-${x}">${x}</span>`,x,'tile']),{cls:'by3 arts'});sayNow(wordTxt(k));return mark(a==ANS,card(k)+ruleFor(k))};
 /* Endings that give the gender away. */
 const RULES=[[/(ung|heit|keit|schaft|tät|ion|ei|ik)$/,'die',"Words in -%1 are always die."],[/(chen|lein)$/,'das',"Words in -%1 are always das."],[/(um|ment)$/,'das',"Words in -%1 are nearly always das."],[/(ling|ismus|or)$/,'der',"Words in -%1 are always der."],[/(in)$/,'die',"Women and girls in a job or role end in -in and are die."],[/(e)$/,'die',"Most words in -e are die."]];
 const ruleFor=k=>{const h=DICT[k].g&&partsOf(k)?.at(-1)[1];if(h&&DICT[h].g==DICT[k].g)return `<p class="hint">${t('The last part decides:')} ${wordHTML(h)}</p>`;const r=RULES.find(r=>r[0].test(k)&&r[1]==DICT[k].g&&k.length>3);return r?`<p class="hint">${t(r[2],r[0].exec(k)[1])}</p>`:''};
