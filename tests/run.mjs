@@ -23,6 +23,7 @@ for(const job of ['arzt','schule','cafe','zeitung','bau','buero'])PARTS.push(asy
   G.stage='student';await go('richtung',1,job);if(G.fach!=job)out.push('direction '+G.fach);
   G.stage='karriere';await go('wahl',1,job);if(G.job?.k!=job)out.push('job '+G.job?.k);
   const len=T.DATA.folge.filter(F=>new RegExp('^'+job+'\\d+$').test(F.k)).length;for(let i=0;i<len+1;i++)await go('folge',.7);if(G.job.n!=len)out.push('episodes '+G.job.n+' of '+len);
+  if(job=='cafe'){G.stage='eltern';G.since=0;let days=0;while(G.haus?.n!=6&&days++<20){if(T.jobDue()=='haus')await go('haus',.7);else G.d++}if(G.haus?.n!=6||days<10)out.push('moving house '+G.haus?.n+' in '+days)}
   G.stage='rente';await go('besuch');if(!G.job.f.besuch)out.push('no visit');
   for(const F of T.DATA.folge.filter(F=>F.k.endsWith(job)||new RegExp('^'+job+'\\d').test(F.k)))for(const s of [0,0,.5])await run(()=>T.playGame('folge '+F.k),s);return out},job);
  check('career '+job+', first to last',!r.length&&!p.errors.length,[...new Set([...r,...p.errors])].slice(0,4).join('\n'));await p.context().close()});

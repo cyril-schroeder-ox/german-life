@@ -1,0 +1,158 @@
+# Moving house in six episodes, for every player in the family years, whatever the career. Format in 41-cafe.txt. The furnishing part is in 13h-haus.js.
+
+satz haus | Komm nach Hause, ich möchte etwas mit dir besprechen. | Come home, there is something I'd like to talk over with you.
+satz hausneu | Komm nach Hause, es gibt etwas Neues von der Wohnung! | Come home, there is news about the flat!
+
+folge haus1 | 📏 | Zu klein für drei | Too small for three
+bild room 📦 🧸 | alex
+*: Emmas Bett steht im Flur, die Bücher liegen unter dem Sofa, und das Fahrrad hängt in der Küche. | Emma's bed is in the hall, the books are under the sofa, and the bicycle is hanging in the kitchen.
+alex: Ich habe heute meine Schuhe im Kühlschrank gefunden. Lass uns umziehen! | I found my shoes in the fridge today. Let's move house!
+> Was wir unbedingt brauchen: drei Zimmer und einen Balkon | What we definitely need: three rooms and a balcony
+> Was schön wäre: eine Badewanne und ein Park in der Nähe | What would be nice: a bathtub and a park nearby
+> Was wir nicht wollen: das Erdgeschoss oder eine laute Straße | What we don't want: the ground floor or a noisy street
+? Worauf könnt ihr verzichten? | What can you do without? | auf die Badewanne | auf den Balkon | auf das dritte Zimmer
+> Zusammen verdienen wir 3600 Euro im Monat. | Together we earn 3,600 euros a month.
+> Für die Miete wollen wir höchstens ein Drittel ausgeben. | We want to spend a third on rent at most.
+? Wie hoch darf die Miete sein? | How high may the rent be? | höchstens 1200 Euro | mindestens 1200 Euro | höchstens 1800 Euro
+! Was ist dir am wichtigsten? | What matters most to you?
+- Dass es ruhig ist und Emma schlafen kann. | That it is quiet and Emma can sleep. | ruhig | Und wir auch. Endlich wieder schlafen! | And we can, too. Sleep again at last!
+- Dass morgens die Sonne hereinscheint. | That the sun shines in in the morning. | sonnig | Dann frühstücken wir jeden Sonntag auf dem Balkon. | Then we'll have breakfast on the balcony every Sunday.
+- Dass genug Platz für Freunde ist. | That there is enough room for friends. | platz | Gut, dann kochst du, und ich spüle. | Good, then you cook and I'll wash up.
+
+folge haus2 | 🔎 | Drei Anzeigen | Three advertisements
+bild room 📱 🏢 | alex
+alex: Diese Abkürzungen! Hilf mir mal: Zi. heißt Zimmer, Blk. heißt Balkon, und was ist EG? | These abbreviations! Help me: Zi. means rooms, Blk. means balcony, and what is EG?
+? Was heißt EG? | What does EG mean? | Erdgeschoss | Einkaufsgeschäft | erste Etage
+> 1: 3 Zi., Blk., 5. Stock ohne Aufzug, ruhig, 1150 Euro warm | 1: three rooms, balcony, fifth floor without a lift, quiet, 1,150 euros including heating
+> 2: 4 Zi., großer Blk., Traumlage, nur 600 Euro! Bitte zuerst die Kaution überweisen, dann bekommen Sie den Schlüssel mit der Post. | 2: four rooms, large balcony, a dream location, only 600 euros! Please transfer the deposit first, then you'll get the key by post.
+> 3: 2 Zi., EG, direkt am Bahnhof, 890 Euro kalt, dazu 250 Euro Nebenkosten | 3: two rooms, ground floor, right at the station, 890 euros without heating, plus 250 euros for utilities
+? Welcher Anzeige darf man nicht trauen? | Which advertisement must not be trusted? | der zweiten | der ersten | der dritten
+? Woran merkt man das? | How can you tell? | Man soll bezahlen, bevor man die Wohnung gesehen hat. | Man soll bezahlen, nachdem man die Wohnung gesehen hat. | Man soll die Wohnung sehen, bevor man bezahlt.
+? Was kostet die dritte Wohnung mit allem? | What does the third flat cost with everything? | 1140 Euro | 890 Euro | 640 Euro
+bild room 📱 ☎️ | engel
+engel: Immobilien Engel, guten Tag! Ja, die Wohnung im fünften Stock ist noch frei. Wann möchten Sie sie besichtigen? | Engel estate agents, hello! Yes, the flat on the fifth floor is still available. When would you like to view it?
+? Du möchtest am Samstagvormittag kommen. Was sagst du? | You'd like to come on Saturday morning. What do you say? | Würde es Ihnen am Samstagvormittag passen? | Würde sie Ihnen am Samstagvormittag passen? | Hätte es Ihnen am Samstagvormittag gepasst?
+engel: Samstag um zehn. Sie sind nicht allein: Es kommen noch vierzig andere. | Saturday at ten. You won't be alone: forty others are coming, too.
+
+folge haus3 | 🚪 | Die Besichtigung | The viewing
+bild out 🏢 👥 | engel
+*: Die Schlange geht vom fünften Stock bis auf die Straße. | The queue reaches from the fifth floor down to the street.
+engel: Da sind Sie ja! Fünf Stockwerke, ich weiß. Aber hören Sie mal, wie ruhig es ist! | There you are! Five floors, I know. But just listen how quiet it is!
+*: Alex macht das Fenster auf. Gegenüber ist eine Schule, und heute ist Samstag. | Alex opens the window. There is a school opposite, and today is Saturday.
+? Wie wird es wohl unter der Woche sein? | What will it probably be like during the week? | Es wird tagsüber laut sein. | Es wird nachts laut sein. | Es wird tagsüber noch ruhiger sein.
+*: Die Wände sind frisch gestrichen. Nur in einer Ecke ist die weiße Farbe gelb und feucht. | The walls are freshly painted. Only in one corner the white paint is yellow and damp.
+? Was solltest du fragen? | What should you ask? | Ist hier schon einmal Wasser durch die Decke gekommen? | Ist hier schon einmal Farbe durch die Decke gekommen? | Kommt hier das Wasser aus der Wand?
+engel: Sie haben gute Augen. Ja, letztes Jahr, aber es ist repariert. Und noch etwas: Eine Küche gibt es nicht. | You have good eyes. Yes, last year, but it has been repaired. And another thing: there is no kitchen.
+*: In dem Raum, der Küche heißt, schauen nur zwei Rohre aus der Wand. | In the room that is called a kitchen there are only two pipes sticking out of the wall.
+? Was müsst ihr also mitbringen? | So what do you have to bring? | Herd, Spüle und Schränke | Herd, Bett und Schränke | nur Teller und Tassen
+! Was sagst du zu dem Fleck an der Decke? | What do you say about the stain on the ceiling?
+- Schreiben Sie bitte in den Vertrag, wer das repariert, wenn es wieder passiert. | Please write in the contract who will repair it if it happens again. | klausel | Das hat heute noch keiner verlangt. Ich frage den Vermieter. | Nobody else has asked for that today. I'll ask the landlord.
+- Könnte die Miete dann etwas niedriger sein? | Could the rent be a little lower then? | billiger | Ich telefoniere kurz. Gut, fünfzig Euro weniger. | I'll make a quick call. All right, fifty euros less.
+- Nichts. Es sind ja noch vierzig andere hier. | Nothing. There are forty others here, after all. | still | Sehen Sie? So unkompliziert mag es der Vermieter. | You see? The landlord likes it as easy as that.
+bild room 🚪 ☀️ | alex
+alex: Vom Balkon sieht man den Fluss! Und Emma hat schon ihr Zimmer ausgesucht. Komm, wir bewerben uns. | You can see the river from the balcony! And Emma has already chosen her room. Come on, let's apply.
+
+folge haus4 | 🖊️ | Das Kleingedruckte | The small print
+bild room 🖊️ 📄 | engel
+engel: Von einundvierzig hat er Sie genommen! Weil Emma ihm ein Bild gemalt hat. Hier ist der Vertrag, bitte unterschreiben. | Out of forty-one he chose you! Because Emma painted him a picture. Here is the contract, please sign.
+bild room 🖊️ 📄 | alex
+alex: Erst lesen, dann unterschreiben. Punkt für Punkt. | First we read it, then we sign. Point by point.
+> 1. Die Miete muss am dritten Werktag des Monats bezahlt sein. | 1. The rent must be paid by the third working day of the month.
+> 2. Die Kaution beträgt zwei Monatsmieten. Man bekommt sie beim Auszug zurück. | 2. The deposit is two months' rent. You get it back when you move out.
+> 3. Der Vermieter darf die Wohnung jederzeit betreten, auch wenn niemand zu Hause ist. | 3. The landlord may enter the flat at any time, even when nobody is at home.
+> 4. Der Mieter kann mit einer Frist von drei Monaten kündigen. | 4. The tenant can give notice with a period of three months.
+> 5. Von 22 bis 6 Uhr und am Sonntag ist Ruhe im Haus. | 5. The house is to be quiet from 10 p.m. to 6 a.m. and on Sundays.
+? Welcher Punkt geht zu weit? | Which point goes too far? | Punkt drei | Punkt zwei | Punkt vier
+? Wie bittest du darum, dass er geändert wird? | How do you ask for it to be changed? | Könnten wir schreiben: nur nach Anmeldung? | Könnten wir schreiben: nur ohne Anmeldung? | Könnten wir schreiben: nur nachts?
+? Ihr wollt Ende Juli ausziehen. Wann müsst ihr spätestens kündigen? | You want to move out at the end of July. When must you give notice at the latest? | Ende April | Ende Juni | Ende Oktober
+! Und was macht ihr mit eurer alten Wohnung? | And what do you do about your old flat?
+- Wir kündigen heute noch schriftlich. | We give notice today, in writing. | schriftlich | Schon geschrieben. Du musst nur noch unterschreiben. | Already written. You only have to sign.
+- Das hat noch Zeit. | There's no hurry. | spaet | Wenn du meinst. Aber dann zahlen wir vielleicht zweimal Miete. | If you say so. But then we may pay rent twice.
+( spaet
+*: Einen Monat später zahlt ihr wirklich zweimal Miete. Alex sagt nichts, aber man sieht es. | A month later you really do pay rent twice. Alex says nothing, but you can tell.
+)
+*: Ihr unterschreibt beide. Der Schlüssel ist klein, aber er fühlt sich schwer an. | You both sign. The key is small, but it feels heavy.
+
+folge haus5 | 📦 | Fünf Stockwerke | Five floors
+bild out 📦 🚚 | freund
+freund: Fünfter Stock ohne Aufzug? Du schuldest mir eine Pizza. Nein, zwei. Wie viele Kisten sind es? | Fifth floor without a lift? You owe me a pizza. No, two. How many boxes are there?
+bild out 📦 🚚 | alex
+alex: Dreiundzwanzig. Und in fünfzehn davon sind Bücher. | Twenty-three. And there are books in fifteen of them.
+> Kiste 1: Gläser und Teller. Vorsicht! | Box 1: glasses and plates. Careful!
+> Kiste 2: Wintersachen, hat Zeit | Box 2: winter things, no hurry
+> Kiste 3: Sachen für heute Nacht und Emmas Bär | Box 3: things for tonight and Emma's bear
+? Welche Kiste macht ihr zuerst auf? | Which box do you open first? | Kiste drei | Kiste zwei | Kiste eins
+? Welche Kiste darf auf keinen Fall fallen? | Which box must on no account be dropped? | Kiste eins | Kiste zwei | Kiste drei
+bild room 📦 🛋️ | alex
+alex: Ich habe einen Plan gezeichnet. Ich sage dir, wohin alles kommt. | I've drawn a plan. I'll tell you where everything goes.
+= moebel 7
+bild room 📦 🍕 | freund
+*: Um zehn Uhr abends sitzt ihr auf dem Boden und esst Pizza. Eine Kiste ist der Tisch. | At ten in the evening you are sitting on the floor eating pizza. A box is the table.
+! Jonas fragt, wie es dir geht. Was sagst du? | Jonas asks how you are. What do you say?
+- Das ist die beste Pizza meines Lebens. | This is the best pizza of my life. | pizza | Die ist von der Tankstelle! | It's from the petrol station!
+- Wer packt die anderen zweiundzwanzig Kisten aus? | Who is going to unpack the other twenty-two boxes? | kisten | Ich höre dich leider ganz schlecht. | I'm afraid I can hardly hear you.
+
+folge haus6 | 🔔 | Brot und Salz | Bread and salt
+bild room 🔔 📝 | alex
+*: Am nächsten Morgen klebt ein Zettel an der Tür. | The next morning there is a note stuck to the door.
+> Liebe neue Nachbarn, herzlich willkommen! Ich weiß, wie anstrengend ein Umzug ist. | Dear new neighbours, a warm welcome! I know how tiring moving house is.
+> Gestern wurden aber nach 23 Uhr noch Möbel geschoben, und mein Sohn konnte nicht schlafen. Könnten Sie heute etwas früher aufhören? | But yesterday furniture was still being pushed around after 11 p.m., and my son couldn't sleep. Could you stop a little earlier today?
+> Vielen Dank und liebe Grüße aus dem vierten Stock, Familie Novak | Many thanks and best wishes from the fourth floor, the Novak family
+? Worüber beschwert sich Familie Novak? | What is the Novak family complaining about? | über den Lärm in der Nacht | über den Lärm am Morgen | über die Möbel im Flur
+! Was macht ihr? | What do you do?
+- Wir klingeln und entschuldigen uns. | We ring the bell and apologise. | novak | Ach, schon vergessen. Kommen Sie herein, der Kaffee ist fertig! | Oh, already forgotten. Come in, the coffee is ready!
+- Wir laden sie am Abend zum Essen ein. | We invite them to dinner in the evening. | novak | Sehr gern! Ich bringe einen Kuchen mit. | We'd love to! I'll bring a cake.
+- Wir machen gar nichts. | We do nothing at all. | zettel | Hm. Dann hängt morgen bestimmt der nächste Zettel da. | Hm. Then there'll be another note tomorrow for sure.
+bild room 🔔 🍞 | gisela
+gisela: Bello und ich wohnen im Haus nebenan. Hier sind Brot und Salz. Das schenkt man bei uns zum Einzug, damit immer genug da ist. | Bello and I live in the house next door. Here are bread and salt. That's what we give people when they move in, so that there is always enough.
+? Warum schenkt man Brot und Salz? | Why do people give bread and salt? | damit einem nie etwas fehlt | damit man nie etwas vergisst | damit einem nie etwas gefällt
+> Gisela erklärt: Das Treppenhaus wird jede Woche von einer anderen Familie geputzt. | Gisela explains: a different family cleans the staircase every week.
+> Am Mittwoch wird von neun bis elf das Wasser abgestellt. | On Wednesday the water will be turned off from nine to eleven.
+> Der Kater im Hof heißt Hausmeister. Er gehört niemandem, aber alle hören auf ihn. | The tomcat in the yard is called Caretaker. He belongs to nobody, but everybody does what he says.
+? Was machst du am Mittwoch vor neun? | What do you do on Wednesday before nine? | Ich fülle einen Eimer mit Wasser. | Ich putze das Treppenhaus. | Ich stelle das Wasser ab.
+? Wer ist der Hausmeister? | Who is Caretaker? | ein Kater | ein Nachbar | ein Hund
+= moebel 5
+( novak
+*: Am Abend klingelt es. Familie Novak kommt, Gisela kommt, und der Hausmeister läuft als Erster hinein. | In the evening the bell rings. The Novaks come, Gisela comes, and Caretaker is the first to run in.
+)
+( zettel
+*: Am Abend klingelt es. Es ist Gisela mit Frau Novak an der Hand. „So“, sagt sie, „jetzt lernt ihr euch kennen.“ | In the evening the bell rings. It is Gisela, holding Frau Novak by the hand. "There," she says, "now you'll get to know each other."
+)
+bild room 🏠 🎈 | alex
+alex: Jetzt ist es wirklich unser Zuhause. | Now it really is our home.
+
+glossary
+die Abkürzung, Abkürzungen | abbreviation
+die Besichtigung, Besichtigungen | viewing, tour
+Blk | balcony (in advertisements)
+EG | ground floor (in advertisements)
+Zi | rooms (in advertisements)
+das Einkaufsgeschäft, Einkaufsgeschäfte | shop
+der Einzug, Einzüge | moving in
+die Etage, Etagen | floor, storey
+der Fleck, Flecken | stain, spot
+der Herd, Herde | cooker, stove
+die Immobilie, Immobilien | property
+die Kaution, Kautionen | deposit
+das Kleingedruckte | small print
+die Monatsmiete, Monatsmieten | a month's rent
+die Nebenkosten | additional costs, utilities
+Novak | a name
+Emmas | Emma's
+das Rohr, Rohre | pipe
+der Samstagvormittag, Samstagvormittage | Saturday morning
+die Spüle, Spülen | kitchen sink
+das Stockwerk, Stockwerke | floor, storey
+die Traumlage, Traumlagen | dream location
+der Werktag, Werktage | working day
+die Wintersache, Wintersachen | winter things
+aus·suchen | to choose, to pick out
+besichtigen | to view, to visit
+betragen | to amount to | beträgt, betrug, betragen
+feucht | damp
+herein·scheinen | to shine in | scheint herein, schien herein, hereingeschienen
+jederzeit | at any time
+spülen | to wash up, to rinse
+tagsüber | during the day
+unkompliziert | easy, uncomplicated
+verzichten | to do without
