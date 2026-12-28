@@ -55,6 +55,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `48-beruf` | careers: six taster days for teenagers, the direction at university, the choice of a job, doctor and teacher (eight episodes and a visit in retirement each), patients, exercise books and lessons; format in `13-folgen.js`, the reusable parts in `13d-beruf.js` |
 | `49-zeitung` | the journalist: ten episodes with one big case, clues, letters to compare, headlines and rumours; its parts in `13e-zeitung.js` |
 | `50-bau` | the architect: eight episodes, floor plans to draw from wishes, changes to a plan, a building site and a competition; its parts in `13f-bau.js` |
+| `51-buero` | the office: eight episodes in an umbrella company, e-mails to understand and answer in the right tone, a time that suits everybody; its parts in `13g-buero.js` |
 | (no text file) | hands-free review of words and expressions, by ear only: `18-frei.js`. Its English questions and meanings are recorded too, as `E:` texts. |
 | `40-spiele` | games shared with 人生: group chats (`gruppe`), announcements (`ansage`, `{}` stands for the part that changes), textbook and spoken German (`umgang`), the flea market, phone apps (`app`), errands (`ausflug`), love letters (`brief`), a day alone (`tag`); each heading has a comment with its columns |
 | `31-touren` | tours of the countries and regions where German is spoken: facts, local words (written, or only spoken), situations, questions |

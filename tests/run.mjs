@@ -16,7 +16,7 @@ PARTS.push(async()=>{const p=await open(true);const log=[];/* expressions as if 
  check('no errors in a life',!p.errors.length,[...new Set(p.errors)].slice(0,5).join('\n'));await p.context().close()});
 PARTS.push(async()=>{const p=await open(true);const n=await play(p,"T.G.stage=='kind'",.75);check('a life with mistakes goes on too',typeof n=='number',n);check('no errors with mistakes',!p.errors.length,p.errors.slice(0,3).join('\n'));await p.context().close()});
 /* A career from the taster days to the visit in retirement, with every choice tried. */
-for(const job of ['arzt','schule','cafe','zeitung','bau'])PARTS.push(async()=>{const p=await open(true);await p.evaluate(()=>{T.closeAll();for(const k in T.DICT)T.G.seen[k]=1;for(const g of T.DATA.guide)T.G.taught[g.k]=1});
+for(const job of ['arzt','schule','cafe','zeitung','bau','buero'])PARTS.push(async()=>{const p=await open(true);await p.evaluate(()=>{T.closeAll();for(const k in T.DICT)T.G.seen[k]=1;for(const g of T.DATA.guide)T.G.taught[g.k]=1});
  const r=await p.evaluate(async job=>{T.pace=0;const G=T.G,out=[],run=async(what,skill,want)=>{SKILL=skill;let end=0,n=0;G.d++;what().then(()=>end=1,()=>end=1);const t0=Date.now();while(!end){if(Date.now()-t0>20000)return out.push('stuck '+document.querySelector('#body').innerText.slice(0,120));const i=want&&T.rows?.findIndex(x=>x[1]==want);if(want&&i>=0)document.querySelector(`#body [data-i="${i}"]`).click();else bot();await new Promise(r=>setTimeout(r,1))}};
   const go=(ev,skill=1,want)=>run(()=>T.jobGo(ev),skill,want);
   G.stage='teen';for(let i=0;i<6;i++)await go('probe',.5);if(Object.keys(G.probe||{}).length!=6)out.push('taster days '+JSON.stringify(G.probe));
