@@ -19,7 +19,12 @@ const mean1=k=>mean(k).split('; ')[0].replace(/ \([^)]*\)$/,'');
 /* Forms of a noun with its article. */
 const oblique=k=>DICT[k].weak?k+DICT[k].weak:k;
 const ACC={der:'den',die:'die',das:'das'},DAT={der:'dem',die:'der',das:'dem'};
-const nomOf=k=>`${DICT[k].g} ${k}`,accOf=k=>DICT[k].only?`die ${k}`:`${ACC[DICT[k].g]} ${oblique(k)}`,datOf=k=>DICT[k].only?`den ${/[ns]$/.test(k)?k:k+'n'}`:`${DAT[DICT[k].g]} ${oblique(k)}`;
+/* The genitive: -es after a hiss and for most short words, otherwise -s; des Namens, des Busses, des Herzens. Some words from other languages stay as they are. */
+const G_SAME=/(tennis|zirkus|kaktus|nikolaus|krampus|märz|august)$/i,G_S=/(film|kiosk|sport|müll|senf|schirm|ski|lärm|sekt|skat|tüv|gramm|rhein|nord|süd|ost|west|pech|öl|zimt|flur|speck|glück|dank|mehl|weck|euer)$/i;
+const genSg=k=>{const e=DICT[k];if(e.g=='die'||G_SAME.test(k))return k;if(e.weak)return k+e.weak+(/(name|gedanke|glaube|buchstabe|wille|friede)$/i.test(k)?'s':'');if(/herz$/i.test(k))return k+'ens';if(/(nis|bus|kürbis)$/i.test(k))return k+'ses';if(/([sßxz]|sch|st)$/.test(k)&&!/^(Ost|West)$/.test(k))return k+'es';
+ const last=partsOf(k)?.at(-1)?.[1]||k;return k+(/s$/.test(e.pl||'')||G_S.test(k)||/[aeiouyäöü]h?$/.test(k)||last.match(/[aeiouyäöü]+/gi)?.length!=1?'s':'es')};
+const genOf=k=>DICT[k].only?`der ${k}`:`${DICT[k].g=='die'?'der':'des'} ${genSg(k)}`,plDat=p=>/[ns]$/.test(p)?p:p+'n';
+const nomOf=k=>`${DICT[k].g} ${k}`,accOf=k=>DICT[k].only?`die ${k}`:`${ACC[DICT[k].g]} ${oblique(k)}`,datOf=k=>DICT[k].only?`den ${/[ns]$/.test(k)?k:k+'n'}`:`${DAT[DICT[k].g]} ${oblique(k)}${/herz$/i.test(k)?'en':''}`;
 const einAcc=k=>DICT[k].only||!DICT[k].pl?k:`${{der:'einen',die:'eine',das:'ein'}[DICT[k].g]} ${oblique(k)}`;
 
 /* ---------- word cards ---------- */
@@ -40,7 +45,9 @@ let trail=[],onCard=null;
 function cardHTML(k,form){const up=trail.at(-1),back=up?`<button class="cback" data-act="back">‹ ${esc(up)}</button>`:'';
  if(k[0]=='#')return `<div class="ctop">${back}</div><div class="ph"><b class="de">${esc(k.slice(1))}</b></div><div class="mean">${mean(k)}</div><button class="ic cx" data-act="shut" aria-label="${t('Close')}">${I.x}</button>`;
  const e=DICT[k],h=partsOf(k),v=e.v;let forms='';
- if(e.g&&!e.only)forms=`<table class="ft"><tr><td>${t('Subject')}</td><td>${qde(nomOf(k))}</td></tr><tr><td>${t('Object (accusative)')}</td><td>${qde(accOf(k))}</td></tr><tr><td>${t('Dative, after mit, in …')}</td><td>${qde(datOf(k))}</td></tr>${e.pl?`<tr><td>${t('Plural')}</td><td class="de">die ${esc(e.pl)}</td></tr>`:''}</table>`;
+ if(e.g){const P=e.only?k:e.pl,sg=[nomOf,accOf,datOf,genOf],pl=['die '+P,'die '+P,'den '+plDat(P||''),'der '+P],names=[t('Nominative'),t('Accusative'),t('Dative'),t('Genitive')],head=s=>`<th>${s}</th>`,one=i=>`<td>${qde(sg[i](k))}</td>`,many=i=>`<td class="de">${esc(pl[i])}</td>`,rows=(h,...C)=>`<tr><td></td>${h}</tr>`+names.map((n,i)=>`<tr><td>${n}</td>${C.map(f=>f(i)).join('')}</tr>`).join('');
+  /* Long nouns would not fit twice in a row: there the plural stands below. */
+  forms=`<table class="ft cases">${e.only?rows('',many):!P?rows('',one):P.length>12?rows(head(t('Singular')),one)+rows(head(t('Plural')),many):rows(head(t('Singular'))+head(t('Plural')),one,many)}</table>`}
  else if(v){const [pre,...f]=v,end=pre?` … ${pre}`:'',R=e.ref?['mich','dich','sich','uns','euch','sich'].map(x=>' '+x):['','','','','',''];forms=`<table class="ft">${PRON.map((p,i)=>`<tr><td>${p}</td><td class="de">${esc(f[i]+R[i]+end)}</td></tr>`).join('')}<tr><td>${t('Past')}</td><td class="de">${f[8]?'ist':'hat'}${e.ref?' sich':''} ${esc(f[7])}</td></tr><tr><td>${t('Past in stories')}</td><td class="de">${esc(f[6]+end)}</td></tr></table>`}
  return `<div class="ctop">${back}<span class="tag">${status(k)}</span><button class="ic" data-act="say" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button>${e.pic?`<span class="cpic">${e.pic}</span>`:''}</div>
  <div class="ph"><b>${markedHTML(k,true)}</b></div>

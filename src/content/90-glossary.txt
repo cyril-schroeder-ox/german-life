@@ -880,7 +880,7 @@ das Medikament, Medikamente | medicine
 zahlen | to pay
 der Job, Jobs | job
 die Freizeit, - | free time
-der Wille, Willen | will | willen
+der Wille, -, -n | will | willen
 der Hausschuh, Hausschuhe | slipper
 das Entchen, Entchen | duckling
 das Köpfchen, Köpfchen | little head
@@ -1132,7 +1132,7 @@ Schulz | Schulz (surname)
 geht's | is it going (goes + it)
 meinen | to mean, to think
 ehrlich | honest
-der Bekannte, Bekannten | acquaintance | Bekannter
+der Bekannte, Bekannten, -n | acquaintance | Bekannter
 der Biergarten, Biergärten | beer garden
 der Sprudel, - | fizzy water, bubbles
 umsonst | free of charge; in vain
@@ -1265,7 +1265,7 @@ räuchern | to smoke (food) | geräuchert geräucherter geräucherte
 die Scheibe, Scheiben | slice; pane
 das Fett, - | fat
 die Schürze, Schürzen | apron
-der Bauer, Bauern | farmer
+der Bauer, Bauern, -n | farmer
 der Koch, Köche | cook
 Hoi | hi (Switzerland, Liechtenstein)
 Moien | hello (Luxembourgish)
@@ -1324,7 +1324,6 @@ hell | bright, light
 der Rat, Ratschläge | advice
 der Rock, Röcke | skirt
 das Menü, Menüs | set meal
-gefroren | frozen
 brav | well-behaved, good
 wem | whom, to whom
 die Ratte, Ratten | rat
@@ -1536,3 +1535,16 @@ das Altpapier, - | waste paper
 der Preis, Preise | price
 ärgern | to annoy; with sich: to be annoyed | ärgere ärgerst ärgert
 der Zahnarzt, Zahnärzte | dentist
+längst | long ago; for a long time
+schweigen | to be silent, to say nothing
+greifen | to reach, to grab
+pfeifen | to whistle
+zwingen | to force
+gelingen | to succeed, to work out
+gelten | to be valid, to count
+geschehen | to happen
+schieben | to push
+bieten | to offer
+graben | to dig
+raten | to guess; to advise
+betrügen | to cheat

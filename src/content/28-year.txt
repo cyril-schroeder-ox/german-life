@@ -48,7 +48,7 @@ fest pfingsten | Pfingsten | Pentecost | ⛺ | sieben Wochen nach Ostern | #8fcb
 say freund | Endlich drei Tage frei! Wir fahren mit dem Zelt an den See. | Three days off at last! We are going to the lake with the tent.
 word | das Zelt, Zelte | tent | ⛺
 word | der See, Seen | lake | 🏞️
-word | der Ochse, Ochsen | ox | 🐂
+word | der Ochse, Ochsen, -n | ox | 🐂
 word | der Stau, Staus | traffic jam | 🚗
 ? Wie lange habt ihr frei? | How long do you have off? | drei Tage | drei Stunden | drei Wochen
 ? Wo schlaft ihr? | Where do you sleep? | im Zelt am See | im Hotel am See | im Zelt am Meer

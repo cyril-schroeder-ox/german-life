@@ -103,6 +103,8 @@ sauber | clean | ✨ | Ich habe geputzt, jetzt ist alles sauber. | I have cleane
 schmutzig | dirty | 💩 | Nach dem Spiel sind die Schuhe schmutzig. | After the match the shoes are dirty.
 der Schlüssel, Schlüssel | key | 🔑 | Ohne Schlüssel komme ich nicht in die Wohnung. | Without a key I cannot get into the flat.
 die Miete, Mieten | rent | 💶 | Jeden Monat bezahle ich 400 Euro Miete. | I pay 400 euros rent every month.
+leihen | to lend; to borrow | 🤲 | Kannst du mir dein Fahrrad leihen? | Can you lend me your bicycle?
+entscheiden | to decide | 🤔 | Wir haben uns für die blaue Farbe entschieden. | We decided on the blue paint.
 
 words stairs | In the stairwell
 die Treppe, Treppen | stairs | 🪜 | Ohne Aufzug muss ich die Treppe nehmen. | Without a lift I have to take the stairs.

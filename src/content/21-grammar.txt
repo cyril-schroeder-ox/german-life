@@ -300,13 +300,14 @@ Sie [ist] schnell nach Hause gelaufen. | She ran home quickly. | ist, hat | She 
 Er [hat] im Garten gearbeitet. | He worked in the garden. | hat, ist | Working does not take you anywhere: haben.
 
 families
-ei – ie – ie | bleiben, schreiben, steigen, scheinen
-ei – i – i | reiten, schneiden, streiten, beißen
-i – a – u | trinken, singen, finden, springen, stinken
+ei – ie – ie | bleiben, schreiben, steigen, scheinen, leihen, entscheiden, schweigen, beweisen, vermeiden, verzeihen
+ei – i – i | reiten, schneiden, streiten, beißen, leiden, greifen, streichen, vergleichen, pfeifen
+i – a – u | trinken, singen, finden, springen, stinken, klingen, verschwinden, zwingen, gelingen
 i – a – o | schwimmen, beginnen, gewinnen
-e – a – o | sprechen, nehmen, helfen, treffen, werfen, sterben, brechen, stehlen
-e – a – e | geben, essen, lesen, sehen, vergessen, fressen
-ie – o – o | fliegen, verlieren, ziehen, schließen, schießen, gießen, genießen
-a – u – a | fahren, tragen, waschen, wachsen, schlagen
-a – ie – a | schlafen, lassen, fallen, halten, braten
-e – a – a | kennen, nennen, brennen, denken
+e – a – o | sprechen, nehmen, helfen, treffen, werfen, sterben, brechen, stehlen, gelten, bestechen
+e – a – e | geben, essen, lesen, sehen, vergessen, fressen, messen, geschehen
+ie – o – o | fliegen, verlieren, ziehen, schließen, schießen, gießen, genießen, frieren, schieben, bieten, riechen, kriechen
+a – u – a | fahren, tragen, waschen, wachsen, schlagen, vertragen, graben
+a – ie – a | schlafen, lassen, fallen, halten, braten, raten, verlassen, unterhalten
+e – a – a | kennen, nennen, brennen, denken, rennen, bringen
+ü – o – o | lügen, betrügen
