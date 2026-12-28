@@ -84,7 +84,6 @@ function grownNext(){if(prog().ready&&!G.over)return grownReq('mile');if(G.energ
 function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='home'&&G.req?.k=='fest')return festScene();if(prog().ready&&!G.over&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();return k=='home'?homeScene():visit(k)}
 
 /* A visit: some words of the place, one of its games, then something about life there. */
-let inPlay=false;
 async function visit(k){const S=stage(),p=S.place[k],show=()=>{$('scene').className='on full';art(...(PLACEART[S.k+'.'+k]||['room',p.ask[0]]))};
  const whole=await scene(async()=>{show();await drill(pickWords(p.g.flatMap(g=>S.words[g]),6),wordGame);const T=[...p.play].sort((a,b)=>(G.fun[a]?.last||0)-(G.fun[b]?.last||0));await playIn(T[0]);show();
   if(p.note&&!G.notes[p.note])await noteScene(p.note);if(p.bye)await tell(talk(...p.bye));(G.album[S.k]=G.album[S.k]||{})[k]=G.d;need('mood',10);spend(15)});if(whole)done(k);else planSoon()}

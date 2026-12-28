@@ -8,9 +8,12 @@ const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
    d is the day in the game; days holds the real days with something learned. */
 const fresh=()=>({v:1,lang:'en',look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},write:'',speed:.85,ear:0,mute:0,newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,seenIntro:false,hi:null});
 let G=fresh();
-try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
-function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='visible')save()});
+let stored=null,behind=false;
+try{stored=localStorage.getItem(GKEY);const j=JSON.parse(stored);if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
+/* The game can be open twice, in the browser and as an app. The window that fell behind never writes over the other's progress: it loads it. */
+function newer(){if(behind)return true;let s=null;try{s=localStorage.getItem(GKEY)}catch(e){}if(s==null||s==stored)return false;behind=true;location.reload();return true}
+function save(){try{if(newer())return;const s=JSON.stringify(G);localStorage.setItem(GKEY,s);stored=s}catch(e){}}
+document.addEventListener('visibilitychange',()=>{document.visibilityState=='visible'?newer():save()});addEventListener('focus',newer);
 
 /* ---------- explanations ----------
    Everything that is not German goes through t(). src/lang/xx.json maps the English text to another language; English is the fallback. */

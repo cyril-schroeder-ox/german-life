@@ -31,7 +31,7 @@ function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,10
 
 let sheetDone=null,sheetUp=null;
 function sheet(h,cls=''){closeAll();paused++;path=[];arrive=null;$('sheet').className='on '+cls;$('sheet').innerHTML=`<button class="ic close" data-close aria-label="${t('Close')}">${I.x}</button>${h}`;$('sheet').scrollTop=0;hist();return new Promise(r=>{sheetDone=r})}
-function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').className='';paused=Math.max(0,paused-1);const d=sheetDone;sheetDone=null;sheetUp=null;inBook=false;quiet=false;hud();save();d&&d()}
+function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').className='';paused=Math.max(0,paused-1);const d=sheetDone;sheetDone=null;sheetUp=null;inBook=false;quiet=false;hud();save();d&&d();if(!G.req)planSoon()}
 function closeAll(){closeWord();closeSheet()}
 
 /* A place: a picture, someone speaking and answers to choose from. Words can be looked up everywhere. */
@@ -58,7 +58,7 @@ const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypo
 /* Android back closes the word, then the panel, then leaves the place. */
 function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
 addEventListener('popstate',()=>{if($('pop').classList.contains('on')){cardUp();return hist()}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();return hist()}closeAll();if($('scene').classList.contains('on'))hist();return}
- if($('scene').classList.contains('on')){if(!$('leave').hidden)$('leave').click();else hist()}});
+ if($('scene').classList.contains('on')){if(!$('leave').hidden&&askRes)$('leave').click();else hist()}});
 
 /* Escape closes the word, then the panel. A game is only left with its button. */
 addEventListener('keydown',e=>{if(e.key!='Escape'||e.isComposing)return;if($('pop').classList.contains('on'))closeWord();else if($('sheet').querySelector('.close')?.offsetWidth){if(sheetUp)sheetUp();else closeAll()}else return;e.preventDefault()});

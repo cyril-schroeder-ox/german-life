@@ -46,7 +46,7 @@ function draw(){const dpr=Math.min(devicePixelRatio||1,3),w=Math.round(VW*dpr),H
  const Z=MAP.props.map(p=>[p[0]+p[1],p[2]]);const rain=G.wx=='rain';for(const n of MAP.npc)if(h>6&&h<23)Z.push([n.x+n.y,c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
  Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain})]);if(MAP.sprites)Z.push(...MAP.sprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
  const [a,k]=shade(),m=a>.01?`rgb(${k.split(',').map(v=>255-(255-v)*a|0)})`:'',dark=m&&(h<6.5||h>18);if(m!=shade0){$('shade').hidden=!m;$('shade').style.background=shade0=m}
- const front=!!(dark||rain||byKeys);if(fx.hidden==front)fx.hidden=!front;if(!front)return;fc.setTransform(1,0,0,1,0,0);fc.clearRect(0,0,w,H);world(fc);if(dark)lights(fc,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1));keyMark(fc);
+ const front=!!(dark||rain||byKeys||MAP.over&&(MAP==HOME||!moving));if(fx.hidden==front)fx.hidden=!front;if(!front)return;fc.setTransform(1,0,0,1,0,0);fc.clearRect(0,0,w,H);world(fc);if(dark)lights(fc,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1));if(MAP.over)MAP.over(fc);keyMark(fc);
  if(rain){fc.setTransform(dpr,0,0,dpr,0,0);fc.strokeStyle='rgba(220,235,245,.4)';fc.lineWidth=1.2;fc.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;fc.moveTo(x,y);fc.lineTo(x-3,y+13)}fc.stroke()}}
 function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!$('scene').classList.contains('full')){step(dt);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
