@@ -21,8 +21,8 @@ async function write(top,right,{also=[],why='',strict,first='',text,say=text}={}
  const fill=(s,cls)=>{const E=[...B.querySelectorAll('.blank')],W1=E.length>1?s.split(' '):[s];E.forEach((e,i)=>{const x=i==E.length-1?W1.slice(i).join(' '):W1[i]||'';e.classList.toggle('live',!!x);if(cls)e.classList.add(...cls);e.textContent=x||(first&&first+' …')})},show=()=>fill(I1.value);show();I1.oninput=show;roomForKeys();I1.focus({preventScroll:true});
  let v;try{v=await new Promise((res,rej)=>{askRes={rows:[],write:res,pick(){},next(){},leave:()=>rej(LEFT)}})}catch(e){F.hidden=true;roomForKeys();throw e}
  if(v===null){F.hidden=true;roomForKeys();return null}
- const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];if(say)sayNow(say);
- if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);await stay(readTime(B.innerText)+(n<2?900:0));return true}
+ const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];if(say)after(say);
+ if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);if(!say)after(lineSaid());await stay(n<2?1500:0);return true}
  F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
 /* Written when it is time for that, otherwise tapped. */
 async function writeOr(k,f,w,tap){if(canWrite(k)&&writes(f)){const r=await w();if(r!==null)return r;enOpen=''}return tap()}

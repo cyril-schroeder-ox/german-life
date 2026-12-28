@@ -52,17 +52,26 @@ let lastRows=[],testing=false;   // the level check asks for words on purpose th
 /* Answers hold only words that were seen before: new ones are shown first, with what they mean. */
 const meet=L=>{for(const k of L){if(!LEARN.has(k))G.seen[k]=1;met(k)}return L.length?tell(`<h2 class="mid">${t('New words')}</h2>${wordList(L)}`,t('Next')):Promise.resolve()};
 function ask(top,rows,o={}){const {bar='',cls='',tail='',leave=true}=o,fresh=testing||o.met?[]:unseenIn(rows);if(fresh.length){const en=enOpen;return meet(fresh).then(()=>{enOpen=en;return ask(top,rows,{...o,met:1})})}
- lastRows=rows;if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=o.end?1e5:0;hud();
+ lastRows=rows;VOICE.after=0;if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=o.end?1e5:0;hud();
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(askRes?.tap)return;if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
-/* A right answer stays for as long as it takes to read, longer for a longer text, and as long as a word is open. A tap goes on at once, but not the one that gave the answer. */
-const readTime=(s='')=>clamp(1100+42*s.trim().length,1300,4200);
-const answered=()=>[...document.querySelectorAll('#body .say p,#body .line,#body .hit')].map(e=>e.innerText).join(' ').replace(/\s+/g,' ');
-const stay=(ms=readTime(answered()))=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{let left=ms*PACE,more=0;const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),id=setInterval(()=>{if(VOICE.on&&more++<140)return;if(!$('pop').classList.contains('on')&&(left-=50)<=0)go()},50);askRes={rows:[],pick:go,next:go,write:go,hold:()=>{more=0;left=Math.max(left,2500*PACE)},tap:performance.now()+250,leave:()=>end(rej)(LEFT)}});
-for(const id of ['body','art'])$(id).addEventListener('click',e=>{if(askRes?.tap<performance.now()&&!e.target.closest('.en,.ic,.z'))answer('next')});
+/* After a right answer its line is heard, and the scene goes on when it has been said. With the sound off it stays for a moment if something new
+   can be read, otherwise it goes on at once. A tap anywhere but on a word, EN or a speaker goes on, as do space, enter and the right arrow. */
+const after=s=>{VOICE.after=1;if(!PACE||G.mute||!s)return;VOICE.soon=1;setTimeout(()=>{if(!VOICE.soon)return;VOICE.soon=0;speak(s)},150)};
+const stay=(least=0)=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{let left=Math.max(least,350)*PACE,more=0;const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),
+ id=setInterval(()=>{if($('pop').classList.contains('on'))return;if((VOICE.soon||VOICE.on)&&VOICE.after&&more++<300){left=Math.max(left,250*PACE);return}if((left-=50)<=0)go()},50);
+ askRes={rows:[],pick:go,next:go,write:go,hold:()=>{VOICE.after=1;more=0;left=Math.max(left,1500*PACE)},tap:performance.now()+250,leave:()=>end(rej)(LEFT)}});
+$('scene').addEventListener('click',e=>{if(askRes?.tap<performance.now()&&!e.target.closest('.en,.ic,.z,.ohr,#leave')){hush();answer('next')}});
+addEventListener('keydown',e=>{if(!/^(Enter| |ArrowRight)$/.test(e.key)||e.repeat||e.isComposing||e.ctrlKey||e.metaKey||e.altKey||!$('scene').classList.contains('on')||$('pop').classList.contains('on')||$('sheet').classList.contains('on'))return;
+ const b=askRes&&!askRes.rows.length&&$('type').hidden&&$('body').querySelector('[data-next]');if(askRes?.tap){if(askRes.tap>performance.now())return;hush();answer('next')}else if(b)b.click();else return;e.preventDefault();e.stopImmediatePropagation()},true);
+/* The line that belongs to a right answer: the answer itself, or what was asked about if the answer is a picture, a number or English. */
+function lineSaid(){const ok=s=>s&&s.length<170&&!s.includes('…')&&/\p{L}{2}/u.test(s)?s:'',q=e=>e.querySelector('.blank:not(.right)')?'':ok(e.innerText.replace(/\s+/g,' ').trim());const hit=document.querySelector('#body .hit')?.closest('.row,.tile');for(const e of hit?.querySelectorAll('.de')||[])if(q(e))return q(e);
+ return [...document.querySelectorAll('#body .say p,#body .line .de,#body .board .de,#body .slip p')].map(q).filter(Boolean).at(-1)||document.querySelector('#body .earbar [data-say]')?.dataset.say||''}
+/* The gap shows the right answer. */
+function fillIn(L){const E=[...document.querySelectorAll('#body .blank:not(.right)')];if(!E.length||E.length>L.length)return 0;E.forEach((e,i)=>{e.textContent=i==E.length-1?L.slice(i).join(' '):L[i];e.classList.add('live','right')});return 1}
 /* A picture to tap: hit(x,y,W,H) gives the name of what is there. */
 let artHit=null;
 function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}

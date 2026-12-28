@@ -15,7 +15,7 @@ const showHeard=()=>{const h=document.querySelector('#body .hear');if(!h)return 
 const talkBaby=(w,...a)=>!G.sk[w]?.ok||Math.random()<.4?talkEar(...a):(sayNow(a[1]),talk(...a));
 /* Prices to hear: 45 and 54 sound alike to a beginner. */
 const PRICES=[1,2,3,7,12].flatMap(e=>[45,54,23,32,67,76,89,98,50,20].map(c=>e+c/100)),swapped=n=>(n%10)*10+(n/10|0);
-const hearWord=k=>{const s=wordTxt(k),pic=DICT[k].pic&&poolFor(k).filter(x=>DICT[x].pic).length>2;sayNow(s);return askWord(k,earHTML(s,s),pic?others(k,poolFor(k),x=>DICT[x].pic):others(k,poolFor(k)),pic?x=>picture(x,'pt'):wordHTML,pic?'pics':'pics words',1)};
+const hearWord=k=>{const s=wordTxt(k),pic=DICT[k].pic&&poolFor(k).filter(x=>DICT[x].pic).length>2;sayNow(s);return askWord(k,earHTML(s,s),pic?others(k,poolFor(k),x=>DICT[x].pic):others(k,poolFor(k)),pic?x=>picture(x,'pt'):wordHTML,pic?'pics':'pics words')};
 const HEAR={
  async word(k){const ok=await hearWord(k);if(ok)credit(k);else miss(k);return ok},
  async phrase(){const kind=any(['clock','price','number','cat','many','many']),q=(s,right,wrong,html,cls,why)=>{sayNow(s);return pick(earHTML(s,s),right,wrong,{html,cls,text:s,why:why||line(de(s),'sm')+`<div class="mid">${html(right)}</div>`})};
@@ -52,7 +52,7 @@ function bauOrders({P}){const tail=P.filter(p=>p.tail),R=P.filter(p=>!p.tail),[S
 const bauText=(L,end)=>cap(L.map(p=>(p.tail?', ':' ')+p.t).join('').trim())+end;
 async function bauTap(b){const all=bauOrders(b),mix=shuffle(b.P.map(p=>({p}))),got=[];let bad=0;const top=()=>`<div class="mid">${enBtn(b.en)}</div>`+line(`<span class="de">${got.length?esc(bauText(got,'')):''}${got.length<b.P.length?' <span class="blank sm"></span>':b.end}</span>`,'sm left');
  while(got.length<b.P.length){const fits=m=>all.some(v=>got.every((g,i)=>v[i]==g)&&v[got.length]==m.p);ANS=mix.find(m=>!m.done&&fits(m));const a=await ask(top(),mix.filter(m=>!m.done).map(m=>[plain(m.p.t),m,'tile']),{cls:'chips'});if(fits(a)){a.done=1;got.push(a.p)}else{bad++;await mark(false)}}
- const s=bauText(got,b.end);used(s);await tell(EX(s,b.en),t('Next'));return bad<2}
+ const s=bauText(got,b.end);used(s);sayNow(s);await tell(EX(s,b.en),t('Next'));return bad<2}
 async function bauWrite(b){const all=bauOrders(b).map(v=>bauText(v,b.end)),words=s=>bareText(s).toLowerCase().split(' ').sort().join(' '),cue=shuffle(b.P.filter(p=>!p.v)).map(p=>`<span>${esc(p.t)}</span>`).join('')+b.cue.split(', ').map(v=>`<span class="v">${esc(v)}</span>`).join('');
  return write(`<div class="cue de">${cue}${enBtn(b.en)}</div>`+line('<span class="blank"></span>','sm'),all[0],{also:all.slice(1),text:all[0],why:v=>EX(all[0],b.en)+(words(v)==words(all[0])?`<p class="hint">${t('The verb always takes the second place, whatever comes first.')}</p>`:'')})}
 /* The verb is missing; in the perfect that is the choice between haben and sein. */

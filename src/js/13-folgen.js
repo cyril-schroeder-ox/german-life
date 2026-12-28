@@ -23,7 +23,7 @@ async function spieleFolge(F,S){tierN=S.n!=null&&S.coat?S.n:'';let good=0,of=0,d
   await flush();if(l.k=='bild'){doc='';who=l.who||'';l.art=='cafe'?art('cafe',null,{S,who}):l.art=='pet'?art('pet',null,{P:S,pose:l.e[0],e:l.e.slice(1),who}):art(l.art,who||null,l.art=='room'?{e:l.e}:l.e);continue}
   if(l.k=='>'){const L=[l];while(F.L[i+1]?.k=='>')L.push(F.L[++i]);doc=papier(L);if(F.L[i+1]?.k!='?'){enOpen='';ANS=null;await ask(doc,[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`})}L.forEach(x=>S.log?.push(x.de));continue}
   if(l.k=='?'){enOpen='';ANS=l.A[0];of++;const a=await ask(doc+EN(l.de,l.en),tiles(shuffle(l.A),plain),{cls:'opts',end:doc?1:0}),ok=a==l.A[0];if(ok){good++;used(l.A[0])}await mark(ok,EX(l.de,l.en)+line(de(l.A[0]),'sm'));continue}
-  if(l.k=='!'){enOpen='';ANS=l.O[0];const o=await ask(EN(l.de,l.en),l.O.map(o=>[de(o.de),o,'tile']),{cls:'opts'});used(o.de);wirkt(S,o.fx);await wait(250);if(o.re){enOpen='';ANS=null;await ask(talk(who,o.re,o.ren),[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`})}continue}
+  if(l.k=='!'){enOpen='';ANS=l.O[0];const o=await ask(EN(l.de,l.en),l.O.map(o=>[de(o.de),o,'tile']),{cls:'opts'});used(o.de);wirkt(S,o.fx);after(o.de);await stay();if(o.re){enOpen='';ANS=null;await ask(talk(who,o.re,o.ren),[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`})}continue}
   if(l.k=='='){const [n,...a]=l.w.split(' '),r=await SPIEL[n](S,...a);if(typeof r=='number'){good+=r*3;of+=3}continue}
  }await flush();return of?good/of:1}
 /* As a game of its own an episode changes nothing in the story. */
