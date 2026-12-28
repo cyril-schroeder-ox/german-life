@@ -485,3 +485,51 @@ Sprechzeiten nur nach Vereinbarung | By appointment only | 📅 You need an appo
 Briefkasten für Steuererklärungen | Letterbox for tax returns | 📮 Put your tax return in here | 📰 Newspapers | ♻️ Waste paper
 Heute geschlossen: Betriebsausflug | Closed today: works outing | 🚣 Nobody is here today | 🎉 Come and join in | 🕐 Open longer today
 Kasse: nur Kartenzahlung | Cash desk: card payment only | 💳 No cash | 💶 Cash only | 🃏 Card games
+
+reply taxi
+taxi | Sind Sie zum ersten Mal hier? | Are you here for the first time?
+= Ja, und die Stadt gefällt mir sehr. | Yes, and I like the city very much.
+x Ja, ich habe zwei Koffer. | Yes, I have two suitcases.
+x Nein, danke, ich bin satt. | No thanks, I'm full.
+taxi | Woher kommen Sie denn? | So where are you from?
+= Ich komme aus Mexiko. | I come from Mexico.
+x Ich komme gleich. | I'm coming in a moment.
+x Ich fahre nach Hause. | I'm going home.
+taxi | Haben Sie Gepäck für den Kofferraum? | Do you have luggage for the boot?
+= Ja, diesen Koffer, bitte. | Yes, this suitcase, please.
+x Ja, ich sitze gern vorne. | Yes, I like sitting in front.
+x Nein, das Wetter ist schlecht. | No, the weather is bad.
+taxi | Heute ist viel Verkehr, was? | A lot of traffic today, isn't there?
+= Stimmt. Zum Glück habe ich noch Zeit. | True. Luckily I still have time.
+x Nein, ich trinke keinen Kaffee. | No, I don't drink coffee.
+x Das macht zwanzig Euro. | That's twenty euros.
+taxi | Ist Ihnen zu warm? Ich kann das Fenster öffnen. | Are you too warm? I can open the window.
+= Ja, das wäre nett. | Yes, that would be nice.
+x Ja, das Fenster kommt aus Berlin. | Yes, the window comes from Berlin.
+x Nein, ich bin zwei Jahre alt. | No, I'm two years old.
+taxi | Haben Sie es eilig? | Are you in a hurry?
+= Ja, mein Zug fährt in zwanzig Minuten. | Yes, my train leaves in twenty minutes.
+x Nein, ich habe ein Ei. | No, I have an egg.
+x Ja, ich habe es gegessen. | Yes, I ate it.
+taxi | Stört Sie die Musik? | Does the music bother you?
+= Nein, gar nicht. Das Lied ist schön. | No, not at all. It's a lovely song.
+x Ja, ich spiele am Samstag Fußball. | Yes, I play football on Saturday.
+x Nein, ich nehme den Bus. | No, I'm taking the bus.
+taxi | Sind Sie schon angeschnallt? | Have you got your seat belt on?
+= Moment. Ja, jetzt. | One moment. Yes, now.
+x Ja, ich habe angerufen. | Yes, I phoned.
+x Nein, links, bitte. | No, left, please.
+
+reply taxizahlen
+taxi | Zahlen Sie bar oder mit Karte? | Are you paying cash or by card?
+= Mit Karte, bitte. | By card, please.
+x Mit Zucker, bitte. | With sugar, please.
+x Mit dem Fahrrad, bitte. | By bike, please.
+taxi | Brauchen Sie eine Quittung? | Do you need a receipt?
+= Ja, bitte, für die Arbeit. | Yes, please, for work.
+x Ja, bitte, mit Senf. | Yes, please, with mustard.
+x Nein, ich brauche einen Arzt. | No, I need a doctor.
+taxi | So, da sind wir. Vergessen Sie Ihren Schirm nicht! | Here we are. Don't forget your umbrella!
+= Oh, danke! Einen schönen Tag noch! | Oh, thank you! Have a nice day!
+x Oh, danke! Es regnet drei Euro. | Oh, thank you! It's raining three euros.
+x Guten Appetit! | Enjoy your meal!

@@ -124,3 +124,4 @@ mark{background:none;color:inherit;font-weight:700;border-bottom:3px solid var(-
 /* on a map */
 .bag{display:flex;justify-content:center;gap:7px;margin-top:10px}.bag b{width:38px;height:40px;border-radius:9px;background:var(--card);border:1.5px dashed var(--mute);display:grid;place-items:center;font-size:23px}.bag b:not(:empty){background:#d0342c;color:#fff;border:0}.std{margin-top:4px;color:var(--mute);font-size:.86em}
 #scene.told #art{height:44%}
+#scene.ride #art{height:58%}.ride .rows{gap:6px}.ride .tile{min-height:0;padding-block:10px}

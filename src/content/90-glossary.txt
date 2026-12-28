@@ -1513,3 +1513,12 @@ die Ordnung, Ordnungen | order
 die Weißwurst, Weißwürste | white sausage
 der Milchkaffee, Milchkaffees | milky coffee
 der Quarkstrudel, Quarkstrudel | curd strudel
+das Gepäck, - | luggage
+der Verkehr, - | traffic
+eilig | urgent, in a hurry
+angeschnallt | wearing a seat belt
+die Quittung, Quittungen | receipt
+der Senf, - | mustard
+wenden | to turn round
+die Taxifahrerin, Taxifahrerinnen | taxi driver (woman)
+der Umweg, Umwege | detour
