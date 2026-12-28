@@ -18,21 +18,21 @@ Ich habe [keinen] Hunger. | I am not hungry. | keinen, nicht, kein | German has 
 Das schmeckt mir [nicht]. | I don't like the taste. | nicht, kein, keins | The verb is negated: nicht.
 
 modal
-Ich [kann] schwimmen. | I can swim. | kann, darf, muss | You have learned how: können.
-[Darf] ich hier parken? | May I park here? | Darf, Will, Muss | Asking for permission: dürfen.
-Ich [muss] morgen früh aufstehen. | I have to get up early tomorrow. | muss, darf, mag | There is no way around it: müssen.
-Emma [will] nicht ins Bett. | Emma doesn't want to go to bed. | will, muss, kann | Will is not the future: it says what somebody wants.
-Der Arzt sagt, ich [soll] viel trinken. | The doctor says I should drink a lot. | soll, darf, will | Somebody else wants it: sollen.
-Ich [möchte] einen Kaffee, bitte. | I would like a coffee, please. | möchte, will, muss | A friendly wish: möchte. Ich will sounds demanding.
-Hier [darf] man nicht rauchen. | You are not allowed to smoke here. | darf, muss, will | Not allowed is nicht dürfen.
-Du [musst] nicht kommen, wenn du müde bist. | You don't have to come if you are tired. | musst, darfst, kannst | Nicht müssen: you need not. Nicht dürfen would forbid it.
-[Kannst] du mir helfen? | Can you help me? | Kannst, Darfst, Sollst | Asking whether somebody is able to: können.
+Ich [kann] schon gut schwimmen. | I can already swim well. | kann, darf, muss | You have learned how: können.
+[Darf] ich hier parken? Nein, das ist verboten. | Am I allowed to park here? No, that is forbidden. | Darf, Will, Muss | Asking for permission: dürfen.
+Leider [muss] ich morgen früh aufstehen. | Unfortunately I have to get up early tomorrow. | muss, darf, mag | There is no way around it: müssen.
+Emma [will] nicht ins Bett, sie möchte spielen. | Emma doesn't want to go to bed, she would like to play. | will, muss, kann | Will is not the future: it says what somebody wants.
+Der Arzt sagt, ich [soll] viel trinken. | The doctor says I should drink a lot. | soll, will, mag | Somebody else wants it: sollen.
+Ich [möchte] einen Kaffee, bitte. | I would like a coffee, please. | möchte, muss, darf | A friendly wish: möchte. Ich will sounds demanding.
+Rauchen verboten! Hier [darf] man nicht rauchen. | No smoking! You are not allowed to smoke here. | darf, muss, will | Not allowed is nicht dürfen.
+Kein Problem! Du [musst] nicht kommen, wenn du müde bist. | No problem! You don't have to come if you are tired. | musst, darfst, kannst | Nicht müssen: you need not. Nicht dürfen would forbid it.
+[Kannst] du mir bitte helfen? | Can you help me, please? | Kannst, Darfst, Sollst | Asking whether somebody is able to: können.
 Ich [mag] Schokolade. | I like chocolate. | mag, darf, soll | Liking a thing or a person: mögen, without a second verb.
-Wir [wollen] im Sommer heiraten. | We want to get married in summer. | wollen, müssen, dürfen | A firm plan: wollen.
+Wir lieben uns und [wollen] im Sommer heiraten. | We love each other and want to get married in the summer. | wollen, müssen, mögen | A firm plan: wollen.
 Papa hat gesagt, wir [sollen] leise sein. | Dad said we should be quiet. | sollen, wollen, mögen | Somebody else wants it: sollen.
 Als Kind [konnte] ich gut singen. | As a child I could sing well. | konnte, könnte, kann | In the past: konnte. Könnte is polite or imagined.
 Gestern [musste] ich lange arbeiten. | Yesterday I had to work for a long time. | musste, muss, müsste | In the past: musste, without the two dots.
-Mit achtzehn [darf] man Auto fahren. | At eighteen you are allowed to drive. | darf, muss, mag | It is allowed: dürfen.
+Erst mit achtzehn [darf] man Auto fahren. | You are only allowed to drive at eighteen. | darf, muss, mag | It is allowed: dürfen.
 Ich [kann] heute leider nicht kommen. | Unfortunately I can't come today. | kann, mag, will | It is not possible: nicht können.
 
 mich
@@ -56,7 +56,7 @@ Hilf [ihm] bitte! | Help him, please! | ihm, ihn, er | Er becomes ihm in the dat
 
 wohin
 Die Katze liegt auf [dem] Sofa. | The cat is lying on the sofa. | dem, das, der | Where is it? Dative: das becomes dem.
-Die Katze springt auf [das] Sofa. | The cat jumps onto the sofa. | das, dem, der | Where to? Accusative: das stays das.
+Die Katze springt vom Boden auf [das] Sofa. | The cat jumps from the floor onto the sofa. | das, dem, der | Where to? Accusative: das stays das.
 Wir gehen in [die] Schule. | We are going to school. | die, der, dem | Where to? Accusative: die stays die.
 Wir sind in [der] Schule. | We are at school. | der, die, dem | Where are you? Dative: die becomes der.
 Ich hänge das Bild an [die] Wand. | I am hanging the picture on the wall. | die, der, dem | Where to? The picture moves there: accusative.
@@ -65,9 +65,9 @@ Stell die Flasche auf [den] Tisch! | Put the bottle on the table! | den, dem, de
 Die Flasche steht auf [dem] Tisch. | The bottle is on the table. | dem, den, der | Where is it? Dative: der becomes dem.
 Leg das Buch neben [die] Lampe! | Put the book next to the lamp! | die, der, das | Where to? Accusative.
 Emma sitzt unter [dem] Tisch. | Emma is sitting under the table. | dem, den, der | Where is she? Dative: dem.
-Emma kriecht unter [den] Tisch. | Emma is crawling under the table. | den, dem, der | She ends up there: where to? Accusative.
+Stell den Korb unter [den] Tisch! | Put the basket under the table! | den, dem, der | She ends up there: where to? Accusative.
 Wir wohnen [in] der Schweiz. | We live in Switzerland. | in, nach, zu | Where? In. Countries with an article keep it.
-Wir fahren [nach] Österreich. | We are going to Austria. | nach, in, zu | To a town or a country without an article: nach.
+Wir fahren [nach] Österreich. | We are going to Austria. | nach, auf, zu | To a town or a country without an article: nach.
 Ich gehe [zum] Arzt. | I am going to the doctor. | zum, nach, im | To a person: zu, with dem shortened to zum.
 Ich bin [beim] Arzt. | I am at the doctor's. | beim, zum, nach | At a person's: bei, with dem shortened to beim.
 Ich gehe nach [Hause]. | I am going home. | Hause, Haus, zu | Going home: nach Hause.
@@ -103,32 +103,32 @@ Kinder, zieht [euch] an! | Children, get dressed! | euch, sich, uns | Ihr goes w
 Wo kann ich [mich] anmelden? | Where can I register? | mich, sich, mir | Ich goes with mich.
 Wasch [dir] bitte die Hände! | Wash your hands, please! | dir, dich, sich | There is an object already, the hands: so dir.
 Erinnerst du [dich] an den Sommer? | Do you remember the summer? | dich, dir, sich | Sich erinnern: du goes with dich.
-Sie haben [sich] im Urlaub kennengelernt. | They met on holiday. | sich, sie, ihnen | Sie goes with sich.
+Sie haben [sich] im Urlaub kennengelernt. | They met on holiday. | sich, ihnen, ihr | Sie goes with sich.
 Ich interessiere [mich] für Musik. | I am interested in music. | mich, mir, sich | Ich goes with mich.
 Ihr müsst [euch] ausruhen. | You have to rest. | euch, sich, ihr | Ihr goes with euch.
 
 falsch
 Zum Geburtstag [bekomme] ich ein Fahrrad. | I am getting a bike for my birthday. | bekomme, werde, komme | Bekommen means to get. To become is werden.
-Mein Vater will Arzt [werden]. | My father wants to become a doctor. | werden, bekommen, sein | To become is werden. Bekommen means to get.
+Mein Vater will Arzt [werden]. | My father wants to become a doctor. | werden, bekommen, kommen | To become is werden. Bekommen means to get.
 Vorsicht, das ist [Gift]! | Careful, that is poison! | Gift, Geschenk, Glück | Gift is poison. A present is ein Geschenk.
 Ruf mich an, ich habe mein [Handy] dabei. | Call me, I have my mobile with me. | Handy, Telefonzelle, Hand | Handy looks English, but means a mobile phone.
 [Wer] ist das? Das ist Lena. | Who is that? That is Lena. | Wer, Wo, Was | Wer asks for a person. Wo means where.
 [Wo] ist der Bahnhof? | Where is the station? | Wo, Wer, Wie | Wo asks for a place. Wer means who.
-Der [Chef] sitzt in seinem Büro. | The boss is in his office. | Chef, Koch, Kellner | Chef is the boss. Who cooks is der Koch.
+Der [Chef] hat ein Büro und zwanzig Mitarbeiter. | The boss has an office and twenty employees. | Chef, Koch, Kellner | Chef is the boss. Who cooks is der Koch.
 Paul ist zehn und geht aufs [Gymnasium]. | Paul is ten and goes to grammar school. | Gymnasium, Fitnessstudio, Schwimmbad | Das Gymnasium is a school. You do weights in the Fitnessstudio.
-Ich habe [fast] alles verstanden. | I understood almost everything. | fast, schnell, fest | Fast means almost. Quick is schnell.
-Im Sommer ist es lange [hell]. | In summer it stays light for a long time. | hell, dunkel, heiß | Hell is full of light, not a place to be afraid of.
+Ich habe [fast] alles verstanden, nur ein Wort nicht. | I understood almost everything, just not one word. | fast, schnell, fest | Fast means almost. Quick is schnell.
+Im Sommer ist es lange [hell]. | In summer it stays light for a long time. | hell, dunkel, schnell | Hell is full of light, not a place to be afraid of.
 Ich schreibe dir einen [Brief]. | I am writing you a letter. | Brief, Karton, Buchstaben | Ein Brief is a letter to somebody. A letter of the alphabet is ein Buchstabe.
 Opa ist 68 und in [Rente]. | Grandpa is 68 and retired. | Rente, Miete, Ferien | Rente is a pension. What you pay for a flat is die Miete.
-Die [Miete] ist hoch: 900 Euro im Monat. | The rent is high: 900 euros a month. | Miete, Rente, Mitte | Rent is die Miete. Rente is a pension.
+Die [Miete] für die Wohnung ist hoch: 900 Euro im Monat. | The rent for the flat is high: 900 euros a month. | Miete, Rente, Mitte | Rent is die Miete. Rente is a pension.
 Die Bücher stehen im [Regal]. | The books are on the shelf. | Regal, Geschenk, König | Ein Regal is a set of shelves.
 Der Mann ist [alt], er ist neunzig. | The man is old, he is ninety. | alt, hoch, groß | Alt is old. Tall is groß.
 Kannst du mir einen [Rat] geben? | Can you give me some advice? | Rat, Ratte, Rad | Ein Rat is a piece of advice. The animal is die Ratte.
-Sie trägt einen roten [Rock]. | She is wearing a red skirt. | Rock, Stein, Hut | Ein Rock is a skirt. A stone is ein Stein.
-Die [Wand] ist weiß{weiß}. | The wall is white. | Wand, Stange, Hand | Die Wand is a wall in a room.
+Sie trägt einen roten [Rock]. | She is wearing a red skirt. | Rock, Stein, Berg | Ein Rock is a skirt. A stone is ein Stein.
+Das Bild hängt an der [Wand]. | The picture is hanging on the wall. | Wand, Stange, Hand | Die Wand is a wall in a room.
 Ich nehme das [Menü]: Suppe, Fleisch und Eis. | I'll have the set meal: soup, meat and ice cream. | Menü, Speisekarte, Rezept | Das Menü is a set meal. The list of dishes is die Speisekarte.
 Der [See] ist im Winter gefroren. | The lake is frozen in winter. | See, Meer, Sehen | Der See is a lake. The big salty one is das Meer or die See.
-Der Hund ist sehr [brav] und wartet. | The dog is very well-behaved and waits. | brav, mutig, wild | Brav is well-behaved. Brave is mutig.
+Der Hund ist [brav] und macht alles, was ich sage. | The dog is well behaved and does everything I say. | brav, mutig, wild | Brav is well-behaved. Brave is mutig.
 Er ist sehr [nett], ich mag ihn. | He is very nice, I like him. | nett, Netz, nass | Nett means nice. Clean is sauber.
 Ich möchte ein Kilo [Kartoffeln] und eine Karte von Berlin. | I'd like a kilo of potatoes and a map of Berlin. | Kartoffeln, Karten, Briefe | Eine Karte is a card, a map or a ticket. A letter is ein Brief.
 Die [Firma] hat zweihundert Mitarbeiter. | The company has two hundred employees. | Firma, Unterschrift, Farm | Die Firma is a company. The name under a contract is die Unterschrift.

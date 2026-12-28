@@ -68,7 +68,9 @@ let artHit=null;
 function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
 const ac=$('art'),A=ac.getContext('2d');
 ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k)artHit.res(k)});
-const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
+/* Names written into a picture belong to their place too: [place, x, y, width, height], set down as the picture is drawn. */
+let NAMES=[];
+const nearest=(pts,x,y,r)=>{const n=NAMES.find(n=>x>=n[1]&&x<=n[1]+n[3]&&y>=n[2]&&y<=n[2]+n[4]&&pts.some(p=>p[0]==n[0]));if(n)return n[0];let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* Android back closes the word, then the panel, then leaves the place. */
 function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}

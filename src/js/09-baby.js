@@ -80,7 +80,7 @@ const BODY=[['Kopf',0,-122],['Auge',-24,-78],['Auge',24,-78],['Nase',0,-58],['Mu
 /* What is touched: small parts first, then the whole head, tummy, arms and legs. The part that is asked for gets a wider margin,
    and all of the face is the head when the head is asked for. */
 const oval=(x,y,a,b,p,q)=>((x-a)/p)**2+((y-b)/q)**2<=1,sides=f=>(x,y)=>f(-Math.abs(x),y);
-const PARTS=[['Auge',sides((x,y)=>oval(x,y,-24,-78,15,17)),sides((x,y)=>oval(x,y,-24,-78,24,24))],['Nase',(x,y)=>oval(x,y,0,-57,12,11),(x,y)=>oval(x,y,0,-57,18,18)],['Mund',(x,y)=>oval(x,y,0,-34,24,13),(x,y)=>oval(x,y,0,-32,32,20)],['Ohr',sides((x,y)=>oval(x,y,-72,-70,14,22)),sides((x,y)=>oval(x,y,-72,-70,26,32))],
+const PARTS=[['Auge',sides((x,y)=>oval(x,y,-24,-78,15,17)),sides((x,y)=>oval(x,y,-24,-78,24,24))],['Nase',(x,y)=>oval(x,y,0,-57,12,11),(x,y)=>oval(x,y,0,-57,26,22)],['Mund',(x,y)=>oval(x,y,0,-34,24,13),(x,y)=>oval(x,y,0,-32,32,20)],['Ohr',sides((x,y)=>oval(x,y,-72,-70,14,22)),sides((x,y)=>oval(x,y,-72,-70,26,32))],
  ['Kopf',(x,y)=>oval(x,y,0,-78,70,72),(x,y)=>oval(x,y,0,-80,88,80)],['Hand',sides((x,y)=>x<-46&&oval(x,y,-76,10,42,30)),sides((x,y)=>x<-44&&oval(x,y,-80,10,50,38))],['Fuß',sides((x,y)=>y>98&&oval(x,y,-36,118,36,42)),sides((x,y)=>y>84&&oval(x,y,-36,118,46,52))],['Bauch',(x,y)=>oval(x,y,0,46,54,58),(x,y)=>oval(x,y,0,46,64,62)]];
 const partAt=(x,y,w)=>(PARTS.find(p=>p[0]==w&&p[2](x,y))||PARTS.find(p=>p[1](x,y))||[null])[0];
 const bodyAt=(W,H)=>[W/2,H*.52,Math.min(W/250,H/310)];

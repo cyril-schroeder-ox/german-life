@@ -79,6 +79,11 @@ const I={spk:svg('<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5
  food:svg('<path d="M3 11h18a9 9 0 0 1-6 8.500V21H9v-1.500A9 9 0 0 1 3 11zm5-8l1 6H7.500L6.500 3H8zm4 0l.5 6H11l-.3-6H12z"/>'),bolt:svg('<path d="M13 2L5 14h5l-1 8 9-13h-6l1-7z"/>'),heart:svg('<path d="M12 21C5 15 2 12 2 8a5 5 0 0 1 10-1.500A5 5 0 0 1 22 8c0 4-3 7-10 13z"/>')};
 /* A translation is never there before the answer: a tap shows it, and it stays while the same question is drawn again. */
 let enOpen='';
+/* The games against the clock stand still while a word is open and while something new is being read. How fast they are follows the player:
+   a good round makes the next one a little faster, a bad one slower. */
+let readTill=0;
+const letRead=s=>{readTill=Math.max(readTill,performance.now()+700+75*s.length)},halted=()=>$('pop').classList.contains('on')||performance.now()<readTill;
+const tempo=k=>G.tempo?.[k]??.75,setTempo=(k,score)=>{(G.tempo??={})[k]=clamp(tempo(k)*(score>=.85?1.12:score<.6?.85:1),.65,1.6);return score};
 const enBtn=(en,say,done)=>`${enOpen==(done?en:t(en))?`<span class="ens">${esc(enOpen)}</span>`:''}<div class="sbar">${enOpen==(done?en:t(en))?'':`<button class="en" data-en="${esc(done?en:t(en))}">${esc(G.lang.toUpperCase())}</button>`}${say?`<button class="en" data-say="${esc(say)}" aria-label="${t('Listen')}">${I.spk}</button>`:''}</div>`;
-document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=document.createElement('span');s.className='ens';s.textContent=enOpen=b.dataset.en;b.parentNode.before(s);b.remove()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=document.createElement('span');s.className='ens';s.textContent=enOpen=b.dataset.en;letRead(enOpen);b.parentNode.before(s);b.remove()}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});
