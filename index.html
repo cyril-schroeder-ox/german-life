@@ -23,7 +23,7 @@ h2{font-size:26px;line-height:1.2;margin:0 48px 14px 0}h3{font-size:16px;margin:
 .town{position:relative;display:inline-block;background:var(--sign);color:#1d1d1b;border-radius:10px;padding:12px 26px;box-shadow:inset 0 0 0 3px var(--sign),inset 0 0 0 5.5px #1d1d1b;max-width:100%}.town b{font:700 32px/1.2 var(--f)}
 .town.gone::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent calc(50% - 3.5px),#d0241c calc(50% - 3px) calc(50% + 3px),transparent calc(50% + 3.5px))}.towns{display:grid;gap:12px;justify-items:center;margin:4px 0 10px}
 #load{position:fixed;inset:0;background:#f4f1e6;display:grid;place-items:center;z-index:99}#load .town{padding:22px 40px}#load .town b{font-size:42px}
-#world{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+#world,#fx,#shade{position:fixed;inset:0;width:100%;height:100%}#world{touch-action:none}#fx,#shade{pointer-events:none}#shade{mix-blend-mode:multiply}#ground{position:fixed;left:0;top:0;transform-origin:0 0;will-change:transform}
 #top{position:fixed;top:calc(10px + var(--st));left:10px;right:10px;max-width:560px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg);border-radius:14px;padding:8px 14px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 #clock{display:flex;align-items:center;gap:8px}.face{font-size:28px;line-height:1;font-weight:400}.grow{display:grid;gap:3px;font-size:18px;font-weight:600;line-height:1.25}.grow i{display:block;width:120px;height:7px;border-radius:4px;background:var(--line);overflow:hidden}.grow u{display:block;height:100%;background:var(--sign);box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
 #needs{display:flex;gap:10px}.need{display:grid;justify-items:center;gap:3px}.need svg{width:17px;height:17px}.need>i{width:28px;height:5px;border-radius:3px;background:var(--line);overflow:hidden}.need u{display:block;height:100%;background:var(--good)}.need.low{color:var(--bad)}.need.low u{background:var(--bad)}
@@ -146,7 +146,7 @@ body:not(.stickr) #stick{right:auto;left:16px}body.stickr #dock{right:auto;left:
 @media(hover:hover){.seg:hover::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 4px);translate:-50% 0;width:max-content;max-width:230px;padding:5px 11px;border-radius:9px;background:var(--ink);color:var(--bg);font-size:16px;font-weight:500;line-height:1.3;white-space:normal;pointer-events:none;z-index:3}}
 </style></head><body>
 <div id="load"><div class="town"><b>Lebenslauf</b></div></div>
-<canvas id="world" aria-label="Street"></canvas>
+<canvas id="ground" aria-hidden="true"></canvas><canvas id="world" aria-label="Street"></canvas><div id="shade" hidden></div><canvas id="fx" aria-hidden="true" hidden></canvas>
 <div id="top"><div id="clock"></div><div id="needs"></div></div>
 <div id="task" hidden></div>
 <div id="dock"><button id="bgm" aria-label="Games"></button><button id="bbk" aria-label="Book"></button></div>
@@ -332,7 +332,8 @@ async function speak(s){VOICE.rate=G.speed;s=spoken(VOICE.last=s);const turn=++V
  let L=[await clip(s)];if(!L[0])L=await Promise.all(pieces(s).map(clip));if(turn!=VOICE.turn)return;
  if(!L.every(Boolean))return deviceSay(s);try{for(const b of L){if(turn!=VOICE.turn)return;await playClip(b)}}catch(e){if(e?.name!='AbortError'&&turn==VOICE.turn)deviceSay(s)}}
 function deviceSay(s){s=s.replace(/^[♀♂]/,'');try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';u.rate=VOICE.rate||1;const V=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),v=V.find(v=>/de[-_]DE/i.test(v.lang)&&/natural|neural|google/i.test(v.name))||V.find(v=>/de[-_]DE/i.test(v.lang))||V[0];if(v)u.voice=v;return new Promise(res=>{u.onend=u.onerror=res;speechSynthesis.speak(u);setTimeout(res,1500+s.length*120)})}catch(e){}}
-const cv=$('world'),cx=cv.getContext('2d');
+/* The street lies in layers: the ground, drawn once and only moved about by the browser; people, houses and cars, drawn in every frame; the shade of the evening; and what shines or falls in front of it. Drawing the ground anew each time was what made large screens stutter. */
+const cv=$('world'),cx=cv.getContext('2d'),fx=$('fx'),fc=fx.getContext('2d');
 const iso=(x,y,z=0)=>[(x-y)*32,(x+y)*16-z];
 /* MAP is the world of the current stage of life: size, ground, props, doors (where to stand), hit boxes, free(x,y), signs, passers-by, cars. */
 let MAP=null,MW=0,MH=0,OX=0,OY=215,BW=0,BH=0;
@@ -355,8 +356,8 @@ function lamp(x,y){return [x,y,c=>{const p=iso(x,y);c.fillStyle='#39434a';c.fill
 function bench(x,y){return [x,y,c=>{box(c,x-.8,y-.2,x+.8,y+.2,8,11,'#b98552','#996a3d','#7d5530');box(c,x-.8,y-.26,x+.8,y-.2,11,24,'#a8764a','#b98552','#7d5530')}]}
 function plate(x,y,s,bg='#1d5fa8',w=0){return [x,y,c=>{const p=iso(x,y),W=w||s.length*8.6+18;c.fillStyle='#59636a';c.fillRect(p[0]-1.5,p[1]-58,3,58);rr(c,p[0]-W/2,p[1]-66,W,22,3,'#fff');rr(c,p[0]-W/2+1.5,p[1]-64.5,W-3,19,2,bg);txt(c,s,p[0],p[1]-54.5,14,'#fff')}]}
 
-let bg=null,BS=2;
-function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;bg=document.createElement('canvas');bg.width=BW*BS;bg.height=BH*BS;const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);MAP.ground(c)}
+let BS=2;
+function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;const g=$('ground');g.width=BW*BS;g.height=BH*BS;g.style.width=BW+'px';g.style.height=BH+'px';const c=g.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);MAP.ground(c)}
 /* Night: a glow under each street lamp. */
 function lights(c,a){c.save();c.globalAlpha=a;for(const p of MAP.props)if(p[3]=='lamp'){const q=iso(p[0],p[1]);glow(c,q[0]+14,q[1]-66,46,'255,225,150');glow(c,q[0]+14,q[1],60,'255,215,130',.35,.5)}c.restore()}
 function glow(c,x,y,r,k,a=.6,f=1){c.save();c.translate(x,y);c.scale(1,f);const g=c.createRadialGradient(0,0,0,0,0,r);g.addColorStop(0,`rgba(${k},${a})`);g.addColorStop(1,`rgba(${k},0)`);c.fillStyle=g;c.fillRect(-r,-r,2*r,2*r);c.restore()}
@@ -422,14 +423,15 @@ function step(dt){ph+=dt;moving=false;
   }
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
  const L=!moving&&!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(q[1]-cam.y)*k}}
-function draw(){const dpr=Math.min(devicePixelRatio||1,3);if(cv.width!=VW*dpr||cv.height!=VH*dpr){cv.width=VW*dpr;cv.height=VH*dpr}
- const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx!='rain'?'#8cc8cf':'#9fb3b6';cx.setTransform(1,0,0,1,0,0);cx.fillStyle=sky;cx.fillRect(0,0,cv.width,cv.height);
- cx.setTransform(dpr*cam.z,0,0,dpr*cam.z,(VW/2-cam.x*cam.z)*dpr,(VH/2-cam.y*cam.z)*dpr);cx.imageSmoothingQuality='high';if(bg)cx.drawImage(bg,-OX,-OY,BW,BH);
+let sky0='',shade0='';
+function draw(){const dpr=Math.min(devicePixelRatio||1,3),w=Math.round(VW*dpr),H=Math.round(VH*dpr);for(const c of [cv,fx])if(c.width!=w||c.height!=H){c.width=w;c.height=H}
+ const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx!='rain'?'#8cc8cf':'#9fb3b6',X=VW/2-cam.x*cam.z,Y=VH/2-cam.y*cam.z,world=c=>c.setTransform(dpr*cam.z,0,0,dpr*cam.z,X*dpr,Y*dpr);if(sky!=sky0)document.body.style.background=sky0=sky;
+ $('ground').style.transform=`translate(${X-OX*cam.z}px,${Y-OY*cam.z}px) scale(${cam.z})`;cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,w,H);world(cx);
  const Z=MAP.props.map(p=>[p[0]+p[1],p[2]]);const rain=G.wx=='rain';for(const n of MAP.npc)if(h>6&&h<23)Z.push([n.x+n.y,c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
  Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain})]);if(MAP.sprites)Z.push(...MAP.sprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
- const [a,k]=shade();if(a>.01){cx.save();cx.setTransform(1,0,0,1,0,0);cx.globalCompositeOperation='multiply';const m=k.split(',').map(v=>255-(255-v)*a|0);cx.fillStyle=`rgb(${m})`;cx.fillRect(0,0,cv.width,cv.height);cx.restore();if(h<6.5||h>18)lights(cx,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1))}
- if(MAP.over)MAP.over(cx);keyMark(cx);
- if(rain){cx.setTransform(dpr,0,0,dpr,0,0);cx.strokeStyle='rgba(220,235,245,.4)';cx.lineWidth=1.2;cx.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;cx.moveTo(x,y);cx.lineTo(x-3,y+13)}cx.stroke()}}
+ const [a,k]=shade(),m=a>.01?`rgb(${k.split(',').map(v=>255-(255-v)*a|0)})`:'',dark=m&&(h<6.5||h>18);if(m!=shade0){$('shade').hidden=!m;$('shade').style.background=shade0=m}
+ const front=!!(dark||rain||byKeys);if(fx.hidden==front)fx.hidden=!front;if(!front)return;fc.setTransform(1,0,0,1,0,0);fc.clearRect(0,0,w,H);world(fc);if(dark)lights(fc,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1));keyMark(fc);
+ if(rain){fc.setTransform(dpr,0,0,dpr,0,0);fc.strokeStyle='rgba(220,235,245,.4)';fc.lineWidth=1.2;fc.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;fc.moveTo(x,y);fc.lineTo(x-3,y+13)}fc.stroke()}}
 function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!$('scene').classList.contains('full')){step(dt);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
@@ -1615,7 +1617,7 @@ const writeLabel=()=>`${t('Written answers')}: ${t(WRITE_SET.find(x=>x[0]==(G.wr
 const langBtn=id=>Object.keys(LANGS).length?`<button class="btn ghost" id="${id}">${G.lang=='en'?'Español':'English'}</button>`:'',otherLang=()=>{G.lang=G.lang=='en'?Object.keys(LANGS)[0]:'en';hudKey='';hud();save()};
 function openBook(){query='';sheet(`${lineage()}${recallable().length>3?`<div class="row"><div>${dayDone()?`${t('Daily revision')}<span class="pr">${dueNow().length||'✓'}</span>`:t('Five minutes for today')}</div><button class="go" id="brev" aria-label="${t('Start')}">${I.go}</button></div>`:''}<div class="row"><div>${t('Notes')}<span class="pr">${newMail()||''}</span></div><button class="go" id="bnote" aria-label="${t('Notes')}">${I.go}</button></div>${G.stage=='gross'?'':`<div class="row"><div>${t('Skip ahead with a test')}</div><button class="go" id="blevel" aria-label="${t('Start')}">${I.go}</button></div>`}
  <div class="tabs" id="bt">${TABS().map(([k,n])=>`<button data-t="${k}">${n}</button>`).join('')}</div><input id="bq" type="search" placeholder="${t('Search')}" aria-label="${t('Search')}" autocomplete="off"><div id="bk"></div>
- ${dialHTML()}<div class="foot"><button class="btn ghost" id="blook">${t('Appearance')}</button>${langBtn('blang')}<button class="btn ghost" id="bmute">${muteText()}</button><button class="btn ghost" id="bwrite">${writeLabel()}</button>${TOUCH.matches?`<button class="btn ghost" id="bstick">${stickText()}</button>`:''}${window.claude?'':`<button class="btn ghost" id="bmove">${t('Move to another phone')}</button>`}<button class="btn ghost" id="bover">${t('Start over')}</button><small>${voiceLeft()} abbecfe</small></div>`,'tall');inBook=true;page();{const l=$('sheet').querySelector('.life'),o=l.querySelector('.on');l.scrollLeft=o.offsetLeft-l.offsetLeft-90}
+ ${dialHTML()}<div class="foot"><button class="btn ghost" id="blook">${t('Appearance')}</button>${langBtn('blang')}<button class="btn ghost" id="bmute">${muteText()}</button><button class="btn ghost" id="bwrite">${writeLabel()}</button>${TOUCH.matches?`<button class="btn ghost" id="bstick">${stickText()}</button>`:''}${window.claude?'':`<button class="btn ghost" id="bmove">${t('Move to another phone')}</button>`}<button class="btn ghost" id="bover">${t('Start over')}</button><small>${voiceLeft()} 0777ca1</small></div>`,'tall');inBook=true;page();{const l=$('sheet').querySelector('.life'),o=l.querySelector('.on');l.scrollLeft=o.offsetLeft-l.offsetLeft-90}
  $('bt').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;page()}};$('bq').oninput=e=>{query=e.target.value;page()};if($('brev'))$('brev').onclick=()=>{closeAll();dayDone()?revision():day()};$('blook').onclick=()=>lookSheet().then(()=>openBook());if($('blevel'))$('blevel').onclick=()=>{closeAll();levelCheck(8)};$('bnote').onclick=()=>notesSheet();if($('bmove'))$('bmove').onclick=moveSheet;$('bmute').onclick=e=>{G.mute=G.mute?0:1;hush();e.target.textContent=muteText();save()};$('bwrite').onclick=e=>{G.write=WRITE_SET[(WRITE_SET.findIndex(x=>x[0]==(G.write||''))+1)%3][0];e.target.textContent=writeLabel();save()};if($('bstick'))$('bstick').onclick=e=>{nextStick();e.target.textContent=stickText()};if($('blang'))$('blang').onclick=()=>{otherLang();openBook()};
  $('bover').onclick=e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent=t('Erase this life?')}};
  $('bk').onclick=e=>{const g=e.target.closest('[data-g]'),n=e.target.closest('[data-n]'),pl=e.target.closest('[data-p]'),kp=e.target.closest('[data-k]');if(kp)return sub(sagaRead(+kp.dataset.k));if(pl){closeAll();return playGame(pl.dataset.p)}if(!g&&!n)return;const G1=g&&DATA.guide[g.dataset.g];sub(g?`<div class="note"><span class="pic">${G1.pic}</span><h2>${qde(G1.de)}</h2>${guideHTML(G1)}</div>`:noteHTML(n.dataset.n))}}

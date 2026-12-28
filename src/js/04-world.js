@@ -1,4 +1,5 @@
-const cv=$('world'),cx=cv.getContext('2d');
+/* The street lies in layers: the ground, drawn once and only moved about by the browser; people, houses and cars, drawn in every frame; the shade of the evening; and what shines or falls in front of it. Drawing the ground anew each time was what made large screens stutter. */
+const cv=$('world'),cx=cv.getContext('2d'),fx=$('fx'),fc=fx.getContext('2d');
 const iso=(x,y,z=0)=>[(x-y)*32,(x+y)*16-z];
 /* MAP is the world of the current stage of life: size, ground, props, doors (where to stand), hit boxes, free(x,y), signs, passers-by, cars. */
 let MAP=null,MW=0,MH=0,OX=0,OY=215,BW=0,BH=0;
@@ -21,8 +22,8 @@ function lamp(x,y){return [x,y,c=>{const p=iso(x,y);c.fillStyle='#39434a';c.fill
 function bench(x,y){return [x,y,c=>{box(c,x-.8,y-.2,x+.8,y+.2,8,11,'#b98552','#996a3d','#7d5530');box(c,x-.8,y-.26,x+.8,y-.2,11,24,'#a8764a','#b98552','#7d5530')}]}
 function plate(x,y,s,bg='#1d5fa8',w=0){return [x,y,c=>{const p=iso(x,y),W=w||s.length*8.6+18;c.fillStyle='#59636a';c.fillRect(p[0]-1.5,p[1]-58,3,58);rr(c,p[0]-W/2,p[1]-66,W,22,3,'#fff');rr(c,p[0]-W/2+1.5,p[1]-64.5,W-3,19,2,bg);txt(c,s,p[0],p[1]-54.5,14,'#fff')}]}
 
-let bg=null,BS=2;
-function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;bg=document.createElement('canvas');bg.width=BW*BS;bg.height=BH*BS;const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);MAP.ground(c)}
+let BS=2;
+function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;const g=$('ground');g.width=BW*BS;g.height=BH*BS;g.style.width=BW+'px';g.style.height=BH+'px';const c=g.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);MAP.ground(c)}
 /* Night: a glow under each street lamp. */
 function lights(c,a){c.save();c.globalAlpha=a;for(const p of MAP.props)if(p[3]=='lamp'){const q=iso(p[0],p[1]);glow(c,q[0]+14,q[1]-66,46,'255,225,150');glow(c,q[0]+14,q[1],60,'255,215,130',.35,.5)}c.restore()}
 function glow(c,x,y,r,k,a=.6,f=1){c.save();c.translate(x,y);c.scale(1,f);const g=c.createRadialGradient(0,0,0,0,0,r);g.addColorStop(0,`rgba(${k},${a})`);g.addColorStop(1,`rgba(${k},0)`);c.fillStyle=g;c.fillRect(-r,-r,2*r,2*r);c.restore()}
