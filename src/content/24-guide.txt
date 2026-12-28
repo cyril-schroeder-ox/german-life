@@ -271,3 +271,15 @@ _das Gymnasium_ | school | gym: _das Fitnessstudio_
 _die Firma_ | company | signature: _die Unterschrift_
 _das Regal_ | shelves | present: _das Geschenk_
 _die Karte_ | card, map | letter: _der Brief_
+
+guide akzent | Woher kommst du? | Where are you from? | 🗺️
+Everyone understands standard German, but at home it sounds different everywhere. Some words give a region away:
+Hamburg | Moin, wat, dat
+Berlin | ick, dit, jut
+Köln | et, kütt, jot
+Leipzig | nu, scheene
+Frankfurt | Ei Gude
+Stuttgart | -le, isch, koi
+München | a, i, passt scho
+Wien | -erl, heuer
+Zürich | -li, Velo, Grüezi

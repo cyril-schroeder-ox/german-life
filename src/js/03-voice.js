@@ -6,7 +6,7 @@ const VOICE={base:window.claude?'audio/':'../german-life-audio/audio/',idx:null,
 const spoken=s=>s.replace(/\{[^}]*\}/g,'').replace(/\s+/g,' ').trim();
 const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(16).padStart(8,'0')};
 /* What is ordered in a shop has too many combinations to record: it is put together from its parts. */
-const pieces=s=>{const m=s.match(/^Ich hätte gern (.+?)(, bitte)?\.$/);return m?['Ich hätte gern',...m[1].split(/, | (?=und )/),...(m[2]?['bitte']:[])]:[s]};
+const pieces=s=>{const z=s.match(/^(Es ist zwischen .+) (und .+)\.$/);if(z)return z.slice(1);const m=s.match(/^Ich hätte gern (.+?)(, bitte)?\.$/);return m?['Ich hätte gern',...m[1].split(/, | (?=und )/),...(m[2]?['bitte']:[])]:[s]};
 const acache=()=>window.caches?caches.open(ACACHE).catch(()=>null):null;
 async function voiceLoad(){if(VOICE.busy||VOICE.idx&&VOICE.have==VOICE.idx.packs.length||!document.createElement('audio').canPlayType('audio/webm; codecs=opus'))return;VOICE.busy=true;try{const c=await acache();
   try{const r=await fetch(VOICE.base+'index.json',{cache:'no-cache'});if(r.ok){const x=await r.clone().json();if(x.packs){VOICE.idx=x;if(c)await c.put('index.json',r)}}}catch(e){}

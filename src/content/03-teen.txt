@@ -19,7 +19,7 @@ place cinema | das Kino | 🎬 | film | clock,modal,seats,read film | fsk
 ask freundin | Heute Abend läuft ein guter Film. Kommst du mit ins Kino? | There is a good film on tonight. Are you coming to the cinema?
 place pitch | der Sportplatz | ⚽ | match,feel | perfect,sep,reply coach,hoeren | verein
 ask trainer | Um vier Uhr ist Training. Sei bitte pünktlich! | Training is at four. Please be on time!
-place club | das Jugendzentrum | 🎸 | phone,friends | chat lena,knigge reden,wagon teen,tense,reply teen,song freude | ja
+place club | das Jugendzentrum | 🎸 | phone,friends | chat lena,knigge reden,wagon teen,tense,reply teen,song freude,schatz | ja
 ask freund | Wir treffen uns im Jugendzentrum. Bis gleich! | We are meeting at the youth centre. See you soon!
 place drive | die Fahrschule | 🚗 | road | autobahn,cases,domino faelle,signs road,prep | tempo
 ask fahrlehrer | Bist du bereit für deine Fahrstunde? | Are you ready for your driving lesson?
