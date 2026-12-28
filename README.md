@@ -8,6 +8,7 @@ A life simulation game for learning German from zero. You start as a baby at hom
 - Five minutes a day (`src/js/11c-day.js`): a few reviews, a few new words and a game, then a page of a story in 27 chapters that goes on only there. Seven days in a row bring something to wear; a missed day can be covered. After twelve new words there is a short recap.
 - Notes for another player (`src/js/11e-notes.js`): a text, a missing word or words to put in order, sent as a link. The code (`11d-note.js`) is the same file in Chisme and 人生.
 - Progress moves to another phone in a file (in the book).
+- The daily revision is a quiz or flashcards, German or English first; on a card the player says whether it was known, and that decides when the word comes back (`18b-karten.js`).
 - A level check at the start or from the book leads straight to a later stage; the words left out come up for revision over the next weeks (`src/js/11b-level.js`).
 - The calendar of the game skips ahead: every few game days brings the next festival, from Three Kings to New Year's Eve.
 - A stage ends when 85% of its words were read right on two days in the game. Words come back after ten minutes, then one, three, seven, sixteen, thirty-five and ninety days.
