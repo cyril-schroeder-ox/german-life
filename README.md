@@ -47,6 +47,7 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `29-cv` | lines of a CV and their headings |
 | `30-knigge` | manners and customs: a subject with its culture notes, then situations with one right and two wrong answers and the reason |
 | `32-autobahn` | the motorway: what the passenger says and the sign to follow; warnings and the lanes that are free |
+| `40-spiele` | games shared with 人生: group chats (`gruppe`), announcements (`ansage`, `{}` stands for the part that changes), textbook and spoken German (`umgang`), the flea market, phone apps (`app`), errands (`ausflug`), love letters (`brief`), a day alone (`tag`); each heading has a comment with its columns |
 | `31-touren` | tours of the countries and regions where German is spoken: facts, local words (written, or only spoken), situations, questions |
 | `23-notes`, `24-guide` | culture notes, grammar pages |
 | `90-glossary` | all other words: `word \| English \| extra forms` |

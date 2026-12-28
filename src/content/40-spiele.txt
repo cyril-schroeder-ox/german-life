@@ -47,3 +47,582 @@ die Ziffer, Ziffern | digit
 der Code, Codes | code
 rückwärts | backwards
 der Tipp, Tipps | hint, tip
+Ute | a name
+Ralf | a name
+Weber | a surname; a weaver
+einverstanden | agreed
+der Küchentisch, Küchentische | kitchen table
+die Wandergruppe, Wandergruppen | hiking group
+der Treffpunkt, Treffpunkte | meeting point
+perfekt | perfect
+der Neustart, Neustarts | new start
+der Raum, Räume | room; space
+belegt | taken, occupied; with a topping
+aus·drucken | to print out
+der Bericht, Berichte | report
+der Drucker, Drucker | printer
+Pssst | shh
+geheim | secret
+der Schokoladenkuchen, Schokoladenkuchen | chocolate cake
+der Erdbeerkuchen, Erdbeerkuchen | strawberry cake
+die Mühe, Mühen | trouble, effort
+der Schulweg, Schulwege | way to school; often a street name
+Oje | oh dear
+der Einkauf, Einkäufe | shopping
+die Hausverwaltung, Hausverwaltungen | property management
+das Klassentreffen, Klassentreffen | class reunion
+zehnte | tenth | zehnten zehnter
+fünfzehnte | fifteenth | fünfzehnten
+achtzehnte | eighteenth | achtzehnten
+zwanzigste | twentieth | zwanzigsten
+die Nordsee, - | North Sea
+hoffentlich | hopefully
+der ICE, ICEs | ICE, the fast train between big cities
+der Regionalexpress, Regionalexpresse | regional train that stops more often
+der Schaffner, Schaffner | train conductor
+der Studentenausweis, Studentenausweise | student card
+der Reisepass, Reisepässe | passport
+zoologisch | zoological | Zoologischer
+botanisch | botanical | Botanischer
+die Fahrtrichtung, Fahrtrichtungen | direction of travel
+die Messe, Messen | trade fair; mass in church
+Madrid | Madrid
+der Aufruf, Aufrufe | call
+der Ausgang, Ausgänge | exit; gate
+worauf | on what; for what
+die Information, Informationen | information
+der Eingang, Eingänge | entrance
+der Brunnen, Brunnen | fountain; well
+verlassen | to leave
+der Patient, Patienten, -en | patient
+der Bock, Böcke | billy goat; „Bock haben“: to feel like something
+egal | all the same, no matter
+der Daumen, Daumen | thumb
+total | totally
+wahr | true
+der Bärenhunger, - | huge hunger
+ärgerlich | annoying
+der Mist, - | dung; „So ein Mist!“: How annoying!
+schütten | to pour
+pleite | broke, bankrupt
+das Gas, Gase | gas
+das Vermögen, Vermögen | fortune
+haste | hast du, in quick speech
+ne | eine, in quick speech
+reicht's | reicht es: it is enough
+das Pech, - | bad luck; pitch
+das Kabel, Kabel | cable
+der Knopf, Knöpfe | button
+kaum | hardly
+das Puzzle, Puzzles | jigsaw puzzle
+wackeln | to wobble
+die Kamera, Kameras | camera
+die Frechheit, Frechheiten | cheek, impudence
+abgemacht | agreed, it's a deal
+die Limonade, Limonaden | lemonade, fizzy drink
+der Ketchup, Ketchups | ketchup
+die Mayo, - | mayonnaise
+rot-weiß | red and white: with ketchup and mayonnaise
+melden | to report; „sich melden“: to get in touch
+die Hinfahrt, Hinfahrten | way there, outward journey
+die Rückfahrt, Rückfahrten | way back, return journey
+Hin- | there, in „Hin- und Rückfahrt“: there and back
+die Person, Personen | person
+ab·brechen | to cancel; to break off
+die Salami, Salamis | salami
+liefern | to deliver
+selbst | oneself, myself; even
+der Gutschein, Gutscheine | voucher
+die Bestellung, Bestellungen | order
+ab·schicken | to send off
+ändern | to change
+Münster | Münster, a town in the north-west
+das Doppelzimmer, Doppelzimmer | double room
+das Einzelzimmer, Einzelzimmer | single room
+das Familienzimmer, Familienzimmer | family room
+die Verpflegung, - | meals, food
+die Musikschule, Musikschulen | music school
+hin·kommen | to get there
+der Geldautomat, Geldautomaten, -en | cash machine
+die Sparkasse, Sparkassen | savings bank
+hinzu·fügen | to add
+die Route, Routen | route
+die Bewertung, Bewertungen | rating, review
+der Arzttermin, Arzttermine | doctor's appointment
+die Zahnschmerzen, - | toothache
+die Praxis, Praxen | doctor's practice
+nachmittags | in the afternoon
+der Augenarzt, Augenärzte | eye doctor
+der Kinderarzt, Kinderärzte | children's doctor
+die Kontrolle, Kontrollen | check, check-up
+die Beratung, Beratungen | advice, consultation
+bestätigen | to confirm
+empfangen | to receive
+verschicken | to send, to dispatch
+die Lieferung, Lieferungen | delivery
+verfolgen | to track; to follow
+ab·geben | to hand in, to drop off
+die Einstellung, Einstellungen | setting; attitude
+das WLAN, WLANs | wifi
+das Netz, Netze | network; net
+Dr | Dr, a doctor's title
+ein·geben | to enter, to type in
+verbunden | connected
+der Ton, Töne | sound; clay
+stumm | mute
+Spanien | Spain
+der Optiker, Optiker | optician
+die Buchhandlung, Buchhandlungen | bookshop
+das Kinderbuch, Kinderbücher | children's book
+der Roman, Romane | novel
+der Blumenladen, Blumenläden | flower shop
+die Tulpe, Tulpen | tulip
+der Schlüsseldienst, Schlüsseldienste | locksmith
+die Reinigung, Reinigungen | dry cleaner's; cleaning
+die Flaschenpost, - | message in a bottle
+Marie | a name | Maries
+Jan | a name | Jans
+unbekannt | unknown | Unbekannter
+die Gitarre, Gitarren | guitar
+der Tischler, Tischler | carpenter
+der Musiker, Musiker | musician
+der Knochen, Knochen | bone
+die Kassette, Kassetten | cassette
+der Stollen, Stollen | stollen, the German Christmas cake
+der März, - | March
+Prag | Prague
+die Karlsbrücke, - | Charles Bridge in Prague
+woran | by what; of what
+der Dachboden, Dachböden | attic
+verzollen | to declare, to pay duty on
+das Gepäckband, Gepäckbänder | luggage belt
+die Linie, Linien | line
+die Kurzstrecke, Kurzstrecken | short trip
+die Einzelfahrt, Einzelfahrten | single trip
+die Rezeption, Rezeptionen | reception
+der Hausmeister, Hausmeister | caretaker
+gegenüber | opposite
+die Garderobe, Garderoben | cloakroom
+die Tischdecke, Tischdecken | tablecloth
+die Straßenseite, Straßenseiten | side of the street
+der Bon, Bons | receipt
+hinein·gehen | to go in
+das Theater, Theater | theatre
+der Saal, Säle | hall
+spätestens | at the latest
+der Haken, Haken | hook
+der Hauptbahnhof, Hauptbahnhöfe | main station
+der Stadtpark, Stadtparks | city park
+der Schillerplatz, - | Schiller Square, after the poet
+die Goethestraße, - | Goethe Street, after the poet
+die Bergstraße, - | Mountain Street
+der Waldfriedhof, Waldfriedhöfe | cemetery in the woods
+der Friseur, Friseure | hairdresser
+die Metzgerei, Metzgereien | butcher's
+das Reisebüro, Reisebüros | travel agency
+der Bioladen, Bioläden | organic shop
+tippen | to tap; to type
+
+# Group chats: | the group | in English | from which stage on. The messages arrive one by one, and the plan changes on the way.
+# ? question | in English | right | wrong | wrong
+gruppe familie | Familie Sonnenschein | The family | kind
+Mama | Am Sonntag gibt es Kaffee und Kuchen bei Oma. Kommt ihr alle? | There is coffee and cake at Grandma's on Sunday. Are you all coming?
+Papa | Klar! Um wie viel Uhr? | Sure! What time?
+Oma | Um drei. Ich backe einen Apfelkuchen. | At three. I'm baking an apple cake.
+Tante Ute | Ich muss leider arbeiten und kann nicht kommen. | I have to work, unfortunately, and can't come.
+Opa | Schade! Ich hole noch Sahne. | What a pity! I'll get some cream.
+Onkel Ralf | Mein Fußballspiel endet erst um vier. Geht es auch später? | My football match doesn't end until four. Could we make it later?
+Oma | Natürlich. Dann essen wir um fünf. | Of course. Then we'll eat at five.
+Mama | Super. Ich bringe Kekse mit. | Great. I'll bring biscuits.
+? Wann gibt es Kuchen? | When is there cake? | um fünf | um drei | um vier
+? Wer kann nicht kommen? | Who can't come? | Tante Ute | Onkel Ralf | Opa
+? Was bringt Mama mit? | What is Mum bringing? | Kekse | Sahne | Apfelkuchen
+gruppe kino | Kino am Samstag | Film night | teen
+Jonas | Wer kommt am Samstag mit ins Kino? | Who's coming to the cinema on Saturday?
+Lena | Ich! | Me!
+Tim | Was läuft denn? Ich mag keine Horrorfilme. | What's on? I don't like horror films.
+Jonas | Keine Angst, es ist ein lustiger Film. Um sechs, am Marktplatz. | Don't worry, it's a funny film. At six, at the market square.
+Lena | Um sechs habe ich noch Training. Gibt es ihn auch später? | I still have training at six. Is it on later as well?
+Jonas | Ja, um halb neun. | Yes, at half past eight.
+Tim | Halb neun ist gut. Am Bahnhof sind die Karten billiger. Gehen wir dorthin? | Half past eight is good. The tickets are cheaper at the station. Shall we go there?
+Lena | Einverstanden! | Agreed!
+Jonas | Gut, ich kaufe drei Karten. | Good, I'll buy three tickets.
+? Wann beginnt der Film? | When does the film start? | um halb neun | um sechs | um neun
+? In welches Kino gehen sie? | Which cinema are they going to? | am Bahnhof | am Marktplatz | an der Schule
+? Was hat Lena um sechs Uhr? | What does Lena have at six o'clock? | Training | Schule | Geburtstag
+gruppe wg | WG Gartenstraße 12 | The flat share | student
+Emre | Hat jemand meinen Schlüssel gesehen? | Has anyone seen my key?
+Lena | Nein. Warst du gestern nicht in der Bibliothek? | No. Weren't you at the library yesterday?
+Mia | Auf der Waschmaschine liegt ein Schlüssel. Ist das deiner? | There's a key on the washing machine. Is that yours?
+Emre | Hängt ein kleiner Bär daran? | Is there a little bear on it?
+Mia | Nein, ein blauer Ball. | No, a blue ball.
+Emre | Dann ist es nicht meiner. | Then it isn't mine.
+Lena | Warte, unter dem Küchentisch liegt ein Bär! | Wait, there's a bear under the kitchen table!
+Emre | Du bist die Beste! Heute koche ich für alle Nudeln. | You're the best! I'm cooking pasta for everyone today.
+? Wo ist Emres Schlüssel? | Where is Emre's key? | unter dem Küchentisch | auf der Waschmaschine | in der Bibliothek
+? Was hängt an Emres Schlüssel? | What is on Emre's key? | ein kleiner Bär | ein blauer Ball | ein kleiner Ball
+? Was macht Emre heute? | What is Emre doing today? | Er kocht für alle. | Er wäscht für alle. | Er kauft für alle ein.
+gruppe wandern | Wandergruppe Alpen | The hiking group | reise
+Wanderführerin | Morgen gehen wir auf den Berg. Treffpunkt ist um sieben Uhr am Hotel. | Tomorrow we are going up the mountain. We meet at seven at the hotel.
+Heinz | Ist sieben Uhr nicht zu früh? | Isn't seven too early?
+Wanderführerin | Nein, am Nachmittag kommt ein Gewitter. | No, there's a thunderstorm coming in the afternoon.
+Lena | Was brauchen wir? | What do we need?
+Wanderführerin | Gute Schuhe, viel Wasser und eine Jacke. Brot gibt es oben in der Hütte. | Good shoes, plenty of water and a jacket. There's bread up at the hut.
+Heinz | Fährt der Bus bis zum Hotel? | Does the bus go as far as the hotel?
+Wanderführerin | Gute Frage! Nein, er hält nur an der Kirche. Dann treffen wir uns dort. | Good question! No, it only stops at the church. Let's meet there then.
+Lena | Alles klar, bis morgen! | All right, see you tomorrow!
+? Wo treffen sie sich? | Where do they meet? | an der Kirche | am Hotel | in der Hütte
+? Warum gehen sie so früh los? | Why do they leave so early? | Es kommt ein Gewitter. | Es kommt kein Bus. | Es wird sehr heiß.
+? Was brauchen sie nicht? | What don't they need? | Brot | Wasser | eine Jacke
+gruppe grillen | Grillen im Park | Barbecue in the park | job
+Alex | Samstag soll es warm werden. Grillen wir im Park? | It's supposed to be warm on Saturday. Shall we have a barbecue in the park?
+Jonas | Gute Idee! Ich habe einen Grill. | Good idea! I have a barbecue.
+Mia | Ich esse kein Fleisch. Ich mache einen Kartoffelsalat. | I don't eat meat. I'll make a potato salad.
+Alex | Dann kaufe ich Würstchen und Käse. | Then I'll buy sausages and cheese.
+Emre | Ich bringe Brot mit. Ach nein, das Brot vom letzten Mal war schlecht. Ich bringe lieber Getränke. | I'll bring bread. Oh no, last time's bread was bad. I'd rather bring drinks.
+Jonas | Im Park darf man nicht mehr grillen. Kommt doch in meinen Garten! | Barbecues aren't allowed in the park any more. Why don't you come to my garden!
+Mia | Perfekt. Um fünf? | Perfect. At five?
+Jonas | Um fünf. Und bringt Stühle mit! | At five. And bring chairs!
+? Wo grillen sie? | Where is the barbecue? | bei Jonas | im Park | bei Mia
+? Was bringt Emre mit? | What is Emre bringing? | Getränke | Brot | Würstchen
+? Wer macht den Salat? | Who is making the salad? | Mia | Alex | Jonas
+gruppe projekt | Projekt Neustart | The project team | karriere
+Frau Wolf | Heute um zwei ist Besprechung im dritten Stock. | Meeting today at two on the third floor.
+Jonas | Geht klar. | Will do.
+Lena | Um zwei bin ich beim Kunden. Ich komme erst um halb drei. | I'm at the client's at two. I won't get there until half past two.
+Frau Wolf | Dann fangen wir um drei an. | Then we'll start at three.
+Jonas | Um drei ist der Raum schon belegt. Im fünften Stock ist noch einer frei. | The room is already taken at three. There's still one free on the fifth floor.
+Frau Wolf | Gut, den nehmen wir. Jonas, druckst du den Bericht aus? | Good, we'll take that. Jonas, will you print the report?
+Jonas | Mein Drucker ist kaputt. Lena, kannst du das machen? | My printer is broken. Lena, can you do it?
+Lena | Kein Problem. | No problem.
+? Wann ist die Besprechung? | When is the meeting? | um drei | um zwei | um halb drei
+? Wo ist die Besprechung? | Where is the meeting? | im fünften Stock | im dritten Stock | beim Kunden
+? Wer druckt den Bericht aus? | Who prints the report? | Lena | Jonas | Frau Wolf
+gruppe geheim | Pssst! Geheim! | Birthday surprise | liebe
+Lena | Am Donnerstag hat Alex Geburtstag. Kein Wort zu Alex! | It's Alex's birthday on Thursday. Not a word to Alex!
+Emre | Ich backe einen Schokoladenkuchen. | I'll bake a chocolate cake.
+Jonas | Lieber keine Schokolade. Alex mag Erdbeeren. | Better no chocolate. Alex likes strawberries.
+Emre | Gut, dann einen Erdbeerkuchen. | All right, a strawberry cake then.
+Mia | Wo feiern wir? Meine Wohnung ist zu klein. | Where are we celebrating? My flat is too small.
+Lena | Bei mir. Kommt um sechs. Alex kommt um sieben. | At my place. Come at six. Alex is coming at seven.
+Jonas | Und was sagen wir Alex? | And what do we tell Alex?
+Lena | Dass wir zusammen kochen. | That we're cooking together.
+? Wann sollen die Gäste kommen? | When should the guests come? | um sechs | um sieben | um fünf
+? Was für einen Kuchen gibt es? | What kind of cake is there? | einen Erdbeerkuchen | einen Schokoladenkuchen | einen Apfelkuchen
+? Was glaubt Alex? | What does Alex believe? | Sie kochen zusammen. | Sie feiern zusammen. | Sie backen zusammen.
+gruppe klasse | Eltern der Klasse 3b | Parents of class 3b | eltern
+Frau Schneider | Liebe Eltern, am Freitag gehen wir in den Zoo. Bitte seid um acht Uhr an der Schule. | Dear parents, we are going to the zoo on Friday. Please be at school at eight.
+Mama von Mia | Brauchen die Kinder Geld? | Do the children need money?
+Frau Schneider | Nein, der Eintritt ist schon bezahlt. Aber bitte ein Brot und Wasser mitgeben. | No, the entrance fee is already paid. But please give them a sandwich and water.
+Papa von Ben | Darf Ben sein Handy mitnehmen? | Can Ben take his phone?
+Frau Schneider | Bitte nicht, es geht nur verloren. | Please don't, it will only get lost.
+Mama von Mia | Und wenn es regnet? | And if it rains?
+Frau Schneider | Dann gehen wir am Montag. | Then we'll go on Monday.
+Papa von Ben | Vielen Dank für die Mühe! | Thank you very much for all your trouble!
+? Was sollen die Kinder zu Hause lassen? | What should the children leave at home? | das Handy | das Brot | das Wasser
+? Was passiert, wenn es regnet? | What happens if it rains? | Sie gehen am Montag. | Sie gehen am Freitag. | Sie gehen nicht in den Zoo.
+? Was ist schon bezahlt? | What is already paid? | der Eintritt | das Brot | der Bus
+gruppe haus | Hausgemeinschaft Schulweg 3 | The neighbours | eltern
+Hausverwaltung | Morgen von neun bis zwölf Uhr gibt es kein Wasser. | There will be no water tomorrow from nine to twelve.
+Frau Krause | Schon wieder? Das war doch erst letzte Woche! | Again? That was only last week!
+Hausverwaltung | Es tut uns leid. Der Aufzug ist leider auch kaputt. | We are sorry. Unfortunately the lift is broken too.
+Lena | Oje, ich wohne im sechsten Stock! | Oh dear, I live on the sixth floor!
+Herr Kaya | Ich kann Ihre Einkäufe nach oben tragen. | I can carry your shopping up.
+Lena | Das ist aber nett! Dafür backe ich Ihnen einen Kuchen. | That's so kind! I'll bake you a cake for that.
+Hausverwaltung | Der Aufzug ist repariert, aber das Wasser kommt erst um zwei Uhr wieder. | The lift is repaired, but the water won't be back until two.
+Frau Krause | Dann koche ich eben heute Abend für morgen. | Then I'll just cook tonight for tomorrow.
+? Bis wann gibt es kein Wasser? | Until when is there no water? | bis zwei Uhr | bis zwölf Uhr | bis neun Uhr
+? Wer hilft Lena? | Who helps Lena? | Herr Kaya | Frau Krause | die Hausverwaltung
+? Was bekommt der Nachbar von Lena? | What does the neighbour get from Lena? | einen Kuchen | einen Schlüssel | einen Kaffee
+gruppe treffen | Abitur 1984 | Class of 1984 | rente
+Heinz | Im Mai ist unser Klassentreffen! Vierzig Jahre Abitur! | Our class reunion is in May! Forty years since our Abitur!
+Gisela | An welchem Tag? Vom zehnten bis zum fünfzehnten bin ich an der Nordsee. | On which day? I'm at the North Sea from the tenth to the fifteenth.
+Helga | Und ich habe am zwanzigsten einen Termin beim Arzt. | And I have a doctor's appointment on the twentieth.
+Heinz | Dann nehmen wir den achtzehnten. Das ist ein Samstag. | Then let's take the eighteenth. That's a Saturday.
+Gisela | Schön! Gibt es das alte Wirtshaus neben der Schule noch? | Lovely! Is the old pub next to the school still there?
+Helga | Nein, da ist jetzt ein Supermarkt. | No, it's a supermarket now.
+Heinz | Dann treffen wir uns im Café am Rathaus. Bringt alte Fotos mit! | Then we'll meet in the café by the town hall. Bring old photos!
+Gisela | Hoffentlich erkennen wir uns noch! | I hope we still recognise each other!
+? An welchem Tag ist das Treffen? | On which day is the reunion? | am achtzehnten | am zehnten | am zwanzigsten
+? Wo treffen sie sich? | Where do they meet? | im Café | im Wirtshaus | im Supermarkt
+? Was sollen alle mitbringen? | What should everybody bring? | alte Fotos | alte Bücher | einen Kuchen
+
+# Announcements: sentence with {} | in English | what may stand there = English ; … | question | in English | the answer around it
+ansage bahn
+Der ICE nach {} fährt heute von Gleis zwölf ab. | The ICE to {} leaves from platform twelve today. | Hamburg=Hamburg ; Bremen=Bremen ; München=Munich | Welcher Zug fährt von Gleis zwölf ab? | Which train leaves from platform twelve? | der Zug nach {}
+Der Regionalexpress nach Köln hat heute {} Minuten Verspätung. | The regional express to Cologne is {} minutes late today. | fünfzehn=fifteen ; fünfzig=fifty ; fünf=five | Wie lange musst du warten? | How long do you have to wait? | {} Minuten
+Achtung an Gleis {}, ein Zug fährt durch! | Attention on platform {}, a train is passing through! | zwei=two ; drei=three ; eins=one | An welchem Gleis musst du aufpassen? | At which platform must you take care? | an Gleis {}
+Wegen {} fällt der Zug nach Berlin heute aus. | Because of {} the train to Berlin is cancelled today. | eines Gewitters=a thunderstorm ; eines Unfalls=an accident ; einer Baustelle=roadworks on the line | Warum fährt der Zug nicht? | Why is the train not running? | wegen {}
+Die Fahrkarten, bitte! Und zeigen Sie bitte auch Ihren {}. | Tickets, please! And please show your {} as well. | Ausweis=identity card ; Studentenausweis=student card ; Reisepass=passport | Was möchte der Schaffner noch sehen? | What else does the conductor want to see? | den {}
+Nächster Halt: {}. Ausstieg in Fahrtrichtung rechts. | Next stop: {}. Exit on the right in the direction of travel. | Zoologischer Garten=Zoological Garden ; Botanischer Garten=Botanical Garden ; Rathaus=Town Hall | Wo hält die Bahn als Nächstes? | Where does the train stop next? | {}
+Nächster Halt: Marktplatz. Ausstieg in Fahrtrichtung {}. | Next stop: Market Square. Exit on the {} in the direction of travel. | links=left ; rechts=right | Auf welcher Seite steigst du aus? | On which side do you get out? | {}
+Zurückbleiben, bitte! Diese Bahn fährt nur bis {}. | Stand back, please! This train only goes as far as {}. | Messe=the trade fair ; Stadion=the stadium ; Flughafen=the airport | Wo endet die Bahn? | Where does the train end? | {}
+ansage flug
+Der Flug nach {} ist jetzt zum Einsteigen bereit. | The flight to {} is now ready for boarding. | Wien=Vienna ; Zürich=Zurich ; Madrid=Madrid | Wer darf jetzt einsteigen? | Who may board now? | wer nach {} fliegt
+Letzter Aufruf für {}! Bitte kommen Sie sofort zu Ausgang B. | Last call for {}! Please come to gate B at once. | Herrn Weber=Mr Weber ; Frau Weber=Ms Weber ; Herrn Becker=Mr Becker | Wer kommt fast zu spät? | Who is almost too late? | für {}
+Ihre Koffer kommen heute auf Band {} an. | Your suitcases will arrive on belt {} today. | sechs=six ; sechzehn=sixteen ; sieben=seven | Wo holst du deinen Koffer ab? | Where do you collect your suitcase? | auf Band {}
+Bitte lassen Sie Ihr {} nicht allein stehen. | Please do not leave your {} unattended. | Gepäck=luggage ; Kind=child ; Fahrrad=bicycle | Worauf sollst du aufpassen? | What should you keep an eye on? | auf das {}
+ansage laden
+Liebe Kunden, wir schließen heute um {} Uhr. | Dear customers, we are closing at {} o'clock today. | acht=eight ; achtzehn=eighteen, six in the evening ; zwanzig=twenty, eight in the evening | Bis wann kannst du einkaufen? | Until when can you shop? | bis {} Uhr
+Heute im Angebot: ein Kilo {} für nur einen Euro! | On offer today: a kilo of {} for only one euro! | Äpfel=apples ; Kartoffeln=potatoes ; Tomaten=tomatoes | Was ist heute billig? | What is cheap today? | {}
+Kasse {} ist jetzt für Sie geöffnet. | Till {} is now open for you. | zwei=two ; drei=three ; vier=four | An welche Kasse gehst du? | Which till do you go to? | an Kasse {}
+Der kleine Ben sucht seine Mama. Er trägt eine {} Jacke. | Little Ben is looking for his mum. He is wearing a {} jacket. | rote=red ; gelbe=yellow ; grüne=green | Was trägt Ben? | What is Ben wearing? | eine {} Jacke
+Wer hat {} verloren? Bitte kommen Sie zur Information. | Who has lost {}? Please come to the information desk. | einen Handschuh=a glove ; einen Schlüssel=a key ; ein Handy=a mobile phone | Was hat jemand gefunden? | What has somebody found? | {}
+ansage stadt
+Das Museum schließt in {} Minuten. | The museum closes in {} minutes. | zehn=ten ; zwanzig=twenty ; dreißig=thirty | Wie viel Zeit hast du noch? | How much time do you have left? | {} Minuten
+Die Führung beginnt am {}. | The guided tour starts at the {}. | Eingang=entrance ; Turm=tower ; Brunnen=fountain | Wo beginnt die Führung? | Where does the tour start? | am {}
+Bitte verlassen Sie das Wasser! Es gibt gleich {}. | Please leave the water! There will soon be {}. | ein Gewitter=a thunderstorm ; einen Sturm=a storm ; Wellen=waves | Warum musst du aus dem Wasser? | Why do you have to get out of the water? | Es gibt {}.
+Der nächste Patient, bitte in Zimmer {}! | Next patient, to room {}, please! | eins=one ; zwei=two ; drei=three | In welches Zimmer gehst du? | Which room do you go to? | in Zimmer {}
+
+# How people really talk: as in a textbook | as people say it | in English | about it | two others from a textbook that are wrong
+umgang
+Ich habe keine Lust. | Ich hab keinen Bock. | I don't feel like it. | Literally: I have no goat. Only among friends. | Ich habe keine Zeit. | Ich habe keine Angst.
+Ich verstehe gar nichts. | Ich versteh nur Bahnhof. | I don't understand a thing. | Literally: I only understand train station. | Ich warte am Bahnhof. | Ich verstehe dich gut.
+Das ist mir egal. | Das ist mir Wurst. | I don't care. | Literally: that is sausage to me. | Das schmeckt mir gut. | Das ist mir wichtig.
+Viel Glück! | Ich drück dir die Daumen! | Good luck! | Literally: I press my thumbs for you. Germans press their thumbs instead of crossing their fingers. | Gute Besserung! | Gute Reise!
+Ich bin sehr müde. | Ich bin total fertig. | I am very tired. | „fertig“ means finished, ready, and also worn out. | Ich bin schon fertig. | Ich bin sehr froh.
+Wie geht es dir? | Na, wie geht's? | How are you? | „Na?“ alone is enough between friends. | Wohin gehst du? | Wer bist du?
+Gehen wir! | Los geht's! | Let's go! | Said at the start of anything, not only of a walk. | Bleiben wir! | Ich gehe allein.
+Das ist nicht wahr. | So ein Quatsch! | That's not true. | „Quatsch“ is nonsense, „Unsinn“ is the polite word for it. | Das ist nicht schön. | Das ist schade.
+Ich habe großen Hunger. | Ich hab einen Bärenhunger. | I am very hungry. | Literally: the hunger of a bear. | Ich habe großen Durst. | Ich habe Angst vor Bären.
+Das war sehr einfach. | Das war ein Kinderspiel. | That was very easy. | Literally: that was a children's game. | Das war sehr schwierig. | Das war sehr lustig.
+Ich gehe jetzt. | Ich bin dann mal weg. | I'm leaving now. | A book about walking to Santiago de Compostela made this sentence famous. | Ich komme gleich. | Ich bleibe noch.
+Das ist ärgerlich. | So ein Mist! | That's annoying. | „Mist“ is dung. Mild enough to say in front of children. | Das ist sehr gut. | Das ist lustig.
+Es geht leider nicht. | Das klappt leider nicht. | It isn't possible, unfortunately. | „klappen“: to work out. „Hat es geklappt?“ asks whether something went well. | Es geht mir nicht gut. | Es geht schon wieder.
+Es regnet sehr stark. | Es schüttet wie aus Eimern. | It is raining very hard. | Literally: it pours as if from buckets. | Es schneit sehr stark. | Es regnet nicht mehr.
+Ich habe kein Geld mehr. | Ich bin pleite. | I have no money left. | „pleite“ is also said of companies that have gone bust. | Ich habe keine Zeit mehr. | Ich habe viel Geld.
+Bitte mach schnell! | Gib Gas! | Please be quick! | Literally: give gas, as with a car. | Bitte mach langsam! | Bitte mach das Licht aus!
+Das ist sehr teuer. | Das kostet ein Vermögen. | That is very expensive. | „ein Vermögen“ is a fortune. | Das ist sehr billig. | Das kostet nichts.
+Ich habe viel zu tun. | Ich hab viel um die Ohren. | I have a lot to do. | Literally: I have a lot around my ears. | Ich höre viel Musik. | Ich habe nichts zu tun.
+Kommst du mit? | Bist du dabei? | Are you coming along? | „Ich bin dabei!“ is the answer: count me in. | Kommst du aus Berlin? | Bist du allein?
+Ja, das mache ich. | Klar, mach ich! | Yes, I'll do that. | In quick speech the ending -e of „ich mache“ is dropped. | Nein, das mache ich nicht. | Ja, das weiß ich.
+Das glaube ich nicht. | Echt jetzt? | I can't believe it. | „echt“ is genuine, and among friends it also means really. | Das weiß ich nicht. | Das stimmt.
+Ich mag ihn nicht. | Den kann ich nicht riechen. | I don't like him. | Literally: I can't smell him. | Ich kenne ihn nicht. | Ich sehe ihn nicht.
+Hast du kurz Zeit? | Haste mal 'ne Minute? | Do you have a moment? | „hast du“ melts into „haste“, and „eine“ into „'ne“. | Hast du eine Uhr? | Hast du morgen Zeit?
+Hör bitte auf! | Jetzt reicht's! | Please stop! | „Es reicht“: that's enough. | Hör bitte zu! | Mach bitte weiter!
+Ich habe Glück gehabt. | Ich hab Schwein gehabt. | I was lucky. | Literally: I had pig. Pigs bring luck, at New Year you give little ones made of marzipan. | Ich habe Pech gehabt. | Ich habe Angst gehabt.
+Alles ist in Ordnung. | Alles in Butter! | Everything is fine. | Literally: everything in butter. | Alles ist zu Ende. | Alles ist zu teuer.
+
+# Flea market: thing | picture | price | what the seller says | in English | what lowers the price | in English | what does not | in English | nor this | in English
+flohmarkt
+die Lampe | 💡 | 24 | Die Lampe ist fünfzig Jahre alt. Nur das Kabel ist etwas kurz. | The lamp is fifty years old. Only the cable is a bit short. | Das Kabel ist viel zu kurz. | The cable is far too short. | Das Kabel ist sehr schön. | The cable is very beautiful. | Das Kabel ist ganz neu. | The cable is brand new.
+das Radio | 📻 | 32 | Ein tolles Radio! Es geht noch, aber ein Knopf fehlt. | A great radio! It still works, but a button is missing. | Leider fehlt ein Knopf. | Unfortunately a button is missing. | Leider fehlt mir das Radio. | Unfortunately I miss the radio. | Es fehlt kein Knopf. | No button is missing.
+der Teller | 🍽️ | 14 | Dieser Teller ist aus Porzellan. Den kleinen Riss sieht man kaum. | This plate is china. You can hardly see the little crack. | Der Teller hat einen Riss. | The plate has a crack. | Der Teller hat eine schöne Farbe. | The plate has a beautiful colour. | Der Teller hat keinen Riss. | The plate has no crack.
+das Fahrrad | 🚲 | 85 | Mein altes Fahrrad fährt prima. Nur das Licht ist kaputt. | My old bike rides very well. Only the light is broken. | Das Licht ist kaputt. | The light is broken. | Das Licht ist sehr hell. | The light is very bright. | Das Fahrrad fährt prima. | The bike rides very well.
+die Jacke | 🧥 | 36 | Die Jacke ist aus echtem Leder. An der Tasche ist ein kleines Loch. | The jacket is real leather. There's a small hole in the pocket. | Da ist ein Loch in der Tasche. | There is a hole in the pocket. | Da ist Geld in der Tasche. | There is money in the pocket. | Da ist kein Loch in der Tasche. | There is no hole in the pocket.
+das Puzzle | 🧩 | 12 | Tausend Teile! Na ja, vielleicht fehlen zwei oder drei. | A thousand pieces! Well, perhaps two or three are missing. | Es fehlen ein paar Teile. | A few pieces are missing. | Es sind viele Teile. | There are many pieces. | Es sind alle Teile da. | All the pieces are there.
+der Stuhl | 🪑 | 45 | Der Stuhl ist von meiner Oma. Ein Bein wackelt ein bisschen. | The chair is from my grandma. One leg wobbles a little. | Der Stuhl wackelt. | The chair wobbles. | Der Stuhl ist bequem. | The chair is comfortable. | Der Stuhl wackelt nicht. | The chair does not wobble.
+die Kamera | 📷 | 65 | Eine gute Kamera! Aber die Batterie hält nur eine Stunde. | A good camera! But the battery only lasts an hour. | Die Batterie hält nicht lange. | The battery doesn't last long. | Die Batterie hält sehr lange. | The battery lasts very long. | Die Kamera macht gute Fotos. | The camera takes good photos.
+
+# ---------- a phone in German ----------
+# app key | name | picture, then the task, then the screens: title | right button | wrong ones
+app bahn | Fahrkarten | 🎫
+! Kauf eine Fahrkarte nach Hamburg. Du fährst morgen früh und kommst nicht zurück. | Buy a ticket to Hamburg. You are leaving tomorrow morning and not coming back.
+Willkommen! | Fahrkarte kaufen | Meine Fahrkarten | Verspätung melden
+Hinfahrt und Rückfahrt? | Einfache Fahrt | Hin- und Rückfahrt | Nur Rückfahrt
+Wann möchten Sie fahren? | Morgen um 7:40 | Morgen um 19:40 | Heute um 7:40
+Wie viele Personen? | Eine Person | Zwei Personen | Drei Personen
+Ihre Fahrkarte nach Hamburg kostet 39 Euro. | Jetzt kaufen | Abbrechen | Zurück
+
+app essen | Essen bestellen | 🍕
+! Bestell eine Pizza ohne Fleisch. Du willst zu Hause essen und bar bezahlen. | Order a pizza without meat. You want to eat at home and pay in cash.
+Was möchten Sie heute? | Pizza | Nudeln | Salate
+Welche Pizza? | Pizza mit Gemüse | Pizza mit Schinken | Pizza mit Salami
+Wie bekommen Sie Ihr Essen? | Nach Hause liefern | Selbst abholen | Im Restaurant essen
+Wie möchten Sie bezahlen? | Bar | Mit Karte | Mit Gutschein
+Ihre Bestellung: eine Pizza, 9 Euro | Bestellung abschicken | Bestellung löschen | Bestellung ändern
+
+app hotel | Hotels | 🏨
+! Ihr seid zu zweit und bleibt drei Nächte in München. Ihr braucht das Frühstück. | There are two of you, staying three nights in Munich. You need breakfast.
+Wohin reisen Sie? | München | Münster | Mainz
+Wie lange bleiben Sie? | 3 Nächte | 2 Nächte | 4 Nächte
+Welches Zimmer? | Doppelzimmer | Einzelzimmer | Familienzimmer
+Verpflegung | Mit Frühstück | Ohne Frühstück | Nur Abendessen
+Ist alles richtig? | Zimmer buchen | Suche ändern | Abbrechen
+
+app karte | Karte | 🗺️
+! Du willst zu Fuß zum Museum. Auf dem Weg möchtest du Geld holen. | You want to walk to the museum. On the way you would like to get some money.
+Wohin möchten Sie? | Museum | Marktplatz | Musikschule
+Wie möchten Sie hinkommen? | Zu Fuß | Mit dem Fahrrad | Mit dem Bus
+Was suchen Sie auf dem Weg? | Geldautomat | Tankstelle | Parkplatz
+Sparkasse, noch 2 Stunden geöffnet | Stopp hinzufügen | Route löschen | Bewertung schreiben
+Route: 18 Minuten | Los | Teilen | Beenden
+
+app arzt | Arzttermine | 🩺
+! Du hast Zahnschmerzen und warst noch nie in dieser Praxis. Du kannst nur nachmittags. | You have toothache and have never been to this practice. You only have time in the afternoon.
+Was suchen Sie? | Zahnarzt | Augenarzt | Kinderarzt
+Waren Sie schon einmal in dieser Praxis? | Nein, noch nie | Ja, schon einmal | Ja, schon oft
+Warum kommen Sie? | Schmerzen | Kontrolle | Beratung
+Welcher Termin passt Ihnen? | Dienstag, 15 Uhr | Dienstag, 9 Uhr | Mittwoch, 11 Uhr
+Dienstag, 15 Uhr | Termin bestätigen | Termin absagen | Termin verschieben
+
+app paket | Pakete | 📦
+! Dein Paket kommt morgen, aber du bist nicht zu Hause. Deine Nachbarin ist da. | Your parcel is coming tomorrow, but you will not be at home. Your neighbour is there.
+Guten Tag! | Paket empfangen | Paket verschicken | Briefmarken kaufen
+Ihr Paket kommt morgen. | Lieferung ändern | Paket verfolgen | Hilfe
+Wo sollen wir das Paket abgeben? | Bei den Nachbarn | In der Filiale | In der Garage
+Name | Frau Krause, zweiter Stock | Frau Krause, Hamburg | Frau Krause, Filiale
+Alles fertig? | Speichern | Löschen | Zurück
+
+app wetter | Einstellungen | ⚙️
+! Du brauchst Internet im Café und dein Handy soll leise sein. | You need internet in the café, and your phone should be quiet.
+Einstellungen | WLAN | Bildschirm | Sprache
+Welches Netz? | Café Gast | Praxis Dr. Klein | Familie Wolf
+Das Netz braucht ein Passwort. | Passwort eingeben | Passwort ändern | Passwort vergessen
+Verbunden. Was noch? | Ton | Bildschirm | Akku
+Ton | Stumm | Laut | Sehr laut
+
+# ---------- an errand by underground ----------
+# errand picture | what is needed | English | the shop | question | English | right | wrong | wrong
+ausflug
+💊 | Ich habe Kopfschmerzen und brauche Tabletten. | I have a headache and need tablets. | die Apotheke | Wann nimmst du die Tabletten? | When do you take the tablets? | nach dem Essen | vor dem Essen | vor dem Schlafen | Nehmen Sie eine Tablette, aber bitte erst nach dem Essen. | Take one tablet, but only after eating, please.
+📮 | Ich muss ein Paket nach Spanien schicken. | I have to send a parcel to Spain. | die Post | Wohin gehst du mit dem Paket? | Where do you go with the parcel? | zu Schalter zwei | zu Schalter eins | zum Automaten | Schalter eins: Briefmarken. Schalter zwei: Pakete. | Counter one: stamps. Counter two: parcels.
+👓 | Meine Brille ist kaputt. | My glasses are broken. | der Optiker | Wann ist die Brille fertig? | When will the glasses be ready? | am Donnerstag | am Dienstag | heute | Heute ist Dienstag. In zwei Tagen ist Ihre Brille fertig. | Today is Tuesday. Your glasses will be ready in two days.
+📚 | Ich suche ein Buch für meine Nichte. Sie ist fünf. | I'm looking for a book for my niece. She is five. | die Buchhandlung | In welchen Stock gehst du? | Which floor do you go to? | in den ersten Stock | in den zweiten Stock | in den dritten Stock | Kinderbücher finden Sie im ersten Stock, Romane im zweiten. | You'll find children's books on the first floor, novels on the second.
+💐 | Ich brauche Blumen für Oma. Sie mag keine Rosen. | I need flowers for Grandma. She doesn't like roses. | der Blumenladen | Welche Blumen nimmst du? | Which flowers do you take? | die Tulpen | die Rosen | keine Blumen | Heute haben wir rote Rosen und gelbe Tulpen. | Today we have red roses and yellow tulips.
+🔑 | Ich habe nur einen Schlüssel und brauche noch einen. | I only have one key and need another. | der Schlüsseldienst | Wie lange musst du warten? | How long do you have to wait? | zehn Minuten | zwei Stunden | bis morgen | Zehn Minuten, dann ist Ihr neuer Schlüssel fertig. | Ten minutes, then your new key is ready.
+🧥 | Mein Mantel ist schmutzig. | My coat is dirty. | die Reinigung | Wann holst du den Mantel ab? | When do you collect the coat? | am Freitag ab drei | am Freitag um eins | am Samstag | Ihr Mantel ist am Freitag fertig, aber erst ab drei Uhr. | Your coat will be ready on Friday, but not before three.
+
+# ---------- love letters ----------
+# brief date | title | English; > who | text | English; ? question | English | right | wrong | wrong; ! what to answer | English | right | wrong | wrong
+brief Mai 1985 | Die Flaschenpost | The message in a bottle
+> Marie | Lieber Unbekannter! Ich heiße Marie, bin siebzehn und wohne in Dresden. | Dear stranger! My name is Marie, I am seventeen and I live in Dresden.
+> Marie | Heute werfe ich diese Flasche in die Elbe. | Today I am throwing this bottle into the Elbe.
+> Marie | Ich darf nicht nach Hamburg fahren, aber die Flasche darf es. | I'm not allowed to go to Hamburg, but the bottle is.
+> Marie | Wenn du sie findest, schreib mir bitte. Meine Adresse steht hinten. | If you find it, please write to me. My address is on the back.
+? Warum schickt Marie eine Flasche? | Why does Marie send a bottle? | Sie darf nicht reisen. | Sie will nicht reisen. | Sie mag nicht reisen.
+? Wo steht ihre Adresse? | Where is her address? | hinten auf dem Brief | vorne auf dem Brief | auf der Flasche
+! Jan findet die Flasche in Hamburg. Was schreibt er? | Jan finds the bottle in Hamburg. What does he write? | Liebe Marie, ich habe deine Flasche gefunden! | Liebe Marie, ich habe deine Flasche verloren! | Liebe Marie, ich habe deine Flasche verkauft!
+
+brief Juli 1985 | Die Antwort | The answer
+> Jan | Liebe Marie, deine Flasche war sieben Wochen unterwegs. | Dear Marie, your bottle was on its way for seven weeks.
+> Jan | Mein Hund hat sie am Strand gefunden, nicht ich. | My dog found it on the beach, not me.
+> Jan | Ich bin achtzehn, spiele Gitarre und lerne Tischler. | I'm eighteen, play the guitar and am training as a carpenter.
+> Jan | Hamburg ist laut und nass, aber du würdest es mögen. | Hamburg is loud and wet, but you would like it.
+> Jan | Was hörst du gern für Musik? | What music do you like to listen to?
+? Wer hat die Flasche gefunden? | Who found the bottle? | Jans Hund | Jans Bruder | Jan selbst
+? Was lernt Jan? | What is Jan training as? | Tischler | Musiker | Lehrer
+! Marie freut sich. Was antwortet sie? | Marie is pleased. What does she answer? | Danke für deinen Brief und einen Knochen für den Hund! | Danke für deinen Brief, aber ich mag keine Hunde! | Danke für deinen Brief, aber schreib mir nicht mehr!
+
+brief Dezember 1985 | Das Paket | The parcel
+> Marie | Lieber Jan, dein Paket ist heute angekommen! | Dear Jan, your parcel arrived today!
+> Marie | Die ganze Wohnung riecht nach Kaffee. Mama hat geweint. | The whole flat smells of coffee. Mum cried.
+> Marie | Die Schokolade habe ich mit meinem Bruder geteilt. Die Kassette nicht! | I shared the chocolate with my brother. Not the cassette!
+> Marie | Ich schicke dir einen Stollen. Oma hat ihn gebacken. | I'm sending you a stollen. Grandma baked it.
+> Marie | Iss ihn bitte erst an Weihnachten. | Please don't eat it until Christmas.
+? Was hat Marie nicht geteilt? | What didn't Marie share? | die Kassette | die Schokolade | den Kaffee
+? Wer hat den Stollen gebacken? | Who baked the stollen? | Maries Oma | Maries Mutter | Marie selbst
+! Jan hat den Stollen schon gegessen. Was schreibt er? | Jan has already eaten the stollen. What does he write? | Tut mir leid, ich konnte nicht warten. | Tut mir leid, ich wollte noch warten. | Tut mir leid, ich muss noch warten.
+
+brief März 1986 | Der offene Brief | The open letter
+> Jan | Liebe Marie, dein letzter Brief war schon offen. | Dear Marie, your last letter was already open.
+> Jan | Jemand hat ihn vor mir gelesen. | Somebody read it before me.
+> Jan | Deshalb schreibe ich jetzt über das Wetter. | That's why I'm now writing about the weather.
+> Jan | Wenn hier die Sonne scheint, denke ich an dich. | When the sun shines here, I think of you.
+> Jan | In Hamburg scheint gerade jeden Tag die Sonne. | At the moment the sun shines in Hamburg every day.
+? Was war mit dem Brief? | What was wrong with the letter? | Jemand hat ihn geöffnet. | Jemand hat ihn geschrieben. | Jemand hat ihn verloren.
+? Was will Jan wirklich sagen? | What does Jan really want to say? | Er denkt jeden Tag an Marie. | Er denkt jeden Tag ans Wetter. | Er denkt nie an Marie.
+! Marie versteht das Geheimnis. Was antwortet sie? | Marie understands the secret. What does she answer? | Auch in Dresden scheint jeden Tag die Sonne. | Auch in Dresden regnet es heute sehr stark. | Auch in Dresden habe ich keinen Schirm.
+
+brief August 1987 | Der Sommer in Prag | The summer in Prague
+> Marie | Lieber Jan, ich darf im August nach Prag fahren! | Dear Jan, I'm allowed to go to Prague in August!
+> Marie | Kannst du auch kommen? Dort dürfen wir uns treffen. | Can you come too? We are allowed to meet there.
+> Marie | Ich warte am Samstag um zwölf auf der Karlsbrücke. | I'll wait on Charles Bridge on Saturday at twelve.
+> Marie | Ich trage ein gelbes Kleid und halte eine leere Flasche in der Hand. | I'll be wearing a yellow dress and holding an empty bottle in my hand.
+> Marie | Wenn du nicht kommst, werfe ich sie in den Fluss. | If you don't come, I'll throw it into the river.
+? Warum treffen sie sich in Prag? | Why do they meet in Prague? | Dort dürfen beide hin. | Dort wohnen beide. | Dort arbeiten beide.
+? Woran erkennt Jan Marie? | How does Jan recognise Marie? | an der leeren Flasche | an der vollen Flasche | an der gelben Tasche
+! Jan hat schon die Fahrkarte. Was schreibt er? | Jan already has the ticket. What does he write? | Behalte die Flasche, ich komme! | Behalte die Flasche, ich bleibe hier! | Wirf die Flasche weg, ich bleibe hier!
+
+brief November 1989 | Die offene Grenze | The open border
+> Jan | Liebe Marie, hast du es im Radio gehört? Die Grenze ist offen! | Dear Marie, did you hear it on the radio? The border is open!
+> Jan | In Berlin stehen die Menschen auf der Mauer und singen. | In Berlin people are standing on the Wall and singing.
+> Jan | Ich fahre sofort los. Vielleicht bin ich schneller als dieser Brief. | I'm setting off at once. Perhaps I'll be faster than this letter.
+> Jan | Wenn du ihn liest, stehe ich schon vor deiner Tür. | When you read it, I'll already be at your door.
+> Jan | Mach auf! | Open up!
+? Was ist passiert? | What has happened? | Die Grenze ist offen. | Die Grenze ist geschlossen. | Der Brief ist offen.
+? Wohin fährt Jan? | Where is Jan going? | zu Marie | nach Berlin | nach Prag
+! Es klingelt. Was sagt Marie an der Tür? | The bell rings. What does Marie say at the door? | Dein Brief ist noch nicht da, aber du bist da! | Dein Brief ist schon da, aber du bist nicht da! | Dein Zug ist noch nicht da, aber du bist da!
+
+brief Juni 1991 | Die Einladung | The invitation
+> Marie und Jan | Liebe Freunde, wir heiraten am achten Juni in Dresden. | Dear friends, we are getting married in Dresden on the eighth of June.
+> Marie und Jan | Die Feier ist auf einem Schiff auf der Elbe. | The party is on a ship on the Elbe.
+> Marie und Jan | Bitte schenkt uns keine Teller. Wir haben schon vierundzwanzig. | Please don't give us plates. We already have twenty-four.
+> Marie und Jan | Bringt lieber einen Brief mit. | Bring a letter instead.
+> Marie und Jan | Am Abend werfen wir alle Briefe in Flaschen in den Fluss. | In the evening we'll throw all the letters into the river in bottles.
+? Wo ist die Feier? | Where is the party? | auf einem Schiff | auf einer Brücke | in einem Hotel
+? Was sollen die Gäste mitbringen? | What should the guests bring? | einen Brief | einen Teller | eine Flasche
+! Du kommst zur Hochzeit. Was schreibst du? | You are coming to the wedding. What do you write? | Ich komme gern und bringe einen Brief mit! | Ich komme gern und bringe zwölf Teller mit! | Ich komme leider nicht und schicke zwölf Teller!
+
+brief Mai 2026 | Die Kiste | The box
+> Emma | Liebe Oma, ich habe auf dem Dachboden eine Kiste mit Briefen gefunden. | Dear Grandma, I found a box of letters in the attic.
+> Emma | Opa sagt, ich darf sie lesen, wenn du es erlaubst. | Grandpa says I may read them if you allow it.
+> Emma | Ganz unten lag eine alte grüne Flasche. | Right at the bottom there was an old green bottle.
+> Emma | Ist das die Flasche? | Is that the bottle?
+> Emma | Nächste Woche fahre ich nach Dresden. Soll ich sie noch einmal in die Elbe werfen? | Next week I'm going to Dresden. Shall I throw it into the Elbe once more?
+? Was lag unten in der Kiste? | What was at the bottom of the box? | eine alte Flasche | ein alter Brief | ein altes Foto
+? Wer muss das Lesen erlauben? | Who has to allow the reading? | Oma | Opa | Emma
+! Was antwortet Oma? | What does Grandma answer? | Ja, aber schreib vorher selbst einen Brief! | Nein, denn die Elbe ist in Hamburg! | Ja, aber schreib bitte keinen Brief!
+
+# ---------- a day alone in a new city ----------
+# tag hour | picture | where; sentences | English; ? question | English | right | wrong | wrong
+tag 1 | ✈️ | Am Flughafen
+Nichts zu verzollen? Dann nehmen Sie bitte den grünen Ausgang. | Nothing to declare? Then please take the green exit.
+? Du hast nur Kleidung im Koffer. Wohin gehst du? | You only have clothes in your suitcase. Where do you go? | zum grünen Ausgang | zum roten Ausgang | zurück zum Flugzeug
+tag 1 | 🧳 | Am Gepäckband
+Das Gepäck aus Madrid kommt heute nicht auf Band vier, sondern auf Band sechs. | The luggage from Madrid is not coming on belt four today but on belt six.
+? Du kommst aus Madrid. Wo wartest du? | You have come from Madrid. Where do you wait? | an Band sechs | an Band vier | an Band zehn
+tag 2 | 🚋 | An der Haltestelle
+Die Linie fünf fährt heute nicht. Bitte nehmen Sie den Bus vor dem Bahnhof. | Line five is not running today. Please take the bus in front of the station.
+? Du willst mit der Linie fünf fahren. Was machst du? | You want to take line five. What do you do? | Ich nehme den Bus. | Ich nehme die Bahn. | Ich warte auf die Linie fünf.
+tag 2 | 🎫 | Am Automaten
+Kurzstrecke: 2 Euro, bis zu vier Haltestellen. Einzelfahrt: 3 Euro. | Short trip: 2 euros, up to four stops. Single trip: 3 euros.
+? Du fährst drei Haltestellen. Was bezahlst du? | You are going three stops. What do you pay? | zwei Euro | drei Euro | vier Euro
+tag 3 | 🏨 | An der Rezeption
+Ihr Zimmer ist erst ab fünfzehn Uhr fertig. Ihren Koffer können Sie schon hier lassen. | Your room won't be ready until three. You can already leave your suitcase here.
+? Was machst du jetzt? | What do you do now? | Ich lasse den Koffer hier. | Ich gehe auf mein Zimmer. | Ich nehme den Koffer mit.
+tag 3 | 🔑 | An der Tür
+Bitte klingeln Sie bei Wolf. Der Schlüssel für die Wohnung liegt bei der Nachbarin. | Please ring at Wolf. The neighbour has the key to the flat.
+? Wer hat den Schlüssel? | Who has the key? | die Nachbarin | der Hausmeister | niemand
+tag 4 | ☕ | Im Café
+Wir nehmen leider keine Karten. Der nächste Geldautomat ist gegenüber. | Unfortunately we don't take cards. The nearest cash machine is across the street.
+? Du hast nur eine Karte. Was machst du? | You only have a card. What do you do? | Ich hole Geld. | Ich zahle mit Karte. | Ich zahle morgen.
+tag 4 | 🥐 | In der Bäckerei
+Ein Brötchen kostet 50 Cent. Ab fünf Brötchen kostet jedes nur 40 Cent. | A roll costs 50 cents. If you buy five or more, each costs only 40 cents.
+? Du kaufst fünf Brötchen. Was kostet das? | You buy five rolls. What does it cost? | zwei Euro | zwei Euro fünfzig | fünf Euro
+tag 5 | 🏛️ | Im Museum
+Das Museum ist montags geschlossen. Am ersten Sonntag im Monat ist der Eintritt frei. | The museum is closed on Mondays. Admission is free on the first Sunday of the month.
+? Wann musst du nichts bezahlen? | When don't you have to pay? | am ersten Sonntag | am ersten Montag | jeden Sonntag
+tag 5 | 🎟️ | An der Kasse
+Bitte lassen Sie Taschen und Rucksäcke an der Garderobe. Fotos ohne Blitz sind erlaubt. | Please leave bags and rucksacks at the cloakroom. Photos without flash are allowed.
+? Was darfst du im Museum? | What may you do in the museum? | Fotos ohne Blitz machen | Fotos mit Blitz machen | einen Rucksack tragen
+tag 6 | 🍽️ | Im Restaurant
+Heute: Fisch mit Reis. Vegetarisch: Nudeln mit Pilzen. Der Salat ist aus. | Today: fish with rice. Vegetarian: pasta with mushrooms. The salad has run out.
+? Du isst kein Fleisch und keinen Fisch. Was nimmst du? | You eat neither meat nor fish. What do you take? | die Nudeln | den Reis mit Fisch | den Salat
+tag 6 | 🪑 | Im Biergarten
+An den Tischen ohne Tischdecke dürfen Sie Ihr eigenes Essen mitbringen. | At the tables without a tablecloth you may bring your own food.
+? Du hast ein Brot dabei. Wohin setzt du dich? | You have a sandwich with you. Where do you sit? | an einen Tisch ohne Decke | an einen Tisch mit Decke | an keinen Tisch
+tag 7 | 🌧️ | Auf der Straße
+Am Nachmittag Regen und Wind. Gegen Abend wird es trocken, aber kalt. | Rain and wind in the afternoon. Towards evening it will be dry but cold.
+? Was brauchst du am Abend? | What do you need in the evening? | eine warme Jacke | einen Regenschirm | eine Sonnenbrille
+tag 7 | 🚧 | Auf dem Gehweg
+Gehweg gesperrt! Bitte benutzen Sie die andere Straßenseite. | Pavement closed! Please use the other side of the street.
+? Was machst du? | What do you do? | Ich gehe über die Straße. | Ich gehe geradeaus weiter. | Ich gehe nach Hause.
+tag 8 | 🛒 | Im Supermarkt
+Morgen ist Feiertag. Wir haben heute bis zweiundzwanzig Uhr geöffnet. | Tomorrow is a public holiday. We are open until ten this evening.
+? Wann kaufst du ein? | When do you do your shopping? | heute Abend | morgen früh | morgen Abend
+tag 8 | 🍾 | Am Automaten für Flaschen
+Bitte nur leere Flaschen. Den Bon bekommen Sie, wenn Sie den Knopf drücken. | Empty bottles only, please. You get the receipt when you press the button.
+? Alle Flaschen sind weg. Was machst du? | All the bottles are gone. What do you do? | Ich drücke den Knopf. | Ich suche den Schlüssel. | Ich hole die Flaschen zurück.
+tag 9 | 💬 | Eine Nachricht von Lena
+Hallo! Ich komme zwanzig Minuten später. Geh schon mal rein und bestell mir ein Wasser. | Hi! I'll be twenty minutes late. Go on in and order me a water.
+? Was sollst du tun? | What should you do? | hineingehen und bestellen | draußen warten | nach Hause gehen
+tag 9 | 🎭 | Vor dem Theater
+Beginn: 19:30 Uhr. Nach dem Beginn kommt niemand mehr in den Saal. | Start: 7.30 p.m. After the start nobody is let into the hall.
+? Wann musst du spätestens da sein? | When do you have to be there at the latest? | um halb acht | um halb neun | um acht
+tag 10 | 🌙 | Im Hotel
+Frühstück gibt es von sieben bis zehn. Das Zimmer müssen Sie bis elf verlassen. | Breakfast is from seven to ten. You have to leave the room by eleven.
+? Du stehst um halb elf auf. Was geht nicht mehr? | You get up at half past ten. What is no longer possible? | Frühstück essen | im Zimmer duschen | den Koffer packen
+tag 10 | 🛏️ | Vor dem Schlafen
+Bitte hängen Sie die Handtücher auf, wenn Sie sie noch einmal benutzen möchten. | Please hang up the towels if you would like to use them again.
+? Du willst neue Handtücher. Wohin mit den alten? | You want new towels. Where do the old ones go? | auf den Boden | an den Haken | in den Koffer

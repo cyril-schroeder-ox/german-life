@@ -11,17 +11,17 @@ meal | der Eintopf, Eintöpfe | stew | 🍲
 meal | die Forelle, Forellen | trout | 🐟
 meal | der Sauerbraten, Sauerbraten | marinated pot roast | 🥩
 
-place garden | der Schrebergarten | 🌻 | garden | story,order retired,prep,read garden | schrebergarten
+place garden | der Schrebergarten | 🌻 | garden | story,order retired,prep,read garden,liebe | schrebergarten
 ask heinz | Die Tomaten sind reif! Komm in den Garten! | The tomatoes are ripe! Come to the garden!
-place market | der Wochenmarkt | 🥕 | market | adjectives,shop market,pay,numbers | markt
+place market | der Wochenmarkt | 🥕 | market | adjectives,shop market,pay,numbers,flohmarkt,ubahn | markt
 ask verkaeuferin | Frische Erdbeeren! Heute besonders günstig! | Fresh strawberries! Especially good value today!
-place vhs | die Volkshochschule | 🖥️ | computer,learning | dictation,stamm,signs office,wagon lang,akzent,compounds all,conj,passt | vhs
+place vhs | die Volkshochschule | 🖥️ | computer,learning | dictation,stamm,signs office,wagon lang,akzent,compounds all,conj,passt,umgang | vhs
 ask kursleiter | Der Computerkurs fängt gleich an. Wir warten auf Sie! | The computer course is about to start. We are waiting for you!
 place woods | der Wald | 🌲 | woods | dat,signs nature,domino faelle,article,read woods | pilze
 ask alex | Im Wald gibt es Pilze. Nimmst du den Korb mit? | There are mushrooms in the forest. Will you bring the basket?
-place spa | die Kur | ♨️ | body,health2 | imperative,hoeren,taxi,reply doctor,plural,escape | kur
+place spa | die Kur | ♨️ | body,health2 | imperative,hoeren,taxi,reply doctor,plural,escape,allein | kur
 ask aerztin | Ihr Rücken braucht Ruhe. Ich schicke Sie zur Kur. | Your back needs rest. I am sending you to a health resort.
-place news | der Zeitungskiosk | 🗞️ | news,vote | read news,falsch,tatort,because,past,wortsuche | wahl
+place news | der Zeitungskiosk | 🗞️ | news,vote | read news,falsch,tatort,because,past,wortsuche,gruppe | wahl
 ask nachbar | Haben Sie das schon gelesen? Kommen Sie mal an den Kiosk! | Have you read this yet? Do come over to the kiosk!
 mile garden | die Goldene Hochzeit | the golden wedding
 ask alex | Fünfzig Jahre! Alle feiern heute mit uns im Garten. | Fifty years! Everyone is celebrating with us in the garden today.

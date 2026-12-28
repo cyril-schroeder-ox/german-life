@@ -61,6 +61,14 @@ for(const f of C.fest){de(f.de,'fest');de(f.date,'fest '+f.k);de(f.say[1],'fest 
 for(const f of C.tour){const at='tour '+f.k;de(f.de,at);de(f.say[0],at);for(const x of f.facts)de(x[0],at);for(const q of f.q)for(const a of [q[0],...q.slice(2)])de(a,at);for(const x of f.w)de(x[1],at);
  for(const x of f.L)for(const s of [x.de,...x.a])de(s,at)}
 for(const r of C.autobahn){de(r[0],'autobahn');de(r[2],'autobahn')}for(const r of C.spuren)de(r[0],'autobahn');
+for(const g of C.gruppe){const at='gruppe '+g.k;de(g.de,at);for(const m of g.M)de(m[1],at);for(const q of g.Q)for(const x of [q[0],...q.slice(2)])de(x,at)}
+for(const r of C.ansage){de(r.q,'ansage');for(const [v] of r.V){de(r.de.replace('{}',v),'ansage');de(r.A.replace('{}',v),'ansage')}}
+for(const r of C.umgang)for(const x of [r[0],r[1],...r.slice(4)])de(x,'umgang');
+for(const a of C.app){const at='app '+a.k;for(const x of [a.de,a.goal[0],...a.S.flat()])de(x,at)}
+for(const x of C.ausflug)for(const i of [1,3,4,6,7,8,9])de(x[i],'ausflug');
+for(const b of C.brief){const at='brief '+b.de;for(const x of [b.at,b.de,...b.L.flatMap(l=>[l[0],l[1]]),...[...b.Q,b.A].flatMap(q=>[q[0],...q.slice(2)])])de(x,at)}
+for(const d of C.tag)for(const x of [d.de,...d.L.map(l=>l[0]),d.Q[0],...d.Q.slice(2)])de(x,'tag '+d.h);
+for(const x of C.flohmarkt){de(x.w,'flohmarkt');de(x.de,'flohmarkt');for(const a of x.a)de(a[0],'flohmarkt')}
 for(const c of C.cv){de(c[0],'cv');de(c[2],'cv')}
 /* German in the code is written W('…'), its changing parts as ${…}. */
 const js=fs.readdirSync(path.join(SRC,'js')).filter(f=>f.endsWith('.js')).sort().map(f=>rd('js/'+f)).join('\n');
@@ -79,8 +87,8 @@ for(const p of problems)console.error(p);if(miss.size||problems.length)process.e
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 const langs=Object.fromEntries((fs.existsSync(path.join(SRC,'lang'))?fs.readdirSync(path.join(SRC,'lang')):[]).filter(f=>f.endsWith('.json')).map(f=>[f.slice(0,-5),JSON.parse(rd('lang/'+f))]));
-const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses};
-for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js,rd('js/08h-zimmer.js'))].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
+const DATA={families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses,gruppe:C.gruppe,ansage:C.ansage,umgang:C.umgang,flohmarkt:C.flohmarkt,app:C.app,ausflug:C.ausflug,brief:C.brief,tag:C.tag};
+for(const [l,L] of Object.entries(langs)){const no=[...english(DICT,DATA,js,rd('js/08h-zimmer.js')+rd('js/08i-stadt.js')+rd('js/08j-weg.js'))].filter(x=>!L[x]);if(no.length){console.error(`${l}.json lacks ${no.length}:`);for(const x of no)console.error('  '+x);process.exit(1)}}
 /* In the page a translation is found by a number made from the English text, see t() in 01-base.js. */
 const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
 for(const [l,L] of Object.entries(langs)){const N=Object.fromEntries(Object.entries(L).map(([k,v])=>[k=='~'?k:fnv(k),v]));if(Object.keys(N).length<Object.keys(L).length){console.error(l+'.json: two texts have the same number');process.exit(1)}langs[l]=N}
@@ -93,7 +101,7 @@ put(path.join(OUT,'dist/claude'),'index.html',html.replace(/url\(fonts\/([^)]+)\
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#ffcc00">\n<link rel="icon" href="any-192.png">\n<link rel="apple-touch-icon" href="icon-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* A new version is looked for on open and on return, and shown at once when the page was just opened or is hidden. */
 const reg=`<script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{if(Date.now()-(+sessionStorage.up||0)<15000)return;sessionStorage.up=Date.now();location.reload()};
-sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r?.update().catch(()=>{});setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
+sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r?.update().catch(()=>{});setTimeout(up,4e3);setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
 sw.addEventListener("controllerchange",()=>{if(!had)return;if(Date.now()-t0<20000||document.visibilityState!="visible")go();else pend=true})}</script>\n</body>`;
 put(OUT,'index.html',html.replace('<title>',()=>head+'<title>').replace('</body>',()=>reg));
 for(const f of fonts)put(OUT,'fonts/'+f,asset(f));for(const f of pngs)put(OUT,f,asset(f));

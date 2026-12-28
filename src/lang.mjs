@@ -23,6 +23,14 @@ export function english(DICT,D,js,games=''){
  for(const o of D.akzent)add(...o.L.flatMap(x=>x.slice(2,4)));
  for(const k of D.saga)add(k.en,...k.P.map(p=>p[2]));
  for(const d of D.dialog)add(...d.L.map(x=>x[1]),...d.q.map(q=>q[1]));
+ for(const g of D.gruppe)add(g.en,...g.M.map(m=>m[2]),...g.Q.map(q=>q[1]));
+ for(const r of D.ansage)add(r.en,r.qen,...r.V.map(v=>v[1]));
+ for(const r of D.umgang)add(r[2],r[3]);
+ for(const a of D.app)add(a.goal[1]);
+ for(const x of D.ausflug)add(x[2],x[5],x[10]);
+ for(const b of D.brief)add(b.en,...b.L.map(l=>l[2]),...[...b.Q,b.A].map(q=>q[1]));
+ for(const d of D.tag)add(d.Q[1],...d.L.map(l=>l[1]));
+ for(const x of D.flohmarkt)add(x.en,...x.a.map(a=>a[1]));
  for(const x of D.tenses)add(...x.slice(2));
  add(...Object.values(D.mehr));
  for(const d of D.dusie)add(d[2],d[5]);
