@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';
 const cut=l=>l.split('|').map(x=>x.trim());
 export function readContent(dir){
- const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],satz:{},gast:[],antwort:[],tier:[],bedarf:[],befehl:[],versteck:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
+ const C={stages:[],words:{},extra:[],shop:{},menu:{},trash:[],cases:{},order:{},compounds:{},dusie:[],signs:{},read:{},chat:{},reply:{},song:{},cook:{},note:{},guide:[],tenses:[],families:[],bau:{},dialog:[],saga:[],schatz:[],akzent:[],teile:{},mehr:{},affix:{},prefix:{},ganz:[],train:{},riddle:{},file:[],fest:[],cv:[],custom:[],tour:[],autobahn:[],spuren:[],gloss:[],gruppe:[],ansage:[],umgang:[],flohmarkt:[],folge:[],satz:{},gast:[],antwort:[],muster:[],tier:[],bedarf:[],befehl:[],versteck:[],app:[],ausflug:[],brief:[],tag:[]},GAPS=['cases','adjectives','past','aux','kein','modal','mich','wohin','mein','sich','falsch','because','imperative','polite'];
  let S=null,P=null,add=null;
  for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.txt')).sort())for(const [n,raw] of fs.readFileSync(path.join(dir,f),'utf8').split('\n').entries()){
   const l=raw.trim(),where=`${f}:${n+1}`;if(!l||l[0]=='#')continue;const fail=m=>{throw new Error(`${where}: ${m}: ${l}`)};
@@ -48,6 +48,7 @@ export function readContent(dir){
   if(l.startsWith('brief ')){const [at,de,en]=need(cut(l.slice(6)),3),O={at,de,en,L:[],Q:[]};C.brief.push(O);add=a=>{const m=a[0][0],x=a[0].slice(1).trim();if(m=='>')O.L.push([x,...need(a,3).slice(1)]);else if(m=='?')O.Q.push([x,...need(a,5).slice(1)]);else if(m=='!')O.A=[x,...need(a,5).slice(1)];else fail('>, ? or ! expected')};continue}
   if(cmd=='tag'&&key){const O={h:+key,pic:R[0],de:need(R,2)[1],L:[]};C.tag.push(O);add=a=>{if(a[0][0]=='?')O.Q=[a[0].slice(1).trim(),...need(a,5).slice(1)];else O.L.push(need(a,2))};continue}
   if(l.startsWith('satz ')){const m2=/^satz (\S+) \| (.*)$/.exec(l);if(!m2)fail('satz key | German | English');(C.satz[m2[1]]=C.satz[m2[1]]||[]).push(need(cut(m2[2]),2));continue}
+  if(cmd=='muster'&&key){const M={k:key,s:R[0],typ:R[1],de:R[2],en:R[3],info:need(R,5)[4],L:[]};if(!/^(klein|praep|binde|gram)$/.test(M.typ)||!C.stages.some(s=>s.k==M.s))fail('stage and type');C.muster.push(M);add=a=>{need(a,3);if(!/\[.+\]/.test(a[0]))fail('no [gap]');const A=a[2].split(',').map(x=>x.trim());if(a[0].match(/\[(.+)\]/)[1]!=A[0]||new Set(A).size!=3)fail('the gap comes first, then two others');M.L.push([a[0],a[1],A])};continue}
   if(/^(tier|bedarf|befehl|versteck)$/.test(l)){const k=l,n={tier:9,bedarf:8,befehl:5,versteck:3}[l];add=a=>C[k].push(need(a,n));continue}
   if(l=='gast'||l=='antwort'){const k=l;add=a=>C[k].push(need(a,5));continue}
   if(cmd=='folge'&&key){const O={k:key,pic:R[0],de:R[1],en:need(R,3)[2],L:[]};C.folge.push(O);let ch=null;add=a=>{const r=a.join(' | '),h=r[0];

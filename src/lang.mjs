@@ -29,6 +29,7 @@ export function english(DICT,D,js,games=''){
  for(const f of D.folge){add(f.en);for(const l of f.L){if(l.en)add(l.en);for(const o of l.O||[]){add(o.en);if(o.ren)add(o.ren)}}}
  for(const k in D.satz)add(...D.satz[k].map(s=>s[1]));
  for(const r of D.gast)add(r[1]);
+ for(const m of D.muster)add(m.en,m.info,...m.L.map(l=>l[1]));
  for(const r of D.tier)add(r[3],r[5]);
  for(const r of D.bedarf)add(r[2],r[7]);
  for(const r of D.befehl)add(r[3]);

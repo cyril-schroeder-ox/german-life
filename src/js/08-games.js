@@ -30,6 +30,10 @@ const PREP={auf:['auf dem Tisch','on the table'],unter:['unter dem Tisch','under
 /* Somebody says something: what is the fitting answer? */
 async function replyTo(m){const g=writes(.6)&&gapIn(m.a[0][0]);if(g){const r=await write(talk(m.who,m.de,m.en)+`<div class="say me"><p>${gapHTML(m.a[0][0],g)}</p>${enBtn(m.a[0][1],'')}</div>`,g.t,{first:g.t[0],why:EX(...m.a[0])+card(g.w)});if(r!==null){if(r){used(m.de);used(m.a[0][0])}return r}enOpen=''}ANS=m.a[0];const a=await ask(talk(m.who,m.de,m.en),shuffle(m.a).map(r=>[de(r[0]),r]));if(a==m.a[0]){used(m.de);used(a[0]);return mark(true)}await tell(EX(m.de,m.en)+EX(m.a[0][0],m.a[0][1])+`<p class="hint">✗ ${plain(a[0])} ${esc(t(a[1]))}</p>`);return false}
 
+/* A sentence with a gap: [sentence with the answer in brackets, English, answers, why]. hand: known well enough to be written, where only one word fits. */
+function luecke([s,en,A,why],{hand,title=''}={}){const text=s.replace(/[[\]]/g,''),[,a,b]=/^(.*?)\[.*?\](.*)$/.exec(s),top=`${title}<div class="say"><p>${a?de(a):''}<span class="blank sm"></span>${de(b)}</p>${enBtn(en)}</div>`,opt={text,why:`<div class="say"><p>${a?de(a):''}<mark>${plain(A[0])}</mark>${de(b)}</p><span class="ens">${esc(t(en))}</span></div><p class="hint">${rich(why)}</p>`},tap=()=>pick(top,A[0],A.slice(1),{html:plain,cls:A.some(x=>x.length>9)?'opts':'by3',...opt});
+ return hand&&writes(.7)?write(top,A[0],{strict:1,...opt}).then(r=>r===null?tap():r):tap()}
+
 const PLAY={
  async clock(){return series([1,2,3,4,5],async()=>{const mk=()=>[1+rnd(12),any([0,15,30,30,45,10,20,50])],[h,m]=mk(),s=W('Es ist ')+clockDe(h,m)+'.',near=m==30?[h%12+1,30]:[h,(60-m)%60||30],wrong=three(h%12*60+m,[near[0]%12*60+near[1],(h%12*60+m+60)%720,...Array.from({length:8},()=>{const x=mk();return x[0]%12*60+x[1]})]);
   return pick(line(de(s),'sm'),h%12*60+m,wrong,{html:v=>clockSVG(v/60|0||12,v%60),cls:'pics',text:s,why:line(de(s),'sm')+`<div class="mid">${clockSVG(h,m)}</div>${m==30?`<p class="hint">${t('Halb names the hour that is coming: half way to %1.',numDe(h%12+1))}</p>`:''}`})})},
@@ -39,9 +43,7 @@ const PLAY={
  async article(){return series(pickWords([...new Set(nounPool())],8),async k=>{const ok=await askArticle(k);if(ok)credit(k);else miss(k);return ok})},
  async plural(){return series(pickWords([...new Set(nounPool(k=>DICT[k].pl&&DICT[k].pl!=k))],6),askPlural)},
  async conj(){const old=missedVerbs('c').slice(0,4),news=shuffle([...new Set(verbPool())]).filter(k=>!old.some(o=>o[0]==k)).sort((a,b)=>irregular(b)-irregular(a)+(Math.random()-.5)*2).slice(0,6-old.length).map(k=>[k,'c'+(irregular(k)&&Math.random()<.7?1+rnd(2):rnd(5))]);return rounds([...old,...news],x=>verbForm(...x))},
- async cases(k='cases',L=shuffle(DATA.cases[k]).slice(0,5)){const n=G.fun[k]?.n||0;return rounds(L,([s,en,A,why])=>{const text=s.replace(/[[\]]/g,''),[,a,b]=/^(.*?)\[.*?\](.*)$/.exec(s);const top=`<div class="say"><p>${a?de(a):''}<span class="blank sm"></span>${de(b)}</p>${enBtn(en)}</div>`,opt={text,why:`<div class="say"><p>${a?de(a):''}<mark>${plain(A[0])}</mark>${de(b)}</p><span class="ens">${esc(t(en))}</span></div><p class="hint">${esc(t(why))}</p>`},tap=()=>pick(top,A[0],A.slice(1),{html:plain,cls:A.some(x=>x.length>9)?'opts':'by3',...opt});
-   /* Known well enough to be written, where only one word fits. */
-   return n>2&&!/^(modal|because|imperative|falsch)$/.test(k)&&writes(.7)?write(top,A[0],{strict:1,...opt}).then(r=>r===null?tap():r):tap()})},
+ async cases(k='cases',L=shuffle(DATA.cases[k]).slice(0,5)){const n=G.fun[k]?.n||0;return rounds(L,x=>luecke(x,{hand:n>2&&!/^(modal|because|imperative|falsch)$/.test(k)}))},
  /* der, den or dem with the nouns met so far. */
  async akk(){return gapNoun(5,()=>any([[W('Ich sehe'),'I see',1],[W('Ich habe'),'I have',1],[W('Ich suche'),'I am looking for',1],[W('Ich brauche'),'I need',1],[W('Das ist'),'That is',0],[W('Hier ist'),'Here is',0]]))},
  async dat(){return gapNoun(5,()=>any([[W('Ich träume von'),'I am dreaming of',2],[W('Ich spreche von'),'I am talking about',2],[W('Ich komme mit'),'I am coming with',2],[W('Ich sehe'),'I see',1]]))},
@@ -136,5 +138,5 @@ async function playIn(id){const [g,a]=id.split(' ');try{await teach(id=='domino 
 /* The place where the game was met. */
 const gameArt=id=>{if(/^tour /.test(id))return ['tour',null,TOUR(id.slice(5))];if(/^fest /.test(id))return ['fest',null,DATA.fest.find(f=>f.k==id.slice(5))];for(const s of [G.stage,...ORDER])for(const [k,p] of Object.entries(STAGES[s].place))if(p.play.includes(id))return PLACEART[s+'.'+k];return ['room',null,{e:[titleOf(id)[0]]}]};
 /* From the games button: takes no time in the game. */
-const playGame=id=>scene(async()=>{art(...gameArt(id));await playIn(id);need('mood',6);const b=G.fun[id].best;await tell(`<div class="reveal"><b>${stars(b)}</b><p>${plain(titleOf(id)[1])}</p></div>`)});
+const playGame=id=>scene(async()=>{art(...gameArt(id));await playIn(id);need('mood',6);await nachfrage();const b=G.fun[id].best;await tell(`<div class="reveal"><b>${stars(b)}</b><p>${plain(titleOf(id)[1])}</p></div>`)});
 const stars=n=>`<span class="stars">${'★'.repeat(n)}<s>${'★'.repeat(3-n)}</s></span>`;
