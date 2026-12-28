@@ -5,7 +5,7 @@ const eur=n=>n.toFixed(2).replace('.',',')+' €';
 /* 3.45 → drei Euro fünfundvierzig */
 const eurDe=n=>{const c=Math.round(n*100),e=c/100|0,r=c%100;return e?`${numDe(e,false)} Euro${r?' '+numDe(r):''}`:`${numDe(r,false)} Cent`};
 /* One question with four answers; the text counts as read when it was right. */
-async function pick(top,right,wrong,{html=x=>esc(x),cls='opts',why='',text,bar}={}){ANS=right;const a=await ask(top,tiles(shuffle([right,...wrong]),html),{cls,bar});if(a==right&&text)used(text);return mark(a==right,why)}
+async function pick(top,right,wrong,{html=x=>esc(x),cls='opts',why='',text,bar,met}={}){ANS=right;const a=await ask(top,tiles(shuffle([right,...wrong]),html),{cls,bar,met});if(a==right&&text)used(text);return mark(a==right,why)}
 async function series(L,f){let n=0;for(const x of L){enOpen='';if(await f(x))n++;need('mood',1);save()}return n/L.length}
 /* The same, but what was wrong is asked again two questions later. */
 async function rounds(L,f){const q=L.map(x=>[x,0]);let n=0;while(q.length){const [x,late]=q.shift();enOpen='';const ok=await f(x);if(ok)n+=!late;else if(late<2)q.splice(Math.min(2,q.length),0,[x,late+1]);need('mood',1);save()}return n/L.length}

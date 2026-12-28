@@ -51,4 +51,4 @@ async function verbForm(k,f){const [pre,...v]=DICT[k].v,b=k.slice(pre.length),st
   why=line(one('er',`<b>${right}</b>`),'sm')+rowOf(k)+(s?`<p class="hint">${rich((/^(sein|bleiben|zurückbleiben|passieren)$/.test(k)?'This one takes _sein_: learn it by heart.':'Another place or another state: _sein_.'))}</p>`:'')}
  else if(f=='s'){right=v[6];L=three(right,[st+'te',v[2],v[7],st+'t','ge'+st+'t',b]);top=line(one('er','<span class="blank sm"></span>'+end),'sm')+`<p class="hint mid">${wordHTML(k)} · ${t('in a story')}</p><div class="mid">${enBtn(mean1(k),'',1)}</div>`;why=line(one('er',`<b>${esc(right)}</b>${end}`),'sm')+rowOf(k)}
  else{const i=+f[1],s=v[3].replace(/e?n$/,'');right=v[i];L=three(right,[...v.slice(0,5),s+'t',s+'st',s+'e',b]);top=line(one(WEN[i],'<span class="blank sm"></span>'+end),'sm')+verbCue(k);why=line(one(WEN[i],`<b>${esc(right)}</b>${end}`),'sm')+`<div class="cs">${rowOf(k)}</div>`}
- return verbDone(k,f,await writeOr(k,1.2,()=>write(top,right,{why,strict:1,also}),()=>pick(top,right,L,{...opt,why})))}
+ return verbDone(k,f,await writeOr(k,1.2,()=>write(top,right,{why,strict:1,also}),()=>pick(top,right,L,{...opt,why,met:1})))}

@@ -306,7 +306,7 @@ reply inlaws
 gisela | Schmeckt es Ihnen nicht? | Don't you like it?
 = Doch, es schmeckt sehr gut! | Yes I do, it tastes very good!
 x Doch, es schmeckt sehr schlecht! | Yes, it tastes very bad!
-x Nein, es schmeckt mir nicht! | No, I don't like it!
+x Nein, es schmeckt sehr gut! | No, it tastes very good!
 gisela | Möchten Sie noch ein Stück Kuchen? | Would you like another piece of cake?
 = Sehr gern, er ist wirklich lecker. | I'd love to, it is really delicious.
 x Sehr gern, er ist wirklich schlecht. | I'd love to, it is really bad.
@@ -489,7 +489,7 @@ Kasse: nur Kartenzahlung | Cash desk: card payment only | 💳 No cash | 💶 Ca
 reply taxi
 taxi | Sind Sie zum ersten Mal hier? | Are you here for the first time?
 = Ja, und die Stadt gefällt mir sehr. | Yes, and I like the city very much.
-x Nein, und die Stadt gefällt mir nicht. | No, and I don't like the city.
+x Ja, und der Koffer gefällt mir sehr. | Yes, and I like the suitcase very much.
 x Ja, und die Suppe schmeckt mir sehr. | Yes, and I like the soup very much.
 taxi | Woher kommen Sie denn? | So where are you from?
 = Ich komme aus Mexiko. | I come from Mexico.
