@@ -1,0 +1,190 @@
+# Conversations to listen to. ♀ a woman speaks, ♂ a man. Then questions: question | English | right | wrong | wrong
+dialog kind | 🎒 | lehrerin | paul
+♀ Paul, wo ist dein Heft? | Paul, where is your exercise book?
+♂ Es ist zu Hause, auf dem Tisch. | It is at home, on the table.
+♀ Und wo ist dein Stift? | And where is your pen?
+♂ Hier, in der Tasche. | Here, in the bag.
+? Wo ist das Heft? | Where is the exercise book? | auf dem Tisch | in der Tasche | in der Schule
+dialog kind | 🍦 | freundin | eismann
+♂ Guten Tag! Was möchtest du? | Hello! What would you like?
+♀ Ein Eis, bitte. Erdbeere und Zitrone. | An ice cream, please. Strawberry and lemon.
+♂ Das macht drei Euro. | That is three euros.
+♀ Hier, bitte. Danke! | Here you are. Thank you!
+? Was kauft das Mädchen? | What does the girl buy? | ein Eis | einen Saft | einen Kuchen
+? Was kostet das? | How much is it? | drei Euro | zwei Euro | dreizehn Euro
+dialog kind | 🐘 | freundin | papa
+♀ Wann gehen wir in den Zoo? | When are we going to the zoo?
+♂ Am Samstag, wenn die Sonne scheint. | On Saturday, if the sun shines.
+♀ Und wenn es regnet? | And if it rains?
+♂ Dann gehen wir ins Schwimmbad. | Then we go to the swimming pool.
+? Es regnet am Samstag. Wohin gehen sie? | It rains on Saturday. Where do they go? | ins Schwimmbad | in den Zoo | in die Schule
+dialog teen | 🎬 | freundin | freund
+♀ Hast du heute Abend Zeit? | Do you have time this evening?
+♂ Ja, warum? | Yes, why?
+♀ Wir gehen ins Kino. Der Film fängt um halb neun an. | We are going to the cinema. The film starts at half past eight.
+♂ Super, ich komme mit. Treffen wir uns um acht? | Great, I'll come along. Shall we meet at eight?
+? Wann fängt der Film an? | When does the film start? | um halb neun | um acht Uhr | um neun Uhr
+dialog teen | 📚 | freundin | papa
+♂ Wie war die Prüfung? | How was the exam?
+♀ Mathe war schwer, aber Englisch war leicht. | Maths was hard, but English was easy.
+♂ Und welche Note hast du in Englisch? | And what mark did you get in English?
+♀ Eine Zwei. Ich bin zufrieden. | A two. I am happy with it.
+? Was war schwer? | What was hard? | Mathe | Englisch | beides
+? Welche Note hat sie in Englisch? | What mark did she get in English? | eine Zwei | eine Drei | eine Eins
+dialog teen | ⚽ | freundin | trainer
+♂ Warum bist du nicht zum Training gekommen? | Why didn't you come to training?
+♀ Ich war krank. Ich hatte Fieber. | I was ill. I had a temperature.
+♂ Und jetzt? Kannst du am Samstag spielen? | And now? Can you play on Saturday?
+♀ Ja, es geht mir wieder gut. | Yes, I am well again.
+? Warum war sie nicht beim Training? | Why wasn't she at training? | Sie war krank. | Sie war im Urlaub. | Sie hatte keine Lust.
+dialog student | 🏠 | info | nachbar
+♀ Guten Tag, ich rufe wegen des Zimmers an. Ist es noch frei? | Hello, I am calling about the room. Is it still available?
+♂ Ja, es ist noch frei. Es hat achtzehn Quadratmeter. | Yes, it is still available. It is eighteen square metres.
+♀ Und was kostet es? | And how much is it?
+♂ Vierhundertfünfzig Euro im Monat, warm. | Four hundred and fifty euros a month, heating included.
+? Wie groß ist das Zimmer? | How big is the room? | achtzehn Quadratmeter | achtzig Quadratmeter | fünfzehn Quadratmeter
+? Was kostet es im Monat? | How much is it a month? | vierhundertfünfzig Euro | fünfhundertvierzig Euro | dreihundertfünfzig Euro
+dialog student | 🧽 | freundin | emre
+♂ Lena, wer hat diese Woche Küchendienst? | Lena, who has kitchen duty this week?
+♀ Du! Ich habe letzte Woche geputzt. | You! I cleaned last week.
+♂ Oh, stimmt. Ich mache es heute Abend. | Oh, right. I'll do it this evening.
+♀ Und bring bitte den Müll raus! | And please take the rubbish out!
+? Wer hat letzte Woche geputzt? | Who cleaned last week? | Lena | der Mann | niemand
+dialog student | 📖 | info | alex
+♀ Entschuldigung, wo finde ich die Bibliothek? | Excuse me, where do I find the library?
+♂ Gehen Sie geradeaus und dann die zweite Straße links. | Go straight on and then take the second street on the left.
+♀ Ist sie heute geöffnet? | Is it open today?
+♂ Ja, bis zweiundzwanzig Uhr. | Yes, until ten p.m.
+? Wo ist die Bibliothek? | Where is the library? | die zweite Straße links | die erste Straße links | die zweite Straße rechts
+? Wie lange ist sie geöffnet? | How long is it open? | bis 22 Uhr | bis 20 Uhr | bis 12 Uhr
+dialog reise | 🚆 | info | schaffner
+♀ Fährt dieser Zug nach München? | Does this train go to Munich?
+♂ Nein, der Zug nach München fährt heute von Gleis sieben. | No, the train to Munich leaves from platform seven today.
+♀ Hat er Verspätung? | Is it late?
+♂ Ja, ungefähr zwanzig Minuten. | Yes, about twenty minutes.
+? Von welchem Gleis fährt der Zug? | Which platform does the train leave from? | Gleis sieben | Gleis siebzehn | Gleis zwei
+? Wie viel Verspätung hat er? | How late is it? | zwanzig Minuten | zwölf Minuten | zwei Stunden
+dialog reise | 🏨 | verkaeuferin | emre
+♂ Guten Abend, haben Sie noch ein Zimmer frei? | Good evening, do you have a room available?
+♀ Für wie viele Nächte? | For how many nights?
+♂ Für zwei Nächte, bitte. Mit Frühstück. | For two nights, please. With breakfast.
+♀ Gern. Frühstück gibt es von sieben bis zehn Uhr. | With pleasure. Breakfast is from seven to ten.
+? Wie lange bleibt der Mann? | How long is the man staying? | zwei Nächte | eine Nacht | sieben Nächte
+dialog reise | 🥾 | bankerin | wanderer
+♀ Wie weit ist es noch bis zur Hütte? | How far is it still to the hut?
+♂ Noch eine Stunde, aber es geht nur bergauf. | Another hour, but it is all uphill.
+♀ Ich habe Hunger. Machen wir eine Pause? | I am hungry. Shall we take a break?
+♂ Gleich, da vorne ist eine Bank. | In a moment, there is a bench over there.
+? Was möchte die Frau? | What does the woman want? | eine Pause | ein Zimmer | ein Foto
+dialog job | ☎️ | wolf | becker
+♂ Becker, guten Morgen. | Becker speaking, good morning.
+♀ Guten Morgen, hier ist Wolf. Ich kann heute leider nicht kommen, mein Sohn ist krank. | Good morning, this is Wolf. Unfortunately I can't come today, my son is ill.
+♂ Gute Besserung! Kommen Sie morgen wieder? | I hope he gets well soon! Will you be back tomorrow?
+♀ Ich hoffe es. Ich rufe Sie heute Nachmittag an. | I hope so. I will call you this afternoon.
+? Wer ist krank? | Who is ill? | der Sohn | Frau Wolf | Herr Becker
+? Wann ruft Frau Wolf an? | When will Ms Wolf call? | heute Nachmittag | morgen früh | am Montag
+dialog job | 🩺 | aerztin | alex
+♀ Was fehlt Ihnen? | What is the matter?
+♂ Ich habe seit drei Tagen Rückenschmerzen. | I have had backache for three days.
+♀ Nehmen Sie diese Tabletten zweimal am Tag. | Take these tablets twice a day.
+♂ Vor oder nach dem Essen? | Before or after meals?
+♀ Nach dem Essen. | After meals.
+? Was tut dem Mann weh? | What hurts? | der Rücken | der Bauch | der Kopf
+? Wann soll er die Tabletten nehmen? | When should he take the tablets? | nach dem Essen | vor dem Essen | vor dem Schlafen
+dialog job | 📦 | postbotin | emre
+♂ Guten Tag, ich möchte dieses Paket nach Mexiko schicken. | Hello, I would like to send this parcel to Mexico.
+♀ Wie schwer ist es? | How heavy is it?
+♂ Ungefähr zwei Kilo. | About two kilos.
+♀ Dann kostet es achtundzwanzig Euro und dauert zwei Wochen. | Then it costs twenty-eight euros and takes two weeks.
+? Wie lange dauert es? | How long does it take? | zwei Wochen | zwei Tage | drei Wochen
+? Was kostet das Paket? | How much is the parcel? | achtundzwanzig Euro | zweiundachtzig Euro | achtzehn Euro
+dialog karriere | 🗓️ | wolf | becker
+♀ Können wir den Termin verschieben? Am Dienstag bin ich in Berlin. | Can we move the appointment? I am in Berlin on Tuesday.
+♂ Natürlich. Passt Ihnen Donnerstag um elf? | Of course. Does Thursday at eleven suit you?
+♀ Lieber am Nachmittag, wenn es geht. | Rather in the afternoon, if possible.
+♂ Gut, dann um vierzehn Uhr. | Fine, at two p.m. then.
+? Wann ist der neue Termin? | When is the new appointment? | Donnerstag um 14 Uhr | Donnerstag um 11 Uhr | Dienstag um 14 Uhr
+dialog karriere | 💼 | bankerin | becker
+♂ Warum möchten Sie die Stelle wechseln? | Why would you like to change jobs?
+♀ Ich suche eine neue Aufgabe. Ich würde gern ein Team leiten. | I am looking for a new challenge. I would like to lead a team.
+♂ Haben Sie damit schon Erfahrung? | Do you have experience with that?
+♀ Ja, ich habe zwei Jahre lang ein kleines Projekt geleitet. | Yes, I led a small project for two years.
+? Was möchte die Frau? | What does the woman want? | ein Team leiten | weniger arbeiten | mehr reisen
+dialog karriere | ☕ | wolf | alex
+♀ Wie war Ihr Wochenende? | How was your weekend?
+♂ Schön, aber kurz. Wir sind umgezogen. | Nice, but short. We moved house.
+♀ Oh, das ist viel Arbeit! | Oh, that is a lot of work!
+♂ Ja, und jetzt finde ich meine Tassen nicht mehr. | Yes, and now I can't find my cups.
+? Was hat der Mann am Wochenende gemacht? | What did the man do at the weekend? | Er ist umgezogen. | Er ist verreist. | Er hat gearbeitet.
+dialog liebe | 🌹 | info | alex
+♂ Weißt du noch, wo wir uns kennengelernt haben? | Do you remember where we met?
+♀ Natürlich! Im Park, du hattest deinen Hund dabei. | Of course! In the park, you had your dog with you.
+♂ Und dann hat es geregnet. | And then it rained.
+♀ Ja, und du hattest keinen Schirm. | Yes, and you had no umbrella.
+? Wo haben sie sich kennengelernt? | Where did they meet? | im Park | im Regen am Bahnhof | bei Freunden
+dialog liebe | 🛋️ | info | alex
+♀ Wie findest du das rote Sofa? | What do you think of the red sofa?
+♂ Schön, aber zu teuer. Das graue ist billiger. | Nice, but too expensive. The grey one is cheaper.
+♀ Aber das graue ist nicht bequem. | But the grey one isn't comfortable.
+♂ Dann nehmen wir doch das rote. | Then we'll take the red one after all.
+? Welches Sofa nehmen sie? | Which sofa do they take? | das rote | das graue | keins
+dialog liebe | 🍽️ | info | alex
+♀ Kommst du am Sonntag mit zu meinen Eltern? | Will you come to my parents' with me on Sunday?
+♂ Gern. Soll ich etwas mitbringen? | I'd love to. Shall I bring something?
+♀ Ja, Blumen für Mama. Und iss bitte zwei Stück Kuchen! | Yes, flowers for Mum. And please eat two pieces of cake!
+♂ Kein Problem, ich habe immer Hunger. | No problem, I am always hungry.
+? Was bringt er mit? | What does he bring? | Blumen | Kuchen | Wein
+dialog eltern | 🧸 | emma | papa
+♂ Emma, zieh bitte deine Schuhe an! | Emma, put your shoes on, please!
+♀ Ich finde sie nicht, Papa. | I can't find them, Dad.
+♂ Sie stehen neben der Tür. | They are next to the door.
+♀ Nein, das sind deine Schuhe! | No, those are your shoes!
+? Was sucht Emma? | What is Emma looking for? | ihre Schuhe | ihre Jacke | ihren Teddy
+dialog eltern | 🌡️ | mama | arzt
+♀ Emma hat seit gestern Husten und Fieber. | Emma has had a cough and a temperature since yesterday.
+♂ Hat sie etwas gegessen? | Has she eaten anything?
+♀ Nein, sie hat nur Tee getrunken. | No, she has only drunk tea.
+♂ Das ist gut. Sie soll viel trinken und im Bett bleiben. | That is good. She should drink a lot and stay in bed.
+? Was soll Emma tun? | What should Emma do? | viel trinken | viel essen | in die Kita gehen
+dialog eltern | 📱 | mama | freund
+♂ Mama, darf ich heute bei Jonas schlafen? | Mum, may I sleep over at Jonas's tonight?
+♀ Hast du deine Hausaufgaben gemacht? | Have you done your homework?
+♂ Fast. Nur Mathe fehlt noch. | Almost. Only maths is missing.
+♀ Dann mach Mathe, und danach darfst du gehen. | Then do your maths, and after that you may go.
+? Was muss der Sohn noch machen? | What does the son still have to do? | Mathe | sein Bett | nichts
+dialog rente | 🌻 | gisela | nachbar
+♀ Herr Kaya, Ihre Tomaten sehen wunderbar aus! | Mr Kaya, your tomatoes look wonderful!
+♂ Danke! Ich gieße sie jeden Abend. | Thank you! I water them every evening.
+♀ Meine sind leider noch grün. | Mine are still green, unfortunately.
+♂ Nehmen Sie ein paar von mir mit. Ich habe zu viele. | Take some of mine. I have too many.
+? Wann gießt Herr Kaya die Tomaten? | When does Mr Kaya water the tomatoes? | jeden Abend | jeden Morgen | einmal in der Woche
+dialog rente | 🗞️ | gisela | heinz
+♂ Hast du die Zeitung gelesen? Das Schwimmbad wird geschlossen. | Have you read the newspaper? The swimming pool is being closed.
+♀ Für immer? | For good?
+♂ Nein, nur bis September. Sie bauen ein neues Dach. | No, only until September. They are building a new roof.
+♀ Dann gehen wir so lange im See schwimmen. | Then we'll swim in the lake until then.
+? Wann öffnet das Schwimmbad wieder? | When does the pool open again? | im September | im Dezember | nie
+dialog rente | 🩰 | gisela | heinz
+♀ Der Tanzkurs beginnt nächsten Mittwoch. Kommst du mit? | The dance class begins next Wednesday. Are you coming?
+♂ Ich kann doch gar nicht tanzen! | But I can't dance at all!
+♀ Deshalb ist es ja ein Kurs für Anfänger. | That is why it is a class for beginners.
+♂ Na gut, aber nur einmal. | All right, but only once.
+? Kommt der Mann mit? | Is the man coming? | Ja, aber nur einmal. | Nein, er hat keine Zeit. | Ja, jede Woche.
+dialog gross | 📖 | oma | paul
+♂ Oma, wie war es, als du klein warst? | Grandma, what was it like when you were little?
+♀ Wir hatten keinen Fernseher. Wir haben immer draußen gespielt. | We had no television. We always played outside.
+♂ Auch im Winter? | In winter too?
+♀ Gerade im Winter! Der ganze See war aus Eis. | Especially in winter! The whole lake was ice.
+? Was hatte Oma nicht? | What didn't Grandma have? | einen Fernseher | Freunde | einen Garten
+dialog gross | 💍 | emma | opa
+♀ Wie lange seid ihr verheiratet, Opa? | How long have you been married, Grandpa?
+♂ Seit einundfünfzig Jahren. | For fifty-one years.
+♀ Und was ist das Geheimnis? | And what is the secret?
+♂ Oma hat immer recht. | Grandma is always right.
+? Wie lange ist Opa verheiratet? | How long has Grandpa been married? | 51 Jahre | 15 Jahre | 41 Jahre
+dialog gross | 🍰 | oma | opa
+♀ Möchtest du noch ein Stück Kuchen? | Would you like another piece of cake?
+♂ Nein danke, ich bin satt. | No thank you, I am full.
+♀ Aber es ist Kirschkuchen, den magst du doch so gern! | But it is cherry cake, you like it so much!
+♂ Na gut, ein kleines Stück geht noch. | All right, a small piece still fits.
+? Was isst er am Ende? | What does he eat in the end? | ein kleines Stück Kuchen | nichts | zwei Stück Kuchen

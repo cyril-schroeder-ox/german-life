@@ -3,8 +3,8 @@
    homework later on, or a game of cards. Only words and short expressions, never whole sentences. */
 const HAND=8;
 function ranked(){const r=k=>{const s=G.sk[k];return (isDue(s)?0:1e15+(s.due||0))+(s.lk?0:1e3)+Math.random()*500};return recallable().map(k=>[r(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
-/* German to its meaning at first; the other way round and the article as a word settles. */
-function recallTest(k){const lv=G.sk[k]?.lv||0,x=Math.random(),e=DICT[k];if(e.g&&!e.only&&lv&&x<.18)return askArticle(k);if(x<(lv>1?.6:.3))return e.pic&&x<.15?picToWord(k):meanToWord(k);return wordToMean(k)}
+/* German to its meaning at first, now and then only heard; the other way round and the article as a word settles. */
+function recallTest(k){const lv=G.sk[k]?.lv||0,x=Math.random(),e=DICT[k];if(e.g&&!e.only&&lv&&x<.18)return askArticle(k);if(!G.mute&&lv&&x>.85)return hearWord(k);if(x<(lv>1?.6:.3))return e.pic&&x<.15?picToWord(k):meanToWord(k);return wordToMean(k)}
 /* Asks each word until it was right once. onRight draws the progress. */
 async function recallRound(L,{over=()=>false,right=()=>{}}={}){const q=[...L],bad=new Set();while(q.length&&!over()){const k=q.shift(),ok=await recallTest(k);if(!bad.has(k)||!ok)graded(k,ok);save();if(ok)right(k,!bad.has(k));else{bad.add(k);q.splice(Math.min(2,q.length),0,k)}}return bad}
 const recallScene=()=>scene(async()=>{const a=G.stage=='baby'?'blocks':'cards',L=ranked().slice(0,HAND),F=stage().lines.few;let n=0;art(a,null,0);if(L.length<4)return tell(F?talk(...F):line('👶'));

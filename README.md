@@ -2,8 +2,9 @@
 
 A life simulation game for learning German from zero. You start as a baby at home, go to school, study, travel, work, marry, raise children and grow old in a German town. Everything people say and every sign is in German; tap a word for its meaning, gender, forms and an example.
 
-- Eleven stages of life with their own street, about 60 words each and 51 kinds of games: der/die/das, cases, sentences to build, separable verbs to catch, dictation, riddles, crime cases, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
+- Eleven stages of life with their own street, about 60 words each and 52 kinds of games: der/die/das, cases, sentences to build, separable verbs to catch, dictation, riddles, crime cases, bottle deposit, sorting rubbish, train platforms, menus, songs and more.
 - Answers to write: once a word was right three times it may be typed instead of tapped, more often from stage to stage. ae, oe, ue and ss count as ä, ö, ü and ß; a slip of the finger counts, a wrong form does not (`src/js/06b-write.js`).
+- Listening from the baby stage on (`src/js/08e-listen.js`): words are heard before they are read, later phrases, sentences and conversations. One speed for everything that is spoken, and all of it playable with the sound off.
 - A level check at the start or from the book leads straight to a later stage; the words left out come up for revision over the next weeks (`src/js/11b-level.js`).
 - The calendar of the game skips ahead: every few game days brings the next festival, from Three Kings to New Year's Eve.
 - A stage ends when 85% of its words were read right on two days in the game. Words come back after ten minutes, then one, three, seven, sixteen, thirty-five and ninety days.
@@ -32,6 +33,8 @@ Everything to read is in `src/content/*.txt`, columns separated by `|`, `#` for 
 | `21-grammar` | gap sentences `Ich sehe [den] Hund. \| English \| right, wrong, wrong \| why`, word order, compounds, du/Sie. In `order` the *verbs* to be put in place stand between asterisks |
 | `22-texts` | signs, reading texts, chats, replies, songs, recipes (the first answer is the right one) |
 | `25-trains` | words that grow part by part |
+| `33-bau` | whole sentences to build: `parts / *verbs* \| verbs as a clue \| English` |
+| `34-hoeren` | conversations: `dialog stage \| picture \| woman \| man`, lines with ♀ or ♂, questions with ? |
 | `26-riddles`, `27-cases` | riddles `word \| clue \| English …`, crime cases with suspects, clues and solution |
 | `28-year` | festivals: date, who says what, words, questions, note |
 | `29-cv` | lines of a CV and their headings |

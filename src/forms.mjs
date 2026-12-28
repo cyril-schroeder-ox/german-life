@@ -1,5 +1,5 @@
 /* German word forms: from the dictionary form of a noun, verb or adjective to everything it can turn into in a text. */
-const SEPARABLE_SEIN=new Set(['reisen','wandern','laufen','klettern','passieren']);
+const SEPARABLE_SEIN=new Set(['reisen','wandern','laufen','klettern','passieren','verreisen']);
 
 /* infinitive  er-form  simple past  participle. * = past with sein. du: only when it does not follow from the er-form. */
 const STRONG=`
@@ -8,7 +8,7 @@ bitten bittet bat gebeten|bleiben bleibt blieb *geblieben|brechen bricht brach g
 essen isst aß gegessen|fahren fährt fuhr *gefahren|fallen fällt fiel *gefallen|fangen fängt fing gefangen|finden findet fand gefunden|fliegen fliegt flog *geflogen|fressen frisst fraß gefressen|geben gibt gab gegeben
 gefallen gefällt gefiel gefallen|gehen geht ging *gegangen|genießen genießt genoss genossen|gewinnen gewinnt gewann gewonnen|gießen gießt goss gegossen|halten hält hielt gehalten|hängen hängt hing gehangen|heben hebt hob gehoben
 heißen heißt hieß geheißen|helfen hilft half geholfen|kennen kennt kannte gekannt|kommen kommt kam *gekommen|laden lädt lud geladen|lassen lässt ließ gelassen|laufen läuft lief *gelaufen|lesen liest las gelesen|liegen liegt lag gelegen
-nehmen nimmt nahm genommen|nennen nennt nannte genannt|raten rät riet geraten|braten brät briet gebraten|reiten reitet ritt *geritten|rufen ruft rief gerufen|scheinen scheint schien geschienen|schießen schießt schoss geschossen
+nehmen nimmt nahm genommen|übernehmen übernimmt übernahm übernommen|nennen nennt nannte genannt|raten rät riet geraten|braten brät briet gebraten|reiten reitet ritt *geritten|rufen ruft rief gerufen|scheinen scheint schien geschienen|schießen schießt schoss geschossen
 schlafen schläft schlief geschlafen|schlagen schlägt schlug geschlagen|schließen schließt schloss geschlossen|schneiden schneidet schnitt geschnitten|schreiben schreibt schrieb geschrieben|schwimmen schwimmt schwamm *geschwommen
 sehen sieht sah gesehen|singen singt sang gesungen|sitzen sitzt saß gesessen|sprechen spricht sprach gesprochen|springen springt sprang *gesprungen|stehen steht stand gestanden|stehlen stiehlt stahl gestohlen|steigen steigt stieg *gestiegen
 sterben stirbt starb *gestorben|stinken stinkt stank gestunken|stoßen stößt stieß gestoßen|streiten streitet stritt gestritten|tragen trägt trug getragen|treffen trifft traf getroffen|trinken trinkt trank getrunken|tun tut tat getan

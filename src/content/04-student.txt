@@ -15,15 +15,15 @@ place uni | die Universität | 🏛️ | uni | perfect,dictation,stamm,read uni,
 ask prof | Die Vorlesung beginnt um Viertel nach zehn im Hörsaal zwei. | The lecture starts at quarter past ten in lecture hall two.
 place mensa | die Mensa | 🍛 | mensa | dat,knigge tisch,domino faelle,menu mensa,order student | mahlzeit
 ask emre | Hast du Hunger? In der Mensa gibt es heute Spätzle. | Are you hungry? There is spaetzle in the canteen today.
-place amt | das Bürgeramt | 🏢 | amt | form,dusie,signs office | anmeldung
+place amt | das Bürgeramt | 🏢 | amt | form,falsch,dusie,signs office | anmeldung
 ask krause | Guten Tag. Sie müssen noch Ihre Wohnung anmelden. | Good day. You still have to register your address.
 place super | der Supermarkt | 🛒 | shopping,rubbish | deposit,trash,shop super | pfand
 ask emre | Der Kühlschrank ist leer. Kannst du einkaufen gehen? | The fridge is empty. Can you go shopping?
 place baker | die Bäckerei | 🥨 | baker | cases,shop bakery,pay | brot
 ask baecker | Guten Morgen! Die Brezeln sind noch ganz warm! | Good morning! The pretzels are still quite warm!
-place wash | der Waschsalon | 🧺 | flat | tense,chat wg,sep,prep | putzplan
+place wash | der Waschsalon | 🧺 | flat | tense,wohin,chat wg,sep,prep | putzplan
 ask emre | Wir haben keine sauberen Handtücher mehr. Gehst du waschen? | We have no clean towels left. Will you do the washing?
-place stairs | das Treppenhaus | 🪜 | stairs | rota,knigge wohnen,read stairs,signs house | hausordnung
+place stairs | das Treppenhaus | 🪜 | stairs | rota,hoeren,knigge wohnen,read stairs,signs house | hausordnung
 ask krause | Haben Sie die Hausordnung gelesen? Da hängt schon wieder ein Zettel im Treppenhaus! | Have you read the house rules? There is a note in the stairwell again!
 mile uni | die Bachelorprüfung | bachelor's exam
 ask prof | Heute ist Ihre letzte Prüfung. Kommen Sie bitte in mein Büro. | Today is your last exam. Please come to my office.

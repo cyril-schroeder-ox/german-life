@@ -55,6 +55,7 @@ LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'P
 
 
 def aloud(s):
+    s = s.lstrip('♀♂')
     for a, b in LETTERS.items():
         s = re.sub(r'(?<!\w)' + re.escape(a) + r'(?!\w)', b, s)
     s = re.sub(r'(?<=\d)–(?=\d)', ' bis ', re.sub(r'(?<=\d) (?=\d{3}\b)', '', s))
@@ -108,7 +109,7 @@ def record(job):
     import sherpa_onnx as so
     text, work = job
     say, sentence, best = aloud(text), text[-1] in '.!?…“', (-1, None, '')
-    voice = MAN if sentence and int(fnv(text), 16) % 2 else WOMAN
+    voice = {'♀': WOMAN, '♂': MAN}.get(text[0]) or MAN if text[0] == '♂' or sentence and int(fnv(text), 16) % 2 else WOMAN
     tries = [(say, 12, v) for v in ((.95, .88, 1.0, .82) if sentence else (.88, .95, .8, 1.02))]
     tries += [(say if sentence else say + end, 20, v) for v in (.9, .8, 1.0) for end in '.!']
     for words, steps, speed in tries:

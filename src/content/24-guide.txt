@@ -196,3 +196,78 @@ A request: _Könnten Sie mir helfen?_ A wish: _Ich hätte gern einen Kaffee._
 For all other verbs take _würde_ and put the verb at the end: _Ich würde gern mitkommen._
 Something that is not true has the form in both halves: _Wenn ich Zeit hätte, würde ich kommen._
 The dots matter: _ich hatte_ means I had, _ich hätte_ means I would have.
+
+guide kein | nicht oder kein? | nicht or kein? | 🚫
+_kein_ stands where _ein_ or nothing would stand in front of a noun, and has the same endings as _ein_:
+_Das ist ein Hund._ | _Das ist kein Hund._
+_Ich habe Zeit._ | _Ich habe keine Zeit._
+_Ich trinke Kaffee._ | _Ich trinke keinen Kaffee._
+_nicht_ is for everything else:
+a verb: at the end | _Ich komme nicht._
+an adjective or a place: in front | _Es ist nicht kalt. Ich bin nicht zu Hause._
+_mein_, _der_ or a name: in front | _Das ist nicht mein Hund._
+
+guide modal | können, müssen, dürfen | can, must, may | 💪
+They come second, and the other verb waits at the end: _Ich kann heute nicht kommen._
+_ich_, _er_, _sie_ | _du_ | _wir_, _sie_, _Sie_ | 
+_kann_ | _kannst_ | _können_ | can
+_muss_ | _musst_ | _müssen_ | must, have to
+_darf_ | _darfst_ | _dürfen_ | may, be allowed to
+_soll_ | _sollst_ | _sollen_ | should, somebody wants it
+_will_ | _willst_ | _wollen_ | want
+_mag_ | _magst_ | _mögen_ | like
+_ich will_ is what you want, not the future. Asking for something, _ich möchte_ is friendlier.
+_Du musst nicht_: you need not. _Du darfst nicht_: it is forbidden.
+
+guide mich | mich oder mir? | mich or mir? | 🪞
+ | _wen?_ | _wem?_
+_ich_ | _mich_ | _mir_
+_du_ | _dich_ | _dir_
+_er_ | _ihn_ | _ihm_
+_sie_ | _sie_ | _ihr_
+_wir_ | _uns_ | _uns_
+_ihr_ | _euch_ | _euch_
+_sie_, _Sie_ | _sie_, _Sie_ | _ihnen_, _Ihnen_
+Most verbs take _mich_: _Du siehst mich. Ruf mich an!_
+_mir_ is for the one who gets something, and for some verbs: _Gib mir das Buch! Hilf mir! Das gefällt mir. Ich danke dir._
+_für_ and _ohne_ take _mich_; _mit_, _von_, _zu_ and _bei_ take _mir_.
+
+guide wohin | Wo? Wohin? | Where, and where to? | 📍
+_in_, _an_, _auf_, _unter_, _neben_, _vor_, _hinter_, _über_ and _zwischen_ can do both:
+_Wo?_ | It is there | _Ich bin in der Schule._ | _dem_, _der_, _dem_
+_Wohin?_ | It gets there | _Ich gehe in die Schule._ | _den_, _die_, _das_
+Pairs: _liegen, legen_. _stehen, stellen_. _hängen_ is both.
+_nach_ | towns and countries without an article | _nach Berlin_
+_in_ | countries with one | _in die Schweiz_
+_zu_ | people and shops | _zum Arzt_
+Home has its own words: _Ich gehe nach Hause. Ich bin zu Hause._
+
+guide mein | mein, dein, sein | my, your, his, her | 🧦
+_ich_ | _mein_ | _wir_ | _unser_
+_du_ | _dein_ | _ihr_ | _euer_
+_er_, _es_ | _sein_ | _sie_ | _ihr_
+_sie_ | _ihr_ | _Sie_ | _Ihr_
+The word itself depends on the owner: _Lena und ihr Bruder. Paul und sein Bruder._
+The ending depends on the thing, as with _ein_: _mein Hund, meine Katze, meinen Hund, mit meinem Hund, mit meiner Katze_.
+
+guide sich | ich wasche mich | Verbs with sich | 🧼
+_ich_ | _mich_ | _wir_ | _uns_
+_du_ | _dich_ | _ihr_ | _euch_
+_er_, _sie_, _es_ | _sich_ | _sie_, _Sie_ | _sich_
+Some verbs always come with it: _sich freuen_, _sich beeilen_, _sich erinnern_, _sich treffen_, _sich fühlen_.
+When there is another object, it is _mir_ and _dir_: _Ich wasche mich._ But: _Ich wasche mir die Hände._
+
+guide falsch | falsche Freunde | False friends | 🎭
+_bekommen_ | to get | to become: _werden_
+_das Gift_ | poison | present: _das Geschenk_
+_der Chef_ | boss | chef: _der Koch_
+_wer_ | who | where: _wo_
+_fast_ | almost | fast: _schnell_
+_der Rat_ | advice | rat: _die Ratte_
+_der Rock_ | skirt | rock: _der Stein_
+_alt_ | old | tall: _groß_
+_die Miete_ | rent | pension: _die Rente_
+_das Gymnasium_ | school | gym: _das Fitnessstudio_
+_die Firma_ | company | signature: _die Unterschrift_
+_das Regal_ | shelves | present: _das Geschenk_
+_die Karte_ | card, map | letter: _der Brief_
