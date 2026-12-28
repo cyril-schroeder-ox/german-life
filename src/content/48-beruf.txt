@@ -1,6 +1,7 @@
 # Work: days of work experience as a teenager (probe_…), then the doctor (arzt…) and the teacher (schule…), each with a visit in retirement (besuch_…).
 # The format stands in 41-cafe.txt. mag+2 is how much the player liked a profession.
 
+satz essen | Lass uns heute essen gehen! Komm kurz nach Hause und mach dich fertig. | Let us eat out today! Come home for a moment and get ready.
 satz probe | Heute hast du Schnuppertag. Komm kurz nach Hause, ich habe dir etwas eingepackt! | Today is your taster day at work. Come home for a moment, I've packed you something!
 satz probe | Heute darfst du in einen neuen Beruf hineinschauen. Komm vorher kurz nach Hause! | Today you may have a look at a new profession. Come home for a moment first!
 satz richtung | Weißt du schon, in welche Richtung du gehen willst? Komm heim, dann reden wir. | Do you know yet which direction you want to go in? Come home and we'll talk.

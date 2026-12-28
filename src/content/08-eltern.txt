@@ -21,7 +21,7 @@ place garage | die Werkstatt | 🔧 | car | autobahn,signs car,sep,because,ubahn
 ask meister | Ihr Auto macht komische Geräusche? Bringen Sie es vorbei! | Your car is making strange noises? Bring it round!
 place school | die Schule | 🏫 | school,opinion | read letter,kein,schatz,because,dusie,gruppe,eigen | noten2
 ask lehrerin | Heute Abend ist Elternabend. Kommen Sie bitte um neunzehn Uhr. | There is a parents' evening tonight. Please come at seven.
-place carnival | der Karneval | 🎭 | party | kamelle,song kamelle,story,order family,compounds fest,imbiss | karneval
+place carnival | der Karneval | 🎭 | party | kamelle,song kamelle,essen fest,story,order family,compounds fest,imbiss | karneval
 ask emma | Heute ist Karneval! Ich gehe als Pirat! | It's carnival today! I'm going as a pirate!
 mile home | der Auszug | moving out
 ask emma | Ich bin jetzt neunzehn. Heute ziehe ich aus! Hilfst du mir? | I am nineteen now. I am moving out today! Will you help me?
