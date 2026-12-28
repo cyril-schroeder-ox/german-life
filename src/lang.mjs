@@ -19,6 +19,7 @@ export function english(DICT,D,js){
  for(const r of [...D.autobahn,...D.spuren])add(r[1]);
  for(const b of Object.values(D.bau).flat())add(b.en);
  for(const o of D.schatz)add(...o.L.map(x=>x[1]));
+ for(const P of Object.values(D.teile))add(...P.map(p=>p[2]).filter(Boolean));add(...Object.values(D.prefix));
  for(const o of D.akzent)add(...o.L.flatMap(x=>x.slice(2)));
  for(const k of D.saga)add(k.en,...k.P.map(p=>p[2]));
  for(const d of D.dialog)add(...d.L.map(x=>x[1]),...d.q.map(q=>q[1]));
