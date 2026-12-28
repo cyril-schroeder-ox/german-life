@@ -12,7 +12,7 @@ async function karte(x){const w=typeof x=='string'?x:'',it=w?null:x,s=w?wordTxt(
   hush();enOpen='';ANS=1;sayNow(s);const p=ask(`<div class="fc back">${hinten(it,w)}</div>`,[[t('Not yet'),0,'tile'],[t('Knew it'),1,'tile']],{cls:'yn',met:1});if(askRes)askRes.karte=1;const ok=!!await p;hush();return ok}finally{if(!had)B.remove('noart')}}
 addEventListener('keydown',e=>{if(!askRes?.karte||e.repeat||!/^Arrow(Left|Right)$/.test(e.key)||e.ctrlKey||e.metaKey||e.altKey||$('pop').classList.contains('on')||$('sheet').classList.contains('on'))return;answer('pick',e.key=='ArrowRight'?1:0);e.preventDefault();e.stopImmediatePropagation()},true);
 /* A tap on the card turns it as well. */
-$('body').addEventListener('click',e=>{if(askRes&&!askRes.rows.length&&$('body').querySelector('.fc:not(.back)')&&!e.target.closest('button,.w'))answer('next')});
+$('body').addEventListener('click',e=>{if(askRes?.rows?.length===0&&$('body').querySelector('.fc:not(.back)')&&!e.target.closest('button,.w'))answer('next')});
 /* An expression on a card counts like one in the quiz. */
 async function karteWendung(w){const s=wd(w),ok=await karte(w);s.n++;if(!ok)setLv(s,0);else if(isDue(s))setLv(s,(s.lv||0)+1);save();return ok}
 /* What is asked besides the words: missed verb forms and patterns belong to the quiz, expressions to both. */

@@ -62,6 +62,7 @@ def aloud(s):
         s = re.sub(r'(?<!\w)' + re.escape(a) + r'(?!\w)', b, s)
     s = re.sub(r'(?<=\d)–(?=\d)', ' bis ', re.sub(r'(?<=\d) (?=\d{3}\b)', '', s))
     s = re.sub(r'(\d+)\. (?=' + MONTH + ')', lambda m: ordinal(int(m[1]), 'en' if re.search(r'\b(am|vom|zum|bis|den|dem)\s$', s[:m.start()], re.I) else 'e') + ' ', s)
+    s = re.sub(r'(\d+),(\d\d) Euro', lambda m: num(int(m[1]), False) + ' Euro' + (' ' + num(int(m[2])) if int(m[2]) else ''), s)
     s = re.sub(r'(?<!\d)(0\d+|\d{5})(?!\d)', lambda m: ' '.join(ONES[int(c)] for c in m[1]), s)
     s = re.sub(r'(\d+),(\d+)', lambda m: num(int(m[1])) + ' Komma ' + ' '.join(ONES[int(c)] for c in m[2]), s)
     s = re.sub(r'(\d+)([a-z])\b', lambda m: num(int(m[1])) + ' ' + {'a': 'Ah', 'b': 'Be', 'c': 'Ce'}.get(m[2], m[2]), s)
