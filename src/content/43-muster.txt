@@ -13,7 +13,7 @@ Kommst du heute [oder] morgen? | Are you coming today or tomorrow? | oder, aber,
 Mein Bruder ist klein, [aber] stark. | My brother is small, but strong. | aber, denn, oder
 
 muster schonnoch | kind | klein | schon, noch, nicht mehr | already, still, no longer | _schon_: it has happened or begun. _noch_: it goes on. _noch nicht_: not yet. _nicht mehr_: it is over.
-Es ist acht Uhr. Schläfst du [noch]? | It's eight o'clock. Are you still asleep? | noch, mehr, nicht
+Guten Morgen, es ist zehn Uhr! Schläfst du [noch]? | Good morning, it's ten o'clock! Are you still asleep? | noch, mehr, schon
 Danke, ich habe [schon] gegessen. | Thanks, I've already eaten. | schon, noch, mehr
 Warte, ich bin noch [nicht] fertig! | Wait, I'm not ready yet! | nicht, schon, mehr
 Opa arbeitet nicht [mehr]. Er ist zu alt. | Grandpa doesn't work any more. He's too old. | mehr, noch, schon
@@ -95,7 +95,7 @@ Sie heißt nicht Anna, [sondern] Hanna. | Her name isn't Anna but Hanna. | sonde
 muster zuerstdann | teen | binde | zuerst, dann, zum Schluss | first, then, finally | They give a story its order. The verb comes right after them: _Dann gehe ich_.
 [Zuerst] wasche ich mir die Hände, dann esse ich. | First I wash my hands, then I eat. | Zuerst, Zum Schluss, Danach
 Zuerst kocht das Wasser, [dann] kommen die Nudeln hinein. | First the water boils, then the pasta goes in. | dann, zuerst, vorher
-Wir essen zu Abend, und [danach] sehen wir einen Film. | We have dinner, and after that we watch a film. | danach, zuerst, vorher
+Zuerst essen wir, und [danach] sehen wir einen Film. | First we eat, and after that we watch a film. | danach, zuerst, vorher
 Ich gehe um zehn ins Bett. [Vorher] putze ich mir die Zähne. | I go to bed at ten. Before that I brush my teeth. | Vorher, Danach, Nachher
 Erst die Suppe, dann der Fisch und [zum Schluss] ein Eis. | First the soup, then the fish and finally an ice cream. | zum Schluss, zuerst, vorher
 Dann [gehe ich] nach Hause. | Then I go home. | gehe ich, ich gehe, gehen ich
@@ -116,7 +116,7 @@ muster vergleich | teen | gram | größer als, so groß wie | bigger than, as bi
 Mein Bruder ist größer [als] ich. | My brother is taller than me. | als, wie, so
 Ich bin so groß [wie] meine Mutter. | I'm as tall as my mother. | wie, als, so
 Im Juli ist es [wärmer] als im Mai. | It's warmer in July than in May. | wärmer, warm, am wärmsten
-Jonas läuft [am schnellsten]. Er gewinnt immer. | Jonas runs fastest. He always wins. | am schnellsten, schneller, schnell
+Von allen läuft Jonas [am schnellsten]. | Of all of them, Jonas runs the fastest. | am schnellsten, schneller, schnell
 Dieses Handy ist [besser] als das alte. | This phone is better than the old one. | besser, guter, am besten
 Ich trinke [lieber] Saft als Wasser. | I'd rather drink juice than water. | lieber, gerner, gern
 Im Bus ist es nicht so ruhig [wie] im Zug. | It's not as quiet on the bus as on the train. | wie, als, dann
@@ -244,7 +244,7 @@ Der Pass [liegt] in meiner Tasche. | The passport is in my bag. | liegt, legt, s
 
 muster durchgegen | reise | praep | durch, gegen, um, entlang | through, against, round, along | _durch_ goes in and out again, _um … herum_ goes round it, _an … vorbei_ passes it, _gegen_ ends with a bump. All but _vorbei_ take den, die, das.
 Wir gehen [durch] den Park. Das ist kürzer. | We're walking through the park. That's shorter. | durch, gegen, um
-Das Auto ist [gegen] einen Baum gefahren. | The car drove into a tree. | gegen, durch, um
+Das Auto ist [gegen] einen Baum gefahren. Es ist kaputt. | The car drove into a tree. It is broken. | gegen, durch, um
 Wir laufen einmal [um] den See herum. | We walk once round the lake. | um, durch, gegen
 Der Zug fährt [durch] einen langen Tunnel. | The train goes through a long tunnel. | durch, gegen, um
 Gehen Sie immer die Straße [entlang]! | Keep going along the street! | entlang, herum, gegen
@@ -325,7 +325,7 @@ Der Kaffee, [den] du gekocht hast, ist zu stark. | The coffee you made is too st
 muster bevor | job | binde | bevor, nachdem, während | before, after, while | _bevor_: this comes later. _nachdem_: this was first, one tense further back. _während_: both at the same time. The verb goes to the end.
 [Bevor] ich gehe, mache ich das Licht aus. | Before I go, I turn off the light. | Bevor, Nachdem, Obwohl
 [Nachdem] wir gegessen hatten, tranken wir Kaffee. | After we had eaten, we drank coffee. | Nachdem, Bevor, Bis
-[Während] ich koche, deckst du den Tisch. | While I cook, you lay the table. | Während, Nachdem, Bevor
+[Während] ich koche, deckst du den Tisch. | While I cook, you lay the table. | Während, Obwohl, Bis
 Lies den Vertrag, [bevor] du unterschreibst! | Read the contract before you sign! | bevor, nachdem, während
 [Nachdem] er die E-Mail gelesen hatte, rief er sofort an. | After he had read the e-mail, he called at once. | Nachdem, Bevor, Bis
 Bitte nicht telefonieren, [während] Sie Auto fahren! | Please don't phone while you're driving! | während, nachdem, bis
@@ -405,11 +405,11 @@ Die Leute, mit [denen] ich spreche, sind nett. | The people I'm talking to are n
 muster wegentrotz | karriere | praep | wegen, trotz, während | because of, in spite of, during | They come with the genitive: _wegen des Wetters_. When speaking many use the dative with _wegen_.
 [Wegen] des Regens fällt das Spiel aus. | Because of the rain the match is cancelled. | Wegen, Trotz, Während
 [Trotz] des Regens spielen wir draußen. | In spite of the rain we're playing outside. | Trotz, Wegen, Um
-[Während] der Besprechung ist das Handy aus. | During the meeting the phone is off. | Während, Trotz, Wegen
+[Während] der Besprechung ist das Handy aus. | During the meeting the phone is off. | Während, Trotz, Bis
 [Trotz] der hohen Preise ist das Lokal immer voll. | In spite of the high prices the place is always full. | Trotz, Wegen, Um
 Der Zug kommt [wegen] eines Unfalls zu spät. | The train is late because of an accident. | wegen, trotz, während
 Während [des] Fluges habe ich geschlafen. | I slept during the flight. | des, der, die
-[Trotz] seiner Krankheit ist er zur Arbeit gekommen. | In spite of his illness he came to work. | Trotz, Wegen, Während
+[Trotz] seiner Krankheit ist er zur Arbeit gekommen. | In spite of his illness he came to work. | Trotz, Wegen, Um
 Wegen [der] Kälte bleiben wir im Haus. | Because of the cold we're staying in the house. | der, des, die
 
 muster worauf | karriere | klein | Worauf wartest du? | What are you waiting for? | Asking about a thing: _wo_ and the preposition in one word. Asking about a person: the preposition and _wen_ or _wem_.
@@ -473,7 +473,7 @@ Wir haben jeden Tag offen, [außer] am Montag. | We're open every day except Mon
 [Falls] etwas passiert, ruf mich an! | If anything happens, call me! | Falls, Sonst, Als
 
 muster lassen | liebe | gram | Ich lasse mir die Haare schneiden. | I have my hair cut. | _lassen_ and an infinitive: somebody else does it for you, or you allow it.
-Ich [lasse] mir die Haare schneiden. | I'm having my hair cut. | lasse, mache, werde
+Ich [lasse] mir die Haare schneiden. | I'm having my hair cut. | lasse, mache, gehe
 Wir lassen das Auto [reparieren]. | We're having the car repaired. | reparieren, repariert, zu reparieren
 [Lass] mich bitte in Ruhe! | Please leave me alone! | Lass, Mach, Geh
 Meine Eltern [lassen] mich nicht allein reisen. | My parents don't let me travel alone. | lassen, machen, dürfen
@@ -488,33 +488,33 @@ Ich [wäre] gern mitgekommen, aber ich war krank. | I would have liked to come a
 Du hättest mich [anrufen] sollen! | You should have called me! | anrufen, angerufen, anzurufen
 Fast [hätte] ich meinen Pass vergessen! | I almost forgot my passport! | hätte, wäre, würde
 Ohne dich hätte ich das nie [geschafft]. | Without you I would never have managed it. | geschafft, schaffen, schaffte
-Wir [hätten] mehr Zeit gebraucht. | We would have needed more time. | hätten, wären, haben
+Wir [hätten] mehr Zeit gebraucht. | We would have needed more time. | hätten, wären, würden
 Wenn der Zug pünktlich gewesen [wäre], hätten wir den Film gesehen. | If the train had been on time, we would have seen the film. | wäre, hätte, war
 Das hättest du mir auch früher [sagen] können. | You could have told me that earlier. | sagen, gesagt, zu sagen
 
 muster einander | liebe | klein | selbst, einander, voneinander | oneself, each other, from each other | _selbst_: without help. _einander_ or _sich_: one the other. With a preposition in one word: _miteinander, füreinander_.
 Das habe ich [selbst] gekocht, ganz allein! | I cooked that myself, all on my own! | selbst, einander, zusammen
-Wir helfen [einander], wenn einer müde ist. | We help each other when one of us is tired. | einander, selbst, allein
+Wir helfen [einander], wenn einer müde ist. | We help each other when one of us is tired. | einander, voneinander, sich
 Sie sprechen nicht mehr [miteinander]. | They no longer talk to each other. | miteinander, füreinander, selbst
-Wir haben viel [voneinander] gelernt. | We learned a lot from each other. | voneinander, selbst, allein
+Wir haben viel [voneinander] gelernt. | We learned a lot from each other. | voneinander, einander, sich
 Das musst du [selbst] entscheiden, ich kann dir nicht helfen. | You have to decide that yourself, I can't help you. | selbst, einander, sich
 Sie sind immer [füreinander] da, auch in schweren Zeiten. | They're always there for each other, even in hard times. | füreinander, voneinander, selbst
 Hast du den Schrank [selbst] gebaut oder gekauft? | Did you build the wardrobe yourself or buy it? | selbst, einander, sich
 Die Häuser stehen direkt [nebeneinander]. | The houses are right next to each other. | nebeneinander, voneinander, füreinander
 
 muster seitdem | eltern | binde | sobald, solange, seitdem | as soon as, as long as, since | _sobald_: right after. _solange_: during all that time. _seitdem_: from then till today. _bis_: up to then. The verb goes to the end.
-Ich rufe dich an, [sobald] ich zu Hause bin. | I'll call you as soon as I'm home. | sobald, solange, seitdem
-[Solange] das Baby schläft, haben wir Ruhe. | As long as the baby is asleep, we have some peace. | Solange, Bis, Sobald
-[Seitdem] wir Kinder haben, schlafen wir weniger. | Since we've had children, we sleep less. | Seitdem, Bis, Solange
+Ich rufe dich an, [sobald] ich zu Hause bin. | I'll call you as soon as I'm home. | sobald, bis, seitdem
+[Solange] das Baby schläft, haben wir Ruhe. | As long as the baby is asleep, we have some peace. | Solange, Bis, Damit
+[Seitdem] wir Kinder haben, schlafen wir weniger. | Since we've had children, we sleep less. | Seitdem, Bis, Damit
 Warte hier, [bis] ich zurückkomme! | Wait here until I come back! | bis, seitdem, sobald
 [Sobald] das Essen fertig ist, rufe ich euch. | As soon as the food is ready, I'll call you. | Sobald, Bis, Seitdem
 Du bleibst am Tisch, [bis] dein Teller leer ist. | You're staying at the table until your plate is empty. | bis, sobald, seitdem
-[Seitdem] er Sport macht, geht es ihm besser. | Since he's been doing sport, he feels better. | Seitdem, Bis, Solange
+[Seitdem] er Sport macht, geht es ihm besser. | Since he's been doing sport, he feels better. | Seitdem, Bis, Damit
 Du kannst bleiben, [solange] du willst. | You can stay as long as you like. | solange, bis, seitdem
 
 muster naemlich | eltern | binde | nämlich, allerdings, jedoch | you see, however | _nämlich_ gives the reason and stands after the verb. _allerdings_ and _jedoch_: a limit. _außerdem_: one more point.
 Ich komme später. Ich muss [nämlich] noch einkaufen. | I'll come later. You see, I still have to go shopping. | nämlich, allerdings, trotzdem
-Das Hotel ist schön, [allerdings] ist es sehr laut. | The hotel is lovely, however it is very noisy. | allerdings, nämlich, außerdem
+Das Hotel ist schön, [allerdings] ist es sehr laut. | The hotel is lovely, however it is very noisy. | allerdings, nämlich, deshalb
 Die Wohnung ist hell und [außerdem] billig. | The flat is bright and cheap as well. | außerdem, nämlich, jedoch
 Er wollte kommen, [jedoch] fehlte ihm die Zeit. | He wanted to come, however he lacked the time. | jedoch, nämlich, außerdem
 Wir sind heute leise, Emma schläft [nämlich] schon. | We're being quiet today, you see, Emma is already asleep. | nämlich, allerdings, jedoch
@@ -553,13 +553,13 @@ Das Zimmer [muss] aufgeräumt werden, und zwar heute! | The room has to be tidie
 Der Brief kann morgen abgeholt [werden]. | The letter can be collected tomorrow. | werden, sein, haben
 
 muster ohnezu | rente | binde | ohne zu fragen, statt zu warten | without asking, instead of waiting | _ohne … zu_ and _statt … zu_ with the infinitive at the end. How somebody does it: _indem_ and the verb at the end.
-Er ging, [ohne] ein Wort zu sagen. | He left without saying a word. | ohne, statt, um
-[Statt] zu schlafen, liest sie die ganze Nacht. | Instead of sleeping she reads all night. | Statt, Ohne, Um
+Er ging, [ohne] ein Wort zu sagen. | He left without saying a word. | ohne, indem, damit
+[Statt] zu schlafen, liest sie die ganze Nacht. | Instead of sleeping she reads all night. | Statt, Indem, Damit
 Man bleibt gesund, [indem] man viel läuft. | You stay healthy by walking a lot. | indem, statt, ohne
 Er hat mein Rad genommen, ohne [zu fragen]. | He took my bike without asking. | zu fragen, fragen, gefragt
 Statt zu Hause [zu sitzen], gehen wir tanzen. | Instead of sitting at home we go dancing. | zu sitzen, sitzen, gesessen
 Man lernt eine Sprache, [indem] man sie spricht. | You learn a language by speaking it. | indem, ohne, statt
-Sie kam herein, [ohne] zu klopfen. | She came in without knocking. | ohne, statt, indem
+Sie kam herein, [ohne] zu klopfen. | She came in without knocking. | ohne, indem, damit
 [Statt] eines Geschenks brachte er Blumen aus dem Garten. | Instead of a present he brought flowers from the garden. | Statt, Ohne, Um
 
 muster sodass | rente | binde | so laut, dass … | so loud that … | The result: _so … dass_ or _sodass_, with the verb at the end. _solch, so ein_: such a.

@@ -84,6 +84,6 @@ let enOpen='';
 let readTill=0;
 const letRead=s=>{readTill=Math.max(readTill,performance.now()+700+75*s.length)},halted=()=>$('pop').classList.contains('on')||performance.now()<readTill;
 const tempo=k=>G.tempo?.[k]??.75,setTempo=(k,score)=>{(G.tempo??={})[k]=clamp(tempo(k)*(score>=.85?1.12:score<.6?.85:1),.65,1.6);return score};
-const enBtn=(en,say,done)=>`${enOpen==(done?en:t(en))?`<span class="ens">${esc(enOpen)}</span>`:''}<div class="sbar">${enOpen==(done?en:t(en))?'':`<button class="en" data-en="${esc(done?en:t(en))}">${esc(G.lang.toUpperCase())}</button>`}${say?`<button class="en" data-say="${esc(say)}" aria-label="${t('Listen')}">${I.spk}</button>`:''}</div>`;
+const enBtn=(en,say,done)=>`${enOpen==(done?en:t(en))?`<span class="ens">${esc(enOpen)}</span>`:''}<div class="sbar">${enOpen==(done?en:t(en))?'':`<button class="en" data-en="${esc(done?en:t(en))}">EN</button>`}${say?`<button class="en" data-say="${esc(say)}" aria-label="${t('Listen')}">${I.spk}</button>`:''}</div>`;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=document.createElement('span');s.className='ens';s.textContent=enOpen=b.dataset.en;letRead(enOpen);b.parentNode.before(s);b.remove()}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});

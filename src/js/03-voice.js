@@ -22,7 +22,7 @@ async function clip(t){const e=VOICE.idx?.c[fnv(t).toString(16).padStart(8,'0')]
 const playClip=b=>new Promise((res,rej)=>{const a=VOICE.el||=new Audio(),u=URL.createObjectURL(b);a.src=u;a.preservesPitch=true;a.defaultPlaybackRate=a.playbackRate=VOICE.rate||1;a.onended=()=>{URL.revokeObjectURL(u);res()};a.onerror=rej;a.play().catch(rej)});
 /* ♀ or ♂ in front of a line of a conversation asks for that voice. */
 const hush=()=>{VOICE.turn++;VOICE.last=null;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}};
-async function speak(s){VOICE.rate=G.speed;s=spoken(VOICE.last=s);const turn=++VOICE.turn;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}
+async function speak(s,slow=1){VOICE.rate=G.speed*slow;s=spoken(VOICE.last=s);const turn=++VOICE.turn;try{VOICE.el?.pause();speechSynthesis.cancel()}catch(e){}
  let L=[await clip(s)];if(!L[0])L=await Promise.all(pieces(s).map(clip));if(turn!=VOICE.turn)return;
  if(!L.every(Boolean))return deviceSay(s);try{for(const b of L){if(turn!=VOICE.turn)return;await playClip(b)}}catch(e){if(e?.name!='AbortError'&&turn==VOICE.turn)deviceSay(s)}}
 function deviceSay(s){s=s.replace(/^[♀♂]/,'');try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';u.rate=VOICE.rate||1;const V=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),v=V.find(v=>/de[-_]DE/i.test(v.lang)&&/natural|neural|google/i.test(v.name))||V.find(v=>/de[-_]DE/i.test(v.lang))||V[0];if(v)u.voice=v;return new Promise(res=>{u.onend=u.onerror=res;speechSynthesis.speak(u);setTimeout(res,1500+s.length*120)})}catch(e){}}

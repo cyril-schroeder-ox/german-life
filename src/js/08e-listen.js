@@ -6,10 +6,10 @@ const muteText=()=>`${G.mute?'🔇':'🔊'} ${t(G.mute?'Sound off':'Sound on')}`
 document.addEventListener('input',e=>{if(e.target.closest('.dial'))G.speed=+e.target.value});
 document.addEventListener('change',e=>{if(e.target.closest('.dial')){save();if(VOICE.last)speak(VOICE.last)}});
 /* The button that speaks, the speed and, where it is no secret, the text. */
-const earHTML=(s,text,btn=`<button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button>`)=>`<div class="earbar">${btn}${dialHTML()}${text?`<button class="en" data-en="${esc(text)}">DE</button>`:''}</div>`;
+const earHTML=(s,text,btn=`<button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button>`)=>`<div class="earbar">${btn}${dialHTML()}${text?`<button class="en" data-en="${esc(text)}">DE</button>`:''}</div>${s.split(' ').length>2?helf(s):''}`;
 const sayNow=s=>{if(PACE&&!G.mute)setTimeout(()=>speak(s),250)};
 /* What someone says, only to be heard; the text shows with a tap, and by itself once the answer was right. With the sound off it is there to read. */
-const talkEar=(who,s,en)=>G.mute?talk(who,s,en):(sayNow(s),`<div class="say hear" data-text="${esc(s)}">${WHO[who]?`<small>${esc(WHO[who])}</small>`:''}<div class="ear"><button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button></div><div class="sbar"><button class="en" data-en="${esc(s)}">DE</button><button class="en" data-en="${esc(t(en))}">${esc(G.lang.toUpperCase())}</button></div></div>`);
+const talkEar=(who,s,en)=>G.mute?talk(who,s,en):(sayNow(s),`<div class="say hear" data-text="${esc(s)}">${WHO[who]?`<small>${esc(WHO[who])}</small>`:''}<div class="ear"><button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button></div><div class="sbar"><button class="en" data-en="${esc(s)}">DE</button><button class="en" data-en="${esc(t(en))}">EN</button></div>${helf(s)}</div>`);
 const showHeard=()=>{const h=document.querySelector('#body .hear');if(!h)return 0;h.innerHTML=`<p>${de(h.dataset.text)}</p>`;return 1};
 /* The baby hears a word before it reads it. */
 const talkBaby=(w,...a)=>!G.sk[w]?.ok||Math.random()<.4?talkEar(...a):(sayNow(a[1]),talk(...a));
@@ -29,9 +29,9 @@ const HEAR={
   else ok=await pick(earHTML(s,s),k,others(k,poolFor(k),x=>DICT[x].pic,x=>!P.some(y=>y.w==x)),{html:x=>picture(x,'pt'),cls:'pics',why:end});
   if(ok)used(s);else miss(k);return ok},
  async dialog(D){const back=curArt,pair=on=>art('pair',null,{...D,on}),line1=([s],i)=>`<button class="ic who${s[0]=='♀'?'f':'m'}" data-say="${esc(s)}" aria-label="${t('Listen')} ${i+1}">${I.spk}</button>`,all=D.L.map(x=>x[0].slice(1)).join(' ');pair();
-  const run=async()=>{let n;for(const [s] of D.L){if(n&&n!=VOICE.turn)return;pair(s[0]);const p=speak(s);n=VOICE.turn;await p;if(n!=VOICE.turn)return;await wait(250)}pair()};playDialog=run;
-  if(PACE)setTimeout(run,300);let right=0;
-  for(const q of D.q){enOpen='';const top=`${earHTML('',all,`<button class="ic" data-dialog aria-label="${t('Listen')}">${svg('<path d="M7 4l13 8-13 8z"/>')}</button>`)}<div class="lines">${D.L.map(line1).join('')}</div><div class="ask1">${de(q[0])}</div>`,ok=await pick(top,q[2],q.slice(3),{html:plain,text:q[0]});right+=ok;if(!ok)await tell(EX(q[0],q[1])+line(de(q[2]),'sm'))}
+  const run=async slow=>{let n;for(const [s] of D.L){if(n&&n!=VOICE.turn)return;pair(s[0]);const p=speak(s,slow);n=VOICE.turn;await p;if(n!=VOICE.turn)return;await wait(250)}pair()};playDialog=run;
+  if(PACE)setTimeout(()=>run(),300);let right=0;
+  for(const q of D.q){enOpen='';const top=`${earHTML('',all,`<button class="ic" data-dialog aria-label="${t('Listen')}">${svg('<path d="M7 4l13 8-13 8z"/>')}</button>`)}${helf('*')}<div class="lines">${D.L.map(line1).join('')}</div><div class="ask1">${de(q[0])}</div>`,ok=await pick(top,q[2],q.slice(3),{html:plain,text:q[0]});right+=ok;if(!ok)await tell(EX(q[0],q[1])+line(de(q[2]),'sm'))}
   hush();pair();await tell(`<div class="chat">${D.L.map(([s,en])=>`<div class="bub ${s[0]=='♂'?'me':''}">${de(s.slice(1))}<span class="ens">${esc(t(en))}</span></div>`).join('')}</div>`,t('Next'));used(all);art(...back);return right==D.q.length}};
 let playDialog=null;$('body').addEventListener('click',e=>{if(e.target.closest('[data-dialog]'))playDialog?.()});
 /* Words the player has met, those of the present stage first. */

@@ -26,10 +26,10 @@ for(const id in FITS)new MutationObserver(FITS[id]).observe($(id),{childList:tru
 /* ---------- status bar, sheets, scenes ---------- */
 function toast(s){const e=document.createElement('div');e.className='toast';e.innerHTML=s;$('toasts').append(e);setTimeout(()=>e.remove(),3600)}
 let hudKey='';
-function hud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.de+(r.bad>1),G.lang,G.mute].join();if(k==hudKey)return;hudKey=k;
+function hud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.de+(r.bad>1),G.mute].join();if(k==hudKey)return;hudKey=k;
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${qde(stage().de)}<i role="img" aria-label="${t('%1 of %2 words',p.n,p.all)}"><u style="width:${p.part*100}%"></u></i></div>`;
  $('needs').innerHTML=[['food',G.food,t('Food')],['bolt',G.energy,t('Energy')],['heart',G.mood,t('Mood')]].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0}/100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
- $('task').hidden=!r;if(r)$('task').innerHTML=`${WHO[r.who]?`<small>${esc(WHO[r.who])}</small>`:''}${r.ear&&!G.mute&&!(r.bad>1)?`<div class="hears"><button class="ic" data-say="${esc(r.de)}" aria-label="${t('Listen')}">${I.spk}</button><div class="sbar"><button class="en" data-en="${esc(r.de)}">DE</button><button class="en" data-en="${esc(t(r.en))}">${esc(G.lang.toUpperCase())}</button></div></div>`:`<div>${de(r.de)}</div>${enBtn(r.en,r.de)}`}`}
+ $('task').hidden=!r;if(r)$('task').innerHTML=`${WHO[r.who]?`<small>${esc(WHO[r.who])}</small>`:''}${r.ear&&!G.mute&&!(r.bad>1)?`<div class="hears"><button class="ic" data-say="${esc(r.de)}" aria-label="${t('Listen')}">${I.spk}</button><div class="sbar"><button class="en" data-en="${esc(r.de)}">DE</button><button class="en" data-en="${esc(t(r.en))}">EN</button></div></div>`:`<div>${de(r.de)}</div>${enBtn(r.en,r.de)}`}`}
 const need=(k,v)=>{G[k]=clamp(G[k]+v,0,100)};
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
 

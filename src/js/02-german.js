@@ -12,5 +12,7 @@ function parseDe(s){const out=[];let last=0;
  if(last<s.length)out.push({t:s.slice(last)});
  /* A separable verb: its prefix stands at the end of the clause. */
  let from=0;const close=to=>{const W=out.slice(from,to).filter(x=>x.word),p=W.at(-1);if(p&&W.length>1&&PREFIX.has(p.t))for(const x of W.slice(0,-1)){const k=(SEP[x.t]||SEP[x.t.toLowerCase()])?.[p.t];if(k){x.w=p.w=k;x.sep=p.sep=1;break}}from=to};
- out.forEach((x,i)=>{if(!x.word&&/[.,!?;:…“]/.test(x.t)||x.word&&/^(und|oder|aber)$/.test(x.t))close(i)});close(out.length);return out}
+ out.forEach((x,i)=>{if(!x.word&&/[.,!?;:…“]/.test(x.t)||x.word&&/^(und|oder|aber)$/.test(x.t))close(i)});close(out.length);
+ /* Its verb alone, without the prefix, as on a tile. */
+ for(const x of out)if(x.word&&!x.w)x.w=Object.values(SEP[x.t]||SEP[x.t.toLowerCase()]||{})[0]||null;return out}
 function lookup(t){if(Object.hasOwn(FORMS,t))return FORMS[t];const l=t.toLowerCase();if(l!=t&&Object.hasOwn(FORMS,l))return FORMS[l];if(NUMBER.has(l))return '#'+l;return null}
