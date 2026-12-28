@@ -15,7 +15,14 @@ sterben stirbt starb *gestorben|graben gräbt grub gegraben|bewerben bewirbt bew
 unterschreiben unterschreibt unterschrieb unterschrieben|verbinden verbindet verband verbunden|vergessen vergisst vergaß vergessen|verlieren verliert verlor verloren|versprechen verspricht versprach versprochen|verstehen versteht verstand verstanden
 bestehen besteht bestand bestanden|stechen sticht stach gestochen|betreten betritt betrat betreten|treten tritt trat *getreten|umarmen umarmt umarmte umarmt|krankschreiben krankschreibt krankschrieb krankgeschrieben
 wachsen wächst wuchs *gewachsen|waschen wäscht wusch gewaschen|weisen weist wies gewiesen|überweisen überweist überwies überwiesen|werfen wirft warf geworfen|ziehen zieht zog gezogen|umsteigen steigt stieg *gestiegen|erfinden erfindet erfand erfunden
-erkennen erkennt erkannte erkannt|fließen fließt floss *geflossen|reißen reißt riss gerissen|rennen rennt rannte *gerannt|riechen riecht roch gerochen|schreien schreit schrie geschrien`;
+erkennen erkennt erkannte erkannt|fließen fließt floss *geflossen|reißen reißt riss gerissen|rennen rennt rannte *gerannt|riechen riecht roch gerochen|schreien schreit schrie geschrien
+klingen klingt klang geklungen|scheiden scheidet schied geschieden|leihen leiht lieh geliehen|streichen streicht strich gestrichen|lügen lügt log gelogen|betrügen betrügt betrog betrogen|frieren friert fror gefroren|kriechen kriecht kroch *gekrochen|schieben schiebt schob geschoben
+verschwinden verschwindet verschwand *verschwunden|gelten gilt galt gegolten|greifen greift griff gegriffen|leiden leidet litt gelitten|vermeiden vermeidet vermied vermieden|geschehen geschieht geschah *geschehen|messen misst maß gemessen|schweigen schweigt schwieg geschwiegen
+treiben treibt trieb getrieben|gleichen gleicht glich geglichen|schmelzen schmilzt schmolz *geschmolzen|sinken sinkt sank *gesunken|zwingen zwingt zwang gezwungen|binden bindet band gebunden|blasen bläst blies geblasen|wiegen wiegt wog gewogen|verderben verdirbt verdarb verdorben
+gelingen gelingt gelang *gelungen|misslingen misslingt misslang *misslungen|pfeifen pfeift pfiff gepfiffen|schwören schwört schwor geschworen|zeihen zeiht zieh geziehen|gebären gebärt gebar geboren|erschrecken erschrickt erschrak *erschrocken|genesen genest genas *genesen|saufen säuft soff gesoffen|schleichen schleicht schlich *geschlichen|entscheiden entscheidet entschied entschieden|unterhalten unterhält unterhielt unterhalten`;
+/* A verb like vergleichen follows gleichen: the same vowels, no ge-. */
+const WEAK_BY_CHANCE=new Set(['bereiten','umarmen']),SEIN_TOO=new Set(['entstehen','erscheinen','vergehen','entkommen','ertrinken','verlaufen','zerbrechen']);
+function strong(b){if(S[b])return S[b];const m=/^(be|ge|er|ver|zer|ent|emp|miss|über|unter|wider|hinter)(.{4,})$/.exec(b),s=m&&!WEAK_BY_CHANCE.has(b)&&S[m[2]];return s&&{er:m[1]+s.er,past:m[1]+s.past,pp:m[1]+s.pp.replace(/^ge/,''),sein:SEIN_TOO.has(b)}}
 const S=Object.fromEntries(STRONG.trim().split(/[|\n]/).map(l=>{const [i,er,past,pp]=l.trim().split(' ');return [i,{er,past,pp:pp.replace('*',''),sein:pp[0]=='*'}]}));
 
 /* ich, du, er, wir, ihr, sie + past ich + participle */
@@ -24,14 +31,14 @@ const FULL={
  können:['kann','kannst','kann','können','könnt','können','konnte','gekonnt'],müssen:['muss','musst','muss','müssen','müsst','müssen','musste','gemusst'],dürfen:['darf','darfst','darf','dürfen','dürft','dürfen','durfte','gedurft'],
  sollen:['soll','sollst','soll','sollen','sollt','sollen','sollte','gesollt'],wollen:['will','willst','will','wollen','wollt','wollen','wollte','gewollt'],mögen:['mag','magst','mag','mögen','mögt','mögen','mochte','gemocht'],
  möchten:['möchte','möchtest','möchte','möchten','möchtet','möchten','wollte','gewollt'],wissen:['weiß','weißt','weiß','wissen','wisst','wissen','wusste','gewusst'],tun:['tue','tust','tut','tun','tut','tun','tat','getan']};
-const INSEP=/^(be|ge|er|ver|zer|ent|emp|miss|über|unter|wieder)(?=.{4})/;
+const INSEP=/^(be|ge|er|ver|zer|ent|emp|miss|über|unter|wieder|wider|hinter)(?=.{4})/;
 const NOT_INSEP=new Set(['beten','bellen','gehen','geben','gelten','erben','ernten','unterhalten','gießen','bessern']);
 
 /* {pre, inf, pres: six forms, past: ich-form, pp, sein} for an infinitive; pre is a separable prefix. */
 export function conjugate(base,pre=''){
  const f=FULL[base];let r;
  if(f)r={pres:f.slice(0,6),past:f[6],pp:f[7],sein:!!f[8]};
- else{const stem=base.replace(/(?<=[^e])n$|en$/,m=>m=='n'?'':''),s=S[base],hard=/[td]$|(ch|[^lrhmnaeiouäöü])[mn]$/.test(stem),e=hard?'e':'',hiss=/[sßzx]$/.test(stem),el=/[^i]eln$/.test(base);
+ else{const stem=base.replace(/(?<=[^e])n$|en$/,m=>m=='n'?'':''),s=strong(base),hard=/[td]$|(ch|[^lrhmnaeiouäöü])[mn]$/.test(stem),e=hard?'e':'',hiss=/[sßzx]$/.test(stem),el=/[^i]eln$/.test(base);
   let du=stem+(hiss?'t':e+'st'),er=stem+e+'t';
   if(s){er=s.er;if(er!=stem+e+'t'){const b=hard?er.replace(/(?<=[^t]|d)t$/,''):er.replace(/t$/,'');du=/[sßz]$/.test(b)?er:(hard&&/[^d]t$/.test(er)?er:b)+'st'}}
   const past=s?s.past:stem+e+'te',insep=INSEP.test(base)&&!NOT_INSEP.has(base)||/ieren$/.test(base)&&base.length>6;
@@ -45,11 +52,13 @@ export function verbForms(v){const out=new Set([v.inf,v.pp]);for(const f of fini
 /* The sein group of prefix verbs differs from the plain verb now and then. */
 export const usesSein=(v)=>v.pre=='ein'&&v.base=='schlafen'?true:/^(auf|aus)$/.test(v.pre)&&v.base=='stehen'?v.pre=='auf':v.pre&&v.base=='ziehen'?v.pre=='um'||v.pre=='zusammen'||v.pre=='aus'||v.pre=='ein':v.sein;
 
+/* These weak nouns add an -s in the genitive: des Namens. */
+const NS=/(name|gedanke|glaube|buchstabe|wille|friede)$/i;
 /* A noun: singular, plural and the endings of the cases. weak: -n or -en in every case but the nominative. */
 export function nounForms(sg,pl,g,weak){const out=new Set([sg]);
  if(pl){out.add(pl);if(!/[ns]$/.test(pl))out.add(pl+'n')}
- if(weak)out.add(sg+weak.slice(1));
- else if(g!='die'){if(/nis$/.test(sg))out.add(sg+'ses');else{if(!/[sßxz]$/.test(sg))out.add(sg+'s');if(!/(e|en|er|el|chen)$/.test(sg))out.add(sg+'es')}}
+ if(weak){out.add(sg+weak.slice(1));if(NS.test(sg))out.add(sg+'ns')}
+ else if(g!='die'){if(/(nis|bus|kürbis)$/i.test(sg))out.add(sg+'ses');else if(/herz$/i.test(sg)){out.add(sg+'ens');out.add(sg+'en')}else{if(!/[sßxz]$/.test(sg))out.add(sg+'s');if(!/(e|en|er|el|chen)$/.test(sg)||/(tier|spiel|meer|ziel|heer|bier)$/i.test(sg))out.add(sg+'es')}}
  return [...out]}
 export function adjForms(a){const s=/el$/.test(a)?a.replace(/el$/,'l'):/[eu]er$/.test(a)&&a!='schwer'?a.replace(/er$/,'r'):a.replace(/e$/,''),out=new Set([a]);
  for(const e of ['e','en','er','es','em'])out.add(s+e);const st=/[tdsßz]$/.test(a)?a+'est':a+'st';for(const c of [s+'er',st])for(const e of ['','e','en','er','es','em'])out.add(c+e);return [...out]}

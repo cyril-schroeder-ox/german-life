@@ -103,6 +103,7 @@ treffen | to meet | 🤝 | Um fünf treffen wir uns am Bahnhof. | We are meeting
 ein·laden | to invite | 💌 | Ich lade dich zu meiner Party ein. | I am inviting you to my party.
 versprechen | to promise | 🤞 | Ich komme ganz bestimmt, das verspreche ich dir. | I will definitely come, I promise you.
 helfen | to help | 🛟 | Der Tisch ist schwer. Kannst du mir helfen? | The table is heavy. Can you help me?
+lügen | to lie, not to tell the truth | 🤥 | Er hat gelogen, das war gar nicht seine Schwester. | He lied, that wasn't his sister at all.
 
 words road | On the road
 die Ampel, Ampeln | traffic light | 🚦 | Die Ampel ist rot, wir müssen halten. | The light is red, we have to stop.

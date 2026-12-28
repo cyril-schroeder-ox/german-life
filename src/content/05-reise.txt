@@ -90,6 +90,8 @@ wandern | to hike | 🥾 | Am Wochenende wandern wir auf einen Berg. | At the we
 der Weg, Wege | path, way | 🛤️ | Dieser Weg führt durch den Wald. | This path leads through the forest.
 das Wetter, - | weather | 🌤️ | Morgen wird das Wetter gut, die Sonne scheint. | The weather will be good tomorrow, the sun will shine.
 das Gewitter, Gewitter | thunderstorm | ⛈️ | Bei einem Gewitter blitzt und donnert es. | In a thunderstorm there is lightning and thunder.
+frieren | to freeze, to be cold | 🥶 | Oben auf dem Berg haben wir gefroren. | Up on the mountain we were freezing.
+verschwinden | to disappear | 💨 | Die Sonne ist hinter den Wolken verschwunden. | The sun has disappeared behind the clouds.
 
 words help | When you need help
 Hilfe | help | 🆘 | Hilfe! Ich kann nicht schwimmen! | Help! I cannot swim!

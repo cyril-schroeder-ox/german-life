@@ -282,6 +282,26 @@ Wann [werden] die Löhne bezahlt? | When are the wages paid? | werden, wird, hab
 Ihr Computer wird gerade [repariert]. | Your computer is being repaired right now. | repariert, reparieren, repariere
 Die Tür wird um zwanzig Uhr [geschlossen]. | The door is closed at eight p.m. | geschlossen, schließen, schließt
 
+muster dativplural | teen | gram | mit den Kindern | with the children | Dative plural: _die_ becomes _den_, and the noun gets an extra -n: _mit den Kindern_. Words whose plural ends in -n or -s stay as they are: _mit den Katzen_, _mit den Autos_.
+Ich spiele gern mit den [Kindern]. | I like playing with the children. | Kindern, Kinder, Kindes
+Am Samstag war ich bei [den] Freunden von Lena. | On Saturday I was at Lena's friends'. | den, die, der
+Wir helfen den [Nachbarn] im Garten. | We help the neighbours in the garden. | Nachbarn, Nachbar, Nachbars
+Sie kommt mit [ihren] Eltern. | She is coming with her parents. | ihren, ihre, ihrer
+Was machst du mit den alten [Büchern]? | What are you doing with the old books? | Büchern, Bücher, Buches
+Ich gebe [den] Hunden Wasser. | I give the dogs water. | den, die, der
+Wir fahren mit den [Autos] nach Köln. | We are driving to Cologne with the cars. | Autos, Auto, Auton
+Seit zwei [Jahren] lerne ich Klavier. | I have been learning the piano for two years. | Jahren, Jahre, Jahr
+
+muster nomendung | job | gram | den Herrn, dem Kollegen | Mr, the colleague | Some masculine nouns take -n or -en everywhere except as the subject: _der Kollege_, but _den Kollegen_, _dem Kollegen_, _des Kollegen_. Among them: _Herr_, _Kunde_, _Nachbar_, _Mensch_, _Student_, _Name_.
+Kennst du den neuen [Kollegen]? | Do you know the new colleague? | Kollegen, Kollege, Kolleges
+Ich habe [Herrn] Becker einen Brief geschrieben. | I wrote Mr Becker a letter. | Herrn, Herr, Herren
+Der Chef spricht mit dem [Kunden]. | The boss is talking to the customer. | Kunden, Kunde, Kundes
+Wir haben einen netten [Nachbarn]. | We have a nice neighbour. | Nachbarn, Nachbar, Nachbars
+Bitte schreiben Sie Ihren [Namen] auf das Papier. | Please write your name on the paper. | Namen, Name, Names
+Das Fahrrad des [Studenten] ist weg. | The student's bicycle is gone. | Studenten, Student, Students
+Ich habe noch nie so einen [Menschen] getroffen. | I have never met a person like that. | Menschen, Mensch, Menschs
+Gib dem [Hasen] eine Karotte! | Give the rabbit a carrot! | Hasen, Hase, Hases
+
 muster genitiv | job | gram | das Büro des Chefs | the boss's office | Whose is it? Masculine and neuter: _des_ and an -s on the noun. Feminine and plural: _der_. When speaking, many say _von_.
 Das ist das Büro [des] Chefs. | That is the boss's office. | des, der, dem
 Die Farbe [der] Wand gefällt mir nicht. | I don't like the colour of the wall. | der, des, die

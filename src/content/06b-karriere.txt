@@ -49,6 +49,8 @@ die Lösung, Lösungen | solution | 💡 | Wir haben ein Problem und suchen eine
 erledigen | to get done | ☑️ | Ich muss heute noch fünf Sachen erledigen. | I still have to get five things done today.
 die Verantwortung, Verantwortungen | responsibility | 🎒 | Ein Chef trägt die Verantwortung für sein Team. | A boss carries the responsibility for his team.
 überzeugen | to convince | 🗣️ | Der Plan ist gut, er hat alle überzeugt. | The plan is good, it convinced everyone.
+vergleichen | to compare | ⚖️ | Wir haben die Preise von drei Firmen verglichen. | We compared the prices of three companies.
+beweisen | to prove | 🔍 | Diese Zahlen beweisen, dass die Idee gut war. | These figures prove that the idea was good.
 
 words plan | Making plans
 vor·schlagen | to suggest | 💬 | Ich schlage vor, dass wir am Dienstag anfangen. | I suggest that we start on Tuesday.

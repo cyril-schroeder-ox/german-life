@@ -69,6 +69,8 @@ erkältet | having a cold | 🤧 | Meine Nase läuft, ich bin erkältet. | My no
 das Rezept, Rezepte | prescription; recipe | 📝 | Mit diesem Rezept gehen Sie in die Apotheke. | Take this prescription to the pharmacy.
 gesund | healthy | 💪 | Ich bin wieder gesund und kann arbeiten. | I am healthy again and can work.
 Gute Besserung | get well soon | 🍵 | Du bist krank? Gute Besserung! | You are ill? Get well soon!
+leiden | to suffer | 😣 | Sie leidet an Rückenschmerzen. | She suffers from back pain.
+messen | to measure | 📏 | Haben Sie schon Fieber gemessen? | Have you already taken your temperature?
 
 words tools | At the DIY store
 der Hammer, Hämmer | hammer | 🔨 | Mit dem Hammer schlage ich den Nagel in die Wand. | I knock the nail into the wall with the hammer.
