@@ -19,6 +19,9 @@ los | off, setting out
 an | on, at
 aus | out, off
 zusammen | together
+heraus | out
+stecken | stuck
+teil | part
 auf | up, open, on
 raus | out
 weg | away

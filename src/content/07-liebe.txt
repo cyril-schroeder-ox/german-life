@@ -11,13 +11,13 @@ meal | das Raclette, Raclettes | melted cheese dish | 🧀
 meal | die Gemüsepfanne, Gemüsepfannen | stir-fried vegetables | 🥘
 meal | die Rouladen, pl | beef rolls | 🥩
 
-place park | der Park | 🌳 | love,looks | past,hoeren,chat love,reply date,conj,gruppe | kosenamen
+place park | der Park | 🌳 | love,looks | past,hoeren,chat love,reply date,conj,gruppe,text | kosenamen
 ask alex | Das Wetter ist schön. Gehen wir im Park spazieren? | The weather is lovely. Shall we go for a walk in the park?
-place cook | der Kochkurs | 👩‍🍳 | cooking | cook salad,cook cookies,shop market | spargel
+place cook | der Kochkurs | 👩‍🍳 | cooking | cook salad,cook cookies,shop market,klemme | spargel
 ask koch | Heute lernen wir, wie man Kartoffelsalat macht! | Today we are learning how to make potato salad!
 place furniture | das Möbelhaus | 🛋️ | furniture | adjectives,prep,wagon zuhause,dat,numbers,flohmarkt | kueche
 ask alex | Wir ziehen zusammen! Wir brauchen ein Sofa. | We are moving in together! We need a sofa.
-place inlaws | die Schwiegereltern | 🏡 | inlaws,adj | because,mein,knigge einladung,reply inlaws,dusie,article | kaffee
+place inlaws | die Schwiegereltern | 🏡 | inlaws,adj | because,mein,knigge einladung,reply inlaws,dusie,article,eigen | kaffee
 ask gisela | Kommt ihr am Sonntag zum Kaffee? Ich habe gebacken. | Are you coming for coffee on Sunday? I have been baking.
 place xmas | der Weihnachtsmarkt | 🎄 | xmas | shop xmas,read xmas,song nacht,imbiss,liebe | weihnachten
 ask alex | Der Weihnachtsmarkt ist offen! Möchtest du einen Glühwein? | The Christmas market is open! Would you like a mulled wine?

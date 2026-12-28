@@ -1,0 +1,295 @@
+# When things go wrong: apologising, complaining, disagreeing, explaining a problem, some of it on the phone.
+# klemme key | stage | picture | who | title | English | talk or phone
+# * the situation | English
+# @ what the other one says | English
+# + the reply that works | English | what the other one answers | English
+# - a reply that does not | English | answer | English | why
+# = something to say in your own words | English | example | English | words that help
+
+klemme spaet | teen | ⏰ | alex | Zu spät | Too late | talk
+* Du wolltest Alex um drei treffen. Jetzt ist es halb vier. | You were to meet Alex at three. Now it is half past three.
+@ Da bist du ja endlich! Ich warte seit einer halben Stunde. | There you are at last! I have been waiting for half an hour.
++ Es tut mir leid, dass du warten musstest. | I am sorry that you had to wait. | Schon gut. Mir war nur kalt. | It's all right. I was just cold.
+- Macht nichts, dass du warten musstest. | It doesn't matter that you had to wait. | Das sollte wohl ich sagen, oder? | I think that is for me to say, isn't it? | _Macht nichts_ is what the other person says when you apologise.
+- Es tut mir weh, dass du warten musstest. | It hurts me that you had to wait. | Tut dir der Fuß weh oder was? | Does your foot hurt, or what? | _Es tut mir leid_ is an apology, _es tut weh_ is about pain.
+@ Warum hast du nicht angerufen? | Why didn't you call?
++ Mein Akku war leer. | My battery was empty. | Ach so. Das kann passieren. | I see. That can happen.
+- Mein Kopf war leer. | My mind was blank. | Das merke ich. | I can tell. | _Der Akku_ is the battery of a phone.
+- Mein Akku war mir egal. | I didn't care about my battery. | Und ich war dir wohl auch egal! | And you didn't care about me either! | _Egal_ means that you do not care.
+@ Und beim nächsten Mal? | And next time?
++ Nächstes Mal gehe ich früher los, versprochen. | Next time I will leave earlier, promise. | Gut. Und heute zahlst du das Eis! | Good. And today you are paying for the ice cream!
+- Nächstes Mal gehe ich vielleicht früher los. | Next time I might leave earlier. | Vielleicht? | Might? | _Vielleicht_ is not a promise.
+- Nächstes Mal gehst du später los. | Next time you leave later. | Wer war denn zu spät, du oder ich? | Who was late, you or me? | That puts the blame on Alex.
+= Du kommst eine Stunde zu spät. Schreib Alex eine Nachricht. | You are going to be an hour late. Write Alex a message. | Hallo Alex, es tut mir wirklich leid. Ich bin in den falschen Bus gestiegen und brauche noch eine Stunde. Geh doch schon mal rein, ich lade dich ein. | Hi Alex, I am really sorry. I got on the wrong bus and need another hour. Go in already, it's on me. | leid, falsch, noch, einladen
+
+klemme zimmer | teen | 🧦 | mama | Das Zimmer | The room | talk
+* Mama steht in deinem Zimmer und sieht den Boden nicht mehr. | Mum is standing in your room and can no longer see the floor.
+@ Du hast gesagt, dass du heute aufräumst! | You said you would tidy up today!
++ Du hast recht, das habe ich vergessen. | You are right, I forgot. | Danke, dass du es wenigstens zugibst. | Thanks for admitting it at least.
+- Du hast Recht darauf, das habe ich vergessen. | You have a right to it, I forgot. | Worauf habe ich ein Recht? | I have a right to what? | _Du hast recht_ means you are right. With _ein Recht auf_ it is about laws.
+- Du hast das bestimmt vergessen. | You must have forgotten it. | Ich? Das ist dein Zimmer! | Me? It is your room! | It has to be _ich_: you were the one who forgot.
+@ Und wann passiert es nun? | And when is it going to happen?
++ Ich mache erst Mathe fertig und räume dann auf. | I will finish maths first and then tidy up. | Einverstanden. Aber vor dem Abendessen! | Agreed. But before dinner!
+- Ich mache erst Mathe fertig und räume nie auf. | I will finish maths first and never tidy up. | Das habe ich mir gedacht. | I thought as much. | _Nie_ will not help you here.
+- Ich mache Mathe fertig, bevor du dann aufräumst. | I will finish maths before you then tidy up. | Träum weiter! | Dream on! | Now Mum is doing the tidying: _du aufräumst_.
+@ Deine Schwester hilft dir bestimmt. | Your sister will surely help you.
++ Lieber nicht, sie wirft immer alles weg. | Better not, she always throws everything away. | Das stimmt allerdings. | That is true, though.
+- Lieber nicht, sie ist total blöd. | Better not, she is totally stupid. | So reden wir hier nicht über andere! | We don't talk about others like that here! | Say what bothers you, not what you think of her.
+- Lieber nicht, sie hebt immer alles auf. | Better not, she always picks everything up. | Das wäre doch genau richtig! | That would be just the thing! | _Aufheben_ is to pick up or keep, _wegwerfen_ is to throw away.
+= Du willst heute nicht im Haushalt helfen. Erkläre höflich, warum, und mach einen Vorschlag. | You don't want to help in the house today. Explain politely why, and make a suggestion. | Mama, ich habe morgen eine Prüfung und muss noch lernen. Kann ich das Geschirr heute stehen lassen? Dafür koche ich am Samstag für alle. | Mum, I have an exam tomorrow and still have to study. Can I leave the dishes today? In return I will cook for everyone on Saturday. | weil, morgen, dafür, Samstag
+
+klemme laut | student | 🎸 | krause | Musik um Mitternacht | Music at midnight | talk
+* Es ist kurz nach zwölf. Frau Krause steht im Bademantel vor der Tür. | It is shortly after twelve. Mrs Krause is standing at the door in her dressing gown.
+@ Wissen Sie eigentlich, wie spät es ist? | Do you actually know what time it is?
++ Entschuldigung, wir machen sofort leiser. | Sorry, we will turn it down immediately. | Das will ich hoffen. | I should hope so.
+- Entschuldigung, es ist zehn nach zwölf. | Excuse me, it is ten past twelve. | Danke, eine Uhr habe ich selbst! | Thank you, I have a clock myself! | That was not a question about the time, but a complaint.
+- Entschuldigung, wir machen sofort lauter. | Sorry, we will turn it up immediately. | Unterstehen Sie sich! | Don't you dare! | _Leiser_ is quieter, _lauter_ is louder.
+@ Ich muss morgen um fünf aufstehen. | I have to get up at five tomorrow.
++ Das wussten wir nicht. Das ist uns wirklich unangenehm. | We didn't know that. We are really embarrassed. | Na ja, Sie sind ja noch jung. | Oh well, you are still young.
+- Das wussten wir nicht. Das ist uns wirklich gleichgültig. | We didn't know that. We really don't care. | Dann rufe ich eben die Polizei. | Then I will just call the police. | _Gleichgültig_ means that you do not care.
+- Das wussten wir. Das ist wirklich früh. | We knew that. That is really early. | Und trotzdem machen Sie so einen Lärm? | And you make such a noise all the same? | Without _nicht_ you are saying that you did it on purpose.
+@ Und wenn Sie wieder feiern? | And when you have a party again?
++ Dann sagen wir Ihnen vorher Bescheid. | Then we will let you know beforehand. | Gut. Dann schlafe ich bei meiner Schwester. | Good. Then I will sleep at my sister's.
+- Dann sagen wir Ihnen nachher Bescheid. | Then we will let you know afterwards. | Danach höre ich es selbst. | By then I will hear it myself. | _Vorher_ is before, _nachher_ is after.
+- Dann sagen Sie uns vorher Bescheid. | Then you let us know beforehand. | Ich feiere doch gar nicht! | But I am not having a party! | It is you who should tell her: _wir sagen Ihnen_.
+= Ihr macht am Samstag eine Feier. Schreib einen Zettel für das Treppenhaus. | You are having a party on Saturday. Write a note for the stairwell. | Liebe Nachbarn, am Samstag feiern wir Geburtstag, und es kann etwas lauter werden. Ab Mitternacht machen wir die Musik leiser. Wenn es Sie stört, klingeln Sie bitte einfach. Es gibt auch Kuchen! | Dear neighbours, on Saturday we are celebrating a birthday and it may get a bit louder. From midnight we will turn the music down. If it bothers you, please just ring. There is cake too! | liebe Nachbarn, feiern, leiser, klingeln
+
+klemme internet | student | 📡 | beraterin | Kein Internet | No internet | phone
+* Das Internet in der WG geht seit gestern nicht. Du rufst beim Kundendienst an. | The internet in the flat has not worked since yesterday. You call customer service.
+@ Kundendienst, guten Tag. Was kann ich für Sie tun? | Customer service, hello. What can I do for you?
++ Unser Internet funktioniert seit gestern nicht mehr. | Our internet has not worked since yesterday. | Oh, das ist ärgerlich. | Oh, that is annoying.
+- Unser Internet funktioniert ab gestern nicht mehr. | Our internet will not work from yesterday on. | Ab gestern? Das verstehe ich nicht ganz. | From yesterday on? I don't quite understand. | From a point in the past until now: _seit_. _Ab_ looks ahead.
+- Unser Internet funktioniert erst seit gestern. | Our internet has only been working since yesterday. | Dann ist doch alles in Ordnung? | Then everything is fine, isn't it? | _Nicht mehr_ was missing: now it sounds as if it works.
+@ Haben Sie das Gerät schon einmal neu gestartet? | Have you tried restarting the device?
++ Ja, das habe ich schon zweimal versucht, leider ohne Erfolg. | Yes, I have already tried that twice, unfortunately without success. | Dann schaue ich einmal nach. | Then I will have a look.
+- Ja, das habe ich schon zweimal versucht, zum Glück ohne Erfolg. | Yes, I have already tried that twice, luckily without success. | Zum Glück? | Luckily? | _Zum Glück_ is for good news, _leider_ for bad.
+- Nein, und das ist auch Ihre Aufgabe! | No, and that is your job anyway! | Vom Telefon aus wird das schwierig. | That will be difficult over the phone. | Rude, and it doesn't solve anything.
+@ Ich könnte Ihnen am Donnerstag einen Techniker schicken. | I could send you a technician on Thursday.
++ Donnerstag passt mir leider nicht. Ginge es auch am Freitag? | Thursday doesn't suit me, unfortunately. Would Friday be possible too? | Ja, Freitag zwischen acht und zwölf. | Yes, Friday between eight and twelve.
+- Donnerstag passt mir leider. Ginge es auch am Freitag? | Thursday suits me, unfortunately. Would Friday be possible too? | Also doch am Donnerstag? | So Thursday after all? | Without _nicht_ you accept the appointment.
+- Donnerstag passt mir nicht. Und Freitag auch nicht. Tschüss. | Thursday doesn't suit me. Nor does Friday. Bye. | Hallo? Sind Sie noch da? | Hello? Are you still there? | Then you will have no internet for a long time. Suggest another day.
+= Der Techniker ist nicht gekommen. Ruf noch einmal an und sag, was du möchtest. | The technician did not come. Call again and say what you want. | Guten Tag, mein Name ist Fischer. Heute sollte zwischen acht und zwölf ein Techniker kommen, aber es war niemand da. Ich habe extra freigenommen. Können Sie mir bitte noch für diese Woche einen neuen Termin geben? | Hello, my name is Fischer. Today a technician was supposed to come between eight and twelve, but nobody was here. I took time off specially. Can you please give me a new appointment this week? | sollte, niemand, Termin, diese Woche
+
+klemme koffer | reise | 🧳 | bodenfrau | Der Koffer ist weg | The suitcase is gone | talk
+* Du stehst am Flughafen in Wien. Alle Koffer sind da, nur deiner nicht. | You are standing at the airport in Vienna. All the suitcases are there, only yours is not.
+@ Grüß Gott. Was ist passiert? | Hello. What has happened?
++ Mein Koffer ist nicht angekommen. | My suitcase has not arrived. | Das haben wir gleich. | We will sort that out.
+- Mein Koffer ist nicht mitgekommen, weil er müde war. | My suitcase did not come along because it was tired. | Sehr lustig. Und jetzt im Ernst? | Very funny. And now seriously? | A joke is nice, but first she needs the facts.
+- Mein Koffer ist gerade angekommen. | My suitcase has just arrived. | Dann wünsche ich einen schönen Tag! | Then I wish you a nice day! | You left out _nicht_.
+@ Wie sieht er denn aus? | What does it look like?
++ Er ist dunkelblau, mittelgroß und hat einen gelben Aufkleber. | It is dark blue, medium-sized and has a yellow sticker. | Der gelbe Aufkleber hilft uns sehr. | The yellow sticker helps us a lot.
+- Er sieht dunkelblau aus der Wäsche und hat Hunger. | It looks dark blue and is hungry. | Reden wir noch vom Koffer? | Are we still talking about the suitcase? | _Dumm aus der Wäsche schauen_ is said of people who look puzzled.
+- Er ist ganz normal, wie alle anderen auch. | It is quite normal, like all the others. | Davon habe ich hier vierhundert. | I have four hundred of those here. | Say the colour, the size and something special.
+@ Der Koffer ist noch in Frankfurt. Er kommt morgen. | The suitcase is still in Frankfurt. It will come tomorrow.
++ Können Sie ihn mir bitte ins Hotel bringen lassen? | Could you please have it brought to my hotel? | Selbstverständlich, das kostet Sie nichts. | Of course, it won't cost you anything.
+- Können Sie mich bitte ins Hotel bringen lassen? | Could you please have me brought to the hotel? | Ein Taxi steht draußen. | There is a taxi outside. | _Ihn_ is the suitcase, _mich_ is you.
+- Lassen Sie ihn doch in Frankfurt! | Just leave it in Frankfurt! | Wie Sie möchten … | As you wish … | You do want your suitcase back.
+= Schreib der Fluggesellschaft: Dein Koffer kam erst nach drei Tagen. | Write to the airline: your suitcase only came after three days. | Sehr geehrte Damen und Herren, mein Koffer ist erst drei Tage nach mir in Wien angekommen. Ich musste mir deshalb Kleidung und eine Zahnbürste kaufen. Die Rechnungen schicke ich Ihnen mit. Bitte überweisen Sie mir die 84 Euro. | Dear Sir or Madam, my suitcase arrived in Vienna three days after me. I therefore had to buy clothes and a toothbrush. I am enclosing the bills. Please transfer the 84 euros to me. | erst, deshalb, Rechnung, überweisen
+
+klemme notruf | reise | 🚨 | leitstelle | Der Notruf | The emergency call | phone
+* Beim Wandern ist eine Frau gestürzt. Du wählst die 112. | A woman has fallen while hiking. You dial 112.
+@ Notruf Feuerwehr und Rettungsdienst. Wo genau ist der Notfall? | Emergency, fire and ambulance service. Where exactly is the emergency?
++ Auf dem Weg vom Parkplatz zur Adlerhütte, etwa einen Kilometer vor der Hütte. | On the path from the car park to the Adler hut, about one kilometre before the hut. | Gut, ich sehe das auf der Karte. | Good, I can see it on the map.
+- Irgendwo in den Bergen, es ist sehr schön hier. | Somewhere in the mountains, it is very beautiful here. | Ich brauche den genauen Ort! | I need the exact place! | The place comes first. Without it nobody can find you.
+- Auf dem Weg vom Parkplatz zur Adlerhütte, etwa einen Kilometer nach dem Essen. | On the path from the car park to the Adler hut, about one kilometre after lunch. | Vor der Hütte oder dahinter? | Before the hut or beyond it? | Say where, not when: _vor der Hütte_.
+@ Was ist passiert? | What has happened?
++ Eine Frau ist gestürzt und kann nicht mehr aufstehen. | A woman has fallen and can no longer get up. | Verstanden. | Understood.
+- Eine Frau ist gestürzt und will nicht mehr aufstehen. | A woman has fallen and doesn't want to get up any more. | Will sie nicht, oder kann sie nicht? | Doesn't she want to, or can't she? | _Kann nicht_ says that she is hurt.
+- Eine Frau hat gestört und kann nicht mehr aufstehen. | A woman has disturbed people and can no longer get up. | Wen hat sie gestört? | Whom did she disturb? | _Stürzen_ is to fall, _stören_ is to disturb.
+@ Ist sie bei Bewusstsein? Spricht sie mit Ihnen? | Is she conscious? Is she talking to you?
++ Ja, sie spricht, aber ihr Bein ist wahrscheinlich gebrochen. | Yes, she is talking, but her leg is probably broken. | Bleiben Sie bei ihr. Wir kommen. | Stay with her. We are coming.
+- Ja, sie spricht, aber ihr Bein ist wahrscheinlich zerbrochen worden. | Yes, she is talking, but her leg was probably smashed. | Von wem? | By whom? | A bone is _gebrochen_. _Zerbrochen_ is for plates and glasses.
+- Ja, sie spricht sogar sehr viel. Tschüss! | Yes, she even talks a lot. Bye! | Halt, legen Sie nicht auf! | Stop, don't hang up! | Never hang up first: they may have more questions.
+= Du siehst einen Unfall mit einem Fahrrad. Was sagst du am Telefon? | You see an accident with a bicycle. What do you say on the phone? | Guten Tag, hier ist ein Unfall passiert, in der Gartenstraße vor der Bäckerei. Ein Mann ist mit dem Fahrrad gegen ein Auto gefahren. Er ist wach, aber er blutet am Kopf. Ich bleibe bei ihm. | Hello, there has been an accident, in Gartenstraße outside the bakery. A man rode his bike into a car. He is awake, but his head is bleeding. I am staying with him. | wo, was, wie viele, ich bleibe
+
+klemme meinung | job | 💬 | wolf | Anderer Meinung | Of a different opinion | talk
+* In der Besprechung will die Chefin alles bis Freitag fertig haben. | In the meeting the boss wants everything finished by Friday.
+@ Bis Freitag schaffen wir das doch locker! | We can easily manage that by Friday!
++ Ich sehe das etwas anders. | I see it a little differently. | Aha. Dann bitte. | I see. Go ahead.
+- Ich sehe etwas anderes. | I see something else. | Wo denn? | Where? | _Das anders sehen_ is to have a different opinion, _etwas anderes sehen_ is to look at another thing.
+- Das ist doch völliger Unsinn. | That is complete nonsense. | Wie bitte? | I beg your pardon? | You may disagree, but not like this.
+@ Was spricht denn dagegen? | What is there against it?
++ Uns fehlen noch die Zahlen aus der Buchhaltung. | We are still missing the figures from accounting. | Stimmt, daran habe ich nicht gedacht. | True, I didn't think of that.
+- Wir fehlen noch den Zahlen aus der Buchhaltung. | The figures from accounting are still missing us. | Die Zahlen vermissen Sie? | The figures miss you? | What is missing is the subject: _die Zahlen fehlen uns_.
+- Uns gefallen die Zahlen aus der Buchhaltung nicht. | We don't like the figures from accounting. | Die habe ich selbst gemacht! | I made those myself! | _Fehlen_ is to be missing, _gefallen_ is to please.
+@ Was schlagen Sie vor? | What do you suggest?
++ Wie wäre es, wenn wir den ersten Teil am Freitag schicken und den Rest am Montag? | What if we send the first part on Friday and the rest on Monday? | Ein guter Vorschlag. So machen wir es. | A good suggestion. Let's do that.
+- Wie wäre es, wenn wir den ersten Teil am Montag vergessen und den Rest am Freitag? | What if we forget the first part on Monday and the rest on Friday? | Sie möchten also gar nichts abgeben? | So you don't want to hand in anything at all? | _Vergessen_ is no suggestion.
+- Wie wäre es, wenn Sie das selbst machen? | How about you do it yourself? | Wie wäre es mit einem Gespräch unter vier Augen? | How about a private talk? | Suggest something that helps both of you.
+= Ein Kollege möchte jede Besprechung um sieben Uhr morgens machen. Sag höflich, dass du dagegen bist. | A colleague wants to hold every meeting at seven in the morning. Say politely that you are against it. | Ich verstehe, dass du früh anfangen möchtest. Ich finde sieben Uhr aber zu früh, weil einige erst die Kinder in die Kita bringen müssen. Wie wäre es mit neun? | I understand that you want to start early. But I think seven is too early because some have to take the children to nursery first. How about nine? | ich verstehe, aber, weil, wie wäre es
+
+klemme heizung | job | 🥶 | schulz | Die Heizung ist kaputt | The heating is broken | phone
+* Es ist Januar, und in deiner Wohnung sind es vierzehn Grad. Du rufst den Hausmeister an. | It is January and it is fourteen degrees in your flat. You call the caretaker.
+@ Schulz, Hausverwaltung. | Schulz, building management.
++ Guten Tag, ich rufe an, weil meine Heizung ausgefallen ist. | Hello, I am calling because my heating has failed. | Seit wann ist das so? | Since when has it been like that?
+- Guten Tag, ich rufe an, weil meine Heizung ausgezogen ist. | Hello, I am calling because my heating has moved out. | Wohin denn? | Where to? | _Ausfallen_ is to stop working, _ausziehen_ is to move out.
+- Guten Tag, ich rufe an, damit meine Heizung ausfällt. | Hello, I am calling so that my heating will fail. | Das möchten Sie doch nicht wirklich! | You don't really want that! | _Weil_ gives the reason, _damit_ the aim.
+@ Heute wird das nichts mehr. Vielleicht nächste Woche. | That won't happen today. Perhaps next week.
++ So lange kann ich nicht warten. In der Wohnung sind es nur vierzehn Grad. | I can't wait that long. It is only fourteen degrees in the flat. | Vierzehn? Das ist wirklich zu kalt. | Fourteen? That really is too cold.
+- So lange kann ich gern warten. In der Wohnung sind es nur vierzehn Grad. | I am happy to wait that long. It is only fourteen degrees in the flat. | Schön, dann bis nächste Woche! | Lovely, see you next week, then! | You may insist: a flat has to be warm in winter.
+- So kurz kann ich nicht warten. In der Wohnung sind es nur vierzehn Grad. | I can't wait that briefly. It is only fourteen degrees in the flat. | Sie möchten also länger warten? | So you want to wait longer? | _Lange_ is a long time, _kurz_ a short one.
+@ Na gut. Ich komme heute Abend vorbei. | All right. I will come round this evening.
++ Vielen Dank. Wann ungefähr kann ich mit Ihnen rechnen? | Thank you very much. When roughly can I expect you? | So gegen sechs. | Around six.
+- Vielen Dank. Was kann ich mit Ihnen ausrechnen? | Thank you very much. What can I calculate with you? | Ich komme wegen der Heizung, nicht wegen Mathe. | I'm coming about the heating, not about maths. | _Mit jemandem rechnen_ is to expect someone, _ausrechnen_ is to calculate.
+- Das wurde auch Zeit! | About time too! | Ich kann auch zu Hause bleiben. | I can also stay at home. | He is just being helpful. Be nice now.
+= In deinem Bad tropft es von der Decke. Schreib dem Vermieter. | Water is dripping from the ceiling in your bathroom. Write to the landlord. | Sehr geehrter Herr Schulz, seit heute Morgen tropft in meinem Bad Wasser von der Decke. Ich habe einen Eimer darunter gestellt und mit den Nachbarn oben gesprochen. Bitte schicken Sie so schnell wie möglich jemanden vorbei. | Dear Mr Schulz, since this morning water has been dripping from the ceiling in my bathroom. I have put a bucket under it and spoken to the neighbours upstairs. Please send someone as soon as possible. | seit, tropfen, Eimer, so schnell wie möglich
+
+klemme fehler | karriere | 📎 | wolf | Ein Fehler von dir | A mistake of yours | talk
+* Du hast einem Kunden den falschen Preis geschickt. Jetzt musst du es der Chefin sagen. | You sent a customer the wrong price. Now you have to tell the boss.
+@ Sie wollten mich sprechen? | You wanted to talk to me?
++ Ja. Mir ist leider ein Fehler passiert. | Yes. Unfortunately I have made a mistake. | Gut, dass Sie gleich kommen. | Good that you come straight away.
+- Ja. Ihnen ist leider ein Fehler passiert. | Yes. Unfortunately you have made a mistake. | Mir? Da bin ich gespannt. | Me? I am curious. | _Mir_ is you, _Ihnen_ is the boss.
+- Ja. Irgendjemand hat einen Fehler gemacht. | Yes. Somebody has made a mistake. | Irgendjemand? Wer denn? | Somebody? Who? | It will come out anyway. Say it was you.
+@ Was genau ist passiert? | What exactly happened?
++ Ich habe die alte Preisliste statt der neuen verschickt. | I sent the old price list instead of the new one. | Oh. Wie viel macht das aus? | Oh. How much difference does it make?
+- Ich habe die neue Preisliste statt der alten verschickt. | I sent the new price list instead of the old one. | Dann ist doch alles richtig? | Then everything is right, isn't it? | _Statt_ goes with what should have happened.
+- Ich habe die alte Preisliste wegen der neuen verschickt. | I sent the old price list because of the new one. | Das verstehe ich nicht. | I don't understand that. | _Statt_ is instead of, _wegen_ is because of.
+@ Und was machen wir jetzt? | And what do we do now?
++ Ich rufe den Kunden gleich an und erkläre es ihm. | I will call the customer right away and explain it to him. | Einverstanden. Und danke für Ihre Ehrlichkeit. | Agreed. And thank you for your honesty.
+- Ich warte, ob der Kunde es überhaupt merkt. | I will wait and see if the customer notices at all. | Das ist nicht unser Stil. | That is not our style. | That makes a small mistake into a big one.
+- Ich rufe den Kunden gleich an und verkläre es ihm. | I will call the customer right away and glorify it to him. | Was wollen Sie ihm verklären? | What do you want to glorify? | _Erklären_ is to explain.
+= Schreib dem Kunden eine kurze Mail und entschuldige dich. | Write the customer a short email and apologise. | Sehr geehrter Herr Lang, gestern habe ich Ihnen leider eine falsche Preisliste geschickt. Ich bitte Sie, diesen Fehler zu entschuldigen. Im Anhang finden Sie die richtigen Preise. Wenn Sie Fragen haben, rufen Sie mich gern an. | Dear Mr Lang, yesterday I unfortunately sent you a wrong price list. I ask you to excuse this mistake. The correct prices are attached. If you have questions, please feel free to call me. | leider, entschuldigen, im Anhang, richtig
+
+klemme absage | karriere | 📅 | emre | Nein sagen | Saying no | talk
+* Emre arbeitet jetzt auch in deiner Firma. Er will dir am Freitagnachmittag noch Arbeit geben. | Emre now works at your company too. He wants to give you more work on Friday afternoon.
+@ Du, könntest du das für mich übernehmen? Es dauert nur drei Stunden. | Hey, could you take this over for me? It only takes three hours.
++ Heute schaffe ich das leider nicht mehr. | I am afraid I can't manage that today. | Schade. Es ist aber wichtig. | Pity. But it is important.
+- Heute schaffe ich das leider noch. | Unfortunately I can still manage that today. | Super, danke dir! | Great, thank you! | _Nicht mehr_ says no. With _noch_ you have just agreed.
+- Heute schafft ihr mich nicht mehr. | You won't beat me today. | Wieso, wir spielen doch gar nicht! | Why, we aren't playing! | _Etwas schaffen_ is to manage something: _ich schaffe das nicht_.
+@ Du hast doch sonst immer Zeit. | But you always have time.
++ Das mag sein, aber heute habe ich etwas vor. | That may be, but today I have plans. | Na gut, das verstehe ich. | All right, I understand.
+- Das mag ich, aber heute habe ich etwas vor. | I like that, but today I have plans. | Was magst du? | What do you like? | _Das mag sein_ means that may be so. _Das mag ich_ means I like it.
+- Das mag sein, aber heute habe ich etwas davor. | That may be, but today I have something in front of it. | Vor was? | In front of what? | _Etwas vorhaben_ is to have plans.
+@ Und was soll ich jetzt machen? | And what am I to do now?
++ Leg es mir hin, dann sehe ich es mir am Montag an. | Put it on my desk, then I will look at it on Monday. | Das hilft mir schon. Danke! | That does help. Thank you!
+- Leg dich hin, dann sehe ich es mir am Montag an. | Lie down, then I will look at it on Monday. | Hinlegen klingt gut … | Lying down sounds good … | _Etwas hinlegen_ is to put something down, _sich hinlegen_ is to lie down.
+- Das ist dein Problem. | That is your problem. | Danke für nichts. | Thanks for nothing. | You can say no and still be friendly.
+= Eine Freundin bittet dich, am Wochenende beim Umzug zu helfen. Du kannst nicht. | A friend asks you to help with moving house at the weekend. You can't. | Ich würde dir wirklich gern helfen, aber am Wochenende bin ich bei meinen Eltern. Soll ich am Montag kommen und die Lampen anschließen? Und mein Auto kannst du gern haben. | I would really love to help you, but I am at my parents' at the weekend. Shall I come on Monday and connect the lamps? And you are welcome to have my car. | würde, gern, aber, stattdessen
+
+klemme streit | liebe | 🍽️ | alex | Das Geschirr | The dishes | talk
+* Der dritte Abend mit schmutzigen Tellern. Ihr seid beide müde. | The third evening with dirty plates. You are both tired.
+@ Immer muss ich hier abwaschen! | I always have to do the washing-up here!
++ Ich verstehe, dass dich das ärgert. | I understand that it annoys you. | Danke. Ich bin nur so müde. | Thank you. I am just so tired.
+- Ich verstehe, dass du dich ärgerst, wie immer. | I understand that you are annoyed, as always. | Wie immer? Was soll das heißen? | As always? What is that supposed to mean? | _Immer_ and _nie_ make every quarrel bigger.
+- Ich verstehe, dass mich das ärgert. | I understand that it annoys me. | Dich? Ich wasche doch ab! | You? I am the one washing up! | _Dich_ is the other person, _mich_ is yourself.
+@ Gestern hast du auch nichts gemacht. | You didn't do anything yesterday either.
++ Das stimmt. Dafür habe ich gekocht, aber das reicht wohl nicht. | That's true. I did cook in return, but I suppose that isn't enough. | Doch, das Essen war toll. | It is, the food was great.
+- Das stimmt nicht. Du siehst nur nie, was ich mache. | That's not true. You just never see what I do. | Dann mach doch einfach weiter so! | Then just carry on like that! | Say first what is true, then the rest.
+- Das stimmt. Dafür habe ich gekocht, und das reicht ja wohl. | That's true. I cooked in return, and that is quite enough. | So geht das nicht weiter. | It can't go on like this. | _Ja wohl_ sounds as if the matter were settled.
+@ Und wie machen wir es ab jetzt? | And how shall we do it from now on?
++ Lass uns abwechseln: Wer kocht, muss nicht abwaschen. | Let's take turns: whoever cooks does not have to wash up. | Das klingt fair. Komm her! | That sounds fair. Come here!
+- Lass uns abwarten: Wer kocht, muss nicht abwaschen. | Let's wait and see: whoever cooks does not have to wash up. | Worauf willst du warten? | What do you want to wait for? | _Sich abwechseln_ is to take turns, _abwarten_ is to wait and see.
+- Lass uns abwechseln: Wer kocht, muss auch abwaschen. | Let's take turns: whoever cooks has to wash up too. | Dann koche ich nie wieder! | Then I will never cook again! | Then the other one would have nothing to do.
+= Ihr habt euch gestritten. Schreib deinem Partner oder deiner Partnerin eine Nachricht. | You have had a quarrel. Write your partner a message. | Es tut mir leid, dass ich heute Morgen so laut geworden bin. Ich war müde und habe es an dir ausgelassen. Du hast recht, wir müssen das anders machen. Heute koche ich, und dann reden wir in Ruhe, ja? | I am sorry I got so loud this morning. I was tired and took it out on you. You are right, we have to do it differently. Today I will cook and then we will talk calmly, all right? | es tut mir leid, weil, recht haben, reden
+
+klemme essen | liebe | 🍲 | kellner | Die Suppe ist kalt | The soup is cold | talk
+* Euer Hochzeitstag im Restaurant. Die Suppe ist kalt, und du hast etwas anderes bestellt. | Your anniversary at a restaurant. The soup is cold, and you ordered something else.
+@ Ist alles in Ordnung bei Ihnen? | Is everything all right?
++ Entschuldigen Sie, die Suppe ist leider kalt. | Excuse me, I'm afraid the soup is cold. | Oh, das tut mir leid. Ich bringe sie zurück. | Oh, I am sorry. I will take it back.
+- Entschuldigen Sie, mir ist leider kalt. | Excuse me, I'm afraid I am cold. | Soll ich das Fenster schließen? | Shall I close the window? | _Mir ist kalt_ is about you, _die Suppe ist kalt_ is about the soup.
+- Entschuldigen Sie, dass die Suppe kalt ist. | I apologise that the soup is cold. | Aber das ist doch unsere Schuld! | But that is our fault! | Now you are apologising for the soup yourself.
+@ Und stimmt sonst alles? | And is everything else right?
++ Eigentlich hatte ich den Fisch bestellt, nicht das Schnitzel. | Actually I had ordered the fish, not the schnitzel. | Da habe ich etwas verwechselt. | I mixed something up there.
+- Eigentlich hatte ich das Schnitzel bestellt, nicht den Fisch. | Actually I had ordered the schnitzel, not the fish. | Aber das ist doch ein Schnitzel! | But that is a schnitzel! | The other way round: you want the fish.
+- Eigentlich hatte ich den Fisch bestellt, nicht den Tisch. | Actually I had ordered the fish, not the table. | Der Tisch gehört zum Haus. | The table belongs to the house. | Say what is wrong on your plate: _das Schnitzel_.
+@ Den Nachtisch bekommen Sie heute von uns. | Dessert is on us today.
++ Das ist sehr nett von Ihnen, danke. | That is very kind of you, thank you. | Dann wünsche ich noch einen schönen Abend! | Then I wish you a lovely evening!
+- Das ist auch das Mindeste. | That is the least you can do. | Ja … natürlich. | Yes … of course. | He has already apologised. Now you can be generous.
+- Das ist sehr nett von mir, danke. | That is very kind of me, thank you. | Von Ihnen? | Of you? | _Von Ihnen_, because he is being kind.
+= Schreib eine ehrliche Bewertung über das Restaurant. | Write an honest review of the restaurant. | Am Anfang war unsere Suppe kalt, und ich habe das falsche Essen bekommen. Der Kellner war aber sehr freundlich und hat sich sofort darum gekümmert. Der Fisch war dann ausgezeichnet. Wir kommen gern wieder. | At first our soup was cold and I got the wrong food. But the waiter was very friendly and took care of it at once. The fish was then excellent. We will gladly come back. | am Anfang, aber, sofort, ausgezeichnet
+
+klemme fieber | eltern | 🤒 | leitung | Fieber am Sonntag | A fever on Sunday | phone
+* Es ist Sonntag, und dein Kind hat hohes Fieber. Du rufst den ärztlichen Notdienst an, die 116117. | It is Sunday and your child has a high fever. You call the doctors' out-of-hours service, 116117.
+@ Ärztlicher Bereitschaftsdienst. Worum geht es? | Out-of-hours medical service. What is it about?
++ Meine Tochter hat seit gestern Abend hohes Fieber. | My daughter has had a high fever since yesterday evening. | Wie alt ist sie denn? | How old is she?
+- Meine Tochter hatte gestern Abend hohes Fieber. | My daughter had a high fever yesterday evening. | Und heute geht es ihr besser? | And today she is better? | If it is still going on, the present is needed: _hat seit gestern_.
+- Meine Tochter hat ab gestern Abend hohes Fieber. | My daughter will have a high fever from yesterday evening. | Meinen Sie seit gestern? | Do you mean since yesterday? | _Seit_ comes from the past up to now.
+@ Vier Jahre, gut. Wie hoch ist das Fieber? | Four years old, good. How high is the fever?
++ Neununddreißig Komma acht, und sie trinkt kaum etwas. | Thirty-nine point eight, and she is hardly drinking anything. | Das sollte sich jemand ansehen. | Somebody should take a look at that.
+- Neununddreißig Komma acht, und sie trinkt fast alles. | Thirty-nine point eight, and she drinks almost everything. | Trinken ist gut. | Drinking is good. | _Kaum_ is hardly, _fast alles_ is almost everything.
+- Ziemlich hoch, würde ich sagen. | Quite high, I would say. | Haben Sie gemessen? | Have you measured it? | Give the number: it decides what happens next.
+@ Kommen Sie in die Praxis am Krankenhaus. Schaffen Sie das? | Come to the practice at the hospital. Can you manage that?
++ Ja, wir fahren sofort los. Was sollen wir mitbringen? | Yes, we will leave immediately. What should we bring? | Die Karte der Krankenkasse und etwas zu trinken. | The health insurance card and something to drink.
+- Ja, wir fahren sofort los. Was sollen wir Ihnen schenken? | Yes, we will leave immediately. What should we give you as a present? | Schenken? Nichts, danke. | A present? Nothing, thank you. | _Mitbringen_ is to bring along, _schenken_ is to give as a present.
+- Ja, wir kommen dann nächste Woche. | Yes, we will come next week then. | So lange sollten Sie nicht warten! | You shouldn't wait that long! | With almost forty degrees you go today.
+= Dein Kind ist krank. Schreib der Kita eine kurze Nachricht. | Your child is ill. Write the nursery a short message. | Guten Morgen Frau Neumann, Emma hat Fieber und bleibt heute zu Hause. Die Ärztin sagt, dass es nichts Schlimmes ist. Wenn es ihr besser geht, kommt sie am Donnerstag wieder. | Good morning Ms Neumann, Emma has a fever and is staying at home today. The doctor says it is nothing serious. If she is better, she will come back on Thursday. | Fieber, bleiben, dass, wieder
+
+klemme fenster | eltern | ⚽ | nachbar | Ein Ball im Fenster | A ball through the window | talk
+* Dein Sohn hat beim Fußballspielen das Fenster von Herrn Kaya kaputt gemacht. | Your son has broken Mr Kaya's window while playing football.
+@ Sehen Sie sich das an! Überall Glas! | Look at that! Glass everywhere!
++ Das tut uns furchtbar leid. Ist jemand verletzt? | We are terribly sorry. Is anybody hurt? | Nein, zum Glück nicht. | No, luckily not.
+- Das tut uns furchtbar leid. Ist der Ball verletzt? | We are terribly sorry. Is the ball hurt? | Dem Ball geht es prima! | The ball is just fine! | People first: _jemand_.
+- Kinder sind eben Kinder. Ist jemand verletzt? | Children will be children. Is anybody hurt? | Und Fenster sind eben Fenster! | And windows will be windows! | That sounds as if you did not care. Apologise first.
+@ Wer bezahlt mir das jetzt? | Who is going to pay for that now?
++ Dafür kommt unsere Versicherung auf. | Our insurance covers that. | Gut, das beruhigt mich. | Good, that puts my mind at rest.
+- Darauf kommt unsere Versicherung nicht. | Our insurance won't think of that. | Worauf kommt sie nicht? | What won't it think of? | _Für etwas aufkommen_ is to pay for it, _auf etwas kommen_ is to think of it.
+- Dafür kommt Ihre Versicherung auf. | Your insurance covers that. | Meine? Hat mein Hund Fußball gespielt? | Mine? Was my dog playing football? | Your child did it, so it is _unsere_.
+@ Und der Junge? Will der gar nichts sagen? | And the boy? Doesn't he want to say anything?
++ Doch. Er möchte sich selbst bei Ihnen entschuldigen. | He does. He would like to apologise to you himself. | Na, komm her. Spielst du im Verein? | Well, come here. Do you play for a club?
+- Ja. Er möchte sich selbst bei Ihnen entschuldigen. | Yes. He would like to apologise to you himself. | Ja, er will nichts sagen? | Yes, he doesn't want to say anything? | After a question with _nichts_ or _nicht_ you answer _doch_.
+- Doch. Er möchte, dass Sie sich bei ihm entschuldigen. | He does. He would like you to apologise to him. | Ich? Das wird ja immer besser! | Me? This is getting better and better! | Watch who apologises to whom.
+= Schreib der Versicherung, was passiert ist. | Write to the insurance company what happened. | Sehr geehrte Damen und Herren, am 4. Mai hat mein Sohn Leo beim Fußballspielen ein Fenster unseres Nachbarn beschädigt. Niemand wurde verletzt. Die Rechnung des Glasers über 230 Euro und zwei Fotos schicke ich Ihnen mit. | Dear Sir or Madam, on 4 May my son Leo damaged a window of our neighbour's while playing football. Nobody was hurt. I am enclosing the glazier's bill for 230 euros and two photos. | wann, wer, beschädigt, Rechnung
+
+klemme vertrag | rente | 📞 | anrufer | Ein Vertrag am Telefon | A contract on the phone | phone
+* Ein Unbekannter ruft an und will dir etwas verkaufen. | A stranger calls and wants to sell you something.
+@ Herzlichen Glückwunsch! Sie haben eine Reise gewonnen! | Congratulations! You have won a trip!
++ Ich habe an keinem Gewinnspiel teilgenommen. | I have not taken part in any prize draw. | Doch, doch, Sie haben es nur vergessen. | Yes, yes, you have, you have just forgotten.
+- Ich habe an jedem Gewinnspiel teilgenommen. | I have taken part in every prize draw. | Wunderbar! Dann passt das ja. | Wonderful! That fits, then. | He just wants to hear a yes. You never entered.
+- Ich habe an kein Gewinnspiel gedacht. | I wasn't thinking of any prize draw. | Dann denken Sie jetzt daran! | Then think of it now! | _Teilnehmen an_ is to take part in, _denken an_ to think of.
+@ Ich brauche nur noch Ihre Bankverbindung. | I just need your bank details.
++ Die gebe ich am Telefon grundsätzlich nicht heraus. | As a rule I don't give those out on the phone. | Aber sonst verlieren Sie den Preis! | But otherwise you will lose the prize!
+- Die gebe ich am Telefon normalerweise schon heraus. | I normally do give those out on the phone. | Ich schreibe mit! | I'm writing it down! | Never. Real companies don't ask for this on the phone.
+- Die habe ich am Telefon leider nicht dabei. | I'm afraid I don't have those with me on the phone. | Ich warte gern, holen Sie sie! | I am happy to wait, go and get them! | That sounds as if you would tell him later.
+@ Sagen Sie einfach Ja, und alles ist erledigt. | Just say yes and everything is done.
++ Nein. Bitte rufen Sie mich nicht mehr an. | No. Please don't call me again. | Tuuut … | Beep …
+- Ja. Bitte rufen Sie mich nicht mehr an. | Yes. Please don't call me again. | Vielen Dank für Ihr Ja! | Thank you for your yes! | On such calls you do not even say _ja_.
+- Nein. Bitte rufen Sie mich morgen wieder an. | No. Please call me again tomorrow. | Sehr gern! | With pleasure! | Then you will have him on the line every day.
+= Jemand hat dir einen Vertrag geschickt, den du nicht wolltest. Schreib einen Widerruf. | Someone has sent you a contract you did not want. Write to cancel it. | Sehr geehrte Damen und Herren, am 2. März habe ich von Ihnen einen Vertrag bekommen, den ich nie unterschrieben habe. Ich widerrufe ihn hiermit und bitte um eine schriftliche Bestätigung. Rufen Sie mich bitte nicht mehr an. | Dear Sir or Madam, on 2 March I received a contract from you that I never signed. I hereby cancel it and ask for written confirmation. Please do not call me again. | nie, unterschreiben, hiermit, Bestätigung
+
+klemme verein | rente | 🌻 | heinz | Streit im Schrebergarten | A quarrel at the allotments | talk
+* Der Vorstand vom Gartenverein steht vor deiner Hecke. Mit einem Maßband. | The chairman of the garden club is standing at your hedge. With a tape measure.
+@ Ihre Hecke ist acht Zentimeter zu hoch! | Your hedge is eight centimetres too high!
++ Das kann gut sein, der Regen war dieses Jahr sehr fleißig. | That may well be, the rain has been very busy this year. | Regeln sind trotzdem Regeln. | Rules are rules all the same.
+- Das kann gut sein, der Regen war dieses Jahr sehr faul. | That may well be, the rain has been very lazy this year. | Dann wäre sie ja kleiner! | Then it would be smaller! | _Fleißig_ is hard-working, _faul_ is lazy.
+- Haben Sie denn nichts Besseres zu tun? | Don't you have anything better to do? | Doch. Einen Brief an Sie schreiben! | I do. Writing you a letter! | You will meet him every weekend. Stay friendly.
+@ Bis Sonntag muss das in Ordnung gebracht werden. | It has to be put right by Sunday.
++ Vor dem Herbst darf man wegen der Vögel nur wenig schneiden. | Before autumn you may only cut a little, because of the birds. | Ach ja, die Vögel. Das stimmt. | Oh yes, the birds. That's true.
+- Vor dem Herbst darf man trotz der Vögel nur wenig schneiden. | Before autumn you may only cut a little, despite the birds. | Trotz? Wieso trotz? | Despite? Why despite? | The birds are the reason: _wegen_.
+- Vor dem Herbst darf man wegen der Vögel alles schneiden. | Before autumn you may cut everything because of the birds. | Dann fangen Sie doch gleich an! | Then start right away! | Only the new shoots may be cut from March to September, so that nests stay safe.
+@ Acht Zentimeter sind aber acht Zentimeter. | But eight centimetres are eight centimetres.
++ Einverstanden, ich kürze sie ein bisschen. Möchten Sie ein Stück Kuchen? | Agreed, I will trim it a little. Would you like a piece of cake? | Kuchen? Nun ja, wenn Sie mich so fragen … | Cake? Well, if you put it like that …
+- Einverstanden, ich kürze Sie ein bisschen. Möchten Sie ein Stück Kuchen? | Agreed, I will shorten you a little. Would you like a piece of cake? | Mich lassen Sie bitte, wie ich bin! | Please leave me as I am! | One big letter: _sie_ is the hedge, _Sie_ is the chairman.
+- Dann messen Sie eben noch einmal nach. | Then measure it again. | Das mache ich. Mit Zeugen! | I will. With witnesses! | That only makes the quarrel longer.
+= Der Nachbar grillt jeden Tag, und der Rauch zieht in deine Wohnung. Was sagst du ihm? | The neighbour barbecues every day and the smoke drifts into your flat. What do you say to them? | Herr Kaya, ich gönne Ihnen Ihre Würstchen wirklich. Aber der Rauch zieht direkt in mein Schlafzimmer. Könnten Sie den Grill vielleicht ans andere Ende stellen? Dann komme ich auch gern einmal vorbei. | Mr Kaya, I really don't begrudge you your sausages. But the smoke drifts right into my bedroom. Could you perhaps put the barbecue at the other end? Then I would love to come over some time too. | Rauch, direkt, könnten Sie, vielleicht
+
+klemme arzt | gross | 👂 | praxis | Bitte noch einmal | Once more, please | phone
+* Die Praxis ruft an. Die Verbindung ist schlecht, und alles geht sehr schnell. | The practice is calling. The line is bad and everything goes very fast.
+@ Praxis Doktor Wolf. Ihr Termin am Dienstag muss leider verschoben werden. | Doctor Wolf's practice. Your appointment on Tuesday has to be moved, I'm afraid.
++ Entschuldigung, ich habe Sie schlecht verstanden. Könnten Sie das bitte wiederholen? | Sorry, I could hardly understand you. Could you please repeat that? | Natürlich. Ihr Termin wird verschoben. | Of course. Your appointment is being moved.
+- Entschuldigung, ich habe Sie falsch verstanden. Könnten Sie das bitte zurückholen? | Sorry, I misunderstood you. Could you please fetch it back? | Was soll ich zurückholen? | What should I fetch back? | _Wiederholen_ is to repeat, _zurückholen_ is to fetch back.
+- Ja, ja, alles klar. | Yes, yes, all clear. | Wirklich? Dann bis dann. | Really? See you then. | If you didn't understand, ask. Otherwise you will be standing at a closed door.
+@ Geht es bei Ihnen am Donnerstag um Viertel nach neun? | Would Thursday at quarter past nine suit you?
++ Also Donnerstag, um neun Uhr fünfzehn. Ich schreibe es mir auf. | So Thursday, at nine fifteen. I'll write it down. | Genau so. | Exactly.
+- Also Donnerstag, um acht Uhr fünfundvierzig. Ich schreibe es mir auf. | So Thursday, at eight forty-five. I'll write it down. | Nein, Viertel nach neun! | No, quarter past nine! | _Viertel nach neun_ is 9:15, _Viertel vor neun_ is 8:45.
+- Also Dienstag, um neun Uhr fünfzehn. Ich schreibe es mir auf. | So Tuesday, at nine fifteen. I'll write it down. | Nein, am Dienstag geht es gerade nicht! | No, Tuesday is just what isn't possible! | Repeat the day and the time, then such mistakes come out.
+@ Und bitte kommen Sie nüchtern. | And please come without having eaten.
++ Heißt das, dass ich vorher nichts essen darf? | Does that mean I may not eat anything beforehand? | Richtig, nur Wasser. | Right, only water.
+- Ich trinke doch schon seit Jahren keinen Alkohol! | But I haven't drunk alcohol for years! | Nein, nein! Ohne Frühstück, meine ich. | No, no! Without breakfast, I mean. | _Nüchtern_ is sober, but at the doctor's it means with an empty stomach.
+- Heißt das, dass ich vorher viel essen soll? | Does that mean I should eat a lot beforehand? | Nein, gerade nicht! | No, just the opposite! | _Nüchtern_ means with an empty stomach.
+= Du kannst einen Termin nicht einhalten. Sprich der Praxis auf den Anrufbeantworter. | You can't keep an appointment. Leave the practice a message on the answering machine. | Guten Tag, hier ist Fischer. Ich habe morgen um neun einen Termin, aber ich muss ihn leider absagen, weil ich erkältet bin. Könnten Sie mich bitte zurückrufen? Meine Nummer haben Sie. Vielen Dank! | Hello, this is Fischer. I have an appointment tomorrow at nine, but unfortunately I have to cancel it because I have a cold. Could you please call me back? You have my number. Thank you very much! | Termin, absagen, weil, zurückrufen
+
+klemme enkel | gross | 🚪 | paul | Der Enkel will nicht mehr | The grandchild has had enough | talk
+* Dein Enkel Paul sitzt auf der Treppe. Er hat sich mit seinem Vater gestritten. | Your grandson Paul is sitting on the stairs. He has had a quarrel with his father.
+@ Papa versteht mich einfach nicht! | Dad just doesn't understand me!
++ Das klingt, als wärst du ziemlich enttäuscht. | It sounds as if you were quite disappointed. | Ja. Er hört nie zu. | Yes. He never listens.
+- Das klingt, als wärst du ziemlich enttäuschend. | It sounds as if you were quite disappointing. | Danke, Oma. Du auch noch. | Thanks, Gran. Now you as well. | _Enttäuscht_ is how you feel, _enttäuschend_ is what you are for others.
+- Ach was, stell dich nicht so an. | Oh come on, don't make such a fuss. | Dann sage ich eben gar nichts mehr. | Then I won't say anything any more. | First he wants to be heard, not judged.
+@ Er sagt, ich soll nicht Musiker werden, sondern etwas Richtiges. | He says I shouldn't become a musician, but something proper.
++ Weißt du, dass er selbst in einer Band gespielt hat? | Do you know that he played in a band himself? | Papa? In einer Band? | Dad? In a band?
+- Weißt du, ob er selbst in einer Band gespielt hat? | Do you know whether he played in a band himself? | Woher soll ich das wissen? | How should I know that? | With _dass_ you tell him something, with _ob_ you are asking.
+- Weißt du, dass er selbst in einem Band geschrieben hat? | Do you know that he wrote in a volume himself? | Hä? Ein Buch? | Huh? A book? | _Die Band_ makes music, _der Band_ is a book.
+@ Und was soll ich jetzt machen? | And what should I do now?
++ An deiner Stelle würde ich ihn nach seiner Gitarre fragen. | If I were you I would ask him about his guitar. | Das mache ich. Danke, Oma! | I will. Thanks, Gran!
+- An deiner Stelle würde ich ihm seine Gitarre wegnehmen. | If I were you I would take his guitar away. | Das macht es bestimmt nicht besser. | That certainly won't make it better. | Try something that brings the two together.
+- An seiner Stelle würde ich dich nach deiner Gitarre fragen. | If I were him I would ask you about your guitar. | Und was mache ich? | And what do I do? | _An deiner Stelle_ is if I were you.
+= Jemand in deiner Familie hat Streit. Welchen Rat gibst du? | Someone in your family has had a quarrel. What advice do you give? | An deiner Stelle würde ich ein paar Tage warten und dann anrufen. Man sagt im Streit Dinge, die man nicht so meint. Vielleicht wartet der andere auch nur darauf, dass du den ersten Schritt machst. | If I were you I would wait a few days and then call. In a quarrel you say things you don't mean that way. Perhaps the other one is only waiting for you to take the first step. | an deiner Stelle, würde, vielleicht, Schritt

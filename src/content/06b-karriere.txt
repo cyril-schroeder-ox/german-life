@@ -11,11 +11,11 @@ meal | die Nudelsuppe, Nudelsuppen | noodle soup | 🍜
 meal | der Linseneintopf, Linseneintöpfe | lentil stew | 🥘
 meal | die Tiefkühlpizza, Tiefkühlpizzas | frozen pizza | 🍕
 
-place firma | die Firma | 🏙️ | interview | cv,reply interview,order career,dictation | lebenslauf
+place firma | die Firma | 🏙️ | interview | cv,reply interview,order career,dictation,text | lebenslauf
 ask bankerin | Heute haben Sie das Vorstellungsgespräch bei der neuen Firma! | Today you have the job interview at the new company!
-place open | das Großraumbüro | 🖥️ | project,plan | polite,chat team,sep,taxi,wagon firma,gruppe | mail
+place open | das Großraumbüro | 🖥️ | project,plan | polite,chat team,sep,taxi,wagon firma,gruppe,klemme | mail
 ask becker | Der Kunde wartet auf eine Antwort. Könnten Sie bitte gleich ins Büro kommen? | The client is waiting for an answer. Could you please come to the office right away?
-place coffee | die Kaffeeküche | ☕ | gossip | reply coffee,hoeren,knigge arbeit,dusie,domino faelle,umgang | duzen
+place coffee | die Kaffeeküche | ☕ | gossip | reply coffee,hoeren,knigge arbeit,dusie,domino faelle,umgang,eigen | duzen
 ask emre | Kommst du kurz mit in die Kaffeeküche? Es gibt Neuigkeiten! | Are you coming to the coffee kitchen for a minute? There is news!
 place tax | das Finanzamt | 🧾 | tax | signs tax,read tax,numbers,handy | steuer
 ask beamter | Wo bleibt Ihre Steuererklärung? Die Frist endet am 31. Juli! | Where is your tax return? The deadline is 31 July!
