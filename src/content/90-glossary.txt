@@ -1918,3 +1918,4 @@ die Grube, Gruben | pit, hollow
 hüpfen | to hop
 der Klee, - | clover
 der Schoß, Schöße | lap
+der Klotz, Klötze | block
