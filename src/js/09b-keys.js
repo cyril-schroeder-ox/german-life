@@ -7,7 +7,7 @@ const onStreet=()=>!paused&&!$('pop').classList.contains('on')&&!/^(INPUT|TEXTAR
 /* The direction on the ground, of length one or less. */
 function heading(){if(paused||$('pop').classList.contains('on')){held.clear();if(pull){pull=null;letGo=true;knob()}return null}
  if(held.size){let a=0,b=0;for(const k of held){a+=KEYDIR[k][0];b+=KEYDIR[k][1]}const x=a+b,y=b-a,d=Math.hypot(x,y);return d?[x/d,y/d,1]:null}
- if(!pull)return null;const [x,y]=unIso(...pull),d=Math.hypot(x,y);return d?[x/d,y/d,Math.min(1,Math.hypot(...pull))]:null}
+ if(!pull)return null;const [x,y]=unIso(...pull),d=Math.hypot(x,y);return d?[x/d,y/d,Math.min(1,.4+.6*Math.hypot(...pull))]:null}
 /* What is in reach: [distance, x, y, height of the mark, what it does]. */
 function inReach(){const L=MAP.signs.map(q=>[Math.hypot(q[0]-G.x,q[1]-G.y),q[0],q[1],74,()=>sign(q)]);
  if(MAP==HOME)for(const o of things()){const n=o.near||[o.x,o.y+.6];L.push([Math.min(Math.hypot(o.x-G.x,o.y-G.y),Math.hypot(n[0]-G.x,n[1]-G.y)),o.x,o.y,(o.z||0)+o.r*.7+12,()=>touch(o)])}else for(const k in MAP.door){const d=MAP.door[k];L.push([Math.hypot(d[0]-G.x,d[1]-G.y),d[0],d[1],70,()=>enter(k)])}
@@ -28,8 +28,9 @@ addEventListener('keyup',e=>held.delete(e.code));addEventListener('blur',()=>{he
 const TOUCH=matchMedia('(pointer:coarse)');
 function knob(){$('stick').firstChild.style.transform=pull?`translate(${pull[0]*18}px,${pull[1]*18}px)`:''}
 function stickOn(){const s=TOUCH.matches?G.stick||'r':'';$('stick').hidden=!s||s=='0';document.body.classList.toggle('stickr',s=='r')}
-{const S=$('stick');let id=null;const at=e=>{const b=S.getBoundingClientRect(),x=(e.clientX-b.left-b.width/2)/30,y=(e.clientY-b.top-b.height/2)/30,d=Math.hypot(x,y),k=d>1?1/d:1;if(!letGo){pull=d<.18?null:[x*k,y*k];knob()}};
- S.addEventListener('pointerdown',e=>{if(id!=null)return;id=e.pointerId;S.setPointerCapture(id);letGo=false;byKeys=false;at(e)});S.addEventListener('pointermove',e=>{if(e.pointerId==id)at(e)});
- const up=e=>{if(e.pointerId==id){id=null;pull=null;letGo=false;knob()}};S.addEventListener('pointerup',up);S.addEventListener('pointercancel',up);S.addEventListener('contextmenu',e=>e.preventDefault())}
+/* The knob stays under the finger up to its edge, and there the walk is at full speed. Only the latest place of the finger counts, and the newest finger. */
+{const S=$('stick');let id=null,mx=0,my=0;const at=e=>{const x=(e.clientX-mx)/18,y=(e.clientY-my)/18,d=Math.hypot(x,y),k=d>1?1/d:1;if(!letGo){pull=d<.2?null:[x*k,y*k];knob()}};
+ S.addEventListener('pointerdown',e=>{id=e.pointerId;const b=S.getBoundingClientRect();mx=b.left+b.width/2;my=b.top+b.height/2;letGo=false;byKeys=false;at(e);try{S.setPointerCapture(id)}catch(e){}});S.addEventListener('pointermove',e=>{if(e.pointerId==id)at(e)});
+ const up=e=>{if(e.pointerId==id){id=null;pull=null;letGo=false;knob()}};for(const k of ['pointerup','pointercancel','lostpointercapture'])S.addEventListener(k,up);S.addEventListener('contextmenu',e=>e.preventDefault())}
 TOUCH.addEventListener('change',stickOn);
 const STICKS=[['r','right'],['l','left'],['0','off']],stickText=()=>`${t('Joystick')}: ${t(STICKS.find(x=>x[0]==(G.stick||'r'))[1])}`,nextStick=()=>{G.stick=STICKS[(STICKS.findIndex(x=>x[0]==(G.stick||'r'))+1)%3][0];stickOn();save()};

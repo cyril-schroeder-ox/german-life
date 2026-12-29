@@ -42,17 +42,23 @@ function step(dt){ph+=dt;moving=false;petStep(dt);
  if(!walkOn(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
   }
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
- const L=!moving&&!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
-let sky0='',shade0='';
-function draw(){const dpr=Math.min(devicePixelRatio||1,3),w=Math.round(VW*dpr),H=Math.round(VH*dpr);for(const c of [cv,fx])if(c.width!=w||c.height!=H){c.width=w;c.height=H}
- const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx!='rain'?'#8cc8cf':'#9fb3b6',X=VW/2-cam.x*cam.z,Y=VH/2-cam.y*cam.z,world=c=>c.setTransform(dpr*cam.z,0,0,dpr*cam.z,X*dpr,Y*dpr);if(sky!=sky0)document.body.style.background=sky0=sky;
- $('ground').style.transform=`translate(${X-OX*cam.z}px,${Y-OY*cam.z}px) scale(${cam.z})`;cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,w,H);world(cx);
- const Z=MAP.props.map(p=>[p[0]+p[1],p[2]]);const rain=G.wx=='rain';for(const n of MAP.npc)if(h>6&&h<23)Z.push([n.x+n.y,c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
- Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain})]);Z.push(...petSprite());if(MAP.sprites)Z.push(...MAP.sprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
+ const L=!moving&&!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const e=Math.pow(.002,dt);q[1]=inView(q[1]);cam.x=follow(cam.x,q[0],cam.qx,e,dt);cam.y=follow(cam.y,q[1],cam.qy,e,dt);cam.qx=q[0];cam.qy=q[1]}else cam.qx=cam.qy=NaN}
+/* The view follows someone who walks at an even speed by the same distance however long the frames are; otherwise the street would tremble when they differ. */
+const follow=(c,q,was,e,dt)=>{const d=q-was,v=dt>0&&Math.abs(d)<60?d/dt/6.2146:0;return q-v+(c-(v?was:q)+v)*e};
+let sky0='',shade0='',zoomed=0,zAt=0;
+function draw(){const dpr=DPR()*fine,w=Math.round(VW*dpr),H=Math.round(VH*dpr);for(const c of [cv,fx])if(c.width!=w||c.height!=H){c.width=w;c.height=H}
+ const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx!='rain'?'#8cc8cf':'#9fb3b6',s=dpr*cam.z,now=performance.now(),/* whole pixels, for the ground and all on it alike */ox=Math.round((VW/2-(cam.x+OX)*cam.z)*dpr),oy=Math.round((VH/2-(cam.y+OY)*cam.z)*dpr),where=`translate(${ox/dpr}px,${oy/dpr}px) scale(${cam.z})`,world=c=>c.setTransform(s,0,0,s,ox+OX*s,oy+OY*s);if(s!=zoomed){zoomed=s;zAt=now;STILL.clear()}stillN=now-zAt<250&&now>999?1:0;if(sky!=sky0)document.body.style.background=sky0=sky;
+ $('ground').style.transform=where;cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,w,H);world(cx);
+ const near=p=>{const q=iso(p[0],p[1]);return Math.abs(q[0]-cam.x)<VW/2/cam.z+300&&q[1]>cam.y-VH/2/cam.z-100&&q[1]<cam.y+VH/2/cam.z+350},Z=MAP.props.filter(near).map(p=>[p[0]+p[1],p[2],p]);const rain=G.wx=='rain';for(const n of MAP.npc)if(h>6&&h<23)Z.push([n.x+n.y,c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
+ Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain})]);Z.push(...petSprite());if(MAP.sprites)Z.push(...MAP.sprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[2]?still(cx,z[1],z[2][0],z[2][1],s,ox,oy):z[1](cx);
  const [a,k]=shade(),m=a>.01?`rgb(${k.split(',').map(v=>255-(255-v)*a|0)})`:'',dark=m&&(h<6.5||h>18);if(m!=shade0){$('shade').hidden=!m;$('shade').style.background=shade0=m}
- const front=!!(dark||rain||byKeys||MAP.over&&(MAP==HOME||!moving));if(fx.hidden==front)fx.hidden=!front;if(!front)return;fc.setTransform(1,0,0,1,0,0);fc.clearRect(0,0,w,H);world(fc);if(dark)lights(fc,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1));if(MAP.over)MAP.over(fc);keyMark(fc);
+ lampsOn(dark?clamp(h<6.5?6.5-h:(h-18)/1.5,0,1):0,where);const front=!!(rain||byKeys||MAP.over&&(MAP==HOME||!moving));if(fx.hidden==front)fx.hidden=!front;if(!front)return;fc.setTransform(1,0,0,1,0,0);fc.clearRect(0,0,w,H);world(fc);if(MAP.over)MAP.over(fc);keyMark(fc);
  if(rain){fc.setTransform(dpr,0,0,dpr,0,0);fc.strokeStyle='rgba(220,235,245,.4)';fc.lineWidth=1.2;fc.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;fc.moveTo(x,y);fc.lineTo(x-3,y+13)}fc.stroke()}}
-function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!$('scene').classList.contains('full')){step(dt);draw()}requestAnimationFrame(loop)}
+/* Slow frames are walked in several short steps, so that people keep their speed on a slow phone; after a real stop the rest is let go.
+   When walking stays below about 45 frames a second, the street is drawn with fewer pixels, a step at a time; the next time the page opens it tries one step more again. Where fewer pixels do not help (a phone that saves power), the last step is taken back and that is that. */
+const FINE='leben1fine';let fine=1,slowT=0,slowN=0,slow0=0;try{fine=clamp((+localStorage.getItem(FINE)||1)/.8,.5,1)}catch(e){}
+function easier(raw){if(!moving||raw>.25){slowT=slowN=0;return}slowT+=raw;if(++slowN<45)return;const f=slowT/slowN;slowT=slowN=0;let q=fine;if(slow0>0&&f>slow0*.93){q/=.8;slow0=-1}else if(slow0>=0&&f>.0222&&DPR()*q*.8>1.4){slow0=f;q*=.8}else if(slow0>0)slow0=0;if(q!=fine){fine=q;try{localStorage.setItem(FINE,q)}catch(e){}}}
+function loop(t){const raw=(t-last)/1000||0,full=()=>$('scene').classList.contains('full');last=t;if(!full()){let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!full());easier(raw);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
 /* A phone may drop the memory of canvases while another app is in front: paint the ground and the picture of the scene anew on the way back. */
