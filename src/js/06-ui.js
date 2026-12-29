@@ -26,7 +26,7 @@ for(const id in FITS)new MutationObserver(FITS[id]).observe($(id),{childList:tru
 /* ---------- status bar, sheets, scenes ---------- */
 function toast(s){const e=document.createElement('div');e.className='toast';e.innerHTML=s;$('toasts').append(e);setTimeout(()=>e.remove(),3600)}
 let hudKey='';
-function hud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.de+(r.bad>1),G.mute].join();if(k==hudKey)return;hudKey=k;
+function hud(){const p=prog(),r=G.req,k=[G.stage,p.n,p.part,G.food|0,G.energy|0,G.mood|0,r&&r.de+(r.bad>1),G.mute].join();if(k==hudKey)return;hudKey=k;
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${qde(stage().de)}<i role="img" aria-label="${t('%1 of %2 words',p.n,p.all)}"><u style="width:${p.part*100}%"></u></i></div>`;
  $('needs').innerHTML=[['food',G.food,t('Food')],['bolt',G.energy,t('Energy')],['heart',G.mood,t('Mood')]].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0}/100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
  $('task').hidden=!r;if(r)$('task').innerHTML=`${WHO[r.who]?`<small>${esc(WHO[r.who])}</small>`:''}${r.ear&&!G.mute&&!(r.bad>1)?`<div class="hears"><button class="ic" data-say="${esc(r.de)}" aria-label="${t('Listen')}">${I.spk}</button><div class="sbar"><button class="en" data-en="${esc(r.de)}">DE</button><button class="en" data-en="${esc(t(r.en))}">EN</button></div></div>`:`<div>${de(r.de)}</div>${enBtn(r.en,r.de)}`}`}
@@ -50,9 +50,12 @@ function talk(who,s,en){const n=WHO[who];return `<div class="say">${n?`<small>${
 /* rows: [html, value, 'tile' or nothing]. Resolves with the value. */
 let lastRows=[],testing=false;   // the level check asks for words on purpose that may be new
 /* Answers hold only words that were seen before: new ones are shown first, with what they mean. */
-const meet=L=>{for(const k of L){if(!LEARN.has(k))G.seen[k]=1;met(k)}return L.length?tell(`<h2 class="mid">${t('New words')}</h2>${wordList(L)}`,t('Next')):Promise.resolve()};
+const meet=L=>{for(const k of L){G.seen[k]=2;met(k)}return L.length?tell(`<h2 class="mid">${t('New words')}</h2>${wordList(L)}`,t('Next')):Promise.resolve()};
+/* What is about to be asked, shown first if it never was. */
+async function zeig(...L){const N=testing?[]:[...new Set(L)].filter(k=>DICT[k]&&!taught(k)&&mean(k)!=k);for(let i=0;i<N.length;i+=8)await meet(N.slice(i,i+8))}
+const zeigText=s=>zeig(...parseDe(s).map(x=>x.w).filter(Boolean));
 function ask(top,rows,o={}){const {bar='',cls='',tail='',leave=true}=o,fresh=testing||o.met?[]:unseenIn(rows);if(fresh.length){const en=enOpen;return meet(fresh).then(()=>{enOpen=en;return ask(top,rows,{...o,met:1})})}
- lastRows=rows;VOICE.after=0;if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=o.end?1e5:0;hud();
+ lastRows=rows;VOICE.after=0;VOICE.asked=performance.now();if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=o.end?1e5:0;hud();
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a?.[k])return;askRes=null;closeWord();a[k](v)}
@@ -60,7 +63,11 @@ $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(a
 $('leave').addEventListener('click',()=>answer('leave'));
 /* After a right answer its line is heard, and the scene goes on when it has been said. G.stay: '' a moment more, 'kurz' none, 'tap' until a tap. With the sound off it stays for a moment if something new
    can be read, otherwise it goes on at once. A tap anywhere but on a word, EN or a speaker goes on, as do space, enter and the right arrow. */
-const after=s=>{VOICE.after=1;if(s)window.HEARD?.(s);if(!PACE||G.mute||!s)return;VOICE.soon=1;setTimeout(()=>{if(!VOICE.soon)return;VOICE.soon=0;speak(s)},150)};
+/* The right answer after a question (G.sa): said if it was not heard since the question came or in the last half minute, always, or never. After a wrong answer it is said in any case (wrongSay). */
+const plainSaid=s=>' '+s.replace(/^[♀♂]/,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()+' ';
+const heardIt=s=>{const k=plainSaid(s),from=Math.min(VOICE.asked||0,performance.now()-3e4);for(const [h,at] of VOICE.log)if(at>=from&&h.includes(k))return true;return false};
+const after=(s,force)=>{VOICE.after=1;VOICE.held=null;if(!s)return;if(!force&&(G.sa=='nie'||!G.sa&&heardIt(s))){VOICE.held=s;return}window.HEARD?.(s);if(!PACE||G.mute)return;VOICE.soon=1;setTimeout(()=>{if(!VOICE.soon)return;VOICE.soon=0;speak(s)},150)};
+const wrongSay=()=>{if(VOICE.held)after(VOICE.held,true)};
 const stay=(least=0)=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{const tap=G.stay=='tap';let left=Math.max(least,G.stay=='kurz'?350:800)*PACE,more=0;if(tap)$('body').insertAdjacentHTML('beforeend',`<button class="btn main wide stay" data-next>${t('Next')}</button>`);const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),
  id=setInterval(()=>{if(tap||$('pop').classList.contains('on'))return;if((VOICE.soon||VOICE.on)&&VOICE.after&&more++<300){left=Math.max(left,250*PACE);return}if((left-=50)<=0)go()},50);
  askRes={rows:[],pick:go,next:go,write:go,hold:()=>{VOICE.after=1;more=0;left=Math.max(left,1500*PACE)},tap:performance.now()+250,leave:()=>end(rej)(LEFT)}});

@@ -43,7 +43,7 @@ const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.b
  sprites:()=>[...OBJ.filter(o=>o.w!='Fenster'&&o.w!='Tür').map(o=>[o.x+o.y+(o.dz||0),o.draw,[o.x,o.y]]),...folk().map((f,i)=>[f.x+f.y,c=>person(c,f.x,f.y,lookOf(f.L),{dir:(i+G.d)%2?1:-1})])],
  tap(p){let b=null,d=1;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
   if(b){const [x,y]=b.near||[b.x,b.y+.6];walkNear(x,y,()=>touch(b));return}const [x,y]=unIso(...p);cam.free=0;arrive=null;path=route(clamp(x,0,14),clamp(y,0,12))},
- over(c){const r=G.req;if(r?.kind=='go'&&!paused){const o=things().find(o=>o.w==r.w);if(leads())spurZu(c,...(o.near||[o.x,o.y+.6]),[o.x,o.y]);const q=iso(o.x,o.y,o.z);arrowAt(c,q[0],q[1]-o.r*.7-10)}const o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=r.w.length*10+24;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,r.w,q[0],y-11,18,'#1d1d1b')}
+ over(c){const r=G.req;if(leads()){const o=things().find(o=>o.w==r.w);if(o)spurZu(c,...(o.near||[o.x,o.y+.6]),[o.x,o.y])}if(r?.kind=='go'&&!paused){const o=things().find(o=>o.w==r.w);const q=iso(o.x,o.y,o.z);arrowAt(c,q[0],q[1]-o.r*.7-10)}const o=r&&(r.kind=='show'||r.bad>1||r.kind!='go'&&leads())&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=r.w.length*10+24;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,r.w,q[0],y-11,18,'#1d1d1b')}
   if(yay>0){yay-=.016;const q=iso(G.x,G.y,58);c.globalAlpha=clamp(yay,0,1);c.font='24px sans-serif';c.textAlign='center';c.fillText('❤️',q[0]+8,q[1]-(1.2-yay)*22);c.globalAlpha=1}}};
 
 /* What someone in the family says next. */
@@ -66,7 +66,7 @@ function touch(o){const r=G.req;/* whoever calls can be tapped as well */if(r?.k
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;const go=o.go=='blocks'?'work':o.go;
  sheet(card(o.w)+(go&&DUTY[go]?`<button class="btn main wide" id="ogo">${plain(DUTY[go][3])}</button>`:''),'one');if($('ogo'))$('ogo').onclick=()=>{closeSheet();babyGo(go)}}
-const babyGo=k=>(found(k),{meal,bath,toys:zooBox,sky:window1,dress:dressing,book:storybook,work:async()=>{if(await recallScene())done('work');else planSoon()},sleep:()=>scene(async()=>{art('night');await sleep()}),party:birthday,...BABY2})[k]();
+const babyGo=k=>({meal,bath,toys:zooBox,sky:window1,dress:dressing,book:storybook,work:async()=>{if(await recallScene())done('work');else planSoon()},sleep:()=>scene(async()=>{art('night');await sleep()}),party:birthday,...BABY2})[k]();
 /* A round of the baby stage: what is left early is asked for again. */
 const play1=async(k,fn)=>{if(await scene(fn)){(G.bg??={})[k]=(G.bg[k]||0)+1;done(k)}else planSoon()};
 
