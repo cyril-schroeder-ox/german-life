@@ -137,7 +137,7 @@ die Immobilie, Immobilien | property
 die Kaution, Kautionen | deposit
 das Kleingedruckte | small print
 die Monatsmiete, Monatsmieten | a month's rent
-die Nebenkosten | additional costs, utilities
+die Nebenkosten, pl | additional costs, utilities
 Novak | a name
 Emmas | Emma's
 das Rohr, Rohre | pipe

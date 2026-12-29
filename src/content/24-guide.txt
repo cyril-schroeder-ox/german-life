@@ -72,7 +72,7 @@ _wir_, _sie_, _Sie_ | _sind_ | _haben_
 _ihr_ | _seid_ | _habt_
 
 guide order | Heute gehe ich | Word order | 🧩
-In a statement the verb always comes second. Something else than the person can come first, and then the person moves behind the verb:
+In a statement the verb always comes second. Something other than the person can come first, and then the person moves behind the verb:
 _Ich_ | _gehe_ | _heute ins Kino._
 _Heute_ | _gehe_ | _ich ins Kino._
 A yes or no question starts with the verb: _Gehst du heute ins Kino?_
@@ -163,7 +163,7 @@ ei | as in “eye” | _das Ei_
 ie | as in “see” | _spielen_
 eu and äu | as in “boy” | _neun_, _die Häuser_
 ch | a soft hiss after e, i, ä, ö, ü; at the back of the throat after a, o, u | _ich_, _das Buch_
-Words are stressed on the first syllable, almost always.
+Most words are stressed on the first syllable, but not those that begin with be-, ge-, er-, ver- or zer-.
 
 guide adjectives | der alte Mann, ein alter Mann | Adjective endings | 🎨
 After _ist_ an adjective has no ending: _Der Mann ist alt._ In front of a noun it has one. Someone has to show the gender: the article, or else the adjective.
@@ -269,7 +269,7 @@ _alt_ | old | tall: _groß_
 _die Miete_ | rent | pension: _die Rente_
 _das Gymnasium_ | school | gym: _das Fitnessstudio_
 _die Firma_ | company | signature: _die Unterschrift_
-_das Regal_ | shelves | present: _das Geschenk_
+_spenden_ | to donate | to spend: _ausgeben_
 _die Karte_ | card, map | letter: _der Brief_
 
 guide akzent | Woher kommst du? | Where are you from? | 🗺️

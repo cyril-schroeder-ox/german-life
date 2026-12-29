@@ -975,7 +975,7 @@ der Schein, Scheine | certificate; banknote
 das Tennis, - | tennis
 die Suche, Suchen | search
 der Sauger, Sauger | thing that sucks
-das Band, Bänder | band, ribbon
+das Band, Bänder | ribbon, tape; conveyor belt
 der Dampf, - | steam
 das Treppenhaus, Treppenhäuser | stairwell
 die Hausordnung, Hausordnungen | house rules
@@ -1056,7 +1056,7 @@ der Valentinstag, Valentinstage | Valentine's Day
 der Muttertag, Muttertage | Mother's Day
 Pfingsten | Pentecost
 geschmückt | decorated
-der Pfingstochse, Pfingstochsen | Pentecost ox
+der Pfingstochse, Pfingstochsen, -n | Pentecost ox
 die Wiesn, - | Oktoberfest (in Munich)
 o'zapft | tapped (Bavarian)
 is | is (dialect)
@@ -1306,7 +1306,7 @@ ungefähr | about, roughly
 bergauf | uphill
 vorne | in front, at the front
 hoffen | to hope
-die Rückenschmerzen, - | backache
+die Rückenschmerzen, pl | backache
 Mexiko | Mexico
 verreisen | to go away on a trip
 dabei | with one, there
@@ -1903,3 +1903,6 @@ der Kuckuck, Kuckucke | cuckoo; peekaboo!
 das Schmalz, - | lard
 der Safran, - | saffron
 gehl | yellow (old word for gelb)
+die Orgel, Orgeln | organ (in a church)
+die Königin, Königinnen | queen
+spenden | to donate | spendet, spendete, gespendet

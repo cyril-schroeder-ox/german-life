@@ -3,7 +3,7 @@ hello | Du gehst jetzt aufs Gymnasium. Freunde sind wichtig, aber die Noten auch
 home mama | Na, wie war dein Tag? | So, how was your day?
 eat papa | Das Essen steht auf dem Tisch. Kommst du? | The food is on the table. Are you coming?
 sleep mama | Leg jetzt das Handy weg und geh schlafen! | Put your phone away now and go to sleep!
-work papa | Lern noch ein bisschen Vokabeln, bitte. | Please study some vocabulary.
+work papa | Lern noch ein paar Vokabeln, bitte. | Please study some vocabulary.
 few papa | Du hast schon alles gelernt. Mach mal Pause! | You have learned everything already. Take a break!
 recall | Vokabeln lernen | study vocabulary
 meal | die Pizza, Pizzen | pizza | 🍕

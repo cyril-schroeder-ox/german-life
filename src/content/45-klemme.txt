@@ -26,7 +26,7 @@ klemme zimmer | teen | 🧦 | mama | Das Zimmer | The room | talk
 * Mama steht in deinem Zimmer und sieht den Boden nicht mehr. | Mum is standing in your room and can no longer see the floor.
 @ Du hast gesagt, dass du heute aufräumst! | You said you would tidy up today!
 + Du hast recht, das habe ich vergessen. | You are right, I forgot. | Danke, dass du es wenigstens zugibst. | Thanks for admitting it at least.
-- Du hast Recht darauf, das habe ich vergessen. | You have a right to it, I forgot. | Worauf habe ich ein Recht? | I have a right to what? | _Du hast recht_ means you are right. With _ein Recht auf_ it is about laws.
+- Du hast ein Recht darauf, das habe ich vergessen. | You have a right to it, I forgot. | Worauf habe ich ein Recht? | I have a right to what? | _Du hast recht_ means you are right. With _ein Recht auf_ it is about laws.
 - Du hast das bestimmt vergessen. | You must have forgotten it. | Ich? Das ist dein Zimmer! | Me? It is your room! | It has to be _ich_: you were the one who forgot.
 @ Und wann passiert es nun? | And when is it going to happen?
 + Ich mache erst Mathe fertig und räume dann auf. | I will finish maths first and then tidy up. | Einverstanden. Aber vor dem Abendessen! | Agreed. But before dinner!

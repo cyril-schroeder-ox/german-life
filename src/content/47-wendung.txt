@@ -5,7 +5,7 @@
 # A question never offers two of the same group.
 
 wendung kind
-Noch [einmal], bitte! | Could you say that again, please? | einmal, eins, mal | Du hast das Wort nicht gehört. | You didn't hear the word. | Works everywhere, with children and with strangers. Tap it when you listen, and you hear it again. | h
+Noch [einmal], bitte! | Could you say that again, please? | einmal, eins, kein | Du hast das Wort nicht gehört. | You didn't hear the word. | Works everywhere, with children and with strangers. Tap it when you listen, and you hear it again. | h
 Etwas [langsamer], bitte! | A little more slowly, please! | langsamer, langsam, lange | Die Frau spricht sehr schnell. | The woman speaks very fast. | Nobody minds. Tap it when you listen, and it is said more slowly. | h
 Das habe ich nicht [verstanden]. | I didn't understand that. | verstanden, verstehen, versteht | Du hast alles gehört, aber was heißt das? | You heard everything, but what does it mean? | Better than nodding. Among friends _Hä?_ is enough, but it is not polite. | h
 Was [bedeutet] das? | What does that mean? | bedeutet, sagt, macht | Du siehst ein neues Wort. | You see a new word. | You can also ask _Was heißt das?_ | h
@@ -13,18 +13,18 @@ Wie [sagt] man das auf Deutsch? | How do you say that in German? | sagt, spricht
 Wie [schreibt] man das? | How do you spell that? | schreibt, malt, sagt | Du möchtest den Namen in dein Heft schreiben. | You want to write the name in your exercise book. | Germans then say the letters one by one. | h
 Ich [weiß] es nicht. | I don't know. | weiß, kenne, kann | Die Lehrerin fragt etwas Schweres. | The teacher asks something difficult. | _wissen_ is for facts, _kennen_ for people and places. | h
 Alles [klar]! | All right! | klar, hell, sauber | Papa sagt: Wir essen um sechs. | Dad says: We eat at six. | It says that you understood and agree. As a question it asks whether everything is fine. | g
-Keine [Ahnung]! | No idea! | Ahnung, Idee, Frage | Wo ist der Ball? Du weißt es nicht. | Where is the ball? You don't know. | Among friends and in the family. | h
+Keine [Ahnung]! | No idea! | Ahnung, Antwort, Frage | Wo ist der Ball? Du weißt es nicht. | Where is the ball? You don't know. | Among friends and in the family. | h
 [Schade]! | What a pity! | Schade, Schön, Schnell | Dein Freund kann heute nicht spielen. | Your friend can't play today. | One word is enough. _Wie schade!_ is a little stronger. | n
 [Pass] auf! | Watch out! | Pass, Mach, Hör | Ein Auto kommt, und Emma sieht es nicht. | A car is coming and Emma doesn't see it. | From _aufpassen_. To several children you say _Passt auf!_ | n
 Das macht [nichts]. | It doesn't matter. | nichts, nicht, kein | Emma hat Wasser auf dein Heft geschüttet. Es tut ihr leid. | Emma spilt water on your exercise book. She is sorry. | The kind answer when somebody says sorry. | g
 Kein [Problem]! | No problem! | Problem, Fehler, Ende | Jonas fragt, ob du ihm helfen kannst. | Jonas asks if you can help him. | Said when somebody asks for something or thanks you. | g
 Ich bin gleich [wieder] da. | I'll be right back. | wieder, noch, schon | Du musst kurz ins Bad. | You have to go to the bathroom for a moment. | _gleich_ is in a moment. | i
-Das ist nicht [fair]! | That's not fair! | fair, schön, leicht | Dein Bruder bekommt zwei Stück Kuchen, du nur eins. | Your brother gets two pieces of cake, you only one. | The English word, used by every German child. | n
+Das ist nicht [fair]! | That's not fair! | fair, spät, leicht | Dein Bruder bekommt zwei Stück Kuchen, du nur eins. | Your brother gets two pieces of cake, you only one. | The English word, used by every German child. | n
 Du bist [dran]! | It's your turn! | dran, da, drin | Ihr spielt, und jetzt ist Lena an der Reihe. | You are playing and now it is Lena's turn. | Short for _an der Reihe_. _Ich bin dran!_ is my turn. | j
 
 wendung teen
 Können Sie das bitte [wiederholen]? | Could you repeat that, please? | wiederholen, zurückholen, abholen | Der Lehrer hat eine Zahl gesagt, und es war laut. | The teacher said a number and it was noisy. | The polite form of _Noch einmal, bitte!_ | h
-Das war zu [schnell] für mich. | That was too fast for me. | schnell, schwer, früh | Jemand hat dir in drei Sekunden den Weg erklärt. | Somebody explained the way to you in three seconds. | Then add: _Etwas langsamer, bitte!_ | h
+Das war zu [schnell] für mich. | That was too fast for me. | schnell, langsam, früh | Jemand hat dir in drei Sekunden den Weg erklärt. | Somebody explained the way to you in three seconds. | Then add: _Etwas langsamer, bitte!_ | h
 Können Sie das bitte [aufschreiben]? | Could you write that down, please? | aufschreiben, unterschreiben, aufräumen | Du hörst eine lange Adresse. | You hear a long address. | _aufschreiben_ is to write down, _unterschreiben_ to sign. | h
 Können Sie das bitte [buchstabieren]? | Could you spell that, please? | buchstabieren, bezahlen, benutzen | Der Name am Telefon ist sehr lang. | The name on the phone is very long. | _der Buchstabe_ is a letter of the alphabet. | h
 Sprechen Sie [Englisch]? | Do you speak English? | Englisch, Musik, Berlin | Es geht auf Deutsch gar nicht mehr weiter. | You can't get any further in German. | The last way out. Try the other phrases first! | h
@@ -52,9 +52,9 @@ Wer nicht fragt, bleibt [dumm]. | If you don't ask, you won't learn. | dumm, klu
 Morgen, morgen, nur nicht [heute], sagen alle faulen Leute. | Tomorrow, says every lazy person. | heute, gestern, später | Paul will seit einer Woche sein Zimmer putzen. | Paul has wanted to clean his room for a week. | A rhyme for people who put things off. | w
 
 wendung reise
-Wir sind spät [dran]. | We're running late. | dran, da, dabei | Der Zug fährt in zehn Minuten, und ihr seid noch zu Hause. | The train leaves in ten minutes and you are still at home. | Also _früh dran_, when you are early. | n
+Wir sind spät [dran]. | We're running late. | dran, drin, dabei | Der Zug fährt in zehn Minuten, und ihr seid noch zu Hause. | The train leaves in ten minutes and you are still at home. | Also _früh dran_, when you are early. | n
 Ich habe mich [verlaufen]. | I'm lost. | verlaufen, gelaufen, verloren | Du findest das Hotel nicht mehr. | You can't find the hotel any more. | On foot. In the car it is _Ich habe mich verfahren._ | i
-Gute [Reise]! | Have a good trip! | Reise, Fahrt, Weg | Deine Freundin fliegt morgen nach Wien. | Your friend is flying to Vienna tomorrow. | By car you can also say _Gute Fahrt!_ | g
+Gute [Reise]! | Have a good trip! | Reise, Nacht, Weg | Deine Freundin fliegt morgen nach Wien. | Your friend is flying to Vienna tomorrow. | By car you can also say _Gute Fahrt!_ | g
 Ich verstehe kein [Wort]. | I don't understand a single word. | Wort, Buch, Bild | In den Bergen spricht jemand Dialekt. | Up in the mountains somebody speaks dialect. | Stronger than _Das habe ich nicht verstanden._ | h
 Das ist nur ein [Katzensprung]. | It's only a stone's throw. | Katzensprung, Kindergarten, Spaziergang | Vom Hotel bis zum Strand sind es zwei Minuten. | It is two minutes from the hotel to the beach. | Literally: a cat's jump. | j
 Mir läuft das Wasser im [Mund] zusammen. | It makes my mouth water. | Mund, Auge, Kopf | Vor dir steht ein Teller Käsespätzle. | There is a plate of cheese spaetzle in front of you. | Literally: the water runs together in my mouth. | j
@@ -108,7 +108,7 @@ Wie die Zeit [vergeht]! | How time flies! | vergeht, geht, vergisst | Emma kommt
 Der [Apfel] fällt nicht weit vom Stamm. | Like father, like son. | Apfel, Baum, Vogel | Emma ist genauso stur wie Papa. | Emma is just as stubborn as Dad. | Literally: the apple doesn't fall far from the trunk. | w
 Da müssen wir [durch]. | We just have to get through it. | durch, weg, vorbei | Alle sind krank, und der Kühlschrank ist leer. | Everybody is ill and the fridge is empty. | When complaining doesn't help. | g
 Das kannst du [vergessen]! | Forget it! | vergessen, vergleichen, verlieren | Emma möchte vor dem Essen ein Eis. | Emma wants an ice cream before dinner. | A clear no. | n
-Gut [gemacht]! | Well done! | gemacht, getan, gekonnt | Emma hat zum ersten Mal allein die Schuhe angezogen. | Emma put on her shoes by herself for the first time. | For small and big people. | j
+Gut [gemacht]! | Well done! | gemacht, gesagt, gegangen | Emma hat zum ersten Mal allein die Schuhe angezogen. | Emma put on her shoes by herself for the first time. | For small and big people. | j
 Was Hänschen nicht lernt, lernt [Hans] nimmermehr. | What you don't learn young, you never learn. | Hans, Hänsel, Hase | Opa sagt, dass Kinder früh lesen sollen. | Grandpa says that children should read early. | _Hänschen_ is little Hans. You are proving it wrong right now. | w
 
 wendung rente
