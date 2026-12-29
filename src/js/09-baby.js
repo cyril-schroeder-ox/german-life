@@ -23,6 +23,7 @@ const OBJ=[
  {w:'Katze',x:8.6,y:10.8,z:12,r:22,draw(c){const p=iso(8.6,10.8),t=Math.sin(ph*2)*3;c.fillStyle='rgba(0,0,0,.18)';c.beginPath();c.ellipse(p[0],p[1],13,5,0,0,7);c.fill();c.strokeStyle='#e0953a';c.lineWidth=4;c.lineCap='round';c.beginPath();c.moveTo(p[0]-9,p[1]-5);c.quadraticCurveTo(p[0]-20,p[1]-8,p[0]-17+t,p[1]-20);c.stroke();c.fillStyle='#f0a848';c.beginPath();c.ellipse(p[0]-1,p[1]-8,11,8,0,0,7);c.arc(p[0]+7,p[1]-17,8,0,7);c.fill();c.beginPath();c.moveTo(p[0],p[1]-21);c.lineTo(p[0]+1,p[1]-29);c.lineTo(p[0]+6,p[1]-24);c.moveTo(p[0]+8,p[1]-24);c.lineTo(p[0]+14,p[1]-29);c.lineTo(p[0]+14,p[1]-20);c.fill();c.fillStyle='#2a1d18';c.fillRect(p[0]+4,p[1]-19,2,3);c.fillRect(p[0]+10,p[1]-19,2,3)}}];
 /* The family moves about the home from day to day. */
 const SPOT=[[2.2,2],[5.9,8.6],[8.9,8.2],[9.4,3.5]],FOLK=[['Mama','mama'],['Papa','papa'],['Opa','opa'],['Oma','oma']];
+OBJ.find(o=>o.w=='Katze').draw.live=1;   // its tail moves
 const folk=()=>FOLK.map(([w,L],i)=>{const [x,y]=SPOT[(i+G.d)%4];return {w,L,x,y,z:30,r:26,near:[x+.7,y+.5]}});
 const things=()=>[...OBJ,...folk()];
 const SOLID=[[0,0,4.9,1.4],[2.2,2.5,4.6,4.3],[4.8,3.1,5.8,4.1],[8,.3,11,2],[12,0,13.2,1.7],[0,6.5,1.1,8.7],[0,11,1.2,12],[10.2,5.9,13.1,8.6],[12.2,9.6,13.4,11.6],[4.7,9.3,6.3,10.6],[6.9,5.9,7.4,8.3],[6.9,10.4,7.4,12],[6.9,0,7.4,2.6],[6.9,4.6,7.4,6],[0,5.4,2.6,6],[4.8,5.4,9.2,6],[11,5.4,14,6],[5.9,6,6.7,6.8],[7.5,6.1,8.9,7.3]];
@@ -39,7 +40,7 @@ function homeGround(c){const wood=(x0,y0,x1,y1,k,l)=>{tile(c,x0,y0,x1,y1,k);c.st
 const WALL=[];for(const [x0,y0,x1,y1] of [[7,0,7.2,2.5],[7,4.7,7.2,5.8],[7,6,7.2,8.2],[7,10.5,7.2,12],[0,5.6,2.5,5.8],[4.9,5.6,9.1,5.8],[11.1,5.6,14,5.8]]){const h=x1-x0>y1-y0,n=Math.ceil((h?x1-x0:y1-y0)/.6);for(let i=0;i<n;i++){const a=h?[x0+(x1-x0)*i/n,y0,x0+(x1-x0)*(i+1)/n,y1]:[x0,y0+(y1-y0)*i/n,x1,y0+(y1-y0)*(i+1)/n];WALL.push([(a[0]+a[2])/2,(a[1]+a[3])/2,c=>box(c,...a,0,20,'#fffaf0','#e8d9b8','#d3c19a')])}}
 let yay=0;   // seconds left of a small cheer over the head
 const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);return o&&[o.x,o.y]},ground:homeGround,props:WALL,door:{},hit:[],signs:[],npc:[],cars:[],free:(x,y)=>x>.4&&y>.7&&x<13.6&&y<11.7&&!SOLID.some(([a,b,c,d])=>x>a&&x<c&&y>b&&y<d),
- sprites:()=>[...OBJ.filter(o=>o.w!='Fenster'&&o.w!='Tür').map(o=>[o.x+o.y+(o.dz||0),o.draw]),...folk().map((f,i)=>[f.x+f.y,c=>person(c,f.x,f.y,lookOf(f.L),{dir:(i+G.d)%2?1:-1})])],
+ sprites:()=>[...OBJ.filter(o=>o.w!='Fenster'&&o.w!='Tür').map(o=>[o.x+o.y+(o.dz||0),o.draw,[o.x,o.y]]),...folk().map((f,i)=>[f.x+f.y,c=>person(c,f.x,f.y,lookOf(f.L),{dir:(i+G.d)%2?1:-1})])],
  tap(p){let b=null,d=1;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
   if(b){const [x,y]=b.near||[b.x,b.y+.6];walkNear(x,y,()=>touch(b));return}const [x,y]=unIso(...p);cam.free=0;arrive=null;path=route(clamp(x,0,14),clamp(y,0,12))},
  over(c){const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=r.w.length*10+24;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,r.w,q[0],y-11,18,'#1d1d1b')}

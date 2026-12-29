@@ -23,7 +23,20 @@ function bench(x,y){return [x,y,c=>{box(c,x-.8,y-.2,x+.8,y+.2,8,11,'#b98552','#9
 function plate(x,y,s,bg='#1d5fa8',w=0){return [x,y,c=>{const p=iso(x,y),W=w||s.length*8.6+18;c.fillStyle='#59636a';c.fillRect(p[0]-1.5,p[1]-58,3,58);rr(c,p[0]-W/2,p[1]-66,W,22,3,'#fff');rr(c,p[0]-W/2+1.5,p[1]-64.5,W-3,19,2,bg);txt(c,s,p[0],p[1]-54.5,14,'#fff')}]}
 
 let BS=2;
-function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;const g=$('ground');g.width=BW*BS;g.height=BH*BS;g.style.width=BW+'px';g.style.height=BH+'px';const c=g.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);MAP.ground(c)}
+function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;const g=$('ground');g.width=BW*BS;g.height=BH*BS;g.style.width=BW+'px';g.style.height=BH+'px';const c=g.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);MAP.ground(c);STILL.clear();lampS=0}
+/* Things that never move (trees, lamps, furniture) are painted once each, at the size they have on the screen, and then only copied: on a phone that costs far less than painting their shapes again in every frame. At most one is painted per frame. What moves has live=1. */
+const DPR=()=>Math.min(devicePixelRatio||1,3),STILL=new Map(),probe=document.createElement('canvas'),PW=350,PH=260;let stillN=0,lampS=0,lampA=-1;
+function outline(f,x,y){probe.width=PW;probe.height=PH;const c=probe.getContext('2d',{willReadFrequently:true}),q=iso(x,y),X=q[0]-PW,Y=q[1]-PH*1.5;c.setTransform(.5,0,0,.5,-X/2,-Y/2);f(c);const D=c.getImageData(0,0,PW,PH).data;let a=PW,b=PH,d=-1,e=-1;for(let j=0,i=3;j<PH;j++)for(let k=0;k<PW;k++,i+=4)if(D[i]){if(k<a)a=k;if(k>d)d=k;if(j<b)b=j;e=j}
+ return d<0||!a||!b||d==PW-1||e==PH-1?null:[X+a*2-3,Y+b*2-3,X+d*2+5,Y+e*2+5]}
+/* c is set to the world (scale s, origin at ox+OX*s); the copy lies on whole pixels, exactly where the shapes would be. */
+function still(c,f,x,y,s,ox,oy){if(f.live)return f(c);let p=STILL.get(f);if(!p){if(stillN)return f(c);stillN=1;const b=outline(f,x,y);p={};if(b){const l=Math.floor((b[0]+OX)*s),t=Math.floor((b[1]+OY)*s),k=document.createElement('canvas');k.width=Math.ceil((b[2]+OX)*s)-l;k.height=Math.ceil((b[3]+OY)*s)-t;const g=k.getContext('2d');g.setTransform(s,0,0,s,OX*s-l,OY*s-t);f(g);Object.assign(p,{k,l,t})}STILL.set(f,p)}
+ if(!p.k)return f(c);c.setTransform(1,0,0,1,0,0);c.drawImage(p.k,ox+p.l,oy+p.t);c.setTransform(s,0,0,s,ox+OX*s,oy+OY*s)}
+/* A font may come late. */
+document.fonts?.addEventListener?.('loadingdone',()=>STILL.clear());
+/* The lights of the night are a picture of their own, moved along with the ground; dusk and dawn only change how strong it is. */
+function lampsOn(a,where){const L=$('lamps');if(L.hidden==a>0)L.hidden=!(a>0);if(!(a>0)){if(lampS){lampS=0;L.width=L.height=1}return}
+ if(!lampS){const s=lampS=Math.min(BS,1.6);L.width=Math.ceil(BW*s);L.height=Math.ceil(BH*s);L.style.width=BW+'px';L.style.height=BH+'px';const c=L.getContext('2d');c.setTransform(s,0,0,s,OX*s,OY*s);lights(c,1)}
+ if(a!=lampA)L.style.opacity=lampA=a;L.style.transform=where}
 /* Night: a glow under each street lamp. */
 function lights(c,a){c.save();c.globalAlpha=a;for(const p of MAP.props)if(p[3]=='lamp'){const q=iso(p[0],p[1]);glow(c,q[0]+14,q[1]-66,46,'255,225,150');glow(c,q[0]+14,q[1],60,'255,215,130',.35,.5)}c.restore()}
 function glow(c,x,y,r,k,a=.6,f=1){c.save();c.translate(x,y);c.scale(1,f);const g=c.createRadialGradient(0,0,0,0,0,r);g.addColorStop(0,`rgba(${k},${a})`);g.addColorStop(1,`rgba(${k},0)`);c.fillStyle=g;c.fillRect(-r,-r,2*r,2*r);c.restore()}
