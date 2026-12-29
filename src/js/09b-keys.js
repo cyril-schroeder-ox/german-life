@@ -30,7 +30,7 @@ function knob(){$('stick').firstChild.style.transform=pull?`translate(${pull[0]*
 function stickOn(){const s=TOUCH.matches?G.stick||'r':'';$('stick').hidden=!s||s=='0';document.body.classList.toggle('stickr',s=='r')}
 /* The knob stays under the finger up to its edge, and there the walk is at full speed. Only the latest place of the finger counts, and the newest finger. */
 {const S=$('stick');let id=null,mx=0,my=0;const at=e=>{const x=(e.clientX-mx)/18,y=(e.clientY-my)/18,d=Math.hypot(x,y),k=d>1?1/d:1;if(!letGo){pull=d<.2?null:[x*k,y*k];knob()}};
- S.addEventListener('pointerdown',e=>{id=e.pointerId;const b=S.getBoundingClientRect();mx=b.left+b.width/2;my=b.top+b.height/2;S.setPointerCapture(id);letGo=false;byKeys=false;at(e)});S.addEventListener('pointermove',e=>{if(e.pointerId==id)at(e)});
+ S.addEventListener('pointerdown',e=>{id=e.pointerId;const b=S.getBoundingClientRect();mx=b.left+b.width/2;my=b.top+b.height/2;letGo=false;byKeys=false;at(e);try{S.setPointerCapture(id)}catch(e){}});S.addEventListener('pointermove',e=>{if(e.pointerId==id)at(e)});
  const up=e=>{if(e.pointerId==id){id=null;pull=null;letGo=false;knob()}};for(const k of ['pointerup','pointercancel','lostpointercapture'])S.addEventListener(k,up);S.addEventListener('contextmenu',e=>e.preventDefault())}
 TOUCH.addEventListener('change',stickOn);
 const STICKS=[['r','right'],['l','left'],['0','off']],stickText=()=>`${t('Joystick')}: ${t(STICKS.find(x=>x[0]==(G.stick||'r'))[1])}`,nextStick=()=>{G.stick=STICKS[(STICKS.findIndex(x=>x[0]==(G.stick||'r'))+1)%3][0];stickOn();save()};
