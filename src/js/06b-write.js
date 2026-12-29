@@ -23,7 +23,7 @@ async function write(top,right,{also=[],why='',strict,first='',text,say=text}={}
  if(v===null){F.hidden=true;roomForKeys();return null}
  const [n,m]=[right,...also].map(r=>[judge(v,r,strict),r]).sort((a,b)=>b[0]-a[0])[0];if(say)after(say);
  if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);if(!say)after(lineSaid());await stay(n<2?1500:0);return true}
- F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
+ wrongSay();F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
 /* Written when it is time for that, otherwise tapped. */
 async function writeOr(k,f,w,tap){if(keep('w',()=>canWrite(k)&&writes(f))){const r=await w();if(r!==null)return r;if(REP)REP.w=false;enOpen=''}return tap()}
 function writeForm(){const F=$('type');F.innerHTML=`<div>${['ä','ö','ü','ß'].map(c=>`<button type="button" class="tile" data-c="${c}">${c}</button>`).join('')}<button type="button" class="tile" id="totap" aria-label="${t('Show answers to choose from')}">${svg('<rect x="3" y="4" width="8" height="7" rx="2"/><rect x="13" y="4" width="8" height="7" rx="2"/><rect x="3" y="13" width="8" height="7" rx="2"/><rect x="13" y="13" width="8" height="7" rx="2"/>')}</button></div><input type="text" lang="de" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="${t('Your answer')}"><button class="btn main">OK</button>`;
