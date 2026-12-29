@@ -472,7 +472,7 @@ rat | Bleiben Sie eine Woche im Bett. | Stay in bed for a week.
 
 krankheit die Lebensmittelvergiftung | food poisoning | die Kohletabletten | 3 | vor dem Essen
 klage | Mir ist so schlecht! Ich habe Bauchschmerzen. | I feel so sick! I have a stomach ache.
-wann | Heute Morgen, gleich nach dem Aufstehen. | This morning, right after getting up.
+wann | Seit gestern Abend, gleich nach dem Essen. | Since last night, right after dinner.
 fieber | Nein, Fieber habe ich nicht. | No, I don't have a fever.
 essen | Muscheln, und sie haben komisch gerochen. | Mussels, and they smelled funny.
 schlaf | Ich musste in der Nacht dreimal aufstehen. | I had to get up three times during the night.

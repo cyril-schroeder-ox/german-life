@@ -7,7 +7,7 @@ satz auf_bau | Im Architekturbüro liegt ein neuer Plan auf deinem Tisch. | Ther
 
 folge bau1 | ✏️ | Der erste Strich | The first line
 bild room 📐 ☕ | sommer
-sommer: Willkommen! Wer Häuser plant, zeichnet zuerst nicht, sondern hört zu. | Welcome! People who design houses don't draw first, they listen.
+sommer: Willkommen! Wer Häuser plant, zeichnet nicht zuerst, sondern hört zuerst zu. | Welcome! People who design houses don't draw first, they listen.
 ? Was macht man zuerst? | What do you do first? | Man hört zu. | Man hört auf. | Man zeichnet.
 sommer: Dein erster Auftrag ist klein. Sehr klein. Der Kunde kann nicht einmal sprechen. | Your first job is small. Very small. The client can't even speak.
 bild out 🐕 🌳 | gisela

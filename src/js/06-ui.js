@@ -55,7 +55,7 @@ function ask(top,rows,o={}){const {bar='',cls='',tail='',leave=true}=o,fresh=tes
  lastRows=rows;VOICE.after=0;if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=o.end?1e5:0;hud();
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
-function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
+function answer(k,v){const a=askRes;if(!a?.[k])return;askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(askRes?.tap)return;if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
 /* After a right answer its line is heard, and the scene goes on when it has been said. With the sound off it stays for a moment if something new

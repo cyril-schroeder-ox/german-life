@@ -9,10 +9,12 @@ const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
 const fresh=()=>({v:1,look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},lt:{},own:[],write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},sp:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,seenIntro:false,hi:null});
 let G=fresh();
 let stored=null,behind=false;
-try{stored=localStorage.getItem(GKEY);const j=JSON.parse(stored);if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
+/* A second copy, made when the game opens on another day of the game, takes over if the progress cannot be read. */
+const KOPIE=GKEY+'-alt',readG=k=>{try{const s=localStorage.getItem(k),j=JSON.parse(s);return j?.v&&j.sk&&j.stage?[j,s]:null}catch(e){return null}};
+try{stored=localStorage.getItem(GKEY);const j=readG(GKEY),o=readG(KOPIE);if(j||o)G=Object.assign(fresh(),(j||o)[0]);if(j&&o?.[0].d!=j[0].d)localStorage.setItem(KOPIE,j[1])}catch(e){}
 /* The game can be open twice, in the browser and as an app. The window that fell behind never writes over the other's progress: it loads it. */
 function newer(){if(behind)return true;let s=null;try{s=localStorage.getItem(GKEY)}catch(e){}if(s==null||s==stored)return false;behind=true;location.reload();return true}
-function save(){try{if(newer())return;const s=JSON.stringify(G);localStorage.setItem(GKEY,s);stored=s}catch(e){}}
+function save(){try{if(newer())return;const s=JSON.stringify(G);try{localStorage.setItem(GKEY,s)}catch(e){localStorage.removeItem(KOPIE);localStorage.setItem(GKEY,s)}stored=s}catch(e){}}
 document.addEventListener('visibilitychange',()=>{document.visibilityState=='visible'?newer():save()});addEventListener('focus',newer);
 
 /* ---------- explanations ----------
