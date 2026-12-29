@@ -12,9 +12,17 @@ let stored=null,behind=false;
 /* A second copy, made when the game opens on another day of the game, takes over if the progress cannot be read. */
 const KOPIE=GKEY+'-alt',readG=k=>{try{const s=localStorage.getItem(k),j=JSON.parse(s);return j?.v&&j.sk&&j.stage?[j,s]:null}catch(e){return null}};
 try{stored=localStorage.getItem(GKEY);const j=readG(GKEY),o=readG(KOPIE);if(j||o)G=Object.assign(fresh(),(j||o)[0]);if(j&&o?.[0].d!=j[0].d)localStorage.setItem(KOPIE,j[1])}catch(e){}
+/* The browser writes localStorage to the disk only now and then, up to a minute or more later, and what it still holds is lost when the phone closes it. So every
+   save goes to a database as well, which is written at once, and the newer of the two counts when the game opens. One copy a day is kept there for a week. */
+const DBN='lebenslauf';let db9=null,next9=null,busy9=false;
+const dbOpen=()=>db9??=new Promise(r=>{try{const q=indexedDB.open(DBN,1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>{const d=q.result;d.onversionchange=()=>{d.close();db9=null};d.onclose=()=>db9=null;r(d)};q.onerror=q.onblocked=()=>r(null)}catch(e){r(null)}});
+async function safe(s){next9=s;if(busy9)return;busy9=true;try{while(next9){const s=next9;next9=null;const d=await dbOpen();if(!d)break;await new Promise(r=>{try{const t=d.transaction('p','readwrite'),o=t.objectStore('p'),day='d '+dkey(0);o.put(s,'now');if(safe.day!=day){safe.day=day;o.put(s,day);o.getAllKeys().onsuccess=e=>e.target.result.filter(k=>k[0]=='d').sort().slice(0,-7).forEach(k=>o.delete(k))}t.oncomplete=t.onerror=t.onabort=r}catch(e){db9=null;r()}})}}finally{busy9=false}}
+/* When the game opens: true if the database held newer progress, and the page starts again with it. */
+async function fromSafe(){const s=await Promise.race([dbOpen().then(d=>d&&new Promise(r=>{const q=d.transaction('p').objectStore('p').get('now');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)})),new Promise(r=>setTimeout(r,2000))]).catch(()=>null);let j=null;try{j=JSON.parse(s)}catch(e){}
+ if(!j?.v||!j.sk||!j.stage||(j.at||0)<=(G.at||0))return false;try{localStorage.setItem(GKEY,s);if(localStorage.getItem(GKEY)==s&&sessionStorage.safe!=j.at){sessionStorage.safe=j.at;behind=true;location.reload();return true}}catch(e){}G=Object.assign(fresh(),j);stored=localStorage.getItem(GKEY);return false}
 /* The game can be open twice, in the browser and as an app. The window that fell behind never writes over the other's progress: it loads it. */
 function newer(){if(behind)return true;let s=null;try{s=localStorage.getItem(GKEY)}catch(e){}if(s==null||s==stored)return false;behind=true;location.reload();return true}
-function save(){try{if(newer())return;const s=JSON.stringify(G);try{localStorage.setItem(GKEY,s)}catch(e){localStorage.removeItem(KOPIE);localStorage.setItem(GKEY,s)}stored=s}catch(e){}}
+function save(){try{if(newer())return;G.at=Math.max(Date.now(),(G.at||0)+1);const s=JSON.stringify(G);safe(s);try{localStorage.setItem(GKEY,s)}catch(e){localStorage.removeItem(KOPIE);localStorage.setItem(GKEY,s)}stored=s}catch(e){}}
 document.addEventListener('visibilitychange',()=>{document.visibilityState=='visible'?newer():save()});addEventListener('focus',newer);
 
 /* ---------- explanations ----------
@@ -47,8 +55,10 @@ const dueNow=()=>recallable().filter(k=>isDue(G.sk[k]));
 const skill=k=>G.sk[k]=G.sk[k]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};
 function graded(k,right){tally(k,right);const s=skill(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 let quiet=false;   // the book shows words without counting them as met
-/* Words seen before, in a sentence, on a card or in the list of new words before a question. Words outside the stages are kept in G.seen. */
-const seen=k=>k[0]=='#'||!!(LEARN.has(k)?G.sk[k]&&(G.sk[k].n||G.sk[k].in||G.sk[k].ok||G.sk[k].lk):G.seen[k]);
+/* Taught: a word was shown by itself with what it means, looked up, or known before. Only such words are asked by themselves or stand among the answers as a
+   single word; having stood in a sentence is not enough. Seen: taught, or read three times, which will do inside a longer answer.
+   G.seen: 2 taught in a list of new words; below, how often a word outside the stages was read, 1 is enough. */
+const taught=k=>k[0]=='#'||G.seen[k]>1||!!(G.sk[k]&&(G.sk[k].in||G.sk[k].ok||G.sk[k].lk)),seen=k=>taught(k)||(LEARN.has(k)?G.sk[k]?.n>2:G.seen[k]>=1);
 function met(k){if(quiet||!LEARN.has(k))return;const s=skill(k);if(!s.n++&&isNew(k)&&!G.newd.includes(k))G.newd.push(k)}
 /* Credit for a word read right, once a day and only when it was not looked up that day. */
 function credit(k){if(!DICT[k])return;const s=skill(k);if(s.lk==G.d||s.od==G.d)return;dayMark();s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv+1)}
@@ -64,4 +74,4 @@ function coverDays(){const L=[];let off=1;while(!G.days[dkey(off)]&&!G.iced[dkey
 const streakAt=off=>!!(G.days[dkey(off)]||G.iced[dkey(off)]);
 function dayMark(){const k=dkey(0),first=!G.days[k];if(first)coverDays();G.days[k]=(G.days[k]||0)+1;if(first){const n=streak();if(n%7==0)G.owe++;if(n>1)toast(`🔥 ${t('%1-day streak',n)}`)}}
 /* A word shown for the first time. */
-const newWord=k=>{skill(k).in=1;if(LEARN.has(k))G.fresh++;else G.seen[k]=1;if(!G.rec.includes(k))G.rec.push(k)};
+const newWord=k=>{skill(k).in=1;if(LEARN.has(k))G.fresh++;else G.seen[k]=2;if(!G.rec.includes(k))G.rec.push(k)};

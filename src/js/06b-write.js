@@ -48,7 +48,7 @@ const WEN=['ich','du','er','wir','ihr'];
 const verbCue=k=>`<p class="hint mid">${wordHTML(k)}</p><div class="mid">${enBtn(mean1(k),'',1)}</div>`;
 /* A verb form as it is heard: er ist gegangen, er stand auf, ihr kauft ein. */
 function verbSay(k,f){const [pre,...v]=DICT[k].v,end=pre?' '+pre:'';return f=='p'?`er ${v[8]?'ist':'hat'} ${v[7]}`:f=='s'?`er ${v[6]}${end}`:`${WEN[+f[1]]} ${v[+f[1]]}${end}`}
-async function verbForm(k,f){const [pre,...v]=DICT[k].v,b=k.slice(pre.length),st=b.replace(/e?n$/,''),end=pre?` … ${pre}`:'',one=(who,x)=>`<span class="de">${who} ${x}</span>`;let right,L,top,why,opt={html:plain,cls:'pics words'},also=[];
+async function verbForm(k,f){await zeig(k);const [pre,...v]=DICT[k].v,b=k.slice(pre.length),st=b.replace(/e?n$/,''),end=pre?` … ${pre}`:'',one=(who,x)=>`<span class="de">${who} ${x}</span>`;let right,L,top,why,opt={html:plain,cls:'pics words'},also=[];
  if(f=='p'){const aux=x=>x?'ist':'hat',pp=v[7],s=v[8],reg=pre+'ge'+st+'t';right=`${aux(s)} ${pp}`;L=three(right,[`${aux(!s)} ${pp}`,`${aux(s)} ${reg}`,`${aux(s)} ${k}`,`${aux(!s)} ${k}`,`${aux(s)} ${pre}ge${b}`]);top=line(one('er','<span class="blank"></span>'),'sm')+verbCue(k);opt.html=x=>plain(x.replace(' ',' … '));
   why=line(one('er',`<b>${right}</b>`),'sm')+rowOf(k)+(s?`<p class="hint">${rich((/^(sein|bleiben|zurückbleiben|passieren)$/.test(k)?'This one takes _sein_: learn it by heart.':'Another place or another state: _sein_.'))}</p>`:'')}
  else if(f=='s'){right=v[6];L=three(right,[st+'te',v[2],v[7],st+'t','ge'+st+'t',b]);top=line(one('er','<span class="blank sm"></span>'+end),'sm')+`<p class="hint mid">${wordHTML(k)} · ${t('in a story')}</p><div class="mid">${enBtn(mean1(k),'',1)}</div>`;why=line(one('er',`<b>${esc(right)}</b>${end}`),'sm')+rowOf(k)}
