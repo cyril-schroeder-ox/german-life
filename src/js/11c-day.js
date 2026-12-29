@@ -78,11 +78,13 @@ async function dayEnd(){const L=G.rec.slice(-5);G.five={d:dkey(0),n:3};dayMark()
  if(!newestDay())await sagaNext()}
 /* Every other time a game that an earlier stage ended without; else one met before, rather not played for a while or not yet mastered. */
 function dayGame(){const past=ORDER.slice(1,Math.max(1,ORDER.indexOf(G.stage))).flatMap(s=>Object.values(STAGES[s].place).flatMap(p=>p.play)).filter(id=>!G.fun[id]&&titleOf(id)&&!/^(tour|file)/.test(id));if(past.length&&Math.random()<.5)return past[0];const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file|folge|muster|tier)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
+/* After the short revision: as many more sets as wanted. The first one counts as done, whatever happens then. */
+async function mehr(bar){while(!G.five.no){if(rvOpen('day'))await rvRun(bar);if(G.rv?.w!='day'||G.rv.d!=dkey(0)||dueLeft().length<4||await revEnd(G.rv,[],t('Next'))!=1){G.five.no=1;save();return}rvNew('day',Math.min(revN(),dueLeft().length),0,0)}}
 /* Parts done stay done when the player leaves in between. */
 const day=()=>scene(()=>onScreen('day',async()=>{if(G.five.d!=dkey(0)&&G.five.on!=dkey(0))G.five={on:dkey(0),n:0};const b=$('rbar'),bar=x=>{b.hidden=false;b.firstElementChild.style.width=x*100+'%'},step=f=>async()=>{await f();G.five.n++;save()};
  art('out',null,['🌻','🌳']);
  try{for(const f of [step(async()=>{if(!rvOpen('day')){const n=Math.min(8,recallable().length);if(n<4)return;rvNew('day',n,2,3)}await rvRun(x=>bar(x*.4));G.rev=dkey(0)}),
-  step(async()=>{bar(.4);await newRound(x=>bar(.4+x*.4))}),
+  step(async()=>{await mehr(x=>bar(x*.4));bar(.4);await newRound(x=>bar(.4+x*.4))}),
   step(async()=>{bar(.8);const id=dayGame();if(id){art(...gameArt(id));await playIn(id)}else for(const k of ranked().slice(0,4))graded(k,await hearWord(k));bar(1)})].slice(G.five.n))await f()}finally{b.hidden=true}
  if(recapDue())await recap();await dayEnd()})).then(()=>planSoon());
 /* A greeting: the start of a real day with the whole week, and a short one after an hour away. G.weg is when the player last did something; the first touch counts too, for a window that was never closed. */
