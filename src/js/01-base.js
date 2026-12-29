@@ -6,7 +6,7 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
 /* sk[word]: n times seen, ok read right without help, od last day read, lk day of the last look-up, in: introduced, lv and due for spaced recall.
    d is the day in the game; days holds the real days with something learned. */
-const fresh=()=>({v:1,look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},lt:{},own:[],write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},sp:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,rv:null,run:null,kshare:null,kdir:'d',stay:'',cb:0,derb:0,fin:0,went:{},seenIntro:false,hi:null});
+const fresh=()=>({v:1,look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},lt:{},own:[],write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},sp:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,rn:0,asked:null,rv:null,run:null,kshare:null,kdir:'d',stay:'',cb:0,derb:0,fin:0,went:{},seenIntro:false,hi:null});
 let G=fresh();
 let stored=null,behind=false;
 /* A second copy, made when the game opens on another day of the game, takes over if the progress cannot be read. */
