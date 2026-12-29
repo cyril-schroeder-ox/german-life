@@ -1460,7 +1460,7 @@ die Schiene, Schienen | rail
 lauter | nothing but, so many
 der Schal, Schals | scarf
 die Sonnenbrille, Sonnenbrillen | sunglasses
-die Mütze, Mützen | woolly hat, cap
+die Mütze, Mützen | cap, woolly hat, cap
 das Halstuch, Halstücher | neckerchief
 der Strohhut, Strohhüte | straw hat
 die Fliege, Fliegen | bow tie; fly
@@ -1920,3 +1920,42 @@ der Klee, - | clover
 der Schoß, Schöße | lap
 der Klotz, Klötze | block
 brummen | to growl, to hum
+erwachsen | grown up
+Ida | a name
+Max | a name
+der Wahnsinn, - | madness; unbelievable
+unmöglich | impossible, awful
+die Scheiße, - | shit
+scheißegal | not worth a shit
+scheißkalt | fucking cold
+scheißteuer | fucking expensive
+scheiß- | in front of a word: fucking
+der Ex, Ex | ex, former boyfriend
+verdammt | damned, damn
+der Teufel, Teufel | devil
+das Lotto, - | lottery
+krass | extreme, crazy
+geil | horny; awesome
+arschkalt | fucking cold
+haushoch | as high as a house
+kerngesund | as fit as a fiddle
+der Arsch, Ärsche | arse | Arsche
+verarschen | to take the piss out of
+der Mechaniker, Mechaniker | mechanic
+die Schnauze, Schnauzen | muzzle, snout
+die Klappe, Klappen | flap
+die Fresse, Fressen | gob, very rude for mouth
+die Presse, Pressen | press
+brüllen | to roar, to shout
+sich verpissen | to piss off
+der Club, Clubs | club
+pissen | to piss
+lecken | to lick
+ficken | to fuck
+das Arschloch, Arschlöcher | arsehole
+das Schlüsselloch, Schlüssellöcher | keyhole
+das Ohrläppchen, Ohrläppchen | earlobe
+der Blödmann, Blödmänner | idiot
+der Kaufmann, Kaufleute | merchant
+der Gartenzwerg, Gartenzwerge | garden gnome
+pinkeln | to pee

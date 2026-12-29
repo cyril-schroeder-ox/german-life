@@ -54,19 +54,19 @@ schneiden | to cut | 🔪 | Zuerst die Zwiebeln in kleine Stücke schneiden. | F
 backen | to bake | 🧁 | Den Kuchen eine Stunde im Ofen backen. | Bake the cake in the oven for an hour.
 die Zwiebel, Zwiebeln | onion | 🧅 | Beim Schneiden der Zwiebel muss ich weinen. | I have to cry when I cut the onion.
 das Salz, - | salt | 🧂 | Die Suppe schmeckt nach nichts, da fehlt Salz. | The soup tastes of nothing, it lacks salt.
-der Pfeffer, - | pepper | 🌶️ | Salz und Pfeffer stehen auf dem Tisch. | Salt and pepper are on the table.
+der Pfeffer, - | pepper | | Salz und Pfeffer stehen auf dem Tisch. | Salt and pepper are on the table.
 das Öl, Öle | oil | 🫒 | Die Kartoffeln brate ich in Öl. | I fry the potatoes in oil.
 die Butter, - | butter | 🧈 | Aufs Brot kommt erst Butter, dann Käse. | First butter goes on the bread, then cheese.
-das Mehl, - | flour | 🌾 | Für den Kuchen brauchen wir Eier, Zucker und Mehl. | For the cake we need eggs, sugar and flour.
+das Mehl, - | flour | | Für den Kuchen brauchen wir Eier, Zucker und Mehl. | For the cake we need eggs, sugar and flour.
 der Topf, Töpfe | pot | 🥘 | Die Suppe kocht im Topf. | The soup is boiling in the pot.
 
 words furniture | Moving in together
 um·ziehen | to move house | 🚚 | Die Wohnung ist zu klein, wir müssen umziehen. | The flat is too small, we have to move.
 die Möbel, pl | furniture | 🛋️ | Tische, Stühle und Betten sind Möbel. | Tables, chairs and beds are furniture.
 das Sofa, Sofas | sofa | 🛋️ | Abends sitzen wir auf dem Sofa und sehen fern. | In the evening we sit on the sofa and watch TV.
-der Schrank, Schränke | cupboard, wardrobe | 🚪 | Meine Hosen und Jacken hängen im Schrank. | My trousers and jackets are in the wardrobe.
-das Regal, Regale | shelf | 📚 | Die Bücher stehen im Regal. | The books are on the shelf.
-der Teppich, Teppiche | carpet, rug | 🧶 | Auf dem Boden liegt ein weicher Teppich. | There is a soft rug on the floor.
+der Schrank, Schränke | cupboard, wardrobe | | Meine Hosen und Jacken hängen im Schrank. | My trousers and jackets are in the wardrobe.
+das Regal, Regale | shelf | | Die Bücher stehen im Regal. | The books are on the shelf.
+der Teppich, Teppiche | carpet, rug | | Auf dem Boden liegt ein weicher Teppich. | There is a soft rug on the floor.
 der Spiegel, Spiegel | mirror | 🪞 | Im Spiegel sehe ich mein Gesicht. | I see my face in the mirror.
 bequem | comfortable | 😌 | Das Sofa ist weich und sehr bequem. | The sofa is soft and very comfortable.
 stellen | to put (upright) | 🫳 | Die Lampe stellen wir neben das Sofa. | We are putting the lamp next to the sofa.
@@ -90,7 +90,7 @@ Weihnachten | Christmas | 🎄 | An Weihnachten gibt es Geschenke. | There are p
 der Weihnachtsbaum, Weihnachtsbäume | Christmas tree | 🎄 | Unter dem Weihnachtsbaum liegen die Geschenke. | The presents are under the Christmas tree.
 der Glühwein, Glühweine | mulled wine | 🍷 | Der Glühwein ist heiß und macht warm. | The mulled wine is hot and warms you up.
 die Kerze, Kerzen | candle | 🕯️ | Am ersten Advent brennt die erste Kerze. | The first candle burns on the first Sunday of Advent.
-der Lebkuchen, Lebkuchen | gingerbread | 🍪 | Aus Nürnberg kommt der beste Lebkuchen. | The best gingerbread comes from Nuremberg.
+der Lebkuchen, Lebkuchen | gingerbread | | Aus Nürnberg kommt der beste Lebkuchen. | The best gingerbread comes from Nuremberg.
 der Engel, Engel | angel | 👼 | Oben auf dem Baum sitzt ein Engel. | An angel sits on top of the tree.
 schenken | to give (as a present) | 🎁 | Was schenkst du deiner Mutter zu Weihnachten? | What are you giving your mother for Christmas?
 
@@ -98,7 +98,7 @@ words wedding | Getting married
 heiraten | to marry | 💍 | Willst du mich heiraten? Ja, ich will! | Will you marry me? Yes, I do!
 der Ring, Ringe | ring | 💍 | Sie trägt einen Ring am Finger. | She wears a ring on her finger.
 das Paar, Paare | couple; pair | 👫 | Alex und ich sind ein Paar. | Alex and I are a couple.
-der Gast, Gäste | guest | 🎩 | Zur Hochzeit kommen achtzig Gäste. | Eighty guests are coming to the wedding.
+der Gast, Gäste | guest | | Zur Hochzeit kommen achtzig Gäste. | Eighty guests are coming to the wedding.
 der Anzug, Anzüge | suit | 🤵 | Zur Hochzeit trägt er einen schwarzen Anzug. | He wears a black suit to the wedding.
 Herzlichen Glückwunsch | congratulations | 🎊 | Ihr habt geheiratet? Herzlichen Glückwunsch! | You got married? Congratulations!
 die Zukunft, - | future | 🔮 | Wir haben viele Pläne für die Zukunft. | We have many plans for the future.

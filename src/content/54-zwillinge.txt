@@ -1,0 +1,116 @@
+# The twins, a younger sister and brother: Ida and Max (format in 41-cafe, played by 14c-zwillinge.js). Each episode says who they are, because
+# a life can start at a later stage.
+
+satz zwi_ruf | Komm schnell nach Hause! Wir haben eine Überraschung. | Come home quickly! We have a surprise.
+satz zwi_zu | Komm nach Hause! Ida und Max brauchen dich. | Come home! Ida and Max need you.
+satz zwi_da | Geh nach Hause! Ida und Max sind da. | Go home! Ida and Max are there.
+
+folge zwi1 | 👶 | Zwei auf einmal! | Two at once!
+bild room 🧸 🍼 | papa
+papa: Mama ist wieder da. Und sie ist nicht allein! | Mum is back. And she isn't alone!
+mama: Schau mal, das ist deine kleine Schwester. Sie heißt Ida. | Look, this is your little sister. Her name is Ida.
+papa: Und das ist dein kleiner Bruder. Er heißt Max. | And this is your little brother. His name is Max.
+? Wer ist Max? | Who is Max? | dein Bruder | deine Schwester | dein Vater
+mama: Ida und Max haben am gleichen Tag Geburtstag. Sie sind Zwillinge. | Ida and Max have their birthday on the same day. They are twins.
+papa: Ein Bruder und eine Schwester: Jetzt hast du Geschwister! | A brother and a sister: now you have siblings!
+? Wie viele Geschwister hast du? | How many siblings do you have? | zwei | keine | drei
+! Was sagst du zu den Babys? | What do you say to the babies?
+- Hallo, ihr zwei! | Hello, you two! | hallo | Max lacht. Ida schläft weiter. | Max laughs. Ida goes on sleeping.
+- Wann könnt ihr Fußball spielen? | When can you play football? | ball | Ein bisschen später, mein Schatz! | A little later, my darling!
+- Ihr seid aber klein! | You really are small! | klein | Du warst auch einmal so klein! | You were that small once, too!
+
+folge zwi2 | 😭 | Wer weint da? | Who is crying?
+bild room 🌙 🍼
+*: Es ist Nacht. Deine Geschwister Ida und Max sind wach. | It is night. Your siblings Ida and Max are awake.
+mama: Hilfst du mir? Ida hat Hunger, und Max ist nass. | Will you help me? Ida is hungry, and Max is wet.
+? Was braucht Ida? | What does Ida need? | eine Flasche Milch | eine neue Hose | einen heißen Tee
+? Was braucht Max? | What does Max need? | eine neue Hose | eine Flasche Milch | einen kalten Saft
+papa: Danke! Aber jetzt weinen sie beide. | Thank you! But now they are both crying.
+! Was machst du? | What do you do?
+- Ich singe ein Lied. | I sing a song. | lied | Nach dem Lied schlafen alle. Ich auch! | After the song everybody is asleep. Me too!
+- Ich hole den Teddy. | I get the teddy. | teddy | Jetzt haben sie einen Teddy, aber sie sind zwei. Hol noch einen! | Now they have one teddy, but there are two of them. Get another one!
+- Ich mache das Licht aus. | I turn off the light. | licht | Pst! Es ist dunkel, und alles ist still. | Shh! It is dark, and all is quiet.
+? Wer ist jetzt müde? | Who is tired now? | die ganze Familie | nur Mama | niemand
+
+folge zwi3 | 🧸 | Das ist meins! | That's mine!
+bild room 🧸 🚗
+*: Ida und Max können jetzt laufen und sprechen. | Ida and Max can walk and talk now.
+ida: Das Auto gehört mir! | The car belongs to me!
+max: Nein, das ist mein Auto! Du hast schon den Ball. | No, that's my car! You already have the ball.
+? Was möchten beide haben? | What do they both want? | das Auto | den Ball | den Teddy
+? Was hat Ida schon? | What does Ida have already? | den Ball | das Auto | das Buch
+! Was sagst du? | What do you say?
+- Zuerst spielt Ida, dann spielt Max. | First Ida plays, then Max plays. | reihe | Gut. Aber ich zähle bis zehn! | All right. But I'll count to ten!
+- Ihr spielt zusammen! | You play together! | zusammen | Zusammen? Dann bin ich der Fahrer! | Together? Then I'm the driver!
+- Dann spiele ich mit dem Auto. | Then I'll play with the car. | ich | Nein! Du bist doch schon groß! | No! You're already big!
+max: Na gut. Liest du uns danach etwas vor? | All right then. Will you read to us afterwards?
+? Was sollst du danach machen? | What are you supposed to do afterwards? | ein Buch lesen | ein Auto kaufen | ein Bild malen
+
+folge zwi4 | 🍫 | Wer war das? | Who did it?
+bild room 🍫 🔍 | mama
+mama: Gestern lagen hier noch zwei Tafeln Schokolade. Heute sind sie weg! | Yesterday there were still two bars of chocolate here. Today they are gone!
+*: Du fragst deine Geschwister, die Zwillinge Ida und Max. | You ask your siblings, the twins Ida and Max.
+ida: Ich war den ganzen Nachmittag beim Schwimmen. Meine Haare sind noch nass. | I was swimming all afternoon. My hair is still wet.
+? Wo ist Ida gewesen? | Where has Ida been? | im Schwimmbad | im Kino | in der Küche
+max: Ich habe nur Hausaufgaben gemacht. Schokolade mag ich gar nicht! | I only did homework. I don't even like chocolate!
+*: Max hat etwas Braunes am Mund. | Max has something brown round his mouth.
+? Wer hat die Schokolade gegessen? | Who ate the chocolate? | Max hat sie gegessen. | Ida hat sie gegessen. | Mama hat sie gegessen.
+! Was machst du? | What do you do?
+- Ich sage nichts und gebe ihm ein Taschentuch. | I say nothing and give him a tissue. | still | Danke! Ich kaufe morgen neue, versprochen. | Thanks! I'll buy new ones tomorrow, I promise.
+- Du musst es Mama selbst sagen. | You have to tell Mum yourself. | selbst | Du hast ja recht. Kommst du mit? | You're right. Will you come with me?
+- Hast du noch ein Stück für mich? | Do you have a piece left for me? | stueck | Eins habe ich noch. Aber dann hast du auch geholfen! | I still have one. But then you helped, too!
+
+folge zwi5 | 🧳 | Besuch am Wochenende | Weekend visitors
+bild room 🧳 🍕
+*: Deine Geschwister Ida und Max sind jetzt fast erwachsen und besuchen dich zum ersten Mal allein. | Your siblings Ida and Max are almost grown up now and are visiting you on their own for the first time.
+> Unser Zug kommt um 14:20 Uhr an, Gleis 8. Holst du uns ab? | Our train arrives at 2:20 pm, platform 8. Will you pick us up?
+> Max hat wieder sein Kabel für das Handy vergessen. | Max has forgotten his charging cable again.
+? Wann musst du am Bahnhof sein? | When do you have to be at the station? | um zwanzig nach zwei | um zwanzig nach vier | um zehn nach zwei
+? Was fehlt Max? | What is Max missing? | das Kabel | das Handy | die Fahrkarte
+ida: Ich möchte ins Museum, weil es dort Dinosaurier gibt. | I'd like to go to the museum because there are dinosaurs there.
+max: Museum? Ich will lieber auf den Turm, wenn das Wetter gut ist. | Museum? I'd rather go up the tower if the weather is good.
+? Warum möchte Ida ins Museum? | Why does Ida want to go to the museum? | weil es dort Dinosaurier gibt | weil das Wetter gut ist | weil Max es möchte
+! Was schlägst du vor? | What do you suggest?
+- Vormittags gehen wir ins Museum und nachmittags auf den Turm. | In the morning we'll go to the museum and in the afternoon up the tower. | beides | Einverstanden! Und abends gibt es Pizza. | Agreed! And in the evening there's pizza.
+- Wir werfen eine Münze. | We'll toss a coin. | muenze | Kopf! Ich nehme immer Kopf. | Heads! I always pick heads.
+- Jeder geht dahin, wohin er will. | Everybody goes where they want. | jeder | Und wer kauft uns dann das Eis? | And who will buy us ice cream then?
+
+folge zwi6 | 🚐 | Zwei Umzüge, ein Auto | Two moves, one car
+bild room 📦 🚐
+*: Deine Geschwister Ida und Max ziehen heute beide zu Hause aus. | Your siblings Ida and Max are both moving out of home today.
+ida: Könntest du zuerst meine Kisten nehmen? Auf den roten steht „Vorsicht, Glas“. | Could you take my boxes first? The red ones say 'Careful, glass'.
+? Was ist in den roten Kisten? | What is in the red boxes? | etwas, was leicht kaputtgeht | etwas, was schnell schlecht wird | etwas, was laut klingelt
+max: Obwohl ich nur zwei Koffer habe, bin ich schon völlig fertig. | Although I only have two suitcases, I'm already completely worn out.
+? Was ist mit Max los? | What's up with Max? | Er ist müde, obwohl er wenig hat. | Er ist wach, weil er wenig hat. | Er ist müde, weil er viel hat.
+> Lieber Max, liebe Ida, hier sind eure Fotos vom ersten Tag. Ich habe ein bisschen geweint, aber nur ein bisschen. Eure Mama | Dear Max, dear Ida, here are your photos from the first day. I cried a little, but only a little. Your mum
+? Wie geht es Mama? | How is Mum? | Sie ist ein bisschen traurig. | Sie ist sehr böse. | Sie ist ein bisschen krank.
+! Was machst du? | What do you do?
+- Wir rufen Mama zusammen an. | We'll call Mum together. | anruf | Mama lacht und sagt, dass es am Sonntag Braten gibt. | Mum laughs and says there's roast on Sunday.
+- Wir laden sie zum Essen ein. | We'll invite her to dinner. | essen | Gute Idee! Aber wer von uns kann kochen? | Good idea! But which of us can cook?
+- Wir machen heute ein neues Foto. | We'll take a new photo today. | foto | Alle drei auf einer Kiste, genau wie früher! | All three on one box, just like in the old days!
+
+folge zwi7 | 🎤 | Eine Rede für zwei | A speech for two
+bild room 🎂 🎤
+*: Deine Geschwister Ida und Max werden heute fünfundzwanzig, und du sollst eine Rede halten. | Your siblings Ida and Max are turning twenty-five today, and you are supposed to give a speech.
+papa: Erzähl etwas, worüber alle lachen können. Aber bitte nichts Peinliches! | Tell something everybody can laugh about. But nothing embarrassing, please!
+? Was sollst du erzählen? | What are you supposed to tell? | etwas Lustiges | etwas Peinliches | etwas Trauriges
+max: Was erzählst du denn über uns? | What are you going to say about us?
+! Womit fängst du an? | What do you start with?
+- Als ihr geboren wurdet, wollte ich lieber einen Hund. | When you were born, I would rather have had a dog. | hund | Danke, das habe ich schon immer gewusst! | Thanks, I always knew that!
+- Als ihr klein wart, habt ihr euch um ein Auto gestritten. | When you were little, you fought over a car. | auto | Es war übrigens mein Auto! | It was my car, by the way!
+- Als die Schokolade verschwand, wusste ich sofort, wer es war. | When the chocolate disappeared, I knew at once who it was. | schoko | Welche Schokolade? Ich weiß von nichts! | What chocolate? I know nothing!
+ida: Das war die schönste Rede, die ich je gehört habe. | That was the most beautiful speech I have ever heard.
+? Wie fand Ida die Rede? | How did Ida like the speech? | wunderschön | furchtbar | zu lang
+
+folge zwi8 | 📷 | Drei Stühle im Garten | Three chairs in the garden
+bild room 📷 🪑
+*: Deine Geschwister Ida und Max sind da. Ihr sitzt zusammen und schaut alte Fotos an. | Your siblings Ida and Max are here. You are sitting together and looking at old photos.
+max: Weißt du noch, wie wir damals das ganze Wochenende bei dir geschlafen haben? | Do you remember how we slept at your place the whole weekend back then?
+ida: Und du hast vergessen, uns vom Bahnhof abzuholen! | And you forgot to pick us up from the station!
+! Was sagst du dazu? | What do you say to that?
+- Das stimmt doch gar nicht! Ich war sogar zu früh da. | That's not true at all! I was even early. | nein | Na gut, vielleicht war das Max. | All right, maybe that was Max.
+- Daran kann ich mich nicht mehr erinnern. | I can't remember that any more. | alt | Das sagst du immer, wenn wir recht haben! | You always say that when we're right!
+- Ohne euch wäre mein Leben viel ruhiger gewesen. | Without you my life would have been much quieter. | ruhig | Und viel langweiliger! | And much more boring!
+max: Seit über sechzig Jahren sind wir jetzt Geschwister. | We have been siblings for over sixty years now.
+? Wie lange kennst du die Zwillinge schon? | How long have you known the twins? | seit mehr als sechzig Jahren | seit genau sechs Jahren | seit weniger als sechzig Jahren
+ida: Machen wir noch ein Foto? Aber diesmal lächelt Max! | Shall we take one more photo? But this time Max smiles!

@@ -39,11 +39,11 @@ function homeGround(c){const wood=(x0,y0,x1,y1,k,l)=>{tile(c,x0,y0,x1,y1,k);c.st
 /* Low inner walls, drawn in short pieces so people pass in front of and behind them. */
 const WALL=[];for(const [x0,y0,x1,y1] of [[7,0,7.2,2.5],[7,4.7,7.2,5.8],[7,6,7.2,8.2],[7,10.5,7.2,12],[0,5.6,2.5,5.8],[4.9,5.6,9.1,5.8],[11.1,5.6,14,5.8]]){const h=x1-x0>y1-y0,n=Math.ceil((h?x1-x0:y1-y0)/.6);for(let i=0;i<n;i++){const a=h?[x0+(x1-x0)*i/n,y0,x0+(x1-x0)*(i+1)/n,y1]:[x0,y0+(y1-y0)*i/n,x1,y0+(y1-y0)*(i+1)/n];WALL.push([(a[0]+a[2])/2,(a[1]+a[3])/2,c=>box(c,...a,0,20,'#fffaf0','#e8d9b8','#d3c19a')])}}
 let yay=0;   // seconds left of a small cheer over the head
-const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);return o&&[o.x,o.y]},ground:homeGround,props:WALL,door:{},hit:[],signs:[],npc:[],cars:[],free:(x,y)=>x>.4&&y>.7&&x<13.6&&y<11.7&&!SOLID.some(([a,b,c,d])=>x>a&&x<c&&y>b&&y<d),
+const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.bad>1||leads())&&things().find(o=>o.w==r.w);return o&&[o.x,o.y]},ground:homeGround,props:WALL,door:{},hit:[],signs:[],npc:[],cars:[],free:(x,y)=>x>.4&&y>.7&&x<13.6&&y<11.7&&!SOLID.some(([a,b,c,d])=>x>a&&x<c&&y>b&&y<d),
  sprites:()=>[...OBJ.filter(o=>o.w!='Fenster'&&o.w!='Tür').map(o=>[o.x+o.y+(o.dz||0),o.draw,[o.x,o.y]]),...folk().map((f,i)=>[f.x+f.y,c=>person(c,f.x,f.y,lookOf(f.L),{dir:(i+G.d)%2?1:-1})])],
  tap(p){let b=null,d=1;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
   if(b){const [x,y]=b.near||[b.x,b.y+.6];walkNear(x,y,()=>touch(b));return}const [x,y]=unIso(...p);cam.free=0;arrive=null;path=route(clamp(x,0,14),clamp(y,0,12))},
- over(c){const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=r.w.length*10+24;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,r.w,q[0],y-11,18,'#1d1d1b')}
+ over(c){const r=G.req;if(r?.kind=='go'&&!paused){const o=things().find(o=>o.w==r.w);if(leads())spurZu(c,...(o.near||[o.x,o.y+.6]),[o.x,o.y]);const q=iso(o.x,o.y,o.z);arrowAt(c,q[0],q[1]-o.r*.7-10)}const o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=r.w.length*10+24;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,r.w,q[0],y-11,18,'#1d1d1b')}
   if(yay>0){yay-=.016;const q=iso(G.x,G.y,58);c.globalAlpha=clamp(yay,0,1);c.font='24px sans-serif';c.textAlign='center';c.fillText('❤️',q[0]+8,q[1]-(1.2-yay)*22);c.globalAlpha=1}}};
 
 /* What someone in the family says next. */
@@ -51,21 +51,22 @@ const MY={der:'dein',die:'deine',das:'dein'},nameOf=w=>DICT[w].g&&!FOLK.some(f=>
 const FIND=[w=>[`${W('Wo')} ${areIs(w)} ${nameOf(w)}?`,`Where ${isEn(w)} ${theEn(w)}?`],w=>[`${W('Such')} ${FOLK.some(f=>f[0]==w)?w:accOf(w)}!`,`Find ${theEn(w)}!`],w=>[`${W('Schau, da')} ${areIs(w)} ${nameOf(w)}!`,`Look, there ${isEn(w)} ${theEn(w)}!`]];
 const DUTY={meal:['Tisch',W('Das Essen ist fertig!'),'The food is ready!',W('Essen')],bath:['Badewanne',W('Wir gehen in die Badewanne!'),"Let's get into the bathtub!",W('Baden')],book:['Buch',W('Komm, wir lesen ein Buch!'),"Come on, let's read a book!",W('Lesen')],toys:['Spielzeug',W('Schau, die Tiere!'),'Look, the animals!',W('Spielen')],sky:['Fenster',W('Schau mal aus dem Fenster!'),'Look out of the window!',W('Schauen')],dress:['Kleidung',W('Wir ziehen uns an!'),"Let's get dressed!",W('Anziehen')],
  work:['Bauklötze',W('Wir spielen mit den Bauklötzen!'),"Let's play with the blocks!",W('Spielen')],sleep:['Bett',W('Du bist müde. Ab ins Bett!'),'You are tired. Off to bed!',W('Schlafen')],party:['Tisch',W('Heute hast du Geburtstag! Du wirst ein Jahr alt.'),'Today is your birthday! You are turning one.',W('Geburtstag')]};
-const duty=k=>({kind:'go',k,w:DUTY[k][0],who:any(['mama','papa','oma','opa']),de:DUTY[k][1],en:DUTY[k][2]});
+/* A fifth entry: this person is meant and not a thing ('*': whoever speaks). */
+const duty=k=>{const p=DUTY[k][4],who=p&&p!='*'?p:any(['mama','papa','oma','opa']);return {kind:'go',k,w:p?FOLK.find(f=>f[1]==who)[0]:DUTY[k][0],who,de:DUTY[k][1],en:DUTY[k][2]}};
 const BABY=STAGES.baby.words,DUTYG={toys:'animals',sky:'sky',dress:'clothes',bath:'body',book:'acts'};
-function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return duty('sleep');if(G.food<38)return duty('meal');
+function babyNext(){if(prog().ready&&!G.over)return duty('party');if(G.energy<14)return duty('sleep');if(G.food<38)return duty('meal');
  if(!G.todo){const n=k=>BABY[DUTYG[k]].filter(learned).length/BABY[DUTYG[k]].length+Math.random()*.4;const [x,y]=shuffle(Object.keys(BABY2)).sort((a,b)=>(G.bg?.[a]||0)-(G.bg?.[b]||0)),[p,q,r]=Object.keys(DUTYG).sort((a,b)=>n(a)-n(b));G.todo=[p,x,q,y,r,'meal'];if(dueNow().length>=4)G.todo.splice(1,0,'work')}
  G.turn=(G.turn||0)+1;if(G.turn%3==0&&G.todo.length)return duty(G.todo[0]);
  const w=pickWords([...BABY.home,...BABY.people.filter(w=>w!='Baby')].filter(w=>w!=G.lastW),1)[0];if(!w||G.sk[w]?.od==G.d)return duty(G.todo[0]||'sleep');G.lastW=w;
  const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,de:`${W('Das')} ${areIs(w)} ${nameOf(w)}.`,en:`${DICT[w].only?'These are':'This is'} ${theEn(w)}.`};
  const f=any(FIND)(w);return {kind:'find',ear:!G.sk[w]?.ok||Math.random()<.4,k:'word',w,who,de:f[0],en:f[1]}}
-function touch(o){const r=G.req;if(r&&r.w==o.w){
+function touch(o){const r=G.req;/* whoever calls can be tapped as well */if(r?.kind=='go'&&o.L&&o.L==r.who)return babyGo(r.k);if(r&&r.w==o.w){
   if(r.kind=='show'){G.req=null;spend(2);met(o.w);sayNow(wordTxt(o.w));newWord(o.w);sheet(card(o.w)+`<div class="say"><p>${qde(DICT[o.w].ex[0])}</p>${enBtn(DICT[o.w].ex[1],DICT[o.w].ex[0])}</div>`,'one').then(()=>planSoon(300));return}
   if(r.kind=='find'){if(r.bad)miss(o.w);else{credit(o.w);used(r.de);yay=1.2;need('mood',3);if(r.ear&&!G.mute)toast(`<span class="de">${esc(r.de)}</span>`)}G.req=null;spend(4);hud();save();planSoon(900);return}
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;const go=o.go=='blocks'?'work':o.go;
  sheet(card(o.w)+(go&&DUTY[go]?`<button class="btn main wide" id="ogo">${plain(DUTY[go][3])}</button>`:''),'one');if($('ogo'))$('ogo').onclick=()=>{closeSheet();babyGo(go)}}
-const babyGo=k=>({meal,bath,toys:zooBox,sky:window1,dress:dressing,book:storybook,work:async()=>{if(await recallScene())done('work');else planSoon()},sleep:()=>scene(async()=>{art('night');await sleep()}),party:birthday,...BABY2})[k]();
+const babyGo=k=>(found(k),{meal,bath,toys:zooBox,sky:window1,dress:dressing,book:storybook,work:async()=>{if(await recallScene())done('work');else planSoon()},sleep:()=>scene(async()=>{art('night');await sleep()}),party:birthday,...BABY2})[k]();
 /* A round of the baby stage: what is left early is asked for again. */
 const play1=async(k,fn)=>{if(await scene(fn)){(G.bg??={})[k]=(G.bg[k]||0)+1;done(k)}else planSoon()};
 

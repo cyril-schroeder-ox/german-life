@@ -37,7 +37,7 @@ die Verspätung, Verspätungen | delay | ⏱️ | Der Zug kommt später, er hat 
 ab·fahren | to depart | 🚄 | Der Zug fährt um acht Uhr ab. | The train departs at eight.
 an·kommen | to arrive | 🏁 | Wann kommen wir in Hamburg an? Um zehn. | When do we arrive in Hamburg? At ten.
 um·steigen | to change (trains) | 🔁 | Es gibt keinen direkten Zug, wir müssen in Köln umsteigen. | There is no direct train, we have to change in Cologne.
-ein·steigen | to get on | 🚪 | Der Zug fährt gleich los. Bitte einsteigen! | The train is about to leave. All aboard!
+ein·steigen | to get on | | Der Zug fährt gleich los. Bitte einsteigen! | The train is about to leave. All aboard!
 aus·steigen | to get off | 👣 | Wir sind da, hier steigen wir aus. | We are there, this is where we get off.
 der Koffer, Koffer | suitcase | 🧳 | Für die Reise packe ich einen Koffer. | I am packing a suitcase for the journey.
 
@@ -54,7 +54,7 @@ finden | to find | 🔎 | Wo ist mein Schlüssel? Ich kann ihn nicht finden! | W
 zu Fuß | on foot | 🚶 | Ich habe kein Auto, ich gehe zu Fuß. | I have no car, I go on foot.
 
 words menu | In the restaurant
-die Speisekarte, Speisekarten | menu | 📜 | Ich möchte bestellen. Haben Sie eine Speisekarte? | I would like to order. Do you have a menu?
+die Speisekarte, Speisekarten | menu | | Ich möchte bestellen. Haben Sie eine Speisekarte? | I would like to order. Do you have a menu?
 bestellen | to order | 🙋 | Der Kellner kommt. Was möchtest du bestellen? | The waiter is coming. What would you like to order?
 das Bier, Biere | beer | 🍺 | Auf dem Oktoberfest trinkt man viel Bier. | People drink a lot of beer at the Oktoberfest.
 der Wein, Weine | wine | 🍷 | Aus Trauben macht man Wein. | Wine is made from grapes.
@@ -75,7 +75,7 @@ words sights | Sights
 das Museum, Museen | museum | 🖼️ | Im Museum hängen viele berühmte Bilder. | Many famous pictures hang in the museum.
 die Führung, Führungen | guided tour | 🚩 | Bei der Führung erklärt uns eine Frau das Schloss. | On the tour a woman explains the castle to us.
 der Eintritt, Eintritte | admission | 🎟️ | Der Eintritt kostet zwölf Euro, für Kinder ist er frei. | Admission costs twelve euros, it is free for children.
-der König, Könige | king | 👑 | Der König wohnte in einem großen Schloss. | The king lived in a big castle.
+der König, Könige | king | 🤴 | Der König wohnte in einem großen Schloss. | The king lived in a big castle.
 der Turm, Türme | tower | 🗼 | Vom Turm kann man die ganze Stadt sehen. | You can see the whole town from the tower.
 die Mauer, Mauern | wall (outside) | 🧱 | Bis 1989 stand in Berlin eine Mauer. | Until 1989 a wall stood in Berlin.
 geöffnet | open | 🟢 | Das Museum ist von neun bis siebzehn Uhr geöffnet. | The museum is open from nine to five.
@@ -87,7 +87,7 @@ der Wald, Wälder | forest | 🌲 | Im Wald stehen viele Bäume. | There are man
 der Fluss, Flüsse | river | 🏞️ | Der Rhein ist ein langer Fluss. | The Rhine is a long river.
 das Meer, Meere | sea | 🌊 | Das Wasser im Meer ist salzig. | The water in the sea is salty.
 wandern | to hike | 🥾 | Am Wochenende wandern wir auf einen Berg. | At the weekend we hike up a mountain.
-der Weg, Wege | path, way | 🛤️ | Dieser Weg führt durch den Wald. | This path leads through the forest.
+der Weg, Wege | path, way | | Dieser Weg führt durch den Wald. | This path leads through the forest.
 das Wetter, - | weather | 🌤️ | Morgen wird das Wetter gut, die Sonne scheint. | The weather will be good tomorrow, the sun will shine.
 das Gewitter, Gewitter | thunderstorm | ⛈️ | Bei einem Gewitter blitzt und donnert es. | In a thunderstorm there is lightning and thunder.
 frieren | to freeze, to be cold | 🥶 | Oben auf dem Berg haben wir gefroren. | Up on the mountain we were freezing.
@@ -100,4 +100,4 @@ die Schmerzen, pl | pain | 🤕 | Mein Kopf tut weh. Haben Sie etwas gegen Schme
 die Tablette, Tabletten | pill, tablet | 💊 | Nehmen Sie morgens und abends eine Tablette. | Take one tablet in the morning and one in the evening.
 die Polizei, - | police | 👮 | Jemand hat mein Geld gestohlen! Ruf die Polizei! | Somebody has stolen my money! Call the police!
 stehlen | to steal | 🦹 | Pass auf deine Tasche auf, hier wird viel gestohlen. | Watch your bag, a lot gets stolen here.
-der Unfall, Unfälle | accident | 🚑 | Zwei Autos hatten einen Unfall. | Two cars had an accident.
+der Unfall, Unfälle | accident | 💥 | Zwei Autos hatten einen Unfall. | Two cars had an accident.

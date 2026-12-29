@@ -2,7 +2,7 @@
    From childhood on a word that has been right three times may be written instead of tapped, and that happens more often with every stage of life.
    ae, oe, ue and ss stand for ä, ö, ü and ß. A slip of the finger still counts; a wrong form does not. */
 const WRITES=[0,.25,.35,.45,.5,.6,.65,.7,.75,.8,.8],WRITE_SET=[['','By age'],['on','Always'],['off','Never']];
-const writes=(f=1)=>G.write?G.write=='on':Math.random()<WRITES[ORDER.indexOf(G.stage)]*f;
+const writes=(f=1)=>G.write?G.write=='on':dice()<WRITES[ORDER.indexOf(G.stage)]*f;
 const canWrite=k=>G.stage!='baby'&&Math.max(G.sk[k]?.ok||0,G.sk[k]?.lv||0)>2;
 const bareText=s=>s.replace(/[.,!?:;„“”"…]/g,' ').replace(/[’`´]/g,"'").replace(/\s+/g,' ').trim();
 const ae=s=>s.toLowerCase().replace(/[äöüß]/g,c=>({ä:'ae',ö:'oe',ü:'ue',ß:'ss'})[c]),noDots=s=>s.toLowerCase().replace(/[äöü]/g,c=>({ä:'a',ö:'o',ü:'u'})[c]);
@@ -25,7 +25,7 @@ async function write(top,right,{also=[],why='',strict,first='',text,say=text}={}
  if(n){fill(bareText(m),n<2?['right','spelt']:['right']);F.classList.add('good');if(text)used(text);if(!say)after(lineSaid());await stay(n<2?1500:0);return true}
  F.hidden=true;roomForKeys();await tell((why.call?why(v):why)+`<p class="wrote">✗ ${plain(v)}</p>`);return false}
 /* Written when it is time for that, otherwise tapped. */
-async function writeOr(k,f,w,tap){if(canWrite(k)&&writes(f)){const r=await w();if(r!==null)return r;enOpen=''}return tap()}
+async function writeOr(k,f,w,tap){if(keep('w',()=>canWrite(k)&&writes(f))){const r=await w();if(r!==null)return r;if(REP)REP.w=false;enOpen=''}return tap()}
 function writeForm(){const F=$('type');F.innerHTML=`<div>${['ä','ö','ü','ß'].map(c=>`<button type="button" class="tile" data-c="${c}">${c}</button>`).join('')}<button type="button" class="tile" id="totap" aria-label="${t('Show answers to choose from')}">${svg('<rect x="3" y="4" width="8" height="7" rx="2"/><rect x="13" y="4" width="8" height="7" rx="2"/><rect x="3" y="13" width="8" height="7" rx="2"/><rect x="13" y="13" width="8" height="7" rx="2"/>')}</button></div><input type="text" lang="de" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="${t('Your answer')}"><button class="btn main">OK</button>`;
  const I1=F.querySelector('input');
  /* The buttons leave the keyboard open. */

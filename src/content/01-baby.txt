@@ -44,7 +44,7 @@ das Bett, Betten | bed | 🛏️ | Das Baby schläft im Bett. | The baby sleeps 
 die Küche, Küchen | kitchen | 🍳 | Papa kocht in der Küche. | Dad is cooking in the kitchen.
 die Toilette, Toiletten | toilet | 🚽 | Ich muss mal auf die Toilette. | I need to go to the toilet.
 die Badewanne, Badewannen | bathtub | 🛁 | Das Wasser in der Badewanne ist warm. | The water in the bathtub is warm.
-die Bauklötze, pl | building blocks | 🧱 | Aus Bauklötzen baue ich ein Haus. | I build a house out of blocks.
+die Bauklötze, pl | building blocks | | Aus Bauklötzen baue ich ein Haus. | I build a house out of blocks.
 das Spielzeug, - | toys | 🧸 | Der Teddy ist mein liebstes Spielzeug. | The teddy is my favourite toy.
 
 words animals | Animals
@@ -70,7 +70,7 @@ das Haus, Häuser | house | 🏠 | Wir wohnen in einem Haus. | We live in a hous
 das Auto, Autos | car | 🚗 | Das Auto fährt auf der Straße. | The car drives on the road.
 
 words clothes | Clothes
-die Mütze, Mützen | woolly hat | 🧢 | Es ist kalt. Setz deine Mütze auf! | It is cold. Put your hat on!
+die Mütze, Mützen | cap, woolly hat | 🧢 | Es ist kalt. Setz deine Mütze auf! | It is cold. Put your hat on!
 die Hose, Hosen | trousers | 👖 | Die Hose hat zwei Beine. | The trousers have two legs.
 die Socke, Socken | sock | 🧦 | Die Socke ist für den Fuß. | The sock is for the foot.
 die Jacke, Jacken | jacket | 🧥 | Draußen ist es kalt, zieh die Jacke an! | It is cold outside, put the jacket on!

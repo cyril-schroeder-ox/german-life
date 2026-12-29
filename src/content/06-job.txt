@@ -38,7 +38,7 @@ der Chef, Chefs | boss | 🧑‍💼 | Der Chef leitet die Firma. | The boss run
 die Besprechung, Besprechungen | meeting | 👥 | In der Besprechung reden wir über das neue Projekt. | In the meeting we talk about the new project.
 der Urlaub, Urlaube | holiday | 🏝️ | Im August habe ich Urlaub und fahre ans Meer. | In August I am on holiday and going to the sea.
 der Feierabend, Feierabende | end of the working day | 🌇 | Es ist siebzehn Uhr, endlich Feierabend! | It is five o'clock, finally the end of the working day!
-kündigen | to quit, to give notice | 📤 | Die Arbeit macht mich krank, ich will kündigen. | The job is making me ill, I want to quit.
+kündigen | to quit, to give notice | | Die Arbeit macht mich krank, ich will kündigen. | The job is making me ill, I want to quit.
 
 words mail | Letters and e-mails
 der Brief, Briefe | letter | ✉️ | Auf den Brief klebe ich eine Briefmarke. | I stick a stamp on the letter.
@@ -47,7 +47,7 @@ antworten | to answer, to reply | ↩️ | Sie hat mir geschrieben, ich muss ihr
 schicken | to send | 📨 | Ich schicke Ihnen den Plan per E-Mail. | I will send you the plan by e-mail.
 die Bewerbung, Bewerbungen | job application | 📄 | Ich suche Arbeit und schreibe eine Bewerbung. | I am looking for work and writing an application.
 der Lebenslauf, Lebensläufe | CV | 📃 | Im Lebenslauf stehen meine Schulen und meine Berufe. | My CV lists my schools and my jobs.
-die Stelle, Stellen | position, job | 📌 | In unserer Firma ist eine Stelle frei. | There is a position open in our company.
+die Stelle, Stellen | position, job | | In unserer Firma ist eine Stelle frei. | There is a position open in our company.
 
 words money | At the bank
 das Konto, Konten | account | 🏦 | Mein Gehalt kommt jeden Monat auf mein Konto. | My salary goes into my account every month.
@@ -55,8 +55,8 @@ das Gehalt, Gehälter | salary | 💰 | Für meine Arbeit bekomme ich ein gutes 
 überweisen | to transfer (money) | 💸 | Ich überweise die Miete auf Ihr Konto. | I transfer the rent to your account.
 ab·heben | to withdraw (money) | 🏧 | Am Automaten hebe ich hundert Euro ab. | I withdraw a hundred euros at the cash machine.
 sparen | to save (money) | 🐷 | Ich spare jeden Monat Geld für ein neues Auto. | I save money every month for a new car.
-die Steuer, Steuern | tax | 🧾 | Vom Gehalt geht die Steuer ab. | The tax comes off the salary.
-die Versicherung, Versicherungen | insurance | ☂️ | Nach dem Unfall bezahlt die Versicherung das neue Auto. | After the accident the insurance pays for the new car.
+die Steuer, Steuern | tax | | Vom Gehalt geht die Steuer ab. | The tax comes off the salary.
+die Versicherung, Versicherungen | insurance | | Nach dem Unfall bezahlt die Versicherung das neue Auto. | After the accident the insurance pays for the new car.
 der Vertrag, Verträge | contract | 📑 | Lesen Sie den Vertrag, bevor Sie unterschreiben. | Read the contract before you sign.
 
 words health | At the doctor's
@@ -74,23 +74,23 @@ messen | to measure | 📏 | Haben Sie schon Fieber gemessen? | Have you already
 
 words tools | At the DIY store
 der Hammer, Hämmer | hammer | 🔨 | Mit dem Hammer schlage ich den Nagel in die Wand. | I knock the nail into the wall with the hammer.
-der Nagel, Nägel | nail | 📌 | Das Bild hängt an einem Nagel. | The picture hangs on a nail.
+der Nagel, Nägel | nail | | Das Bild hängt an einem Nagel. | The picture hangs on a nail.
 die Schraube, Schrauben | screw | 🔩 | Eine Schraube dreht man in das Holz. | You turn a screw into the wood.
 die Leiter, Leitern | ladder | 🪜 | Ich steige auf die Leiter, die Lampe hängt hoch. | I climb the ladder, the lamp hangs high up.
 das Holz, Hölzer | wood | 🪵 | Der Tisch ist aus Holz. | The table is made of wood.
-bohren | to drill | 🛠️ | Ich bohre ein Loch in die Wand. | I am drilling a hole in the wall.
+bohren | to drill | | Ich bohre ein Loch in die Wand. | I am drilling a hole in the wall.
 
 words repair | Repairs
 kaputt | broken | 💔 | Der Fernseher geht nicht mehr, er ist kaputt. | The television no longer works, it is broken.
 reparieren | to repair | 🔧 | Das Fahrrad ist kaputt, ich muss es reparieren. | The bike is broken, I have to repair it.
-die Heizung, Heizungen | heating | ♨️ | Mir ist kalt. Mach bitte die Heizung an! | I am cold. Please turn on the heating!
+die Heizung, Heizungen | heating | | Mir ist kalt. Mach bitte die Heizung an! | I am cold. Please turn on the heating!
 der Strom, - | electricity | ⚡ | Kein Licht, kein Fernseher: Der Strom ist weg! | No light, no television: the electricity has gone!
-der Vermieter, Vermieter | landlord | 🏠 | Die Miete bezahle ich dem Vermieter. | I pay the rent to the landlord.
+der Vermieter, Vermieter | landlord | 🧔🏠 | Die Miete bezahle ich dem Vermieter. | I pay the rent to the landlord.
 sich beschweren | to complain | 😤 | Es ist zu laut, ich möchte mich beschweren. | It is too loud, I would like to complain.
 
 words post | At the post office
 das Paket, Pakete | parcel | 📦 | Der Bote bringt ein großes Paket. | The courier brings a big parcel.
-die Briefmarke, Briefmarken | stamp | 🏷️ | Für den Brief brauche ich eine Briefmarke. | I need a stamp for the letter.
+die Briefmarke, Briefmarken | stamp | | Für den Brief brauche ich eine Briefmarke. | I need a stamp for the letter.
 ab·holen | to collect, to pick up | 🫴 | Ihr Paket ist da, Sie können es abholen. | Your parcel is here, you can collect it.
 unterschreiben | to sign | ✍️ | Bitte unterschreiben Sie hier unten. | Please sign at the bottom here.
 der Nachbar, Nachbarn, -n | neighbour (man) | 👨 | Mein Nachbar wohnt im Haus neben mir. | My neighbour lives in the house next to me.
@@ -102,4 +102,4 @@ das Wochenende, Wochenenden | weekend | 🎉 | Am Wochenende muss ich nicht arbe
 aus·gehen | to go out | 🌃 | Heute Abend gehe ich mit Freunden aus. | I am going out with friends tonight.
 reden | to talk | 💬 | Wir sitzen in der Kneipe und reden über das Leben. | We sit in the pub and talk about life.
 kennen·lernen | to get to know | 🤝 | Auf der Party habe ich viele neue Leute kennengelernt. | I got to know many new people at the party.
-die Lust, - | desire, feeling like | 🎯 | Ich habe Lust auf Kino. Kommst du mit? | I feel like going to the cinema. Are you coming?
+die Lust, - | desire, feeling like | | Ich habe Lust auf Kino. Kommst du mit? | I feel like going to the cinema. Are you coming?

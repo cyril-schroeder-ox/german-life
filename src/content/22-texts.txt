@@ -288,7 +288,7 @@ x Zehn, stimmt so. | Ten, keep the change.
 emre | Und, wie läuft's im neuen Job? | So, how's the new job going?
 = Ganz gut, aber viel Arbeit. | Quite well, but a lot of work.
 x Ganz gut, aber kein Zucker. | Quite well, but no sugar.
-x Ganz schlecht, aber viel Glück! | Very badly, but good luck!
+x Ganz gut, aber viel Wetter. | Pretty good, but a lot of weather.
 reply date
 alex | Du siehst heute toll aus! | You look great today!
 = Danke, du auch! | Thank you, so do you!

@@ -58,11 +58,11 @@ const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" d
 function answer(k,v){const a=askRes;if(!a?.[k])return;askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(askRes?.tap)return;if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
-/* After a right answer its line is heard, and the scene goes on when it has been said. With the sound off it stays for a moment if something new
+/* After a right answer its line is heard, and the scene goes on when it has been said. G.stay: '' a moment more, 'kurz' none, 'tap' until a tap. With the sound off it stays for a moment if something new
    can be read, otherwise it goes on at once. A tap anywhere but on a word, EN or a speaker goes on, as do space, enter and the right arrow. */
 const after=s=>{VOICE.after=1;if(s)window.HEARD?.(s);if(!PACE||G.mute||!s)return;VOICE.soon=1;setTimeout(()=>{if(!VOICE.soon)return;VOICE.soon=0;speak(s)},150)};
-const stay=(least=0)=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{let left=Math.max(least,350)*PACE,more=0;const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),
- id=setInterval(()=>{if($('pop').classList.contains('on'))return;if((VOICE.soon||VOICE.on)&&VOICE.after&&more++<300){left=Math.max(left,250*PACE);return}if((left-=50)<=0)go()},50);
+const stay=(least=0)=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{const tap=G.stay=='tap';let left=Math.max(least,G.stay=='kurz'?350:800)*PACE,more=0;if(tap)$('body').insertAdjacentHTML('beforeend',`<button class="btn main wide stay" data-next>${t('Next')}</button>`);const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),
+ id=setInterval(()=>{if(tap||$('pop').classList.contains('on'))return;if((VOICE.soon||VOICE.on)&&VOICE.after&&more++<300){left=Math.max(left,250*PACE);return}if((left-=50)<=0)go()},50);
  askRes={rows:[],pick:go,next:go,write:go,hold:()=>{VOICE.after=1;more=0;left=Math.max(left,1500*PACE)},tap:performance.now()+250,leave:()=>end(rej)(LEFT)}});
 $('scene').addEventListener('click',e=>{if(askRes?.tap<performance.now()&&!e.target.closest('.en,.ic,.z,.ohr,#leave')){hush();answer('next')}});
 addEventListener('keydown',e=>{if(!/^(Enter| |ArrowRight)$/.test(e.key)||e.repeat||e.isComposing||e.ctrlKey||e.metaKey||e.altKey||!$('scene').classList.contains('on')||$('pop').classList.contains('on')||$('sheet').classList.contains('on'))return;
@@ -102,7 +102,9 @@ function bust(c,x,y,s,L){c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=L.to
  c.fillStyle=L.hair;c.beginPath();c.moveTo(-27,-12);c.quadraticCurveTo(-32,-48,0,-48);c.quadraticCurveTo(32,-48,27,-12);c.quadraticCurveTo(22,-30,8,-32);c.quadraticCurveTo(-14,-30,-22,-24);c.fill();if(L.cap){c.fillStyle=L.cap;c.beginPath();c.moveTo(-28,-28);c.quadraticCurveTo(-26,-58,0,-56);c.quadraticCurveTo(26,-58,28,-28);c.fill();c.fillStyle='rgba(0,0,0,.12)';c.fillRect(-28,-32,56,5)}
  c.fillStyle='#2a1d18';c.beginPath();c.ellipse(-9,-13,2.6,3.6,0,0,7);c.ellipse(9,-13,2.6,3.6,0,0,7);c.fill();c.strokeStyle='#8c4a35';c.lineWidth=2.2;c.lineCap='round';c.beginPath();c.arc(0,-5,8,.35,Math.PI-.35);c.stroke();c.fillStyle='rgba(225,95,75,.28)';c.beginPath();c.arc(-16,-5,5,0,7);c.arc(16,-5,5,0,7);c.fill();dressUp(c,L);c.restore()}
 const big=(c,e,x,y,s)=>{c.font=`${s}px sans-serif`;c.textAlign='center';c.textBaseline='alphabetic';c.fillStyle='#000';c.fillText(e,x,y)};
-const GCOL={der:'#1b62b5',die:'#c0302a',das:'#1f7a43','':'#5b6f86'};
+const GCOL={get der(){return G.cb?'#0f5fb8':'#1b62b5'},get die(){return G.cb?'#b04a00':'#c0302a'},get das(){return G.cb?'#5a4a42':'#1f7a43'},'':'#5b6f86'};
+/* Right and wrong in a drawing. */
+const OKC=ok=>G.cb?ok?'#0f5fb8':'#b04a00':ok?'#1f7a43':'#c0302a';
 const ARTS={
  out(c,W,H,e){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#86c3da');g.addColorStop(1,'#dcefe6');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='#a9cbb9';c.beginPath();c.moveTo(0,H-46);c.lineTo(W*.18,H-96);c.lineTo(W*.36,H-54);c.lineTo(W*.60,H-112);c.lineTo(W*.86,H-52);c.lineTo(W,H-80);c.lineTo(W,H);c.lineTo(0,H);c.fill();c.fillStyle='#6fa25a';c.beginPath();c.ellipse(W*.25,H,W*.5,50,0,0,7);c.fill();c.fillStyle='#85b86a';c.beginPath();c.ellipse(W*.8,H+6,W*.5,54,0,0,7);c.fill();if(e)[].concat(e).forEach((s,i)=>big(c,s,W*[.84,.14,.68,.3][i],H-18,i?44:62))},
  room(c,W,H,{w='#f0dfc0',f='#b98552',e=[]}={}){c.fillStyle=w;c.fillRect(0,0,W,H);c.fillStyle='rgba(0,0,0,.04)';for(let i=0;i*32<W;i+=2)c.fillRect(i*32,0,32,H);c.fillStyle=f;c.fillRect(0,H-26,W,26);e.forEach((s,i)=>big(c,s,W*[.13,.87,.30,.70][i],i<2?H-20:H*.42,i<2?48:38))},
