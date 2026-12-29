@@ -44,7 +44,7 @@ words cake | Coffee and cake
 die Torte, Torten | cream cake, gateau | 🎂 | Zum Geburtstag gibt es eine große Torte mit Kerzen. | For the birthday there is a big cake with candles.
 das Stück, Stücke | piece | 🍰 | Ich nehme nur ein kleines Stück Kuchen. | I will only have a small piece of cake.
 der Tee, Tees | tea | 🍵 | In Ostfriesland trinkt man viel Tee. | People drink a lot of tea in East Frisia.
-der Zucker, - | sugar | 🍚 | Nehmen Sie Milch und Zucker in den Kaffee? | Do you take milk and sugar in your coffee?
+der Zucker, - | sugar | | Nehmen Sie Milch und Zucker in den Kaffee? | Do you take milk and sugar in your coffee?
 genießen | to enjoy | 😌 | Die Sonne scheint und wir genießen den Tag. | The sun is shining and we are enjoying the day.
 gemütlich | cosy | 🛋️ | Eine Kerze, eine Decke und Tee: So ist es gemütlich. | A candle, a blanket and tea: that is cosy.
 

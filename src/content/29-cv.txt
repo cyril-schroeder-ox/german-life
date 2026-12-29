@@ -1,7 +1,7 @@
 # The parts of a CV: entry | English | heading
 cv
 2019 bis heute: Leiter des Teams Verkauf | 2019 to the present: head of the sales team | Berufserfahrung
-2014 bis 2019: Kollege im Büro Becker | 2014 to 2019: employee at the Becker office | Berufserfahrung
+2014 bis 2019: Mitarbeiter im Büro Becker | 2014 to 2019: employee at the Becker office | Berufserfahrung
 2013: drei Monate als Praktikant bei der Post | 2013: three months as an intern at the post office | Berufserfahrung
 2010 bis 2013: Studium an der Universität Köln | 2010 to 2013: studies at the University of Cologne | Ausbildung
 2010: Abitur, Note 2,1 | 2010: final school exams, grade 2.1 | Ausbildung

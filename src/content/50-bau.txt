@@ -169,7 +169,7 @@ der Schatten, Schatten | shade, shadow
 die Schuhfabrik, Schuhfabriken | shoe factory
 der Wunsch, Wünsche | wish
 die Zeichnung, Zeichnungen | drawing
-der Zimmermann, Zimmermänner | carpenter
+der Zimmermann, Zimmerleute | carpenter
 die Änderung, Änderungen | change
 allererste | very first | allerersten
 berechnen | to charge, to calculate

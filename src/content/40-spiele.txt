@@ -149,7 +149,7 @@ hinzu·fügen | to add
 die Route, Routen | route
 die Bewertung, Bewertungen | rating, review
 der Arzttermin, Arzttermine | doctor's appointment
-die Zahnschmerzen, - | toothache
+die Zahnschmerzen, pl | toothache
 die Praxis, Praxen | doctor's practice
 nachmittags | in the afternoon
 der Augenarzt, Augenärzte | eye doctor
@@ -359,7 +359,7 @@ Nächster Halt: Marktplatz. Ausstieg in Fahrtrichtung {}. | Next stop: Market Sq
 Zurückbleiben, bitte! Diese Bahn fährt nur bis {}. | Stand back, please! This train only goes as far as {}. | Messe=the trade fair ; Stadion=the stadium ; Flughafen=the airport | Wo endet die Bahn? | Where does the train end? | {}
 ansage flug
 Der Flug nach {} ist jetzt zum Einsteigen bereit. | The flight to {} is now ready for boarding. | Wien=Vienna ; Zürich=Zurich ; Madrid=Madrid | Wer darf jetzt einsteigen? | Who may board now? | wer nach {} fliegt
-Letzter Aufruf für {}! Bitte kommen Sie sofort zu Ausgang B. | Last call for {}! Please come to gate B at once. | Herrn Weber=Mr Weber ; Frau Weber=Ms Weber ; Herrn Becker=Mr Becker | Wer kommt fast zu spät? | Who is almost too late? | für {}
+Letzter Aufruf für {}! Bitte kommen Sie sofort zu Ausgang B. | Last call for {}! Please come to gate B at once. | Herrn Weber=Mr Weber ; Frau Weber=Ms Weber ; Herrn Becker=Mr Becker | Für wen ist der Aufruf? | Who is the call for? | für {}
 Ihre Koffer kommen heute auf Band {} an. | Your suitcases will arrive on belt {} today. | sechs=six ; sechzehn=sixteen ; sieben=seven | Wo holst du deinen Koffer ab? | Where do you collect your suitcase? | auf Band {}
 Bitte lassen Sie Ihr {} nicht allein stehen. | Please do not leave your {} unattended. | Gepäck=luggage ; Kind=child ; Fahrrad=bicycle | Worauf sollst du aufpassen? | What should you keep an eye on? | auf das {}
 ansage laden
@@ -409,7 +409,7 @@ die Lampe | 💡 | 24 | Die Lampe ist fünfzig Jahre alt. Nur das Kabel ist etwa
 das Radio | 📻 | 32 | Ein tolles Radio! Es geht noch, aber ein Knopf fehlt. | A great radio! It still works, but a button is missing. | Leider fehlt ein Knopf. | Unfortunately a button is missing. | Leider fehlt mir das Radio. | Unfortunately I miss the radio. | Es fehlt kein Knopf. | No button is missing.
 der Teller | 🍽️ | 14 | Dieser Teller ist aus Porzellan. Den kleinen Riss sieht man kaum. | This plate is china. You can hardly see the little crack. | Der Teller hat einen Riss. | The plate has a crack. | Der Teller hat eine schöne Farbe. | The plate has a beautiful colour. | Der Teller hat keinen Riss. | The plate has no crack.
 das Fahrrad | 🚲 | 85 | Mein altes Fahrrad fährt prima. Nur das Licht ist kaputt. | My old bike rides very well. Only the light is broken. | Das Licht ist kaputt. | The light is broken. | Das Licht ist sehr hell. | The light is very bright. | Das Fahrrad fährt prima. | The bike rides very well.
-die Jacke | 🧥 | 36 | Die Jacke ist aus echtem Leder. An der Tasche ist ein kleines Loch. | The jacket is real leather. There's a small hole in the pocket. | Da ist ein Loch in der Tasche. | There is a hole in the pocket. | Da ist Geld in der Tasche. | There is money in the pocket. | Da ist kein Loch in der Tasche. | There is no hole in the pocket.
+die Jacke | 🧥 | 36 | Die Jacke ist aus echtem Leder. In der Tasche ist ein kleines Loch. | The jacket is real leather. There's a small hole in the pocket. | Da ist ein Loch in der Tasche. | There is a hole in the pocket. | Da ist Geld in der Tasche. | There is money in the pocket. | Da ist kein Loch in der Tasche. | There is no hole in the pocket.
 das Puzzle | 🧩 | 12 | Tausend Teile! Na ja, vielleicht fehlen zwei oder drei. | A thousand pieces! Well, perhaps two or three are missing. | Es fehlen ein paar Teile. | A few pieces are missing. | Es sind viele Teile. | There are many pieces. | Es sind alle Teile da. | All the pieces are there.
 der Stuhl | 🪑 | 45 | Der Stuhl ist von meiner Oma. Ein Bein wackelt ein bisschen. | The chair is from my grandma. One leg wobbles a little. | Der Stuhl wackelt. | The chair wobbles. | Der Stuhl ist bequem. | The chair is comfortable. | Der Stuhl wackelt nicht. | The chair does not wobble.
 die Kamera | 📷 | 65 | Eine gute Kamera! Aber die Batterie hält nur eine Stunde. | A good camera! But the battery only lasts an hour. | Die Batterie hält nicht lange. | The battery doesn't last long. | Die Batterie hält sehr lange. | The battery lasts very long. | Die Kamera macht gute Fotos. | The camera takes good photos.

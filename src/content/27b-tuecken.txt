@@ -65,7 +65,7 @@ Stell die Flasche auf [den] Tisch! | Put the bottle on the table! | den, dem, de
 Die Flasche steht auf [dem] Tisch. | The bottle is on the table. | dem, den, der | Where is it? Dative: der becomes dem.
 Leg das Buch neben [die] Lampe! | Put the book next to the lamp! | die, der, das | Where to? Accusative.
 Emma sitzt unter [dem] Tisch. | Emma is sitting under the table. | dem, den, der | Where is she? Dative: dem.
-Stell den Korb unter [den] Tisch! | Put the basket under the table! | den, dem, der | She ends up there: where to? Accusative.
+Stell den Korb unter [den] Tisch! | Put the basket under the table! | den, dem, der | It ends up there: where to? Accusative.
 Wir wohnen [in] der Schweiz. | We live in Switzerland. | in, nach, zu | Where? In. Countries with an article keep it.
 Wir fahren [nach] Österreich. | We are going to Austria. | nach, auf, zu | To a town or a country without an article: nach.
 Ich gehe [zum] Arzt. | I am going to the doctor. | zum, nach, im | To a person: zu, with dem shortened to zum.
@@ -83,7 +83,7 @@ Wo ist [dein] Auto? | Where is your car? | dein, deine, deinen | Auto is neuter:
 Ich besuche [meinen] Opa. | I am visiting my grandpa. | meinen, mein, meinem | A masculine object: meinen, like einen.
 [Unsere] Wohnung ist klein. | Our flat is small. | Unsere, Unser, Euer | Wohnung is feminine: unsere.
 Ist das [Ihr] Hund, Herr Kaya? | Is that your dog, Mr Kaya? | Ihr, dein, Ihre | To somebody you call Sie: Ihr with a capital letter.
-Kinder, wo sind [eure] Jacken? | Children, where are your jackets? | eure, deine, ihre | Several people you know well: euer, in the plural eure.
+Kinder, wo sind [eure] Jacken? | Children, where are your jackets? | eure, euer, dein | Several people you know well: euer, in the plural eure.
 Oma und Opa verkaufen [ihr] Haus. | Grandma and Grandpa are selling their house. | ihr, ihren, ihre | Their is ihr too. Haus is neuter: ihr.
 Paul wohnt bei [seiner] Oma. | Paul lives with his grandma. | seiner, seine, seinen | Paul: sein. After bei the dative: -er for feminine words.
 Emma spielt mit [ihrem] Bruder. | Emma is playing with her brother. | ihrem, ihren, ihre | Emma: ihr. After mit the dative: -em for masculine words.
@@ -125,7 +125,7 @@ Die Bücher stehen im [Regal]. | The books are on the shelf. | Regal, Geschenk, 
 Der Mann ist [alt], er ist neunzig. | The man is old, he is ninety. | alt, hoch, groß | Alt is old. Tall is groß.
 Kannst du mir einen [Rat] geben? | Can you give me some advice? | Rat, Ratte, Rad | Ein Rat is a piece of advice. The animal is die Ratte.
 Sie trägt einen roten [Rock]. | She is wearing a red skirt. | Rock, Stein, Berg | Ein Rock is a skirt. A stone is ein Stein.
-Das Bild hängt an der [Wand]. | The picture is hanging on the wall. | Wand, Stange, Hand | Die Wand is a wall in a room.
+Das Bild hängt an der [Wand]. | The picture is hanging on the wall. | Wand, Hand, Bank | Die Wand is a wall in a room.
 Ich nehme das [Menü]: Suppe, Fleisch und Eis. | I'll have the set meal: soup, meat and ice cream. | Menü, Speisekarte, Rezept | Das Menü is a set meal. The list of dishes is die Speisekarte.
 Der [See] ist im Winter gefroren. | The lake is frozen in winter. | See, Meer, Sehen | Der See is a lake. The big salty one is das Meer or die See.
 Der Hund ist [brav] und macht alles, was ich sage. | The dog is well behaved and does everything I say. | brav, wild, faul | Brav is well-behaved. Brave is mutig.

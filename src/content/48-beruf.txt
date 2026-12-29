@@ -606,12 +606,12 @@ die Kopie, Kopien | copy
 organisieren | to organise
 der Kittel, Kittel | white coat, overall
 die Untersuchung, Untersuchungen | examination
-die Bauchschmerzen, Bauchschmerzen | stomach ache
+die Bauchschmerzen, pl | stomach ache
 die Mathearbeit, Mathearbeiten | maths test
 der Nachtdienst, Nachtdienste | night shift
 unter·gehen | to go down, to end
 sich bedanken | to say thank you
-die Halsschmerzen, Halsschmerzen | sore throat
+die Halsschmerzen, pl | sore throat
 die Allergie, Allergien | allergy
 das Penizillin, - | penicillin
 verschreiben | to prescribe | verschreibt, verschrieb, verschrieben
@@ -671,17 +671,17 @@ der Schnupfen, - | cold with a runny nose
 die Halstablette, Halstabletten | throat lozenge
 die Kraft, Kräfte | strength
 der Körper, Körper | body
-die Fiebertropfen, Fiebertropfen | fever drops
+die Fiebertropfen, pl | fever drops
 die Muschel, Muscheln | mussel, shell
 die Übelkeit, - | nausea
 die Kohletablette, Kohletabletten | charcoal tablet, for a bad stomach
 die Haut, Häute | skin
 jucken | to itch
-die Allergietropfen, Allergietropfen | allergy drops
+die Allergietropfen, pl | allergy drops
 der Schlaftee, Schlaftees | bedtime tea
 fettig | greasy
 regelmäßig | regular, regularly
-die Magentropfen, Magentropfen | stomach drops
+die Magentropfen, pl | stomach drops
 dick | thick, fat; swollen
 sich um·drehen | to turn round, to turn over
 die Schmerztablette, Schmerztabletten | painkiller
@@ -691,10 +691,10 @@ leid·tun | to be sorry, to feel sorry | leidtut
 die Grippe, - | flu
 die Lebensmittelvergiftung, Lebensmittelvergiftungen | food poisoning
 die Schlafstörung, Schlafstörungen | sleep disorder
-die Magenschmerzen, Magenschmerzen | stomach pains
+die Magenschmerzen, pl | stomach pains
 die Verstauchung, Verstauchungen | sprain
 die Erkältung, Erkältungen | cold
-die Kräutertropfen, Kräutertropfen | herbal drops
+die Kräutertropfen, pl | herbal drops
 Meryem | a name
 Luna | a name
 Lorenz | a name

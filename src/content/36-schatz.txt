@@ -4,11 +4,11 @@
 ort Bäckerei | 🥨
 Hier riecht es schon um sechs Uhr nach frischem Brot. | Here it smells of fresh bread at six in the morning.
 Ich hole Brötchen für das Frühstück. | I'm getting rolls for breakfast.
-Hier arbeitet jemand, während alle anderen schlafen. | Somebody works here while everybody else is asleep.
+Hier ist der Ofen schon an, während alle anderen schlafen. | The oven is already on here while everybody else is asleep.
 ort Kirche | ⛪
 Am Sonntag hört man hier die Glocken. | On Sundays you hear the bells here.
-Hier heiraten viele Paare. | Many couples get married here.
-Das Gebäude hat einen hohen Turm mit einer Uhr. | The building has a high tower with a clock.
+An Weihnachten ist hier jeder Platz besetzt. | At Christmas every seat is taken here.
+Hier ist es ganz still, bis die Orgel spielt. | It is quite silent here until the organ plays.
 ort Bahnhof | 🚉
 Mein Zug fährt in zehn Minuten ab. | My train leaves in ten minutes.
 Hier warten Leute mit Koffern auf Gleis drei. | People with suitcases are waiting here on platform three.
@@ -35,7 +35,7 @@ Um acht fängt der Film an. | The film starts at eight.
 Hier ist es dunkel, und es riecht nach Popcorn. | It is dark here and smells of popcorn.
 ort Schloss | 🏰
 Hier hat früher ein König gewohnt. | A king used to live here.
-Das Gebäude ist sehr alt und hat hundert Zimmer. | The building is very old and has a hundred rooms.
+In diesem alten Gebäude hatte die Königin hundert Zimmer. | In this old building the queen had a hundred rooms.
 ort Park | 🌳
 Hier liegen die Leute im Gras und lesen. | People lie on the grass here and read.
 Unter diesen Bäumen kann man gut spazieren gehen. | Under these trees you can go for a nice walk.
@@ -64,7 +64,7 @@ ort Apotheke | 💊
 Ich brauche etwas gegen Husten. | I need something for a cough.
 Hier bekommt man die Medizin, die der Arzt aufschreibt. | Here you get the medicine the doctor prescribes.
 ort Bibliothek | 📚
-Hier darf man nicht laut sprechen. | You are not allowed to talk loudly here.
+Hier darf man nicht laut sprechen, denn alle lesen. | You must not talk loudly here, because everybody is reading.
 Bitte geben Sie das Buch bis Freitag zurück! | Please return the book by Friday!
 ort Rathaus | 🏛️
 Hier arbeitet die Bürgermeisterin. | The mayor works here.

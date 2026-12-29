@@ -2,7 +2,7 @@ cases
 Ich sehe [den] Hund. | I see the dog. | den, der, dem | The dog is what you see, so it is in the accusative: der becomes den.
 [Der] Hund sieht mich. | The dog sees me. | Der, Den, Dem | The dog is doing the seeing, so it stays in the nominative: der.
 Ich gebe [dem] Hund Wasser. | I give the dog water. | dem, den, der | Something is given to the dog, so it is in the dative: der becomes dem.
-Ich gehe in [den] Park. | I am going into the park. | den, dem, der | Moving into a place takes the accusative after in.
+Ich steige in [den] Bus. | I am getting on the bus. | den, dem, der | Moving into a place takes the accusative after in.
 Ich bin in [dem] Park. | I am in the park. | dem, den, der | Being in a place takes the dative after in. In dem is often shortened to im.
 Wir fahren mit [dem] Zug. | We are going by train. | dem, den, der | Mit always takes the dative.
 Sie kauft [eine] Zeitung. | She buys a newspaper. | eine, einen, einer | Zeitung is feminine. Eine stays the same in the accusative.
@@ -11,7 +11,7 @@ Ich möchte [ein] Eis. | I would like an ice cream. | ein, einen, eine | Eis is 
 Das Geschenk ist für [den] Vater. | The present is for the father. | den, dem, der | Für always takes the accusative.
 Ich wohne bei [meiner] Oma. | I live at my grandma's. | meiner, meine, meinen | Bei always takes the dative: feminine words get -er.
 Der Ball liegt unter [dem] Tisch. | The ball is lying under the table. | dem, den, der | Lying somewhere means no movement to a new place: dative.
-Ich lege den Ball unter [den] Tisch. | I put the ball under the table. | den, dem, der | Rolling to a new place takes the accusative after unter.
+Ich lege den Ball unter [den] Tisch. | I put the ball under the table. | den, dem, der | Moving something to a new place takes the accusative after unter.
 Ich hänge das Bild an [die] Wand. | I hang the picture on the wall. | die, der, dem | Hanging it up is a movement: accusative, and die stays die.
 Das Bild hängt an [der] Wand. | The picture is hanging on the wall. | der, die, den | It already hangs there: dative, and die becomes der.
 Nach [dem] Essen trinken wir Kaffee. | After the meal we drink coffee. | dem, das, den | Nach always takes the dative: das becomes dem.
@@ -54,12 +54,12 @@ Die Oma [erzählte] eine Geschichte. | Grandma told a story. | erzählte, erzäh
 
 because
 Ich bleibe zu Hause, weil ich krank [bin]. | I am staying at home because I am ill. | bin, ist, sein | After weil the verb goes to the end.
-Er lernt viel, [weil] er eine Prüfung hat. | He studies a lot because he has an exam. | weil, deshalb, obwohl | The second part gives the reason: weil.
+Er lernt viel, [weil] er eine Prüfung hat. | He studies a lot because he has an exam. | weil, deshalb, denn | The second part gives the reason: weil.
 Es regnet, [deshalb] nehme ich den Bus. | It is raining, that is why I take the bus. | deshalb, weil, obwohl | The second part is the result: deshalb, followed by the verb.
-Sie geht schwimmen, [obwohl] es kalt ist. | She goes swimming although it is cold. | obwohl, weil, deshalb | You would not expect it: obwohl.
+Sie geht schwimmen, [obwohl] es kalt ist. | She goes swimming although it is cold. | obwohl, deshalb, denn | You would not expect it: obwohl.
 Ich glaube, [dass] er recht hat. | I think that he is right. | dass, das, was | Dass introduces a clause and sends the verb to the end.
 [Wenn] es regnet, bleiben wir zu Hause. | If it rains, we stay at home. | Wenn, Wann, Ob | Wenn means if or whenever. Wann is only for questions.
-Ich bin müde, [aber] ich gehe tanzen. | I am tired, but I am going dancing. | aber, oder, denn | A contrast: aber. It does not change the word order.
+Ich bin müde, [aber] ich gehe tanzen. | I am tired, but I am going dancing. | aber, weil, dass | A contrast: aber. It does not change the word order.
 [Als] ich klein war, wohnten wir auf dem Land. | When I was little, we lived in the country. | Als, Wenn, Wann | Once in the past: als.
 Möchtest du Tee [oder] Kaffee? | Would you like tea or coffee? | oder, denn, aber | A choice: oder.
 Ich weiß{wissen} nicht, [ob] er kommt. | I don't know whether he is coming. | ob, wenn, dass | Whether is ob.
