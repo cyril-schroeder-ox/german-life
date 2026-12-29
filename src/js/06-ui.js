@@ -82,9 +82,16 @@ let NAMES=[];
 const nearest=(pts,x,y,r)=>{const n=NAMES.find(n=>x>=n[1]&&x<=n[1]+n[3]&&y>=n[2]&&y<=n[2]+n[4]&&pts.some(p=>p[0]==n[0]));if(n)return n[0];let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* Android back closes the word, then the panel, then leaves the place. */
-function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
-addEventListener('popstate',()=>{if($('pop').classList.contains('on')){cardUp();return hist()}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();return hist()}closeAll();if($('scene').classList.contains('on'))hist();return}
- if($('scene').classList.contains('on')){if(!$('leave').hidden&&askRes)$('leave').click();else hist()}});
+/* The back button closes what is on top: a card, then the one under it, a panel, a game. Each has a history entry of its own, made on the tap
+   that opens it: Chrome passes over an entry that was left without a tap in between, and would then close the app instead. In a game one entry
+   is kept to spare, for pages that cannot be left. What was closed by other means is taken off the history once nothing is open. */
+const isOn=k=>$(k).classList.contains('on'),depth=()=>(isOn('pop')?1+trail.length:0)+(isOn('sheet')?1+!!sheetUp:0)+(isOn('scene')?1:0),entries=()=>history.state?.g||0;
+let going=0;
+function hist(){try{if(!going&&entries()<depth()+isOn('scene'))history.pushState({g:entries()+1},'')}catch(e){}}
+function tidyHist(){if(!going&&!depth()&&entries()){going=1;setTimeout(()=>going=0,800);history.go(-entries())}}
+{let id=0;const later=()=>{clearTimeout(id);id=setTimeout(tidyHist,300)};for(const k of ['pop','sheet','scene'])new MutationObserver(later).observe($(k),{attributes:true,attributeFilter:['class']});later();
+ addEventListener('click',()=>setTimeout(()=>depth()&&hist()),true)}
+addEventListener('popstate',()=>{if(going){going=0;hist();return}if(isOn('pop'))cardUp();else if(isOn('sheet')){if(sheetUp)sheetUp();else closeAll()}else if(isOn('scene')&&!$('leave').hidden&&askRes)$('leave').click();setTimeout(()=>entries()<depth()&&hist(),100)});
 
 /* Escape closes the word, then the panel. A game is only left with its button. */
 addEventListener('keydown',e=>{if(e.key!='Escape'||e.isComposing)return;if($('pop').classList.contains('on'))closeWord();else if($('sheet').querySelector('.close')?.offsetWidth){if(sheetUp)sheetUp();else closeAll()}else return;e.preventDefault()});
