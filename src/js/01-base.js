@@ -55,4 +55,4 @@ function coverDays(){const L=[];let off=1;while(!G.days[dkey(off)]&&!G.iced[dkey
 const streakAt=off=>!!(G.days[dkey(off)]||G.iced[dkey(off)]);
 function dayMark(){const k=dkey(0),first=!G.days[k];if(first)coverDays();G.days[k]=(G.days[k]||0)+1;if(first){const n=streak();if(n%7==0)G.owe++;if(n>1)toast(`🔥 ${t('%1-day streak',n)}`)}}
 /* A word shown for the first time. */
-const newWord=k=>{G.sk[k].in=1;G.fresh++;if(!G.rec.includes(k))G.rec.push(k)};
+const newWord=k=>{skill(k).in=1;if(LEARN.has(k))G.fresh++;else G.seen[k]=1;if(!G.rec.includes(k))G.rec.push(k)};

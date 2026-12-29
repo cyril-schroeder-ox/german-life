@@ -2,7 +2,7 @@
    Three lanes. A sign comes closer: a gantry with a place over each lane, or a warning about the road. When it is reached, the lane
    the car is in counts. S: {lane, x, z 0 far … 1 here, q the sign, sec, hearts, n of N, t, fx} */
 Object.assign(PLAY,{
- async autobahn(){const all=[...new Set(DATA.autobahn.map(r=>r[2]))],go=shuffle(DATA.autobahn).slice(0,6).map(([s,en,to,also])=>({s,en,L:shuffle([to,...three(to,all.filter(x=>!also.split(',').includes(x)),x=>x,2)]),to})),warn=shuffle(DATA.spuren).slice(0,4).map(([s,en,free])=>({s,en,free:[...free].map(x=>'lmr'.indexOf(x))}));
+ async autobahn(){const all=[...new Set(DATA.autobahn.map(r=>r[2]))],go=frisch(DATA.autobahn).slice(0,6).map(([s,en,to,also])=>({s,en,L:shuffle([to,...three(to,all.filter(x=>!also.split(',').includes(x)),x=>x,2)]),to})),warn=frisch(DATA.spuren).slice(0,4).map(([s,en,free])=>({s,en,free:[...free].map(x=>'lmr'.indexOf(x))}));
   const Q=go.flatMap((g,i)=>i%3==2||i>4||!warn[i-(i/3|0)]?[g]:[g,warn[i-(i/3|0)]]),S={lane:1,x:1,z:0,hearts:3,n:0,N:Q.length,t:0},seen=[];let good=0;$('scene').classList.add('close-up','arcade');
   for(const q of Q){enOpen='';q.free??=[q.L.indexOf(q.to)];S.sec=(4.5+.075*(q.s+(q.L||[]).join('')).length)/tempo('road');const a=await driveOne(S,q,q.L?talk('',q.s,q.en):`<p class="mid mute de" lang="de">${de(W('Lies das Schild!'))}</p><div class="mid">${enBtn(q.en)}</div>`),ok=q.free.includes(a);seen.push(q);S.n++;
    if(ok){good++;used(q.s);S.fx={s:'✓',t:.8}}else{S.hearts--;S.fx={s:q.L?q.L[a]:'💥',bad:1,t:1.3};if(!S.hearts)break}}

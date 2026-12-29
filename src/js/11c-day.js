@@ -76,14 +76,14 @@ async function dayEnd(){const L=G.rec.slice(-5);G.five={d:dkey(0),n:3};dayMark()
  if(G.owe&&G.gifts<GIFTS.length){const [k,s]=GIFTS[G.gifts++];G.owe--;G.ice=Math.min(2,G.ice+1);G.wear[s]=k;skill(k).in=1;save();art('gift');await tell(`<p class="fire mid">🔥 ${t('%1 days in a row',streak())}</p>${card(k)}`,t('Put it on'))}
  art('out',null,['🌻','🌳']);ANS=undefined;await tell(`<div class="reveal"><b>${de(W('Geschafft!'))}</b><p>${t('Done for today')}</p>${fire()}</div>${weekRow()}${L.length?`<h3>${t('New words')}</h3>${chips(L)}`:''}`,newestDay()?t('OK'):t('The story goes on'));
  if(!newestDay())await sagaNext()}
-/* A game met before, rather one not played for a while or not yet mastered. */
-function dayGame(){const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file|folge|muster|tier)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
+/* Every other time a game that an earlier stage ended without; else one met before, rather not played for a while or not yet mastered. */
+function dayGame(){const past=ORDER.slice(1,Math.max(1,ORDER.indexOf(G.stage))).flatMap(s=>Object.values(STAGES[s].place).flatMap(p=>p.play)).filter(id=>!G.fun[id]&&titleOf(id)&&!/^(tour|file)/.test(id));if(past.length&&Math.random()<.5)return past[0];const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file|folge|muster|tier)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
 /* Parts done stay done when the player leaves in between. */
 const day=()=>scene(async()=>{if(G.five.d!=dkey(0)&&G.five.on!=dkey(0))G.five={on:dkey(0),n:0};const b=$('rbar'),bar=x=>{b.hidden=false;b.firstElementChild.style.width=x*100+'%'},step=f=>async()=>{await f();G.five.n++;save()};
  art('out',null,['🌻','🌳']);
- try{for(const f of [step(async()=>{const L=ranked().slice(0,8),M=daneben(2,3),all=L.length+M.length;let n=0;if(L.length<4)return;bar(0);await recallRound(L,{own:true,right:()=>bar(++n/all*.5)});for(const m of M){enOpen='';await m();bar(++n/all*.5);save()}G.rev=dkey(0)}),
-  step(async()=>{bar(.5);const S=stage(),g=Object.values(S.words).map(L=>L.filter(unmet)).find(L=>L.length)||[];if(g.length)await drill(shuffle(g).slice(0,3),wordGame)}),
-  step(async()=>{bar(.75);const id=dayGame();if(id){art(...gameArt(id));await playIn(id)}else for(const k of ranked().slice(0,4))graded(k,await hearWord(k));bar(1)})].slice(G.five.n))await f()}finally{b.hidden=true}
+ try{for(const f of [step(async()=>{const L=ranked().slice(0,8),M=daneben(2,3),all=L.length+M.length;let n=0;if(L.length<4)return;bar(0);await recallRound(L,{own:true,right:()=>bar(++n/all*.4)});for(const m of M){enOpen='';await m();bar(++n/all*.4);save()}G.rev=dkey(0)}),
+  step(async()=>{bar(.4);await newRound(x=>bar(.4+x*.4))}),
+  step(async()=>{bar(.8);const id=dayGame();if(id){art(...gameArt(id));await playIn(id)}else for(const k of ranked().slice(0,4))graded(k,await hearWord(k));bar(1)})].slice(G.five.n))await f()}finally{b.hidden=true}
  if(recapDue())await recap();await dayEnd()}).then(()=>planSoon());
 /* A greeting: the start of a real day with the whole week, and a short one after an hour away. G.weg is when the player last did something; the first touch counts too, for a window that was never closed. */
 const gruss=()=>{const h=new Date().getHours();return h>4&&h<11?W('Guten Morgen!'):h>4&&h<18?W('Guten Tag!'):W('Guten Abend!')};
