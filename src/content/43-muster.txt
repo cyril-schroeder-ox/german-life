@@ -3,7 +3,7 @@
 # sentence with a [gap] | English | right, wrong, wrong
 
 muster undaber | kind | binde | und, aber, oder, denn | and, but, or, because | These four join two sentences and change nothing else: the word order stays as it was.
-Ich mag Hunde, [aber] ich habe Angst vor Katzen. | I like dogs, but I'm afraid of cats. | aber, oder, denn
+Ich mag Hunde, [aber] ich habe keinen Hund. | I like dogs, but I don't have a dog. | aber, oder, denn
 Möchtest du Tee [oder] Kaffee? | Would you like tea or coffee? | oder, aber, denn
 Ich esse einen Apfel [und] eine Banane. | I'm eating an apple and a banana. | und, aber, denn
 Ich gehe ins Bett, [denn] ich bin müde. | I'm going to bed, because I'm tired. | denn, oder, aber
@@ -17,7 +17,7 @@ Guten Morgen, es ist zehn Uhr! Schläfst du [noch]? | Good morning, it's ten o'c
 Danke, ich habe [schon] gegessen. | Thanks, I've already eaten. | schon, noch, mehr
 Warte, ich bin noch [nicht] fertig! | Wait, I'm not ready yet! | nicht, schon, mehr
 Opa arbeitet nicht [mehr]. Er ist zu alt. | Grandpa doesn't work any more. He's too old. | mehr, noch, schon
-Möchtest du [noch] ein Stück Kuchen? | Would you like another piece of cake? | noch, schon, mehr
+Der Kuchen war lecker! Kann ich [noch] ein Stück haben? | The cake was delicious! Can I have another piece? | noch, schon, mehr
 Es ist erst sechs Uhr, und du bist [schon] wach? | It's only six o'clock and you're already awake? | schon, noch, mehr
 Es regnet nicht [mehr]. Wir können gehen. | It's not raining any more. We can go. | mehr, schon, noch
 Emma ist erst drei. Sie geht [noch] nicht in die Schule. | Emma is only three. She doesn't go to school yet. | noch, schon, mehr
@@ -66,7 +66,7 @@ muster nachzubei | teen | praep | nach Berlin, zu Lena, bei Lena | to Berlin, to
 Im Sommer fahre ich [nach] Italien. | In summer I'm going to Italy. | nach, zu, bei
 Ich gehe heute [zu] meiner Oma. | I'm going to my grandma's today. | zu, nach, bei
 Ich bin gerade [bei] Jonas. Wir spielen. | I'm at Jonas's right now. We're playing. | bei, zu, nach
-Der neue Schüler kommt [aus] Spanien. | The new pupil comes from Spain. | aus, nach, bei
+Der neue Schüler kommt [aus] Spanien. Er spricht gut Spanisch. | The new pupil is from Spain. He speaks good Spanish. | aus, nach, bei
 Ich muss [zum] Arzt, mein Fuß tut weh. | I have to go to the doctor, my foot hurts. | zum, nach, beim
 Meine Schwester arbeitet [bei] einer Bank. | My sister works at a bank. | bei, zu, nach
 Wann kommst du [nach] Hause? | When are you coming home? | nach, zu, bei
@@ -75,7 +75,7 @@ Bist du jetzt [zu] Hause? | Are you at home now? | zu, nach, bei
 muster bisvon | teen | praep | von acht bis zwölf | from eight till twelve | _von … bis_ gives the beginning and the end, _ab_ only the beginning, _zwischen_ something in the middle.
 Der Laden ist [von] neun bis achtzehn Uhr offen. | The shop is open from nine till six. | von, ab, zwischen
 Wir haben [bis] Freitag Zeit. Dann muss alles fertig sein. | We have until Friday. Then everything has to be ready. | bis, ab, von
-[Ab] morgen esse ich keinen Zucker mehr! | From tomorrow I won't eat any more sugar! | Ab, Bis, Von
+[Ab] morgen esse ich nie wieder Zucker! | From tomorrow I'll never eat sugar again! | Ab, Bis, Von
 Der Zug fährt [zwischen] Hamburg und Berlin. | The train runs between Hamburg and Berlin. | zwischen, bis, ab
 Der Film ist [ab] zwölf Jahren. Mit zehn darfst du ihn nicht sehen. | The film is for ages twelve and up. At ten you're not allowed to see it. | ab, bis, von
 Warte bitte [bis] morgen, heute geht es nicht. | Please wait until tomorrow, today it's not possible. | bis, ab, von
@@ -84,27 +84,27 @@ Wir sind vom Montag [bis] zum Mittwoch in Köln. | We're in Cologne from Monday 
 
 muster sondern | teen | binde | nicht rot, sondern blau | not red but blue | After _nicht_ or _kein_, when you put something else in its place: _sondern_. Otherwise _aber_.
 Das ist nicht mein Handy, [sondern] deins. | That's not my phone but yours. | sondern, aber, oder
-Ich trinke keinen Kaffee, [sondern] Tee. | I don't drink coffee, I drink tea. | sondern, aber, denn
+Das ist kein Kaffee, [sondern] Tee. | That's not coffee, it's tea. | sondern, aber, denn
 Der Film war lang, [aber] gut. | The film was long but good. | aber, sondern, denn
-Wir fahren nicht heute, [sondern] morgen. | We're not going today but tomorrow. | sondern, aber, denn
+Heute ist nicht Montag, [sondern] Dienstag. | Today isn't Monday but Tuesday. | sondern, aber, denn
 Er ist nicht reich, [aber] glücklich. | He isn't rich, but he's happy. | aber, denn, oder
 Die Party ist nicht am Freitag, [sondern] am Samstag. | The party isn't on Friday but on Saturday. | sondern, aber, denn
 Ich möchte kommen, [aber] ich habe keine Zeit. | I'd like to come, but I have no time. | aber, sondern, denn
 Sie heißt nicht Anna, [sondern] Hanna. | Her name isn't Anna but Hanna. | sondern, aber, denn
 
 muster zuerstdann | teen | binde | zuerst, dann, zum Schluss | first, then, finally | They give a story its order. The verb comes right after them: _Dann gehe ich_.
-[Zuerst] wasche ich mir die Hände, dann esse ich. | First I wash my hands, then I eat. | Zuerst, Zum Schluss, Danach
+[Zuerst] wasche ich mir die Hände, dann esse ich. | First I wash my hands, then I eat. | Zuerst, Zum Schluss, Zuletzt
 Zuerst kocht das Wasser, [dann] kommen die Nudeln hinein. | First the water boils, then the pasta goes in. | dann, zuerst, vorher
 Zuerst essen wir, und [danach] sehen wir einen Film. | First we eat, and after that we watch a film. | danach, zuerst, vorher
 Ich gehe um zehn ins Bett. [Vorher] putze ich mir die Zähne. | I go to bed at ten. Before that I brush my teeth. | Vorher, Danach, Nachher
 Erst die Suppe, dann der Fisch und [zum Schluss] ein Eis. | First the soup, then the fish and finally an ice cream. | zum Schluss, zuerst, vorher
 Dann [gehe ich] nach Hause. | Then I go home. | gehe ich, ich gehe, gehen ich
 Zuerst [kaufen wir] die Karten. | First we buy the tickets. | kaufen wir, wir kaufen, kauft wir
-Räum bitte auf! [Danach] darfst du spielen. | Tidy up, please! After that you may play. | Danach, Vorher, Zuerst
+Räum bitte zuerst auf! [Danach] darfst du spielen. | Please tidy up first! After that you may play. | Danach, Vorher, Zuerst
 
 muster allesnichts | teen | klein | alles, nichts, etwas, jemand, niemand | everything, nothing, something, somebody, nobody | For things: _alles, etwas, nichts_. For people: _alle, jemand, niemand_.
-Ich höre [nichts]. Mach bitte lauter! | I can't hear anything. Turn it up, please! | nichts, niemand, jemand
-Hier ist [niemand]. Alle sind schon weg. | There's nobody here. Everybody has already left. | niemand, nichts, alles
+Der Fernseher ist zu leise, ich höre [nichts]. | The television is too quiet, I can't hear anything. | nichts, alles, jemand
+Hier ist [niemand]. Alle sind schon weg. | There's nobody here. Everybody has already left. | niemand, jemand, alles
 Möchtest du [etwas] trinken? | Would you like something to drink? | etwas, jemand, niemand
 [Jemand] hat an der Tür geklingelt. Wer ist das? | Somebody rang the doorbell. Who is it? | Jemand, Etwas, Nichts
 Der Kühlschrank ist leer. Du hast [alles] gegessen! | The fridge is empty. You've eaten everything! | alles, nichts, niemand
@@ -136,7 +136,7 @@ muster malja | teen | klein | Komm mal! Das ist ja toll! | little words of feeli
 Kannst du [mal] kurz helfen? | Can you just help me for a moment? | mal, ja, sehr
 Das ist [ja] eine Überraschung! | Well, what a surprise! | ja, denn, gern
 Wie heißt du [denn]? | What's your name, then? | denn, mal, ja
-Setz dich [doch]! Möchtest du einen Tee? | Do sit down! Would you like some tea? | doch, denn, ja
+Setz dich [doch]! Möchtest du einen Tee? | Do sit down! Would you like some tea? | doch, denn, nicht
 Schau [mal], da ist ein Reh! | Look, there's a deer! | mal, ja, denn
 Was machst du [denn] hier? Das ist ja schön! | What are you doing here? How nice! | denn, ja, mal
 Du weißt [doch], dass ich keinen Fisch mag. | You know I don't like fish. | doch, denn, mal
@@ -154,7 +154,7 @@ Ich fahre [für] zwei Wochen nach Spanien. | I'm going to Spain for two weeks. |
 
 muster obdass | student | binde | Ich weiß, dass … Ich weiß nicht, ob … | I know that … I don't know whether … | _dass_ for what you know, say or think, _ob_ for a question with yes or no. The verb goes to the end.
 Ich glaube, [dass] der Professor heute krank ist. | I think the professor is ill today. | dass, ob, wenn
-Weißt du, [ob] die Mensa noch offen ist? | Do you know whether the canteen is still open? | ob, dass, denn
+Frag mal, [ob] die Mensa noch offen ist! | Go and ask whether the canteen is still open! | ob, dass, denn
 Ich frage sie, [ob] sie mitkommen möchte. | I'll ask her whether she'd like to come along. | ob, dass, denn
 Es ist schön, [dass] du da bist! | It's lovely that you're here! | dass, ob, denn
 Ich weiß nicht, [ob] ich die Prüfung schaffe. | I don't know whether I'll pass the exam. | ob, denn, als
@@ -186,7 +186,7 @@ muster kennenwissen | student | gram | kennen, wissen, können | to know, three 
 [Kennst] du meinen Bruder? | Do you know my brother? | Kennst, Weißt, Kannst
 [Weißt] du, wo die Bibliothek ist? | Do you know where the library is? | Weißt, Kennst, Kannst
 Ich [kann] ein bisschen Spanisch. | I know a little Spanish. | kann, kenne, weiß
-Wir [kennen] ein gutes Café in der Nähe. | We know a good café nearby. | kennen, wissen, können
+Wir [kennen] eure Nachbarn gut. | We know your neighbours well. | kennen, wissen, können
 Ich [weiß] nicht, wie spät es ist. | I don't know what time it is. | weiß, kenne, kann
 Sie [kennt] Berlin sehr gut. | She knows Berlin very well. | kennt, weiß, kann
 Er [weiß] alles über Autos. | He knows everything about cars. | weiß, kennt, kann
@@ -195,28 +195,28 @@ Er [weiß] alles über Autos. | He knows everything about cars. | weiß, kennt, 
 muster erstnur | student | klein | erst fünf Uhr, nur fünf Euro | only five o'clock, only five euros | Both mean only. _erst_: earlier or later than you think, and it will go on. _nur_: not more than that. _schon_: more or earlier than you think.
 Ich habe [nur] zehn Euro dabei. Das reicht nicht. | I only have ten euros on me. That's not enough. | nur, erst, schon
 Es ist [erst] sieben Uhr. Wir haben noch viel Zeit. | It's only seven o'clock. We still have plenty of time. | erst, nur, schon
-Der Kurs beginnt [erst] im Oktober, nicht im September. | The course doesn't start until October, not in September. | erst, nur, schon
+Der Kurs hat noch nicht angefangen. Er beginnt [erst] im Oktober. | The course hasn't started yet. It doesn't begin until October. | erst, nur, schon
 Mein Neffe kann noch nicht lesen, er ist [erst] zwei Jahre alt. | My nephew can't read yet, he's only two years old. | erst, nur, schon
-Ich möchte [nur] schauen, danke. | I'm just looking, thank you. | nur, erst, schon
+Du brauchst nicht viel, [nur] einen Stift. | You don't need much, only a pen. | nur, erst, schon
 Was, [schon] elf Uhr? Ich muss sofort gehen! | What, eleven o'clock already? I have to go at once! | schon, erst, nur
-Wir haben [nur] ein Bad für vier Leute. | We only have one bathroom for four people. | nur, erst, schon
-Du kannst [erst] morgen einziehen, heute geht es noch nicht. | You can't move in until tomorrow, today isn't possible yet. | erst, nur, schon
+Das Zimmer kostet [nur] zweihundert Euro. Das ist billig! | The room costs only two hundred euros. That's cheap! | nur, erst, schon
+Das Zimmer ist noch nicht frei. Du kannst leider [erst] nächste Woche einziehen. | The room isn't free yet. I'm afraid you can't move in until next week. | erst, schon, fast
 
 muster eigentlich | student | klein | eigentlich, sowieso, überhaupt | actually, anyway, at all | _eigentlich_: strictly speaking, but … _sowieso_: anyway, with or without it. _überhaupt nicht_: not at all.
 [Eigentlich] wollte ich lernen, aber jetzt sehe ich einen Film. | Actually I wanted to study, but now I'm watching a film. | Eigentlich, Sowieso, Überhaupt
 Ich bringe dir Brot mit. Ich gehe [sowieso] einkaufen. | I'll bring you some bread. I'm going shopping anyway. | sowieso, überhaupt, fast
-Das gefällt mir [überhaupt] nicht! | I don't like that at all! | überhaupt, sowieso, vielleicht
+Das gefällt mir [überhaupt] nicht! | I don't like that at all! | überhaupt, sehr, gern
 Der Bus ist weg? Egal, ich wollte [sowieso] zu Fuß gehen. | The bus has gone? Never mind, I wanted to walk anyway. | sowieso, überhaupt, kaum
-Ich verstehe [überhaupt] nichts, der Professor redet zu schnell. | I don't understand anything at all, the professor talks too fast. | überhaupt, sowieso, gern
+Ich verstehe [überhaupt] nichts, der Professor redet zu schnell. | I don't understand anything at all, the professor talks too fast. | überhaupt, sehr, gern
 Sie heißt [eigentlich] Magdalena, aber alle sagen Leni. | Her name is actually Magdalena, but everybody says Leni. | eigentlich, sowieso, überhaupt
-Ich habe [eigentlich] keinen Hunger. Na gut, ein kleines Stück! | I'm not actually hungry. All right, a small piece! | eigentlich, sowieso, immer
+Ich habe [eigentlich] keinen Hunger. Na gut, ein kleines Stück! | I'm not actually hungry. All right, a small piece! | eigentlich, sehr, ungefähr
 Du kannst mitfahren, wir haben [sowieso] einen Platz frei. | You can come with us, we have a free seat anyway. | sowieso, überhaupt, kaum
 
 muster indirekt | reise | gram | Können Sie mir sagen, wo …? | Can you tell me where …? | A question inside a sentence: more polite, and the verb goes to the end.
 Können Sie mir sagen, wo der Bahnhof [ist]? | Can you tell me where the station is? | ist, sein, war er
 Wissen Sie, wann der Zug [abfährt]? | Do you know when the train leaves? | abfährt, fährt ab, fahren ab
 Ich weiß nicht, wie viel das [kostet]. | I don't know how much that costs. | kostet, kosten, gekostet
-Weißt du, [wo] ich eine Karte kaufen kann? | Do you know where I can buy a ticket? | wo, dass, wer
+Weißt du, [wo] ich eine Karte kaufen kann? | Do you know where I can buy a ticket? | wo, was, wer
 Ich möchte wissen, [warum] der Zug so spät ist. | I'd like to know why the train is so late. | warum, dass, wer
 Wissen Sie, wann [das Museum öffnet]? | Do you know when the museum opens? | das Museum öffnet, öffnet das Museum, das öffnet Museum
 Ich frage mal, [wie] man zum Schloss kommt. | I'll ask how to get to the castle. | wie, was, wer
@@ -243,17 +243,17 @@ Setz dich auf [den] Stuhl! | Sit down on the chair! | den, dem, der
 Der Pass [liegt] in meiner Tasche. | The passport is in my bag. | liegt, legt, stellt
 
 muster durchgegen | reise | praep | durch, gegen, um, entlang | through, against, round, along | _durch_ goes in and out again, _um … herum_ goes round it, _an … vorbei_ passes it, _gegen_ ends with a bump. All but _vorbei_ take den, die, das.
-Wir gehen [durch] den Park. Das ist kürzer. | We're walking through the park. That's shorter. | durch, gegen, um
+Wir gehen [durch] die Tür ins Haus. | We go through the door into the house. | durch, gegen, um
 Das Auto ist [gegen] einen Baum gefahren. Es ist kaputt. | The car drove into a tree. It is broken. | gegen, durch, um
 Wir laufen einmal [um] den See herum. | We walk once round the lake. | um, durch, gegen
 Der Zug fährt [durch] einen langen Tunnel. | The train goes through a long tunnel. | durch, gegen, um
 Gehen Sie immer die Straße [entlang]! | Keep going along the street! | entlang, herum, gegen
-Gehen Sie an der Kirche [vorbei]! | Go past the church! | vorbei, entlang, herum
-Ich bin [gegen] den Tisch gelaufen. Mein Knie tut weh. | I ran into the table. My knee hurts. | gegen, durch, um
+Gehen Sie an der Kirche [vorbei]! | Go past the church! | vorbei, durch, herum
+Au! Ich bin [gegen] den Tisch gelaufen. Mein Knie tut weh. | Ouch! I walked into the table. My knee hurts. | gegen, durch, um
 Wer ist [gegen] den Plan? Niemand? Gut! | Who is against the plan? Nobody? Good! | gegen, durch, um
 
 muster fastkaum | reise | klein | fast, kaum, ungefähr, ziemlich | almost, hardly, about, quite | _fast_: nearly there. _kaum_: almost not. _ungefähr_: more or less that number. _ziemlich_: quite, but not very.
-Warte, ich bin [fast] fertig! Nur noch eine Minute. | Wait, I'm almost ready! Just one more minute. | fast, kaum, ziemlich
+Warte, ich bin [fast] fertig! Nur noch eine Minute. | Wait, I'm almost ready! Just one more minute. | fast, kaum, ungefähr
 Es war so laut, ich habe [kaum] geschlafen. | It was so loud, I hardly slept. | kaum, ziemlich, ungefähr
 Der Weg dauert [ungefähr] zwei Stunden, vielleicht etwas länger. | The walk takes about two hours, maybe a little longer. | ungefähr, kaum, ziemlich
 Das Hotel ist [ziemlich] teuer, aber schön. | The hotel is quite expensive, but nice. | ziemlich, ungefähr, kaum
@@ -273,7 +273,7 @@ Jedes Mal, [wenn] der Chef kam, war es still. | Every time the boss came, it was
 [Wenn] es morgen regnet, bleiben wir hier. | If it rains tomorrow, we'll stay here. | Wenn, Als, Wann
 
 muster passiv | job | gram | Das Haus wird gebaut. | The house is being built. | What matters is what happens, not who does it: _werden_ and the participle at the end.
-Hier [wird] ein Haus gebaut. | A house is being built here. | wird, ist, hat
+Hier [wird] ein Haus gebaut. | A house is being built here. | wird, werden, hat
 Die Briefe [werden] jeden Morgen abgeholt. | The letters are collected every morning. | werden, haben, wird
 In Österreich wird auch Deutsch [gesprochen]. | German is spoken in Austria too. | gesprochen, sprechen, spricht
 Der Kaffee wird frisch [gemacht]. | The coffee is freshly made. | gemacht, machen, macht
@@ -303,13 +303,13 @@ Ich habe noch nie so einen [Menschen] getroffen. | I have never met a person lik
 Gib dem [Hasen] eine Karotte! | Give the rabbit a carrot! | Hasen, Hase, Hases
 
 muster genitiv | job | gram | das Büro des Chefs | the boss's office | Whose is it? Masculine and neuter: _des_ and an -s on the noun. Feminine and plural: _der_. When speaking, many say _von_.
-Das ist das Büro [des] Chefs. | That is the boss's office. | des, der, dem
+Das ist das Büro [des] Chefs. | That is the boss's office. | des, dem, den
 Die Farbe [der] Wand gefällt mir nicht. | I don't like the colour of the wall. | der, des, die
 Am Ende [des] Monats kommt das Gehalt. | The salary comes at the end of the month. | des, der, dem
 Der Name [der] Firma ist sehr lang. | The name of the company is very long. | der, des, dem
 Das Auto meines [Vaters] ist kaputt. | My father's car is broken. | Vaters, Vater, Väter
-Die Meinung [der] Kunden ist wichtig. | The customers' opinion is important. | der, des, den
-Der Preis [des] Autos ist zu hoch. | The price of the car is too high. | des, der, dem
+Die Meinung [der] Kunden ist wichtig. | The customers' opinion is important. | der, die, den
+Der Preis [des] Autos ist zu hoch. | The price of the car is too high. | des, dem, den
 Das ist die Idee [meiner] Kollegin. | That is my colleague's idea. | meiner, meines, meine
 
 muster relakk | job | gram | der Kollege, den ich kenne | the colleague I know | When the person is not the one doing it: masculine _den_; with a dative verb such as _helfen_ or _gehören_: _dem, der, denen_.
@@ -324,10 +324,10 @@ Der Kaffee, [den] du gekocht hast, ist zu stark. | The coffee you made is too st
 
 muster bevor | job | binde | bevor, nachdem, während | before, after, while | _bevor_: this comes later. _nachdem_: this was first, one tense further back. _während_: both at the same time. The verb goes to the end.
 [Bevor] ich gehe, mache ich das Licht aus. | Before I go, I turn off the light. | Bevor, Nachdem, Obwohl
-[Nachdem] wir gegessen hatten, tranken wir Kaffee. | After we had eaten, we drank coffee. | Nachdem, Bevor, Bis
-[Während] ich koche, deckst du den Tisch. | While I cook, you lay the table. | Während, Obwohl, Bis
+[Nachdem] wir gegessen hatten, spülten wir die Teller. | After we had eaten, we washed the plates. | Nachdem, Bevor, Bis
+[Während] ich koche, deckst du den Tisch. | While I cook, you lay the table. | Während, Nachdem, Als
 Lies den Vertrag, [bevor] du unterschreibst! | Read the contract before you sign! | bevor, nachdem, während
-[Nachdem] er die E-Mail gelesen hatte, rief er sofort an. | After he had read the e-mail, he called at once. | Nachdem, Bevor, Bis
+[Nachdem] er die E-Mail gelesen hatte, antwortete er sofort. | After he had read the e-mail, he answered at once. | Nachdem, Bevor, Bis
 Bitte nicht telefonieren, [während] Sie Auto fahren! | Please don't phone while you're driving! | während, nachdem, bis
 Wasch dir die Hände, [bevor] du isst! | Wash your hands before you eat! | bevor, nachdem, während
 Nachdem ich geduscht [hatte], ging ich ins Bett. | After I had showered, I went to bed. | hatte, habe, war
@@ -344,13 +344,13 @@ Das hängt [vom] Wetter ab. | That depends on the weather. | vom, am, zum
 
 muster damitdarauf | job | klein | darauf, damit, dafür | for it, with it, on it | For things, not for people: _da_ and the preposition become one word, with an r before a vowel. _Ich warte darauf._
 Der Bus kommt gleich. Ich warte [darauf]. | The bus is coming soon. I'm waiting for it. | darauf, dafür, damit
-Das ist ein neuer Computer. Arbeitest du gern [damit]? | That's a new computer. Do you like working with it? | damit, darauf, darüber
+Das ist ein neuer Computer. Arbeitest du gern [damit]? | That's a new computer. Do you like working with it? | damit, daraus, darüber
 Bald ist Urlaub! Ich freue mich [darauf]. | It'll be holiday soon! I'm looking forward to it. | darauf, damit, dafür
 Danke für die Hilfe! Ich danke dir sehr [dafür]. | Thanks for your help! I thank you very much for it. | dafür, damit, darauf
-Hier ist der Tisch. Der Laptop steht [darauf]. | Here is the table. The laptop is on it. | darauf, dafür, darüber
+Hier ist der Tisch. Der Laptop steht [darauf]. | Here is the table. The laptop is on it. | darauf, dafür, damit
 Das ist kein gutes Thema. Ich möchte nicht [darüber] sprechen. | That's not a good subject. I don't want to talk about it. | darüber, darauf, dafür
 Kennst du Tim? Ich arbeite [mit ihm]. | Do you know Tim? I work with him. | mit ihm, damit, darauf
-Das ist mein altes Fahrrad. Ich fahre jeden Tag [damit]. | That's my old bike. I ride it every day. | damit, dafür, darauf
+Das ist mein altes Fahrrad. Ich fahre jeden Tag [damit]. | That's my old bike. I ride it every day. | damit, dafür, daran
 
 muster gerade | job | klein | gerade, bald, neulich, damals | just now, soon, the other day, back then | _gerade_: at this moment. _gleich_: in a few minutes. _bald_: in some days. _neulich_: a few days ago. _damals_: a long time ago.
 Pst, das Baby schläft [gerade]! | Shh, the baby is sleeping right now! | gerade, damals, neulich
@@ -380,7 +380,7 @@ Wir stehen früh auf, [damit] die Kinder den Bus bekommen. | We get up early so 
 Er macht einen Kurs, [um] besser zu kochen. | He's taking a course in order to cook better. | um, damit, für
 Ich schreibe es auf, damit ich es nicht [vergesse]. | I'm writing it down so that I don't forget it. | vergesse, zu vergessen, vergessen
 Man braucht einen Schlüssel, um die Tür [zu öffnen]. | You need a key to open the door. | zu öffnen, öffnen, öffnet
-Mach das Fenster zu, [damit] es nicht hineinregnet! | Close the window so that it doesn't rain in! | damit, um, obwohl
+Mach das Fenster zu, [damit] es nicht hineinregnet! | Close the window so that it doesn't rain in! | damit, um, denn
 
 muster passivperf | karriere | gram | wurde gebaut, ist gebaut worden | was built, has been built | In the past: _wurde_ and the participle. When speaking also: _ist … worden_. Who did it comes with _von_.
 Das Schloss [wurde] 1886 gebaut. | The castle was built in 1886. | wurde, wird, hatte
@@ -403,9 +403,9 @@ Der Stuhl, auf [dem] du sitzt, ist kaputt. | The chair you're sitting on is brok
 Die Leute, mit [denen] ich spreche, sind nett. | The people I'm talking to are nice. | denen, die, den
 
 muster wegentrotz | karriere | praep | wegen, trotz, während | because of, in spite of, during | They come with the genitive: _wegen des Wetters_. When speaking many use the dative with _wegen_.
-[Wegen] des Regens fällt das Spiel aus. | Because of the rain the match is cancelled. | Wegen, Trotz, Während
+[Wegen] des Regens fällt das Spiel aus. | Because of the rain the match is cancelled. | Wegen, Trotz, Um
 [Trotz] des Regens spielen wir draußen. | In spite of the rain we're playing outside. | Trotz, Wegen, Um
-[Während] der Besprechung ist das Handy aus. | During the meeting the phone is off. | Während, Trotz, Bis
+[Während] der Besprechung ist das Handy aus. | During the meeting the phone is off. | Während, Um, Bis
 [Trotz] der hohen Preise ist das Lokal immer voll. | In spite of the high prices the place is always full. | Trotz, Wegen, Um
 Der Zug kommt [wegen] eines Unfalls zu spät. | The train is late because of an accident. | wegen, trotz, während
 Während [des] Fluges habe ich geschlafen. | I slept during the flight. | des, der, die
@@ -429,7 +429,7 @@ Wenn ich du wäre, [würde] ich mit ihr sprechen. | If I were you, I would speak
 Wenn das Wetter besser wäre, [könnten] wir draußen essen. | If the weather were better, we could eat outside. | könnten, können, konnten
 Ich [wäre] jetzt gern am Meer, aber ich muss arbeiten. | I'd love to be at the seaside now, but I have to work. | wäre, bin, war
 Was würdest du [machen], wenn du drei Wünsche hättest? | What would you do if you had three wishes? | machen, machst, gemacht
-[Hätten] Sie einen Moment Zeit für mich? | Would you have a moment for me? | Hätten, Hatten, Habt
+[Hätten] Sie einen Moment Zeit für mich? | Would you have a moment for me? | Hätten, Hätte, Habt
 Wenn er schneller [arbeiten] würde, wäre er schon fertig. | If he worked faster, he would already be finished. | arbeiten, arbeitet, gearbeitet
 
 muster zweiteilig | karriere | binde | nicht nur …, sondern auch | not only … but also | Pairs: _sowohl … als auch_ (both), _entweder … oder_ (one of two), _weder … noch_ (neither), _zwar … aber_ (true, but).
@@ -486,7 +486,7 @@ muster konjverg | liebe | gram | Ich hätte dich anrufen sollen. | I should have
 Wenn ich das gewusst [hätte], wäre ich früher gekommen. | If I had known that, I would have come earlier. | hätte, habe, wäre
 Ich [wäre] gern mitgekommen, aber ich war krank. | I would have liked to come along, but I was ill. | wäre, hätte, bin
 Du hättest mich [anrufen] sollen! | You should have called me! | anrufen, angerufen, anzurufen
-Fast [hätte] ich meinen Pass vergessen! | I almost forgot my passport! | hätte, wäre, würde
+Fast [hätte] ich meinen Pass vergessen! | I almost forgot my passport! | hätte, wäre, bin
 Ohne dich hätte ich das nie [geschafft]. | Without you I would never have managed it. | geschafft, schaffen, schaffte
 Wir [hätten] mehr Zeit gebraucht. | We would have needed more time. | hätten, wären, würden
 Wenn der Zug pünktlich gewesen [wäre], hätten wir den Film gesehen. | If the train had been on time, we would have seen the film. | wäre, hätte, war
@@ -495,10 +495,10 @@ Das hättest du mir auch früher [sagen] können. | You could have told me that 
 muster einander | liebe | klein | selbst, einander, voneinander | oneself, each other, from each other | _selbst_: without help. _einander_ or _sich_: one the other. With a preposition in one word: _miteinander, füreinander_.
 Das habe ich [selbst] gekocht, ganz allein! | I cooked that myself, all on my own! | selbst, einander, zusammen
 Wir helfen [einander], wenn einer müde ist. | We help each other when one of us is tired. | einander, voneinander, sich
-Sie sprechen nicht mehr [miteinander]. | They no longer talk to each other. | miteinander, füreinander, selbst
+Sie sprechen nicht mehr [miteinander]. | They no longer talk to each other. | miteinander, füreinander, einander
 Wir haben viel [voneinander] gelernt. | We learned a lot from each other. | voneinander, einander, sich
 Das musst du [selbst] entscheiden, ich kann dir nicht helfen. | You have to decide that yourself, I can't help you. | selbst, einander, sich
-Sie sind immer [füreinander] da, auch in schweren Zeiten. | They're always there for each other, even in hard times. | füreinander, voneinander, selbst
+Sie sind immer [füreinander] da, auch in schweren Zeiten. | They're always there for each other, even in hard times. | füreinander, voneinander, einander
 Hast du den Schrank [selbst] gebaut oder gekauft? | Did you build the wardrobe yourself or buy it? | selbst, einander, sich
 Die Häuser stehen direkt [nebeneinander]. | The houses are right next to each other. | nebeneinander, voneinander, füreinander
 
@@ -513,14 +513,14 @@ Du bleibst am Tisch, [bis] dein Teller leer ist. | You're staying at the table u
 Du kannst bleiben, [solange] du willst. | You can stay as long as you like. | solange, bis, seitdem
 
 muster naemlich | eltern | binde | nämlich, allerdings, jedoch | you see, however | _nämlich_ gives the reason and stands after the verb. _allerdings_ and _jedoch_: a limit. _außerdem_: one more point.
-Ich komme später. Ich muss [nämlich] noch einkaufen. | I'll come later. You see, I still have to go shopping. | nämlich, allerdings, trotzdem
+Ich komme später. Ich muss [nämlich] noch einkaufen. | I'll come later. You see, I still have to go shopping. | nämlich, denn, weil
 Das Hotel ist schön, [allerdings] ist es sehr laut. | The hotel is lovely, however it is very noisy. | allerdings, nämlich, deshalb
 Die Wohnung ist hell und [außerdem] billig. | The flat is bright and cheap as well. | außerdem, nämlich, jedoch
 Er wollte kommen, [jedoch] fehlte ihm die Zeit. | He wanted to come, however he lacked the time. | jedoch, nämlich, außerdem
-Wir sind heute leise, Emma schläft [nämlich] schon. | We're being quiet today, you see, Emma is already asleep. | nämlich, allerdings, jedoch
+Wir sind heute leise, Emma schläft [nämlich] schon. | We're being quiet today, you see, Emma is already asleep. | nämlich, denn, weil
 Der Kurs ist gut. [Außerdem] lernt man nette Leute kennen. | The course is good. Besides, you meet nice people. | Außerdem, Nämlich, Allerdings
-Ja, das geht. Es kostet [allerdings] zehn Euro mehr. | Yes, that's possible. It does cost ten euros more, however. | allerdings, nämlich, deshalb
-Sie ist müde. Sie hat [nämlich] die ganze Nacht gearbeitet. | She's tired. She worked all night, you see. | nämlich, trotzdem, allerdings
+Ja, das geht. Es kostet [allerdings] zehn Euro mehr. | Yes, that's possible. It does cost ten euros more, however. | allerdings, nämlich, denn
+Sie ist müde. Sie hat [nämlich] die ganze Nacht gearbeitet. | She's tired. She worked all night, you see. | nämlich, denn, weil
 
 muster plusquam | eltern | gram | Ich hatte schon gegessen. | I had already eaten | Earlier than something else in the past: _hatte_ or _war_ and the participle.
 Als ich kam, [hatten] alle schon gegessen. | When I came, everybody had already eaten. | hatten, haben, waren
@@ -543,14 +543,14 @@ Der Autor, [dessen] Buch ich lese, kommt aus Wien. | The author whose book I'm r
 Die Nachbarn, [deren] Hund so bellt, ziehen bald aus. | The neighbours whose dog barks so much are moving out soon. | deren, dessen, die
 
 muster passivmodal | eltern | gram | Das muss gemacht werden. | That has to be done. | With _müssen, können, dürfen_: participle and _werden_ at the end. Already done: _ist gemacht_.
-Die Wäsche muss noch gewaschen [werden]. | The laundry still has to be washed. | werden, sein, haben
+Die Wäsche muss noch gewaschen [werden]. | The laundry still has to be washed. | werden, worden, haben
 Das kann nicht [repariert] werden. | That can't be repaired. | repariert, reparieren, zu reparieren
 Hier darf nicht geraucht [werden]. | Smoking is not allowed here. | werden, haben, geworden
 Die Medizin muss vor dem Essen [genommen] werden. | The medicine must be taken before eating. | genommen, nehmen, nimmt
-Der Tisch [ist] schon gedeckt. Setzt euch! | The table is already laid. Sit down! | ist, wird, hat
+Der Tisch [ist] schon gedeckt. Setzt euch! | The table is already laid. Sit down! | ist, hat, sind
 Der Laden ist sonntags [geschlossen]. | The shop is closed on Sundays. | geschlossen, schließen, schließt
 Das Zimmer [muss] aufgeräumt werden, und zwar heute! | The room has to be tidied, and today! | muss, ist, hat
-Der Brief kann morgen abgeholt [werden]. | The letter can be collected tomorrow. | werden, sein, haben
+Der Brief kann morgen abgeholt [werden]. | The letter can be collected tomorrow. | werden, worden, haben
 
 muster ohnezu | rente | binde | ohne zu fragen, statt zu warten | without asking, instead of waiting | _ohne … zu_ and _statt … zu_ with the infinitive at the end. How somebody does it: _indem_ and the verb at the end.
 Er ging, [ohne] ein Wort zu sagen. | He left without saying a word. | ohne, indem, damit
@@ -574,12 +574,12 @@ Der Zug hatte Verspätung, [sodass] wir zu spät kamen. | The train was delayed,
 
 muster rede | rente | gram | Er sagt, er sei krank. | He says he is ill. | In the news you hear what others say: _er sei, er habe, er könne_. It means: these are his words, not mine.
 Der Minister sagt, er [sei] zufrieden. | The minister says he is satisfied. | sei, bin, seid
-Sie sagt, sie [habe] nichts gewusst. | She says she knew nothing. | habe, haben, hast
+Sie sagt, sie [habe] nichts gewusst. | She says she knew nothing. | habe, hast, habt
 Der Zeuge meint, er [könne] sich nicht erinnern. | The witness says he can't remember. | könne, können, kannst
 In der Zeitung steht, das Museum [werde] geschlossen. | It says in the newspaper that the museum is going to be closed. | werde, werden, wirst
 Der Arzt sagt, das [sei] nicht gefährlich. | The doctor says that isn't dangerous. | sei, seid, sein
 Er behauptet, er [wisse] von nichts. | He claims he knows nothing about it. | wisse, wissen, weißt
-Die Firma erklärt, sie [habe] keine Fehler gemacht. | The company states that it made no mistakes. | habe, haben, sei
+Die Firma erklärt, sie [habe] keine Fehler gemacht. | The company states that it made no mistakes. | habe, hast, sei
 Man sagt, sie [sei] die beste Bäckerin der Stadt. | They say she's the best baker in town. | sei, sein, bist
 
 muster partizip | rente | gram | der kochende Topf, der gekochte Reis | the boiling pot, the boiled rice | A verb as an adjective. Going on now: _kochend_. Already done: _gekocht_. Both take the endings of an adjective.
@@ -587,7 +587,7 @@ Vorsicht, [kochendes] Wasser! | Careful, boiling water! | kochendes, gekochtes, 
 Ich esse gern [gekochte] Eier. | I like eating boiled eggs. | gekochte, kochende, kochen
 Leise, da liegt ein [schlafendes] Kind! | Quiet, there's a sleeping child! | schlafendes, geschlafenes, schlafen
 Die Polizei hat das [gestohlene] Auto gefunden. | The police found the stolen car. | gestohlene, stehlende, stehlen
-Wir sitzen vor der [geschlossenen] Tür. | We're sitting in front of the closed door. | geschlossenen, schließenden, schließen
+Wir sitzen vor der [geschlossenen] Tür. | We're sitting in front of the closed door. | geschlossenen, geschlossene, schließen
 Der [lachende] Mann auf dem Foto ist mein Opa. | The laughing man in the photo is my grandpa. | lachende, gelachte, lachen
 Hier ist der [unterschriebene] Vertrag. | Here is the signed contract. | unterschriebene, unterschreibende, unterschreiben
 Sie bekam einen Korb mit frisch [gebackenem] Brot. | She got a basket with freshly baked bread. | gebackenem, backendem, backen
