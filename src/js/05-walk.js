@@ -60,7 +60,7 @@ const FINE='leben1fine';let fine=1,slowT=0,slowN=0,slow0=0;try{fine=clamp((+loca
 function easier(raw){if(!moving||raw>.25){slowT=slowN=0;return}slowT+=raw;if(++slowN<45)return;const f=slowT/slowN;slowT=slowN=0;let q=fine;if(slow0>0&&f>slow0*.93){q/=.8;slow0=-1}else if(slow0>=0&&f>.0222&&DPR()*q*.8>1.4){slow0=f;q*=.8}else if(slow0>0)slow0=0;if(q!=fine){fine=q;try{localStorage.setItem(FINE,q)}catch(e){}}}
 /* Behind an open page or a full scene the street stands still, is painted only now and then, and asks for no frames of its own, which spares the battery. */
 let rest0=0;
-function loop(t){const raw=(t-last)/1000||0,full=()=>$('scene').classList.contains('full');last=t;if(paused||full()){if(!full()&&t-rest0>400){rest0=t;step(0);draw()}return setTimeout(()=>loop(performance.now()),50)}{let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!full());easier(raw);draw()}requestAnimationFrame(loop)}
+function loop(t){const raw=(t-last)/1000||0,full=()=>$('scene').classList.contains('full');/* standing still, a fast screen gets every other picture */if(!moving&&!path.length&&raw>0&&raw<.01&&!heading())return requestAnimationFrame(loop);last=t;if(paused||full()){if(!full()&&t-rest0>400){rest0=t;step(0);draw()}return setTimeout(()=>loop(performance.now()),50)}{let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!full());easier(raw);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
 /* A phone may drop the memory of canvases while another app is in front: paint the ground and the picture of the scene anew on the way back. */
