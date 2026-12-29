@@ -4,7 +4,7 @@ const TOUR=k=>DATA.tour.find(x=>x.k==k);
 /* A situation: what do you do? The reason follows every answer. */
 async function manner(x){art('manners',null,x.pic);ANS=x.a[0];const a=await ask(talk('',x.de,x.en),shuffle(x.a).map(s=>[de(s),s]),{cls:'all'}),ok=a==x.a[0];if(ok){used(x.de);used(a)}sayNow(x.a[0]);await mark(ok,'',350);await tell(`<div class="say on"><p>${ok?'✓':'✗'} ${de(x.a[0])}</p></div><p class="why">${mixed(t(x.why))}</p>`,t('Next'));return ok}
 Object.assign(PLAY,{
- knigge:k=>series(shuffle(DATA.custom.find(c=>c.k==k).L).slice(0,5),manner),
+ knigge:k=>series(frisch(DATA.custom.find(c=>c.k==k).L).slice(0,5),manner),
  async tour(k){const T=TOUR(k),show=()=>art('tour',null,T),W1=shuffle(T.w).slice(0,T.w.length>8?9:6);show();
   await tell(`<h2>${de(T.de)}</h2>`+talk('',...T.say),t('Next'));
   for(const f of T.facts)await tell(EN(...f),t('Next'));

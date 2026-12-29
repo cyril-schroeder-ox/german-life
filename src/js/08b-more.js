@@ -10,13 +10,13 @@ function verbRule(P,i,end){let a=i;while(a&&P[a-1].t!=',')a--;let z=i;while(z<P.
  return ASKW.test(first)?t('After the question word comes the verb.'):t('The verb always takes the second place, whatever comes first.')}
 Object.assign(PLAY,{
  /* The loose verb is slid along the sentence, or a gap is tapped. */
- async order(k){const all=shuffle(DATA.order[k]),build=async([src,en])=>{const {P,end}=cutSentence(src),s=unstar(src),have=P.map(p=>!p.m),top=()=>`<div class="mid">${enBtn(en)}</div>`,full=`<div class="say"><p>${P.map((p,i)=>(i&&p.t!=','?' ':'')+(p.m?`<mark>${esc(p.t)}</mark>`:qde(p.t))).join('')}${end}</p><span class="ens">${esc(t(en))}</span></div>`;
+ async order(k){const all=frisch(DATA.order[k]),build=async([src,en])=>{const {P,end}=cutSentence(src),s=unstar(src),have=P.map(p=>!p.m),top=()=>`<div class="mid">${enBtn(en)}</div>`,full=`<div class="say"><p>${P.map((p,i)=>(i&&p.t!=','?' ':'')+(p.m?`<mark>${esc(p.t)}</mark>`:qde(p.t))).join('')}${end}</p><span class="ens">${esc(t(en))}</span></div>`;
    for(const [i,v] of P.entries()){if(!v.m)continue;const now=P.map((p,j)=>j).filter(j=>have[j]),cell=(j,n)=>`<span class="tok">${P[j].t==','?',':qde(n||i==0&&!have[0]&&j?P[j].t:cap(P[j].t))}</span>`,right=now.filter(j=>j<i).length;ANS=right;
     const a=await ask(top(),[...now,-1].map((_,n)=>{const comma=j=>P[j]?.t==',';return ['',n,'tile',n?(comma(now[n])?'<span class="nb">':'')+cell(now[n-1],n-1)+(comma(now[n-1])?'</span>':''):'']}),{cls:'build',tail:`<span class="tok">${end}</span>`,bar:`<div class="tile loose de" lang="de">${esc(i?v.t:v.t.toLowerCase())}</div>`});
     if(a!=right){await mark(false,full+`<p class="hint">${mixed(verbRule(P,i,end))}</p>`);return false}have[i]=true;await mark(true)}
    used(s);sayNow(s);await tell(EX(s,en),t('Next'));return true};
   /* Three verbs to place, then a sentence with its verb missing and two whole ones. */
-  const n=G.fun['order '+k]?.n||0,B=shuffle(DATA.bau[k]),full=async b=>{if(n&&writes()){const r=await bauWrite(b);if(r!==null)return r;enOpen=''}return bauTap(b)};
+  const n=G.fun['order '+k]?.n||0,B=frisch(DATA.bau[k]),full=async b=>{if(n&&writes()){const r=await bauWrite(b);if(r!==null)return r;enOpen=''}return bauTap(b)};
   return series([...all.slice(0,3).map(x=>()=>build(x)),()=>bauGap(B[0]),()=>full(B[1]),()=>full(B[2])],f=>f())},
  /* Split verbs: both halves rain down among others. */
  async sep(){const pool=[...Object.values(DATA.order).flat().map(([s,en])=>[unstar(s),en]),...ORDER.slice(0,ORDER.indexOf(G.stage)+1).flatMap(k=>stageWords(k)).filter(k=>DICT[k].v).map(k=>DICT[k].ex)],
@@ -57,7 +57,7 @@ Object.assign(PLAY,{
    const s=`${W('Wann')} ${ask1.replace(/^(\S+) @ /,`$1 ${n} `)}?`;return pick(table+EN(s,`When is ${n} ${doing}?`),w,[0,1,2].filter(x=>x!=w),{html:x=>plain(Q[x][0]),cls:'opts',text:s,why:table+EX(s,`When is ${n} ${doing}?`)+line(de(Q[w][0]),'sm')})})},
  polite:()=>PLAY.cases('polite'),
  /* Every line of a CV under its heading. */
- async cv(){const H=[...new Set(DATA.cv.map(c=>c[2]))],L=shuffle(DATA.cv).slice(0,7),done=[],sheet1=()=>`<div class="slip cv"><h3 class="mid">${de(W('Lebenslauf'))}</h3>${H.map(h=>{const R=done.filter(c=>c[2]==h);return R.length?`<b class="de">${esc(h)}</b>${R.map(c=>`<p>${de(c[0])}</p>`).join('')}`:''}).join('')}</div>`;
+ async cv(){const H=[...new Set(DATA.cv.map(c=>c[2]))],L=frisch(DATA.cv).slice(0,7),done=[],sheet1=()=>`<div class="slip cv"><h3 class="mid">${de(W('Lebenslauf'))}</h3>${H.map(h=>{const R=done.filter(c=>c[2]==h);return R.length?`<b class="de">${esc(h)}</b>${R.map(c=>`<p>${de(c[0])}</p>`).join('')}`:''}).join('')}</div>`;
   const n=await series(L,async c=>{const ok=await pick(EN(c[0],c[1]),c[2],three(c[2],H),{html:plain,cls:'pics words',text:c[0],why:EX(c[0],c[1])+line(plain(c[2]),'sm')});done.push(c);return ok});await tell(sheet1());return n},
  async fest(k){const f=DATA.fest.find(f=>f.k==k),m=/^(\d+)\. (\S+)$/.exec(f.date),show=()=>art('fest',null,f);show();
   await tell(`<div class="fest"><div class="leaf"><i class="de">${esc(m?m[2]:f.date)}</i><b>${m?m[1]:f.pic}</b></div><h2>${de(f.de)}</h2><p class="mute">${esc(t(f.en))}</p></div>`+talk(...f.say),t('Start'));

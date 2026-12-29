@@ -26,15 +26,15 @@ const NEWDAY=18;   // new words a day
 let ANS=null,PACE=1;   // the right answer and the speed of pauses, for the tests
 const wait=ms=>new Promise(r=>setTimeout(r,ms*PACE));
 const unmet=k=>!G.sk[k]?.in&&!G.sk[k]?.ok;
-/* n words to practise: begun but not yet learned first, then a few new ones, then those already read today. */
-function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.sk[k];return (s?.od==G.d?3:learned(k)?2:unmet(k)?1:.3)-(inFocus(k)?.8:0)};
- const L=pool.map(k=>[r(k)+Math.random()*.9,k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),out=L.filter(k=>!unmet(k)||news++<room).slice(0,n);for(const k of L)if(out.length<Math.min(n,3)&&!out.includes(k))out.push(k);return out}
+/* n words to practise: new ones first, two thirds at most while others are left, then those begun but not yet learned, then those already read today. */
+function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.sk[k];return (s?.od==G.d?3:learned(k)?2:unmet(k)?0:1)-(inFocus(k)?.8:0)};
+ const L=pool.map(k=>[r(k)+Math.random()*.9,k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),most=Math.min(room,Math.ceil(n*2/3)),out=L.filter(k=>!unmet(k)||news++<most).slice(0,n);for(const k of L)if(out.length<n&&!out.includes(k)&&out.filter(unmet).length<room)out.push(k);for(const k of L)if(out.length<Math.min(n,3)&&!out.includes(k))out.push(k);return out}
 
 /* ---------- learning rounds ---------- */
 const picture=(k,c='pic')=>DICT[k].pic?`<span class="${c}">${DICT[k].pic}</span>`:'';
 const card=k=>`<div class="reveal">${picture(k)}<b data-w="${esc(k)}" class="z">${markedHTML(k)}</b><button class="ic" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button><p>${esc(mean(k))}</p>${DICT[k].pl?`<p class="mute de">die ${esc(DICT[k].pl)}</p>`:''}</div>`;
 const line=(s,cls='')=>`<div class="line ${cls}">${s}</div>`;
-async function intro(k){met(k);sayNow(wordTxt(k));newWord(k);await tell(card(k)+`<div class="say"><p>${de(DICT[k].ex[0])}</p>${enBtn(DICT[k].ex[1],DICT[k].ex[0])}</div>`)}
+async function intro(k){met(k);sayNow(wordTxt(k));newWord(k);const x=exOf(k);await tell(card(k)+(x?`<div class="say"><p>${de(x[0])}</p>${enBtn(x[1],x[0])}</div>`:''))}
 /* Every word until it was right once; a missed one comes back after two others. */
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const k=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,k);if(unmet(k)){await intro(k);again();continue}
   if(await test(k)){if(!bad.has(k)){credit(k);need('mood',2)}}else{bad.add(k);miss(k);again()}save();hud()}}
@@ -105,6 +105,8 @@ async function homeScene(){let then=null;await scene(async()=>{const S=stage(),L
 
 /* ---------- growing up ---------- */
 const milestone=()=>scene(async()=>{const M=stage().mile,A=PLACEART[G.stage+'.'+M.at]||['room',M.start[0],{e:['🎓','🌹']}];art(A[0],M.start[0],A[2]);await tell(`<h2 class="mid">${de(M.title[0])}</h2>`+talk(...M.start),t('Start'));
+ /* No word of the stage is left behind. */
+ await drill(stageWords().filter(unmet),wordGame);
  const L=shuffle(stageWords().filter(learned)).slice(0,10);let n=0;for(const k of L){if(await wordGame(k)){n++;credit(k)}else miss(k);save()}const s=n/L.length;
  if(s<.8){await tell(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.fail));spend(20);G.req=null;return}
  await tell(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.pass));if(G.stage=='gross')await albumScene();else await grow(ORDER[ORDER.indexOf(G.stage)+1])}).then(()=>planSoon());
