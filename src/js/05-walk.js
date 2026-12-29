@@ -38,7 +38,7 @@ let last=0,tdir=1,tback=false,turnFor=0;
 function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/d,sy=(dx+dy)/d,w=Math.abs(sx)>.2?sx>0?1:-1:mdir,b=sy<-.35||sy<.1&&mback;if(w==mdir&&b==mback){turnFor=0;tdir=w;tback=b;return}if(w!=tdir||b!=tback){tdir=w;tback=b;turnFor=0}turnFor+=dt;if(turnFor>=(path.length>1?.16:.05)){mdir=w;mback=b;turnFor=0}}
 /* Up or down, the view stops at the edge of the place, so that the screen is not half empty. The cards at the top cover the first 150 pixels. */
 function inView(y){const h=VH/2/cam.z,a=-110+h-150/cam.z,b=(MW+MH)*16+50-h;return a<b?clamp(y,a,b):(a+b)/2}
-function step(dt){ph+=dt;moving=false;petStep(dt);
+function step(dt){ph+=dt;lost9(dt);moving=false;petStep(dt);
  if(!walkOn(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
   }
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
