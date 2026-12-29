@@ -21,7 +21,8 @@ const WHO={mama:'Mama',papa:'Papa',oma:'Oma',opa:'Opa',lehrerin:'Frau Schneider'
 const stageWords=k=>Object.values(STAGES[k||G.stage].words).flat();
 const learned=k=>{const s=G.sk[k];return !!s&&(s.ok>=2||s.lv>=2)};
 const GROW=.85;
-const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
+/* A stage is over when most of its words are learned and, after the baby, when each has come up; the baby's last ones are taught before the birthday. */
+const prog=()=>{const w=stageWords(),n=w.filter(learned).length,open=G.stage!='baby'&&w.some(unmet);return {n,all:w.length,part:clamp(n/(w.length*GROW),0,open?.97:1),ready:!open&&n>=w.length*GROW}};
 const NEWDAY=18;   // new words a day
 let ANS=null,PACE=1;   // the right answer and the speed of pauses, for the tests
 const wait=ms=>new Promise(r=>setTimeout(r,ms*PACE));
