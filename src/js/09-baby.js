@@ -53,7 +53,7 @@ const DUTY={meal:['Tisch',W('Das Essen ist fertig!'),'The food is ready!',W('Ess
 const duty=k=>({kind:'go',k,w:DUTY[k][0],who:any(['mama','papa','oma','opa']),de:DUTY[k][1],en:DUTY[k][2]});
 const BABY=STAGES.baby.words,DUTYG={toys:'animals',sky:'sky',dress:'clothes',bath:'body',book:'acts'};
 function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return duty('sleep');if(G.food<38)return duty('meal');
- if(!G.todo){const n=k=>BABY[DUTYG[k]].filter(learned).length/BABY[DUTYG[k]].length+Math.random()*.4;G.todo=[...Object.keys(DUTYG).sort((a,b)=>n(a)-n(b)).slice(0,4),'meal'];if(dueNow().length>=4)G.todo.splice(1,0,'work')}
+ if(!G.todo){const n=k=>BABY[DUTYG[k]].filter(learned).length/BABY[DUTYG[k]].length+Math.random()*.4;const [x,y]=shuffle(Object.keys(BABY2)).sort((a,b)=>(G.bg?.[a]||0)-(G.bg?.[b]||0)),[p,q,r]=Object.keys(DUTYG).sort((a,b)=>n(a)-n(b));G.todo=[p,x,q,y,r,'meal'];if(dueNow().length>=4)G.todo.splice(1,0,'work')}
  G.turn=(G.turn||0)+1;if(G.turn%3==0&&G.todo.length)return duty(G.todo[0]);
  const w=pickWords([...BABY.home,...BABY.people.filter(w=>w!='Baby')].filter(w=>w!=G.lastW),1)[0];if(!w||G.sk[w]?.od==G.d)return duty(G.todo[0]||'sleep');G.lastW=w;
  const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,de:`${W('Das')} ${areIs(w)} ${nameOf(w)}.`,en:`${DICT[w].only?'These are':'This is'} ${theEn(w)}.`};
@@ -64,9 +64,9 @@ function touch(o){const r=G.req;if(r&&r.w==o.w){
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;const go=o.go=='blocks'?'work':o.go;
  sheet(card(o.w)+(go&&DUTY[go]?`<button class="btn main wide" id="ogo">${plain(DUTY[go][3])}</button>`:''),'one');if($('ogo'))$('ogo').onclick=()=>{closeSheet();babyGo(go)}}
-const babyGo=k=>({meal,bath,toys:zooBox,sky:window1,dress:dressing,book:storybook,work:async()=>{if(await recallScene())done('work');else planSoon()},sleep:()=>scene(async()=>{art('night');await sleep()}),party:birthday})[k]();
+const babyGo=k=>({meal,bath,toys:zooBox,sky:window1,dress:dressing,book:storybook,work:async()=>{if(await recallScene())done('work');else planSoon()},sleep:()=>scene(async()=>{art('night');await sleep()}),party:birthday,...BABY2})[k]();
 /* A round of the baby stage: what is left early is asked for again. */
-const play1=async(k,fn)=>{if(await scene(fn))done(k);else planSoon()};
+const play1=async(k,fn)=>{if(await scene(fn)){(G.bg??={})[k]=(G.bg[k]||0)+1;done(k)}else planSoon()};
 
 /* Meal: someone names a food, or shows one. */
 const meal=()=>play1('meal',async()=>{const who=any(['mama','oma']),P=BABY.food;art('room',who,{e:['🥣','🍼']});
