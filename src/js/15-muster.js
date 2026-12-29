@@ -8,13 +8,14 @@ const musterMet=m=>!!G.mu[m.k]||m.alt&&!!(G.fun[m.k]||G.taught[m.alt]);
 const mu=m=>G.mu[m.k]=G.mu[m.k]||{lv:0,due:0,n:0,i:rnd(m.L.length),r:[]};
 const inFocusM=m=>G.focus.includes('m:'+m.k)||G.focus.includes('p:'+m.typ);
 const dueMuster=()=>MUSTER.filter(musterMet).map(m=>{const s=G.mu[m.k]||{},f=inFocusM(m),due=(s.due||0)-(f?IVL[s.lv||0]/2:0);return [due>Date.now()?0:(f?2:1)*(1+Math.random()),m]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
-async function askMuster(m){const s=mu(m),x=m.L[s.i++%m.L.length],ok=await luecke(x[3]?x:[...x,m.info],{hand:s.n>1&&x[2][0].length>1&&!m.alt&&m.typ!='klein'});s.n++;s.r=[...s.r,ok?1:0].slice(-12);if(!ok)setLv(s,0);else if(isDue(s))setLv(s,(s.lv||0)+1);tallyM(m,ok);save();return ok}
+async function askMuster(m){const s=mu(m),x=m.L[keep('m',()=>s.i++)%m.L.length],ok=await luecke(x[3]?x:[...x,m.info],{hand:keep('h',()=>s.n>1)&&x[2][0].length>1&&!m.alt&&m.typ!='klein'});s.n++;s.r=[...s.r,ok?1:0].slice(-12);if(!ok)setLv(s,0);else if(isDue(s))setLv(s,(s.lv||0)+1);tallyM(m,ok);save();return ok}
 /* The next one to meet: what the player focuses on, then this stage, then what was left behind. */
 function nextMuster(){const now=ORDER.indexOf(G.stage);return DATA.muster.filter(m=>!G.mu[m.k]&&ORDER.indexOf(m.s)<=now).map((m,i)=>[(inFocusM(m)?100:0)+ORDER.indexOf(m.s)*2-i/100,m]).sort((a,b)=>b[0]-a[0])[0]?.[1]}
 const mark1=s=>s.replace(/^(.*?)\[(.*?)\](.*)$/,(x,a,b,c)=>`${a?de(a):''}<mark>${de(b)}</mark>${de(c)}`);
 const musterCard=(m,L)=>`<div class="note"><h2>${plain(m.de)}</h2><h3>${esc(t(m.en))}</h3><p>${rich(m.info)}</p></div>${L.map(x=>`<div class="say"><p>${mark1(x[0])}</p>${enBtn(x[1],x[0].replace(/[[\]]/g,''))}</div>`).join('')}`;
 /* What is due besides words: patterns and expressions, n at most, each as something to run. */
-const dueMore=n=>{const A=dueMuster().map(m=>()=>askMuster(m)),B=dueWendung().map(w=>()=>askWendung(w)),L=[];while(L.length<n&&(A.length||B.length)){if(A.length)L.push(A.shift());if(B.length&&L.length<n)L.push(B.shift())}return L};
+const dueMore=n=>dueIds(n).map(([a,k])=>()=>a=='m'?askMuster(MU[k]):askWendung(WD.find(w=>w.k==k)));
+const dueIds=n=>{const A=dueMuster().map(m=>['m',m.k,{}]),B=dueWendung().map(w=>['w',w.k,{}]),L=[];while(L.length<n&&(A.length||B.length)){if(A.length)L.push(A.shift());if(B.length&&L.length<n)L.push(B.shift())}return L};
 async function meetMuster(m){const s=mu(m),L=m.L;enOpen='';ANS=null;await ask(musterCard(m,[L[s.i%L.length],L[(s.i+1)%L.length]]),[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`,leave:false});s.i+=2;G.muD=G.d;G.muR=G.muR?.d==dkey(0)?{d:dkey(0),n:G.muR.n+1}:{d:dkey(0),n:1};for(let i=0;i<2;i++){enOpen='';await askMuster(m)}s.due=Date.now()+IVL[0];save()}
 const nachfrage=async()=>{if(G.stage=='baby'||G.muL){G.muL=0;return}const L=dueMore(2);if(!L.length)return;G.muL=1;enOpen='';await any(L)()};
 /* After a visit: help first, then the pattern of the day, then an expression, else something that is due; new and due take turns. */

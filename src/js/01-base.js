@@ -6,7 +6,7 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const GKEY='lebenslauf1',MIN=6e4,DAY=1440*MIN;
 /* sk[word]: n times seen, ok read right without help, od last day read, lk day of the last look-up, in: introduced, lv and due for spaced recall.
    d is the day in the game; days holds the real days with something learned. */
-const fresh=()=>({v:1,look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},lt:{},own:[],write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},sp:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,seenIntro:false,hi:null});
+const fresh=()=>({v:1,look:{hair:'#6b4a2c',lang:1},stage:'baby',age:[],since:1,d:1,t:540,food:55,energy:100,mood:60,x:4.5,y:8.7,wx:'sun',sk:{},vb:{},lt:{},own:[],write:'',speed:.85,ear:0,mute:0,seen:{},newd:[],rec:[],fresh:0,todo:null,req:null,fun:{},notes:{},taught:{},mu:{},sp:{},focus:[],tl:{},album:{},fest:{n:0,d:2},days:{},iced:{},ice:1,owe:0,gifts:0,wear:{},five:{},saga:{n:0},mail:[],pen:{},rev:null,revN:20,rv:null,run:null,kshare:null,kdir:'d',stay:'',cb:0,derb:0,fin:0,went:{},seenIntro:false,hi:null});
 let G=fresh();
 let stored=null,behind=false;
 /* A second copy, made when the game opens on another day of the game, takes over if the progress cannot be read. */
@@ -26,6 +26,14 @@ let tierN='';const named=s=>s?.includes('{n}')?s.replaceAll('{n}',tierN||G.pet?.
 /* Marks German written in the code, so that the build can check its words. */
 const W=s=>s;
 
+/* ---------- a question asked again ----------
+   What was missed is asked in the same way until it is right: the same form with the same answers, only their order changes. REP holds what was drawn
+   for the question on screen (r: the dice, i: how many were read, o: the wrong answers), and can be saved with the round. */
+let REP=null;
+const dice=()=>!REP?Math.random():REP.r[REP.i++]??=Math.random();
+const keep=(k,f)=>REP?REP[k]??=f():f();
+async function asked(rep,f){rep.r??=[];rep.o??={};rep.i=0;REP=rep;try{return await f()}finally{REP=null}}
+
 /* ---------- what the player knows ---------- */
 const LEARN=new Set(Object.keys(DICT).filter(k=>DICT[k].ex));
 const IVL=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
@@ -33,7 +41,8 @@ const isNew=k=>LEARN.has(k)&&(G.sk[k]?.ok||0)<3&&(G.sk[k]?.lv||0)<3;
 const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
 const isDue=s=>(s.due||0)<=Date.now();
 /* Words the player has worked with: learned in a stage, or looked up. */
-const recallable=()=>Object.keys(G.sk).filter(k=>DICT[k]&&(G.sk[k].in||G.sk[k].ok||G.sk[k].lk));
+const DERBW=new Set(DATA.derbwort);
+const recallable=()=>Object.keys(G.sk).filter(k=>DICT[k]&&(G.derb||!DERBW.has(k))&&(G.sk[k].in||G.sk[k].ok||G.sk[k].lk));
 const dueNow=()=>recallable().filter(k=>isDue(G.sk[k]));
 const skill=k=>G.sk[k]=G.sk[k]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};
 function graded(k,right){tally(k,right);const s=skill(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}

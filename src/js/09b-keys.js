@@ -33,4 +33,4 @@ function stickOn(){const s=TOUCH.matches?G.stick||'r':'';$('stick').hidden=!s||s
  S.addEventListener('pointerdown',e=>{id=e.pointerId;const b=S.getBoundingClientRect();mx=b.left+b.width/2;my=b.top+b.height/2;letGo=false;byKeys=false;at(e);try{S.setPointerCapture(id)}catch(e){}});S.addEventListener('pointermove',e=>{if(e.pointerId==id)at(e)});
  const up=e=>{if(e.pointerId==id){id=null;pull=null;letGo=false;knob()}};for(const k of ['pointerup','pointercancel','lostpointercapture'])S.addEventListener(k,up);S.addEventListener('contextmenu',e=>e.preventDefault())}
 TOUCH.addEventListener('change',stickOn);
-const STICKS=[['r','right'],['l','left'],['0','off']],stickText=()=>`${t('Joystick')}: ${t(STICKS.find(x=>x[0]==(G.stick||'r'))[1])}`,nextStick=()=>{G.stick=STICKS[(STICKS.findIndex(x=>x[0]==(G.stick||'r'))+1)%3][0];stickOn();save()};
+const STICKS=[['r','right'],['l','left'],['0','off']];

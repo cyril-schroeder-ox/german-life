@@ -42,12 +42,12 @@ die Zusage, Zusagen | acceptance, job offer | ✅ | Ich habe eine Zusage bekomme
 
 words project | A project
 das Projekt, Projekte | project | 📊 | Das neue Projekt dauert sechs Monate. | The new project lasts six months.
-der Kunde, Kunden, -n | client, customer (man) | 🧑‍💼 | Der Kunde bezahlt, also hat der Kunde recht. | The customer pays, so the customer is right.
+der Kunde, Kunden, -n | client, customer (man) | | Der Kunde bezahlt, also hat der Kunde recht. | The customer pays, so the customer is right.
 die Frist, Fristen | deadline | ⏳ | Die Frist endet morgen, wir müssen heute fertig werden. | The deadline is tomorrow, we have to finish today.
 das Ergebnis, Ergebnisse | result | 🏁 | Drei Monate Arbeit, und das Ergebnis ist sehr gut. | Three months of work, and the result is very good.
 die Lösung, Lösungen | solution | 💡 | Wir haben ein Problem und suchen eine Lösung. | We have a problem and are looking for a solution.
 erledigen | to get done | ☑️ | Ich muss heute noch fünf Sachen erledigen. | I still have to get five things done today.
-die Verantwortung, Verantwortungen | responsibility | 🎒 | Ein Chef trägt die Verantwortung für sein Team. | A boss carries the responsibility for his team.
+die Verantwortung, Verantwortungen | responsibility | | Ein Chef trägt die Verantwortung für sein Team. | A boss carries the responsibility for his team.
 überzeugen | to convince | 🗣️ | Der Plan ist gut, er hat alle überzeugt. | The plan is good, it convinced everyone.
 vergleichen | to compare | ⚖️ | Wir haben die Preise von drei Firmen verglichen. | We compared the prices of three companies.
 beweisen | to prove | 🔍 | Diese Zahlen beweisen, dass die Idee gut war. | These figures prove that the idea was good.
@@ -58,14 +58,14 @@ verschieben | to postpone | 📆 | Er ist krank, wir müssen die Besprechung auf
 ab·sagen | to cancel | ❌ | Ich habe keine Zeit und muss den Termin leider absagen. | I have no time and unfortunately have to cancel the appointment.
 dringend | urgent | 🚨 | Es ist dringend, bitte antworten Sie sofort! | It is urgent, please reply at once!
 zuständig | in charge, responsible | 👉 | Für die Rechnungen ist Frau Sommer zuständig. | Ms Sommer is in charge of the invoices.
-die Überstunde, Überstunden | hour of overtime | 🌙 | Ich habe bis zehn Uhr gearbeitet, das waren vier Überstunden. | I worked until ten, that was four hours of overtime.
+die Überstunde, Überstunden | hour of overtime | | Ich habe bis zehn Uhr gearbeitet, das waren vier Überstunden. | I worked until ten, that was four hours of overtime.
 
 words gossip | In the coffee kitchen
 das Gerücht, Gerüchte | rumour | 🤫 | Es gibt ein Gerücht, aber keiner weiß, ob es stimmt. | There is a rumour, but nobody knows whether it is true.
 angeblich | allegedly, supposedly | 🙄 | Angeblich ist er krank, aber ich habe ihn im Café gesehen. | Supposedly he is ill, but I saw him in the café.
 befördern | to promote | ⬆️ | Man hat sie befördert, jetzt ist sie die Chefin. | She was promoted, now she is the boss.
 der Praktikant, Praktikanten, -en | intern (man) | 🧑‍🎓 | Der Praktikant lernt drei Monate bei uns. | The intern is learning with us for three months.
-die Kaffeemaschine, Kaffeemaschinen | coffee machine | ☕ | Die Kaffeemaschine ist kaputt, jetzt sind alle müde. | The coffee machine is broken, now everybody is tired.
+die Kaffeemaschine, Kaffeemaschinen | coffee machine | | Die Kaffeemaschine ist kaputt, jetzt sind alle müde. | The coffee machine is broken, now everybody is tired.
 sich unterhalten | to chat, to have a conversation | 👥 | In der Pause unterhalten wir uns über das Wochenende. | In the break we chat about the weekend.
 neugierig | curious, nosy | 👀 | Sie fragt alles, sie ist sehr neugierig. | She asks about everything, she is very curious.
 
@@ -79,8 +79,8 @@ der Bescheid, Bescheide | official notice | 📃 | Nach sechs Wochen kommt der B
 die Rechnung, Rechnungen | bill, invoice | 💳 | Der Kunde hat die Rechnung noch nicht bezahlt. | The customer has not paid the invoice yet.
 
 words outing | The works outing
-das Boot, Boote | boat | 🚣 | Mit dem Boot fahren wir über den See. | We cross the lake by boat.
-der Grill, Grills | barbecue | 🍖 | Auf dem Grill liegen zwanzig Würste. | There are twenty sausages on the barbecue.
+das Boot, Boote | boat | ⛵ | Mit dem Boot fahren wir über den See. | We cross the lake by boat.
+der Grill, Grills | barbecue | | Auf dem Grill liegen zwanzig Würste. | There are twenty sausages on the barbecue.
 gemeinsam | together, joint | 🫂 | Nach dem Essen singen wir gemeinsam ein Lied. | After the meal we sing a song together.
 die Stimmung, Stimmungen | mood, atmosphere | 🎊 | Alle lachen und tanzen, die Stimmung ist super. | Everybody is laughing and dancing, the atmosphere is great.
 die Rede, Reden | speech | 🎤 | Der Chef hält eine Rede, und sie dauert viel zu lang. | The boss gives a speech, and it goes on far too long.

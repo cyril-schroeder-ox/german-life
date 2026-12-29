@@ -34,7 +34,7 @@ fail | Lernen Sie noch etwas und kommen Sie bald wieder. | Study a little more a
 words uni | At university
 studieren | to study (at university) | 🎓 | Nach dem Abitur will ich in Berlin studieren. | After my final exams I want to study in Berlin.
 die Vorlesung, Vorlesungen | lecture | 👨‍🏫 | In der Vorlesung spricht nur die Professorin. | In the lecture only the professor speaks.
-der Hörsaal, Hörsäle | lecture hall | 🏛️ | Im Hörsaal sitzen dreihundert Studenten. | Three hundred students are sitting in the lecture hall.
+der Hörsaal, Hörsäle | lecture hall | | Im Hörsaal sitzen dreihundert Studenten. | Three hundred students are sitting in the lecture hall.
 die Bibliothek, Bibliotheken | library | 📚 | In der Bibliothek muss man leise sein. | You have to be quiet in the library.
 das Semester, Semester | semester | 🗓️ | Ein Semester dauert sechs Monate. | A semester lasts six months.
 die Hausarbeit, Hausarbeiten | term paper; housework | 📄 | Bis Freitag muss ich zwanzig Seiten Hausarbeit schreiben. | I have to write a twenty-page paper by Friday.
@@ -68,7 +68,7 @@ der Nachname, Nachnamen, -n | surname | | Mein Vorname ist Emre, mein Nachname i
 words shopping | At the supermarket
 ein·kaufen | to go shopping | 🛒 | Der Kühlschrank ist leer, wir müssen einkaufen. | The fridge is empty, we have to go shopping.
 der Einkaufswagen, Einkaufswagen | shopping trolley | 🛒 | Für den Einkaufswagen brauche ich einen Euro. | I need a euro for the shopping trolley.
-die Kasse, Kassen | checkout, till | 💳 | An der Kasse muss man bezahlen. | You have to pay at the checkout.
+die Kasse, Kassen | checkout, till | | An der Kasse muss man bezahlen. | You have to pay at the checkout.
 bezahlen | to pay | 💶 | Möchten Sie bar oder mit Karte bezahlen? | Would you like to pay in cash or by card?
 billig | cheap | 🏷️ | Nur fünfzig Cent? Das ist aber billig! | Only fifty cents? That is cheap!
 teuer | expensive | 💎 | Neunzig Euro für ein T-Shirt? Das ist mir zu teuer! | Ninety euros for a T-shirt? That is too expensive for me!
@@ -78,7 +78,7 @@ die Tüte, Tüten | bag | 🛍️ | Brauchen Sie eine Tüte für die Äpfel? | D
 
 words rubbish | Sorting the rubbish
 der Müll, - | rubbish | 🗑️ | Der Müll stinkt! Bring ihn bitte raus! | The rubbish stinks! Please take it out!
-das Papier, Papiere | paper | 📰 | Alte Zeitungen sind Papier, sie kommen in die blaue Tonne. | Old newspapers are paper, they go in the blue bin.
+das Papier, Papiere | paper | 📄 | Alte Zeitungen sind Papier, sie kommen in die blaue Tonne. | Old newspapers are paper, they go in the blue bin.
 das Glas, Gläser | glass | 🫙 | Fenster macht man aus Glas. | Windows are made of glass.
 trennen | to separate | ♻️ | In Deutschland muss man den Müll trennen. | In Germany you have to separate your rubbish.
 weg·werfen | to throw away | 🚮 | Das Brot ist alt, du kannst es wegwerfen. | The bread is old, you can throw it away.
@@ -94,7 +94,7 @@ noch | still; another | | Möchten Sie noch etwas? Nein, das ist alles. | Would 
 
 words flat | In the shared flat
 die Wohnung, Wohnungen | flat | 🏢 | Unsere Wohnung hat drei Zimmer und eine Küche. | Our flat has three rooms and a kitchen.
-das Zimmer, Zimmer | room | 🚪 | Mein Zimmer ist klein, aber es hat ein Bett und einen Tisch. | My room is small, but it has a bed and a table.
+das Zimmer, Zimmer | room | | Mein Zimmer ist klein, aber es hat ein Bett und einen Tisch. | My room is small, but it has a bed and a table.
 der Mitbewohner, Mitbewohner | flatmate | 🧑‍🤝‍🧑 | Emre wohnt auch hier, er ist mein Mitbewohner. | Emre lives here too, he is my flatmate.
 putzen | to clean | 🧽 | Das Bad ist schmutzig. Wer putzt es heute? | The bathroom is dirty. Who is cleaning it today?
 auf·räumen | to tidy up | 🧹 | Hier liegt alles auf dem Boden! Räum bitte dein Zimmer auf! | Everything is lying on the floor here! Please tidy your room!
@@ -102,7 +102,7 @@ waschen | to wash | 🧺 | Meine Hose ist schmutzig, ich muss sie waschen. | My 
 sauber | clean | ✨ | Ich habe geputzt, jetzt ist alles sauber. | I have cleaned, now everything is clean.
 schmutzig | dirty | 💩 | Nach dem Spiel sind die Schuhe schmutzig. | After the match the shoes are dirty.
 der Schlüssel, Schlüssel | key | 🔑 | Ohne Schlüssel komme ich nicht in die Wohnung. | Without a key I cannot get into the flat.
-die Miete, Mieten | rent | 💶 | Jeden Monat bezahle ich 400 Euro Miete. | I pay 400 euros rent every month.
+die Miete, Mieten | rent | | Jeden Monat bezahle ich 400 Euro Miete. | I pay 400 euros rent every month.
 leihen | to lend; to borrow | 🤲 | Kannst du mir dein Fahrrad leihen? | Can you lend me your bicycle?
 entscheiden | to decide | 🤔 | Wir haben uns für die blaue Farbe entschieden. | We decided on the blue paint.
 
@@ -110,7 +110,7 @@ words stairs | In the stairwell
 die Treppe, Treppen | stairs | 🪜 | Ohne Aufzug muss ich die Treppe nehmen. | Without a lift I have to take the stairs.
 der Zettel, Zettel | note, slip of paper | 🗒️ | An der Tür hängt ein Zettel von der Nachbarin. | There is a note from the neighbour on the door.
 der Briefkasten, Briefkästen | letterbox | 📬 | Im Briefkasten liegt ein Brief für dich. | There is a letter for you in the letterbox.
-der Keller, Keller | cellar | 🔦 | Unten im Keller stehen die Fahrräder. | The bicycles are down in the cellar.
+der Keller, Keller | cellar | | Unten im Keller stehen die Fahrräder. | The bicycles are down in the cellar.
 der Lärm, - | noise | 📢 | Bei dem Lärm kann keiner schlafen! | Nobody can sleep with this noise!
 kehren | to sweep | 🧹 | Mit dem Besen kehre ich die Treppe. | I sweep the stairs with the broom.
 der Aufzug, Aufzüge | lift | 🛗 | Der Aufzug ist kaputt, und ich wohne im fünften Stock. | The lift is broken, and I live on the fifth floor.

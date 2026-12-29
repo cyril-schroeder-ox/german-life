@@ -33,15 +33,15 @@ words garden | In the garden
 der Garten, Gärten | garden | 🏡 | Im Garten wachsen Blumen und Tomaten. | Flowers and tomatoes grow in the garden.
 pflanzen | to plant | 🌱 | Im Herbst pflanzen wir einen Apfelbaum. | In autumn we plant an apple tree.
 gießen | to water; to pour | 🚿 | Es hat nicht geregnet, wir müssen die Blumen gießen. | It has not rained, we have to water the flowers.
-ernten | to harvest | 🧺 | Die Äpfel sind reif, wir können sie ernten. | The apples are ripe, we can harvest them.
+ernten | to harvest | 👩‍🌾 | Die Äpfel sind reif, wir können sie ernten. | The apples are ripe, we can harvest them.
 die Tomate, Tomaten | tomato | 🍅 | Die Tomate ist rot und kommt in den Salat. | The tomato is red and goes into the salad.
-die Wiese, Wiesen | meadow | 🌾 | Auf der Wiese stehen Kühe und fressen Gras. | Cows stand in the meadow and eat grass.
-der Zaun, Zäune | fence | 🚧 | Um den Garten steht ein Zaun aus Holz. | There is a wooden fence around the garden.
+die Wiese, Wiesen | meadow | | Auf der Wiese stehen Kühe und fressen Gras. | Cows stand in the meadow and eat grass.
+der Zaun, Zäune | fence | | Um den Garten steht ein Zaun aus Holz. | There is a wooden fence around the garden.
 grillen | to barbecue | 🍖 | Das Wetter ist gut, heute grillen wir Würstchen. | The weather is good, today we are barbecuing sausages.
 die Biene, Bienen | bee | 🐝 | Die Biene macht Honig. | The bee makes honey.
 
 words market | At the weekly market
-das Obst, - | fruit | 🍎 | Äpfel und Birnen sind Obst. | Apples and pears are fruit.
+das Obst, - | fruit | 🍇 | Äpfel und Birnen sind Obst. | Apples and pears are fruit.
 die Gurke, Gurken | cucumber | 🥒 | Die Gurke ist lang und grün. | The cucumber is long and green.
 die Möhre, Möhren | carrot | 🥕 | Der Hase frisst eine Möhre. | The rabbit is eating a carrot.
 der Pilz, Pilze | mushroom | 🍄 | Dieser Pilz ist giftig, iss ihn nicht! | This mushroom is poisonous, don't eat it!
@@ -59,7 +59,7 @@ der Bildschirm, Bildschirme | screen | 🖥️ | Der Bildschirm ist schwarz, ich
 herunter·laden | to download | ⬇️ | Ich lade die App auf mein Handy herunter. | I am downloading the app to my phone.
 
 words learning | Learning something new
-der Kurs, Kurse | course | 🎓 | Der Kurs beginnt am Montag und dauert zehn Wochen. | The course begins on Monday and lasts ten weeks.
+der Kurs, Kurse | course | | Der Kurs beginnt am Montag und dauert zehn Wochen. | The course begins on Monday and lasts ten weeks.
 üben | to practise | 🎹 | Wer gut Klavier spielen will, muss viel üben. | If you want to play the piano well you have to practise a lot.
 vergessen | to forget | 🤷 | Wie heißt er? Ich habe seinen Namen vergessen. | What is he called? I have forgotten his name.
 sich erinnern | to remember | 💭 | Ich erinnere mich gern an meine Kindheit. | I like to remember my childhood.
@@ -76,7 +76,7 @@ die Luft, - | air | 💨 | Mach das Fenster auf, ich brauche frische Luft! | Ope
 ruhig | calm, quiet | 🧘 | Hier gibt es keine Autos, es ist ganz ruhig. | There are no cars here, it is very quiet.
 
 words body | The body
-der Rücken, Rücken | back | 🧍 | Ich habe schwer getragen, jetzt tut mir der Rücken weh. | I carried heavy things, now my back hurts.
+der Rücken, Rücken | back | | Ich habe schwer getragen, jetzt tut mir der Rücken weh. | I carried heavy things, now my back hurts.
 das Knie, Knie | knee | 🦵 | Beim Treppensteigen tut mir das Knie weh. | My knee hurts when I climb stairs.
 das Herz, Herzen | heart | ❤️ | Mein Herz schlägt schnell. | My heart is beating fast.
 der Arm, Arme | arm | 💪 | An jedem Arm ist eine Hand. | There is a hand on each arm.
@@ -94,12 +94,12 @@ die Zeitung, Zeitungen | newspaper | 📰 | Morgens lese ich die Zeitung. | I re
 der Krieg, Kriege | war | 🪖 | 1945 war der Krieg zu Ende. | The war was over in 1945.
 der Frieden, - | peace | 🕊️ | Nach dem Krieg kam endlich der Frieden. | After the war peace came at last.
 die Umwelt, - | environment | 🌍 | Plastik ist schlecht für die Umwelt. | Plastic is bad for the environment.
-passieren | to happen | 💥 | Hier ist Polizei. Was ist denn passiert? | There are police here. What has happened?
+passieren | to happen | | Hier ist Polizei. Was ist denn passiert? | There are police here. What has happened?
 gestern | yesterday | ⏪ | Heute ist Montag, gestern war Sonntag. | Today is Monday, yesterday was Sunday.
 
 words vote | Politics
 wählen | to vote; to choose | 🗳️ | Ab achtzehn Jahren darf man wählen. | You may vote from the age of eighteen.
 die Regierung, Regierungen | government | 🏛️ | Die Regierung macht ein neues Gesetz. | The government is making a new law.
 das Gesetz, Gesetze | law | ⚖️ | Das ist verboten, so steht es im Gesetz. | That is forbidden, the law says so.
-das Recht, Rechte | right; law | 📜 | Jedes Kind hat ein Recht auf Schule. | Every child has a right to go to school.
+das Recht, Rechte | right; law | | Jedes Kind hat ein Recht auf Schule. | Every child has a right to go to school.
 die Freiheit, Freiheiten | freedom | 🗽 | 1989 fiel die Mauer und die Menschen hatten ihre Freiheit. | In 1989 the wall fell and people had their freedom.

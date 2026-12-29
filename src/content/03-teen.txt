@@ -54,7 +54,7 @@ die Kugel, Kugeln | scoop; ball | 🍨 | Eine Kugel Eis kostet zwei Euro. | One 
 die Erdbeere, Erdbeeren | strawberry | 🍓 | Die Erdbeere ist eine rote, süße Frucht. | The strawberry is a red, sweet fruit.
 die Zitrone, Zitronen | lemon | 🍋 | Die Zitrone ist gelb und sehr sauer. | The lemon is yellow and very sour.
 die Kirsche, Kirschen | cherry | 🍒 | Die Kirsche ist klein und rot und hat einen Kern. | The cherry is small and red and has a stone.
-die Sahne, - | cream | 🍦 | Möchtest du Sahne auf dein Eis? | Would you like cream on your ice cream?
+die Sahne, - | cream | | Möchtest du Sahne auf dein Eis? | Would you like cream on your ice cream?
 möchten | to like: would like | | Ich möchte bitte zwei Kugeln Eis. | I would like two scoops of ice cream, please.
 kosten | to cost | 🏷️ | Was kostet ein Eis? Zwei Euro. | How much does an ice cream cost? Two euros.
 süß | sweet; cute | 🍭 | Honig ist sehr süß. | Honey is very sweet.

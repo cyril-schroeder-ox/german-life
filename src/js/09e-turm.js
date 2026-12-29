@@ -6,7 +6,7 @@ const klotzDe=b=>`der ${b.z?b.z+'e ':''}${b.k}e Klotz`,klotzEn=b=>`the ${b.z?mea
 const towerSay=(T1,i)=>{const w=WHEN9[!i?0:i==T1.length-1?2:1];return [`${w[0]} ${klotzDe(T1[i])}.`,`${w[1]} ${klotzEn(T1[i])}.`]};
 const klotzAt=(S,i,W,H)=>[W*(i+.5)/S.L.length,H*.93],klotzBig=(b,W,H)=>Math.min(W/6.6,H*.16,64)*(b.z=='klein'?.66:b.z?1.08:1);
 ARTS.turm=(c,W,H,S)=>{ARTS.room(c,W,H,{w:'#f6e6c8'});const f=H*.72,X=W*.44;c.fillStyle='#b98552';c.fillRect(0,f+8,W,H-f-8);c.fillStyle='rgba(255,255,255,.13)';for(let y=f+20;y<H;y+=22)c.fillRect(0,y,W,2);rr(c,X-W*.3,f,W*.6,12,5,'#8a5d31');
- const cube=(b,x,y,r=0)=>{const s=klotzBig(b,W,H);c.save();c.translate(x,y-s/2);c.rotate(r);rr(c,-s/2,-s/2,s,s,s*.12,KLOTZ9[b.k]);c.strokeStyle='rgba(0,0,0,.22)';c.lineWidth=2;c.strokeRect(-s*.36,-s*.36,s*.72,s*.72);c.fillStyle='rgba(255,255,255,.3)';c.fillRect(-s/2+3,-s/2+3,s-6,s*.1);c.restore()};
+ const cube=(b,x,y,r=0)=>{const s=klotzBig(b,W,H);c.save();c.translate(x,y-s/2);c.rotate(r);rr(c,-s/2,-s/2,s,s,s*.12,G.cb&&{rot:'#a83226',grün:'#b4e3ab'}[b.k]||KLOTZ9[b.k]);c.strokeStyle='rgba(0,0,0,.22)';c.lineWidth=2;c.strokeRect(-s*.36,-s*.36,s*.72,s*.72);c.fillStyle='rgba(255,255,255,.3)';c.fillRect(-s/2+3,-s/2+3,s-6,s*.1);c.restore()};
  let y=f;S.up.forEach((j,i)=>{const b=S.L[j],s=klotzBig(b,W,H),d=S.fall||0,side=i%2?1:-1,q=(S.sway||0)*(i+1);cube(b,X+q*7+side*d*W*(.1+.07*i),y+(f+30-y)*d*d,q*.05+side*d*(1.5+i*.6));y-=s});
  S.L.forEach((b,i)=>{if(!S.up.includes(i))cube(b,...klotzAt(S,i,W,H))})};
 const turm=()=>play1('turm',async()=>{art('room','papa',{e:['🧱','🧸']});await ready9(['groß','klein'].filter(k=>unmet(k)));await meet([...Object.keys(KLOTZ9),'Klotz'].filter(k=>!seen(k)));$('scene').classList.add('half');

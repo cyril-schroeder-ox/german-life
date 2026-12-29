@@ -2,9 +2,8 @@
    Words, then short phrases, sentences and conversations; G.ear is the step reached. The text stays hidden until it is tapped, and the
    speed is the player's own: it holds for everything that is spoken. */
 const dialHTML=()=>`<label class="dial"><span aria-hidden="true">🐢</span><input type="range" min=".5" max="1.2" step=".05" value="${G.speed}" aria-label="${t('Speed of speech')}"><span aria-hidden="true">🐇</span></label>`;
-const muteText=()=>`${G.mute?'🔇':'🔊'} ${t(G.mute?'Sound off':'Sound on')}`;
-document.addEventListener('input',e=>{if(e.target.closest('.dial'))G.speed=+e.target.value});
-document.addEventListener('change',e=>{if(e.target.closest('.dial')){save();if(VOICE.last)speak(VOICE.last)}});
+document.addEventListener('input',e=>{if(e.target.closest('.dial:not(.mixd)'))G.speed=+e.target.value});
+document.addEventListener('change',e=>{if(e.target.closest('.dial:not(.mixd)')){save();if(VOICE.last)speak(VOICE.last)}});
 /* The button that speaks, the speed and, where it is no secret, the text. */
 const earHTML=(s,text,btn=`<button class="ic" data-say="${esc(s)}" aria-label="${t('Listen')}">${I.spk}</button>`)=>`<div class="earbar">${btn}${dialHTML()}${text?`<button class="en" data-en="${esc(text)}">DE</button>`:''}</div>${s.split(' ').length>2?helf(s):''}`;
 const sayNow=s=>{window.HEARD?.(s);if(PACE&&!G.mute)setTimeout(()=>speak(s),250)};

@@ -52,7 +52,7 @@ words farewell | Saying farewell
 das Grab, Gräber | grave | 🪦 | Auf dem Grab liegen frische Blumen. | There are fresh flowers on the grave.
 der Tod, Tode | death | 🖤 | Nach dem Tod seiner Frau war er sehr allein. | After the death of his wife he was very lonely.
 trauern | to grieve | 🥀 | Die Familie trauert um den Großvater. | The family is grieving for the grandfather.
-das Leben, Leben | life | 🌳 | Das Leben ist schön, aber kurz. | Life is beautiful but short.
+das Leben, Leben | life | | Das Leben ist schön, aber kurz. | Life is beautiful but short.
 die Ruhe, - | peace, quiet | 🕊️ | Auf dem Friedhof ist es still, hier findet man Ruhe. | It is still in the cemetery, one finds peace here.
 herzliches Beileid | my deepest sympathy | 🤝 | Ihr Mann ist gestorben? Mein herzliches Beileid. | Your husband has died? My deepest sympathy.
 
@@ -77,9 +77,9 @@ färben | to dye, to colour | 🎨 | Vor Ostern färben wir Eier rot, gelb und b
 words remember | Remembering
 der Enkel, Enkel | grandson | 👦 | Der Sohn meiner Tochter ist mein Enkel. | My daughter's son is my grandson.
 die Enkelin, Enkelinnen | granddaughter | 👧 | Die Tochter meiner Tochter ist meine Enkelin. | My daughter's daughter is my granddaughter.
-die Erinnerung, Erinnerungen | memory | 📷 | Dieses Foto ist eine schöne Erinnerung an den Urlaub. | This photo is a lovely memory of the holiday.
-die Kindheit, - | childhood | 🧸 | In meiner Kindheit wohnten wir auf dem Land. | In my childhood we lived in the country.
-die Jugend, - | youth | 🎧 | In meiner Jugend war ich oft im Kino. | In my youth I often went to the cinema.
+die Erinnerung, Erinnerungen | memory | | Dieses Foto ist eine schöne Erinnerung an den Urlaub. | This photo is a lovely memory of the holiday.
+die Kindheit, - | childhood | | In meiner Kindheit wohnten wir auf dem Land. | In my childhood we lived in the country.
+die Jugend, - | youth | | In meiner Jugend war ich oft im Kino. | In my youth I often went to the cinema.
 dankbar | grateful | 🙏 | Ihr habt mir so viel geholfen, ich bin euch dankbar. | You have helped me so much, I am grateful to you.
 stolz | proud | 🏅 | Paul hat gute Noten, wir sind stolz auf ihn. | Paul has good marks, we are proud of him.
 sich freuen | to be happy, to look forward | 😊 | Ich freue mich auf deinen Besuch. | I am looking forward to your visit.
