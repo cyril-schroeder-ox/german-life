@@ -1,5 +1,5 @@
 // Checks for the game. Run after `node src/build.mjs`: node tests/run.mjs
-import fs from 'node:fs';import {chromium,devices,serve,ROOT} from './lib.mjs';
+import fs from 'node:fs';import {chromium,devices,serve,ROOT} from './lib.mjs';import {backButton} from './back.mjs';
 const S=await serve(),browser=await chromium.launch(),bot=fs.readFileSync(ROOT+'/tests/bot.js','utf8');let bad=0;
 const check=(name,ok,more='')=>{if(!ok)bad++;console.log(`${ok?'ok  ':'FAIL'} ${name}${ok?'':' '+more}`)};
 async function open(start,more={}){const c=await browser.newContext({...devices['Pixel 7'],serviceWorkers:'block',...more}),p=await c.newPage();p.errors=[];p.on('pageerror',e=>p.errors.push(e.stack.slice(0,400)));p.on('console',m=>{if(m.type()=='error'&&!m.location().url.includes('/german-life-audio/')||m.type()=='warning'&&/no entry/.test(m.text()))p.errors.push(m.text())});
@@ -178,6 +178,8 @@ PARTS.push(async()=>{const clip=fs.readFileSync(ROOT+'/tests/clip.webm'),texts=[
  await p.unroute('**/audio/**');await p.route('**/audio/**',r=>r.abort());await p.reload();await p.waitForFunction(()=>window.T?.VOICE.idx);check('recordings play offline',await p.evaluate(async()=>{let n=0;speechSynthesis.speak=()=>n=-9;const P=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){n++;return P.call(this)};document.body.click();await T.speak('der Hund');return n})==1);await c.close()});
 /* Works without a network once it was opened. */
 PARTS.push(async()=>{const c=await browser.newContext(devices['Pixel 7']),p=await c.newPage();await p.goto(S.url);await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForTimeout(800);await c.setOffline(true);await p.reload();check('opens offline',await p.waitForSelector('#sheet .btn.main',{timeout:8000}).then(()=>1,()=>0));await c.close()});
+/* The back button of the phone, at real speed. */
+PARTS.push(()=>backButton(S,check,"at real speed"));
 /* node tests/run.mjs dragged   runs only the parts whose checks mention that word. */
 const run=PARTS.filter(f=>!process.argv[2]||String(f).includes(process.argv[2])),clocked=f=>String(f).includes('at real speed');
 await Promise.all(run.filter(f=>!clocked(f)).map(f=>f()));for(const f of run.filter(clocked))await f();
