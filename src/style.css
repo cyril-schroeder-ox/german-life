@@ -187,3 +187,4 @@ body:not(.stickr) #stick{right:auto;left:14px}body.stickr #dock{bottom:calc(92px
 .btn.stay{position:sticky;bottom:0;margin-top:16px}.set2{display:grid;gap:4px}.set2 h3{margin:18px 0 4px}.set2 .tabs{margin:0}.set2 .dial{max-width:none}.kmix{margin:0 0 8px}.set2>h2{margin-left:52px}.dial.mixd{max-width:none}.set:disabled{opacity:.45}
 .stark{margin:4px 0 10px;font-weight:600}.stark b{letter-spacing:3px;color:var(--bad)}.derb .note{margin-top:6px}.derb .note h2{display:none}
 .rform{text-align:center}.rform .step{margin-bottom:0}.rform>.btn{margin:12px 0 18px}
+.btn.nix{display:block;margin:10px auto 0;min-height:44px;padding:6px 16px;background:none;color:var(--mute);font-size:16px}#type .tile.nix{flex:2;font-size:14px;line-height:1.15;color:var(--mute)}
