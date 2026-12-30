@@ -262,6 +262,9 @@ PARTS.push(async()=>{const p=await open(true);const r=await p.evaluate(async()=>
    if(end)continue;n++;const t1=Date.now();for(let i=0;!end&&Date.now()-t1<6000;i++){if(i%150==0)q('#leave').click();await wait(5)}if(!end){bad.push(id+' stays: '+q('#body').innerText.slice(0,50));for(let i=0;i<600&&!end;i++){bot();await wait(5)}}T.closeAll()}
   SKILL=1;return {n,bad:[...new Set(bad)]}});check('every game has a cross that works at any moment',r.n>200&&!r.bad.length,JSON.stringify(r));
  const s=await p.evaluate(()=>{const o=[];for(const k in T.DATA.klein){const h=T.cardHTML(k);if((h.match(/class="whatis"/g)||[]).length<T.DATA.klein[k].length)o.push(k)}return [Object.keys(T.DATA.klein).length,o]});check('small words say what they do, with a sentence each',s[0]>120&&!s[1].length,JSON.stringify(s));await p.close()});
+/* What waits for revision changes by playing and at midnight, not with the hours. */
+PARTS.push(async()=>{const p=await open(true);const r=await p.evaluate(()=>{T.closeAll();const G=T.G,now=Date.now,noon=new Date().setHours(12,0,0,0),mid=new Date().setHours(24,0,0,0),L=T.ORDER.slice(0,3).flatMap(s=>T.stageWords(s)).slice(0,30),out=[];G.stage='student';G.sk={};L.forEach((k,i)=>G.sk[k]={n:3,ok:2,lk:0,in:1,lv:1+i%3,f:1,due:i<10?noon-9e6+i*2e6:i<20?mid-1-i*1e5:mid+i*1e5});
+  const at=ms=>{Date.now=()=>ms;const D=Date;try{return T.dueNow().length}finally{Date.now=now}};for(const h of [-10,0,8])out.push(at(noon+h*36e5));return out});check('the pile for revision does not grow by itself',r.join()=='20,20,20',r.join());await p.close()});
 PARTS.push(()=>backButton(S,check,"at real speed"));
 /* node tests/run.mjs dragged   runs only the parts whose checks mention that word. */
 const run=PARTS.filter(f=>!process.argv[2]||String(f).includes(process.argv[2])),clocked=f=>String(f).includes('at real speed');

@@ -47,11 +47,14 @@ const LEARN=new Set(Object.keys(DICT).filter(k=>DICT[k].ex));
 const IVL=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
 const isNew=k=>LEARN.has(k)&&(G.sk[k]?.ok||0)<3&&(G.sk[k]?.lv||0)<3;
 const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
-const isDue=s=>(s.due||0)<=Date.now();
+/* Everything of a day is due from midnight on, so what waits grows overnight and not while nobody plays. Only what was new or missed a moment ago
+   rests for ten minutes before a right answer counts; it is on the pile at once. */
+const nextDay=()=>new Date().setHours(24,0,0,0),dueBy=s=>s.lv?nextDay()-1:Date.now();
+const isDue=s=>(s.due||0)<=dueBy(s),dueToday=s=>(s.due||0)<nextDay();
 /* Words the player has worked with: learned in a stage, or looked up. */
 const DERBW=new Set(DATA.derbwort);
 const recallable=()=>Object.keys(G.sk).filter(k=>DICT[k]&&(G.derb||!DERBW.has(k))&&(G.sk[k].in||G.sk[k].ok||G.sk[k].lk));
-const dueNow=()=>recallable().filter(k=>isDue(G.sk[k]));
+const dueNow=()=>recallable().filter(k=>dueToday(G.sk[k]));
 const skill=k=>G.sk[k]=G.sk[k]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};
 function graded(k,right){tally(k,right);const s=skill(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 let quiet=false;   // the book shows words without counting them as met
