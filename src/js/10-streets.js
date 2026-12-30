@@ -50,7 +50,7 @@ function street(o){const {w:MWs,B,L=[],T=[],road,grass='#8fbf70',pave='#ddd3c2'}
  const items=lots.flatMap(l=>(l.it||[]).map(([e,a,b,s])=>[l.x+a,l.y+b,c=>emo(c,e,l.x+a,l.y+b,s||30)]));
  const M={w:MW1,h:H,zoom:.95,ground,props:[...T.filter(q=>q[0]<MW1-.8).map(([x,y,s,k])=>s=='lamp'?lamp(x,y):s=='bench'?bench(x,y):tree(x,y,s,k)),...lots.map(l=>plate(l.x+.5,l.y-.1,l.sign,l.sc)),...items],door:{},hit:[],signs:[],cars:road?[{x:3,y:9.4,v:-3,car:1,k:'#efe6c8',taxi:1},{x:18,y:10.8,v:2.6,k:'#ffcc00'},{x:30,y:10.8,v:3.4,car:1,k:'#d8574a'}]:[],npc:(o.npc||['nachbar','gisela','emre']).map((k,i)=>({L:LOOKS[k],x:4+i*MW1/3.2,y:6.3+i*.8,v:[.5,-.6,.4][i%3],ph:i})).concat(zwiNpc()),
   free:(x,y)=>x>.4&&x<MW1-.4&&y>5.2&&y<H-.4&&!(road&&y>8.7&&y<11.7&&!((x-6)%14>-.3&&(x-6)%14<2.6&&x>5.6))&&!items.some(t=>Math.hypot(t[0]-x,t[1]-y)<.6)&&!T.some(t=>Math.hypot(t[0]-x,t[1]-y)<.5)&&!lots.some(l=>l.paint=='peaks'&&x>l.x&&x<l.x+l.w&&y>l.y&&y<l.y+l.h||Math.hypot(l.x+.5-x,l.y-.1-y)<.35),
-  over(c){const first=leads();if(!G.req||paused||!first&&(moving||G.d-G.since>1))return;const h=M.hit.find(h=>h[0]==G.req.at);if(!h)return;if(first)spurZu(c,...M.door[G.req.at]);const q=iso((h[1]+h[3])/2,(h[2]+h[4])/2,h[5]+46);arrowAt(c,...q)}};
+  over(c){if(!leads())return;const h=M.hit.find(h=>h[0]==G.req.at);if(!h)return;spurZu(c,...M.door[G.req.at]);const q=iso((h[1]+h[3])/2,(h[2]+h[4])/2,h[5]+46);arrowAt(c,...q)}};
  for(const b of houses){M.door[b.key]=[b.x+b.w/2,5.6];M.hit.push([b.key,b.x,Y0,b.x+b.w,Y1,b.h+(b.st=='flat'?6:34)])}for(const l of lots){M.door[l.key]=[l.x+l.w/2,l.y-.5];M.hit.push([l.key,l.x,l.y,l.x+l.w,l.y+l.h,l.paint=='peaks'?90:14])}return M}
 const lampRow=(n,y=8.2)=>Array.from({length:n},(_,i)=>[3+i*8.5,y,'lamp']),MAPS={baby:HOME};
 const STREET={
