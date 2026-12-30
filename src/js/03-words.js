@@ -13,7 +13,7 @@ const plain=s=>`<span class="de" lang="de">${esc(s)}</span>`;
 const gen=k=>DICT[k].only?'pl':DICT[k].g;
 const art1=k=>DICT[k].g?`<span class="g-${gen(k)}">${DICT[k].g}</span> `:DICT[k].ref?'sich ':'';
 /* Very long words may break where their parts meet. */
-let SEAMS=null;const soft=k=>{if(k.length<23)return esc(k);SEAMS||=new Map(Object.values(DATA.train).flat().map(x=>[x.cars.at(-1).k,x.cars.map((c,i)=>(i?c.x.toLowerCase():c.x)+c.j).join('\u00ad')]));return esc(SEAMS.get(k)||k)};
+const soft=esc;
 const wordHTML=k=>`<span class="de" lang="de">${art1(k)}${soft(k)}</span>`;
 const wordTxt=k=>(DICT[k].g?DICT[k].g+' ':DICT[k].ref?'sich ':'')+k;
 const mean=k=>k[0]=='#'?String(NUMBER.get(k.slice(1))):t(DICT[k].en);

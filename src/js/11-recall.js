@@ -31,7 +31,11 @@ async function askCard([a,k,rep]){enOpen='';const fc=/[kw]/.test(a)&&(rep.f??=Ma
 /* A word or text that a new version dropped is passed over. */
 const cardIs=([a,k])=>a=='k'?DICT[k]&&G.sk[k]:a=='v'?DICT[k.slice(0,k.lastIndexOf(' '))]?.v:a=='m'?MU[k]:WD.some(x=>x.k==k);
 async function rvRun(bar){const R=G.rv;R.q=R.q.filter(cardIs);bar(R.n/R.of);while(R.q.length){const c=R.q[0],id=c[0]+c[1],ok=await askCard(c);R.q.shift();if(ok){R.n++;if(!R.bad.includes(id))R.first++}else{if(!R.bad.includes(id)){R.bad.push(id);R.again.push(c)}R.q.splice(Math.min(2,R.q.length),0,c)}save();bar(R.n/R.of)}return R}
-const badList=R=>{const L=R.bad.filter(x=>x[0]=='k'||x[0]=='v').map(x=>x[0]=='k'?x.slice(1):x.slice(1,x.lastIndexOf(' '))),E=R.bad.filter(x=>x[0]=='w').map(x=>WD.find(w=>w.k==x.slice(1))).filter(Boolean);return L.length||E.length?`<h3>${t('To remember')}</h3>${wordList([...new Set(L)].filter(k=>DICT[k]))}${E.map(w=>EX(w.k,w.L[1])).join('')}`:''};
+/* What was missed, in the order it came: words and sentences as rows of the same kind, each with its translation. */
+const satzRow=(s,en)=>`<div class="cr satz"><b>${de(s)}</b><i>${esc(t(en))}</i></div>`;
+const badList=R=>{const got=new Set,H=R.bad.map(x=>{const a=x[0],k=x.slice(1);if(a=='k'||a=='v'){const w=a=='k'?k:k.slice(0,k.lastIndexOf(' '));if(!DICT[w]||got.has(w))return '';got.add(w);return rowOf(w)}
+  if(a=='m'){const m=MU[k],i=R.again.find(c=>c[0]=='m'&&c[1]==k)?.[2].m,s=m&&i!=null&&m.L[i%m.L.length];return s?satzRow(s[0].replace(/[[\]]/g,''),s[1]):''}
+  const w=WD.find(w=>w.k==k);return w?satzRow(w.k,w.L[1]):''}).join('');return H?`<h3>${t('To remember')}</h3><div class="wl">${H}</div>`:''};
 const revForm=()=>{const m=revAll(),n=Math.min(revN(),m);return `<div class="rform"><div class="step"><button data-by="-5" aria-label="${t('Less')}">−</button><b>${n}</b><button data-by="5" aria-label="${t('More')}"${n<m?'':' disabled'}>+</button><span class="mute">${t('cards')}</span></div>${m>5?`<button class="btn" data-by="all"${n<m?'':' disabled'}>${t('All')} <span class="pr">${m}</span></button>`:''}</div>`};
 $('body').addEventListener('click',e=>{const b=e.target.closest('.rform button');if(!b)return;const m=revAll(),n=Math.min(revN(),m),by=+b.dataset.by;G.rn=by?Math.max(5,by<0?Math.ceil(n/5)*5-5:Math.floor(n/5)*5+5):1e4;save();b.closest('.rform').outerHTML=revForm()});
 const fire=()=>streak()?`<p class="fire">🔥 ${streak()>1?t('%1-day streak',streak()):t('Your streak has started')}</p>`:'';
