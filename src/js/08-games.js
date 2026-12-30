@@ -31,7 +31,8 @@ const PREP={auf:['auf dem Tisch','on the table'],unter:['unter dem Tisch','under
 async function replyTo(m){const g=writes(.6)&&gapIn(m.a[0][0]);if(g){const r=await write(talk(m.who,m.de,m.en)+`<div class="say me"><p>${gapHTML(m.a[0][0],g)}</p>${enBtn(m.a[0][1],'')}</div>`,g.t,{first:g.t[0],why:EX(...m.a[0])+card(g.w)});if(r!==null){if(r){used(m.de);used(m.a[0][0])}return r}enOpen=''}ANS=m.a[0];const a=await ask(talk(m.who,m.de,m.en),shuffle(m.a).map(r=>[de(r[0]),r]),{nix:1});if(a==m.a[0]){used(m.de);used(a[0]);return mark(true)}await tell(EX(m.de,m.en)+EX(m.a[0][0],m.a[0][1])+(a?`<p class="hint">✗ ${plain(a[0])} ${esc(t(a[1]))}</p>`:''));return false}
 
 /* A sentence with a gap: [sentence with the answer in brackets, English, answers, why]. hand: known well enough to be written, where only one word fits. */
-function luecke([s,en,A,why],{hand,title=''}={}){const text=s.replace(/[[\]]/g,''),[,a,b]=/^(.*?)\[.*?\](.*)$/.exec(s),top=`${title}<div class="say"><p>${a?de(a):''}<span class="blank sm"></span>${de(b)}</p>${enBtn(en)}</div>`,opt={text,say:text,why:EX(text,en,`${a?de(a):''}<mark>${plain(A[0])}</mark>${de(b)}`)+`<p class="hint">${rich(why)}</p>`},tap=()=>pick(top,A[0],A.slice(1),{html:plain,cls:A.some(x=>x.length>9)?'opts':'by3',...opt});
+async function luecke([s,en,A,why],{hand,title=''}={}){const text=s.replace(/[[\]]/g,''),[,a,b]=/^(.*?)\[.*?\](.*)$/.exec(s),top=`${title}<div class="say"><p>${a?de(a):''}<span class="blank sm"></span>${de(b)}</p>${enBtn(en)}</div>`,opt={text,say:text,why:EX(text,en,`${a?de(a):''}<mark>${plain(A[0])}</mark>${de(b)}`)+`<p class="hint">${rich(why)}</p>`},tap=()=>pick(top,A[0],A.slice(1),{html:plain,cls:A.some(x=>x.length>9)?'opts':'by3',...opt});
+ /* a word with an entry of its own, such as hätte, is explained before it is asked */if(parseDe(text).some(x=>x.w==A[0]))await zeig(A[0]);
  return hand&&writes(.7)?write(top,A[0],{strict:1,...opt}).then(r=>r===null?tap():r):tap()}
 
 const PLAY={
