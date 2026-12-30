@@ -1,17 +1,35 @@
 /* ---------- long words ---------- */
-/* Words to compare get one size: tiles in a grid, and the words on one page of explanation. German words are long and phones may enlarge the text. Whatever a long word does not fit gets smaller, down to SMALLEST (large print further, it is still easy to read); only then may the word be split, at the seam of a compound or by the browser's German hyphenation. */
+/* German words are long and phones may enlarge the text. A word that is a little too wide for its place gets a little smaller; tiles in a grid and the words on one page of explanation keep one size.
+   Anything longer is divided with a hyphen where German allows it: between the parts of a compound first, then between syllables (DATA.trenn, from src/trennung.txt).
+   Only what is still too wide after that shrinks further, down to SMALLEST. */
+let TRENN=null;const SHY='\u00ad',noShy=s=>s.replace(/\u00ad/g,''),trenn=k=>{TRENN||=new Map(DATA.trenn.split(' ').map(l=>[l.replace(/[-=]/g,''),l]));return TRENN.get(k)||TRENN.get(k[0].toLowerCase()+k.slice(1))||TRENN.get(k[0].toUpperCase()+k.slice(1))};
+/* A compound or a really long word is divided soon, a shorter one gets smaller first. */
+const longOne=e=>(noShy(e.textContent).match(/\p{L}{9,}/gu)||[]).some(k=>k.length>11||trenn(k)?.includes('='));
+/* Puts soft hyphens into the words of e that are wider than e: level 1 at the seams, 2 everywhere. */
+function divide(e,level){const c=getComputedStyle(e),room=(e.clientWidth||e.parentElement.clientWidth)-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight),w=document.createTreeWalker(e,4),N=[];let n;while(n=w.nextNode())N.push(n);
+ for(const n of N){if(!/[\p{L}\u00ad]{9}/u.test(n.data))continue;let out='',at=0;for(const m of n.data.matchAll(/[\p{L}\u00ad]{9,}/gu)){const k=noShy(m[0]),l=trenn(k),r=document.createRange();r.setStart(n,m.index);r.setEnd(n,m.index+m[0].length);
+   out+=n.data.slice(at,m.index);at=m.index+m[0].length;if(!l||m[0]==k&&r.getBoundingClientRect().width<=room){out+=m[0];continue}
+   const marks=level<2&&l.includes('=')?/=/:/[-=]/;let i=0;for(const ch of l)if(ch=='-'||ch=='=')out+=marks.test(ch)?SHY:'';else out+=k[i++]}
+  if(at)n.data=out+n.data.slice(at)}}
 const FIT='.ph>b,.tile,.line,.big1,.ask1,.reveal>b,.reveal p,.cr b,.set:not(.play) b,.row>div,.say p,.say small,.board,.slip,.led,.bub,.bin,table,h2,h3,.idc b,.idc p,.field,.btn,.gast,.pt,.tform,.mean,.song p,.note p,summary,.town b,.cback,.shots,.stock small,.whos small,.rota th,.rota td,.tok,.loose,.tabs button,.loc b,.loc p,.stamp b',SMALLEST=.6;
 const inner=e=>{const b=e.getBoundingClientRect(),c=getComputedStyle(e);return b.right-parseFloat(c.paddingRight)-parseFloat(c.borderRightWidth)};
 const inkWide=e=>{const r=document.createRange(),c=getComputedStyle(e);r.selectNodeContents(e);return r.getBoundingClientRect().width>e.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight)+1};
 const tooWide=e=>e.matches('.tile:not(.stock *)')&&inkWide(e)||e.scrollWidth>e.clientWidth+1&&getComputedStyle(e).display!='inline'||e.getBoundingClientRect().right>inner(e.parentElement)+1;
-function fit(root){if(!root.offsetWidth)return;const E=[...root.querySelectorAll(FIT)].filter(e=>e.offsetWidth);
- for(const e of E){e.classList.remove('split');e.classList.add('whole');e.style.fontSize=''}
+/* No comma, full stop or „…“ stands alone at the start of a line: it stays with the gap or the word before it. */
+function glue(root){for(const e of root.querySelectorAll('.blank')){if(e.closest('.nb'))continue;const p=e.closest('p,.line,.bub,.tile,h2,h3')||e.parentElement,w=document.createTreeWalker(p,4);let n;while(n=w.nextNode())if(n.length&&!e.contains(n)&&e.compareDocumentPosition(n)&4)break;const m=n&&/^\s?[.,!?:;”“)»]+/.exec(n.data);if(!m)continue;
+  const s=document.createElement('span');s.className='nb';n.data=n.data.slice(m[0].length);e.replaceWith(s);s.append(e,m[0].trim())}
+ const w=document.createTreeWalker(root,4);let n;while(n=w.nextNode())if(n.data.includes(' …'))n.data=n.data.replace(/ …/g,'\u00a0…')}
+function fit(root){if(!root.offsetWidth)return;glue(root);const E=[...root.querySelectorAll(FIT)].filter(e=>e.offsetWidth);
+ for(const e of E){e.classList.remove('split','cuts');e.classList.add('whole');e.style.fontSize=''}
  const sets=new Map();for(const e of E){const k=e.matches('.tabs button')?e.parentElement:e.matches('.tile,.set:not(.play) b,.bin,.stock small,.whos small')?e.closest('.rows,.sets')||e:e.matches('.reveal>b')?root:e;sets.has(k)?sets.get(k).push(e):sets.set(k,[e])}
  for(const g of sets.values()){let wide=g.filter(tooWide);if(!wide.length)continue;const S=g.map(e=>parseFloat(getComputedStyle(e).fontSize));
   /* Some phones scale what is set here once more, so read back what a size becomes. */
   g[0].style.fontSize=S[0]+'px';const z=S[0]/parseFloat(getComputedStyle(g[0]).fontSize);
-  for(let k=.94;wide.length&&k>=(S[0]>30?.4:SMALLEST);k-=.06){g.forEach((e,i)=>e.style.fontSize=S[i]*k*z+'px');wide=wide.filter(tooWide)}
-  for(const e of wide){e.classList.remove('whole');e.classList.add('split')}}}
+  const size=k=>{g.forEach((e,i)=>e.style.fontSize=S[i]*k*z+'px');wide=wide.filter(tooWide)},shrink=(k,to)=>{for(;wide.length&&k>=to;k-=.06)size(k)};
+  shrink(.94,wide.some(longOne)?.85:.68);if(!wide.length)continue;
+  const long=wide;for(const level of [1,2]){for(const e of long){e.classList.replace('whole','cuts');divide(e,level)}g.forEach((e,i)=>e.style.fontSize=S[i]*z+'px');wide=g.filter(tooWide);if(wide.every(e=>!long.includes(e)))break}
+  shrink(.94,S[0]>30?.4:SMALLEST);
+  for(const e of wide){e.classList.remove('whole','cuts');e.classList.add('split')}}}
 /* When a page with a next button (or answers marked 'all', to be seen together) is too tall for the screen, its text and emoji get smaller step by step. The drawing keeps its size;
    under a large one there is only room for the word, not for its example.
    A question with a few answers shrinks less; when a long text still pushes them off the screen, the page opens at its end, as the text was shown before. */
@@ -77,7 +95,7 @@ $('scene').addEventListener('click',e=>{if(askRes?.tap<performance.now()&&!e.tar
 addEventListener('keydown',e=>{if(!/^(Enter| |ArrowRight)$/.test(e.key)||e.repeat||e.isComposing||e.ctrlKey||e.metaKey||e.altKey||!$('scene').classList.contains('on')||$('pop').classList.contains('on')||$('sheet').classList.contains('on'))return;
  const b=askRes&&!askRes.rows.length&&$('type').hidden&&$('body').querySelector('[data-next]');if(askRes?.tap){if(askRes.tap>performance.now())return;hush();answer('next')}else if(b)b.click();else return;e.preventDefault();e.stopImmediatePropagation()},true);
 /* The line that belongs to a right answer: the answer itself, or what was asked about if the answer is a picture, a number or English. */
-function lineSaid(){const ok=s=>s&&s.length<170&&!s.includes('…')&&/\p{L}{2}/u.test(s)?s:'',q=e=>e.querySelector('.blank:not(.right)')?'':ok(e.innerText.replace(/\s+/g,' ').trim());const hit=document.querySelector('#body .hit')?.closest('.row,.tile');for(const e of hit?.querySelectorAll('.de')||[])if(q(e))return q(e);
+function lineSaid(){const ok=s=>s&&s.length<170&&!s.includes('…')&&/\p{L}{2}/u.test(s)?s:'',q=e=>e.querySelector('.blank:not(.right)')?'':ok(noShy(e.innerText).replace(/\s+/g,' ').trim());const hit=document.querySelector('#body .hit')?.closest('.row,.tile');for(const e of hit?.querySelectorAll('.de')||[])if(q(e))return q(e);
  return [...document.querySelectorAll('#body .say p,#body .line .de,#body .board .de,#body .slip p')].map(q).filter(Boolean).at(-1)||document.querySelector('#body .earbar [data-say]')?.dataset.say||''}
 /* The gap shows the right answer. */
 function fillIn(L){const E=[...document.querySelectorAll('#body .blank:not(.right)')];if(!E.length||E.length>L.length)return 0;E.forEach((e,i)=>{e.textContent=i==E.length-1?L.slice(i).join(' '):L[i];e.classList.add('live','right')});return 1}
