@@ -54,12 +54,14 @@ const meet=L=>{for(const k of L){G.seen[k]=2;met(k)}return L.length?tell(`<h2 cl
 /* What is about to be asked, shown first if it never was. */
 async function zeig(...L){const N=testing?[]:[...new Set(L)].filter(k=>DICT[k]&&!taught(k)&&mean(k)!=k);for(let i=0;i<N.length;i+=8)await meet(N.slice(i,i+8))}
 const zeigText=s=>zeig(...parseDe(s).map(x=>x.w).filter(Boolean));
+/* Not known: said instead of guessed. It counts like a wrong answer, and the right one is shown. ask() resolves with undefined, or write() with ''. */
+let nixed=false;const nixBtn=()=>`<button class="btn nix" data-nix>${t("I don't know")}</button>`;
 function ask(top,rows,o={}){const {bar='',cls='',tail='',leave=true}=o,fresh=testing||o.met?[]:unseenIn(rows);if(fresh.length){const en=enOpen;return meet(fresh).then(()=>{enOpen=en;return ask(top,rows,{...o,met:1})})}
- lastRows=rows;VOICE.after=0;VOICE.asked=performance.now();if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar;$('body').scrollTop=o.end?1e5:0;hud();
+ nixed=false;lastRows=rows;VOICE.after=0;VOICE.asked=performance.now();if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar+(o.nix?nixBtn():'');$('body').scrollTop=o.end?1e5:0;hud();
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a?.[k])return;askRes=null;closeWord();a[k](v)}
-$('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(askRes?.tap)return;if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-next]'))answer('next')});
+$('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(askRes?.tap)return;if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-nix]')){nixed=true;answer('next')}else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
 /* After a right answer its line is heard, and the scene goes on when it has been said. G.stay: '' a moment more, 'kurz' none, 'tap' until a tap. With the sound off it stays for a moment if something new
    can be read, otherwise it goes on at once. A tap anywhere but on a word, EN or a speaker goes on, as do space, enter and the right arrow. */
