@@ -31,7 +31,7 @@ const HEAR={
   const run=async slow=>{let n;for(const [s] of D.L){if(n&&n!=VOICE.turn)return;pair(s[0]);const p=speak(s,slow);n=VOICE.turn;await p;if(n!=VOICE.turn)return;await wait(250)}pair()};playDialog=run;
   if(PACE)setTimeout(()=>run(),300);let right=0;
   for(const q of D.q){enOpen='';const top=`${earHTML('',all,`<button class="ic" data-dialog aria-label="${t('Listen')}">${svg('<path d="M7 4l13 8-13 8z"/>')}</button>`)}${helf('*')}<div class="lines">${D.L.map(line1).join('')}</div><div class="ask1">${de(q[0])}</div>`,ok=await pick(top,q[2],q.slice(3),{html:plain,text:q[0]});right+=ok;if(!ok)await tell(EX(q[0],q[1])+line(de(q[2]),'sm'))}
-  hush();pair();await tell(`<div class="chat">${D.L.map(([s,en])=>`<div class="bub ${s[0]=='♂'?'me':''}">${de(s.slice(1))}<span class="ens">${esc(t(en))}</span></div>`).join('')}</div>`,t('Next'));used(all);art(...back);return right==D.q.length}};
+  hush();pair();await tellEnd(`<div class="chat">${D.L.map(([s,en])=>`<div class="bub ${s[0]=='♂'?'me':''}">${de(s.slice(1))}<span class="ens">${esc(t(en))}</span></div>`).join('')}</div>`,t('Next'));used(all);art(...back);return right==D.q.length}};
 let playDialog=null;$('body').addEventListener('click',e=>{if(e.target.closest('[data-dialog]'))playDialog?.()});
 /* Words the player has met, those of the present stage first. */
 const earWords=()=>{const own=new Set(stageWords()),L=shuffle(Object.keys(G.sk).filter(k=>LEARN.has(k)&&(G.sk[k].in||G.sk[k].ok)&&!unmet(k)));return [...L.filter(k=>own.has(k)),...L.filter(k=>!own.has(k)),...shuffle(stageWords('baby'))]};

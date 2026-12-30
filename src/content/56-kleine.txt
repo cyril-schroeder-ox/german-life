@@ -1,0 +1,460 @@
+# Small words, explained on their cards: what the word does, when it is used, and a sentence that shows it.
+# klein word   then one line for each use: explanation | German sentence | English
+
+klein der
+It stands before masculine nouns when they do something. | Der Hund schläft. | The dog is sleeping.
+After words such as „mit“, „zu“ or „in“ (for a place), „die“ turns into „der“. So „der“ can also belong to a feminine noun. | Ich bin in der Schule. | I'm at school.
+In the middle of a sentence, after a comma, it means “who” or “which”. | Der Mann, der dort sitzt, ist mein Opa. | The man who is sitting there is my grandpa.
+
+klein die
+It stands before feminine nouns, whether they act or something is done to them. | Die Katze trinkt die Milch. | The cat is drinking the milk.
+In the plural every noun has „die“, whatever it had before: der Hund, die Hunde. | Die Hunde spielen im Garten. | The dogs are playing in the garden.
+
+klein das
+It stands before neuter nouns, whether they act or something is done to them. | Das Kind isst das Brot. | The child is eating the bread.
+On its own it points at something: this or that. It stays „das“, whatever comes next. | Das ist meine Schwester. | This is my sister.
+
+klein den
+„der“ becomes „den“ when something is done to the noun: you see it, buy it, have it. It tells you that this one is not acting. | Ich sehe den Hund. | I see the dog.
+It also comes after „für“, „ohne“, „durch“, „gegen“ and „um“. | Das Geschenk ist für den Lehrer. | The present is for the teacher.
+In the plural, „die“ becomes „den“ after words such as „mit“ and „von“. | Ich spiele mit den Kindern. | I'm playing with the children.
+
+klein dem
+„der“ and „das“ become „dem“ after „mit“, „von“, „zu“, „bei“, „aus“, „nach“ and „seit“. | Ich fahre mit dem Bus. | I'm going by bus.
+It marks the one who is given something or helped. | Ich gebe dem Kind einen Apfel. | I'm giving the child an apple.
+After „in“, „auf“ or „unter“ it says where something is. For a movement to that place you need „den“ or „das“. | Die Katze liegt unter dem Tisch. | The cat is lying under the table.
+
+klein des
+It says whose something is, like 's in English. It goes with „der“ and „das“ words, and the noun usually gets an -s too. | Das ist das Auto des Lehrers. | That's the teacher's car.
+
+klein ein
+It is used for something new or not named exactly. Before „der“ and „das“ words it is „ein“, before „die“ words „eine“. | Das ist ein Hund und das ist eine Katze. | This is a dog and this is a cat.
+When something is done to a „der“ word, it becomes „einen“. | Ich habe einen Hund. | I have a dog.
+
+klein kein
+It means “not a” or “no”. Use it instead of „nicht“ wherever you would say „ein“ or no article at all. It takes the same endings as „ein“. | Ich habe keinen Hund und keine Zeit. | I have no dog and no time.
+
+klein mich
+This is „ich“ when something is done to me: someone sees me, calls me, asks me. | Siehst du mich? | Can you see me?
+It also comes after „für“ and „ohne“. | Ist das für mich? | Is that for me?
+
+klein mir
+This is „ich“ when I am given something, helped or told something. | Gib mir bitte das Brot! | Please give me the bread!
+It also comes after „mit“, „von“, „zu“ and „bei“. | Kommst du mit mir ins Kino? | Are you coming to the cinema with me?
+Some verbs always take it, although English says me or I. | Das Kleid gefällt mir. | I like the dress.
+
+klein dich
+This is „du“ when something is done to you: I see you, call you, love you. | Ich rufe dich morgen an. | I'll call you tomorrow.
+It also comes after „für“ and „ohne“. | Der Kuchen ist für dich. | The cake is for you.
+
+klein dir
+This is „du“ when you are given something, helped or told something. | Ich helfe dir gern. | I'm happy to help you.
+It also comes after „mit“, „von“, „zu“ and „bei“. | Ich komme heute zu dir. | I'm coming to your place today.
+
+klein ihn
+This is „er“ when something is done to him. A thing with „der“ is „ihn“ too, where English says it. | Wo ist mein Schlüssel? Ich finde ihn nicht. | Where is my key? I can't find it.
+
+klein ihm
+This is „er“ or „es“ when he is given something or helped, and after „mit“, „von“, „zu“ and „bei“. | Opa ist krank. Ich bringe ihm Tee. | Grandpa is ill. I'm taking him some tea.
+
+klein ihr
+Talking to several friends or children, you say „ihr“. The verb usually ends in -t. | Kommt ihr mit ins Kino? | Are you all coming to the cinema?
+Before a noun it means “her” or “their”. | Lena spielt mit ihrem Bruder. | Lena is playing with her brother.
+It also means “to her”: when she is given something or helped. | Ich schenke ihr eine Blume. | I'm giving her a flower.
+
+klein sie
+It means “she” or “they”. The verb tells you which one: „sie kommt“ is she, „sie kommen“ is they. | Sie kommt heute, aber sie kommen morgen. | She's coming today, but they're coming tomorrow.
+It also means “her” and “them”, and “it” for a thing with „die“. | Das ist eine schöne Tasche. Ich kaufe sie. | That's a beautiful bag. I'm buying it.
+
+klein Sie
+With a capital letter it is the polite you, for one person or several: in shops, at the doctor's, for adults you don't know. The verb has the same form as for „wir“. | Können Sie mir bitte helfen? | Can you help me, please?
+
+klein es
+It stands for a „das“ word that was named before. | Das Buch ist gut. Ich lese es heute. | The book is good. I'm reading it today.
+For the weather, the time and how things are, „es“ fills the place of the subject, like it in English. | Es regnet und es ist kalt. | It's raining and it's cold.
+„es gibt“ means “there is” or “there are”. | Heute gibt es Suppe. | There's soup today.
+
+klein Ihnen
+This is the polite „Sie“ when that person is given something or helped, and after „mit“, „von“ and „bei“. | Wie geht es Ihnen? | How are you?
+
+klein sich
+Use it when he, she or they do something to themselves. For me and you it is „mich“ and „dich“. | Das Kind wäscht sich. | The child is washing.
+Many verbs need it although English has nothing there. | Oma freut sich über die Blumen. | Grandma is happy about the flowers.
+
+klein man
+It means people in general: what one does, what is usual or allowed. The verb has the same form as for „er“. It has nothing to do with a man, which is „der Mann“. | Hier darf man nicht rauchen. | You're not allowed to smoke here.
+
+klein wer
+It asks for the person who does something. Careful, it looks like where, but that is „wo“. | Wer kommt heute? | Who's coming today?
+
+klein wen
+It asks for the person something is done to. If the answer would be „ihn“ or „den“, ask with „wen“. | Wen rufst du an? | Who are you calling?
+
+klein wem
+It asks for the person who is given something, helped, or owns something. If the answer would be „ihm“ or „dem“, ask with „wem“. | Wem gehört die Tasche? | Whose bag is this?
+
+klein wo
+It asks for the place where something is or happens. For a movement to a place, ask with „wohin“. | Wo ist mein Handy? | Where is my phone?
+
+klein wohin
+It asks for the place somebody or something is going to. For being there, ask with „wo“. | Wohin gehst du? | Where are you going?
+
+klein woher
+It asks for the place somebody comes from. The answer mostly begins with „aus“. | Woher kommst du? Ich komme aus England. | Where are you from? I'm from England.
+
+klein wie
+It asks how. | Wie geht es dir? | How are you?
+With „so“ in front it says that two things are the same. When they differ, use „als“. | Ich bin so groß wie du. | I'm as tall as you.
+
+klein als
+After a word such as „größer“ or „besser“ it means “than”. | Mein Bruder ist größer als ich. | My brother is taller than me.
+It means “when” for something that happened once in the past, or one time in your life. The verb goes to the end of its part. | Als ich klein war, hatte ich eine Katze. | When I was little, I had a cat.
+Before a job or a role it means “as”. | Sie arbeitet als Lehrerin. | She works as a teacher.
+
+klein wenn
+It means “if”: something happens only when something else does. The verb goes to the end of its part. | Wenn es regnet, bleiben wir zu Hause. | If it rains, we're staying at home.
+It also means “when”, for things that happen again and again or are still to come. For one time in the past, use „als“. | Immer wenn ich Oma besuche, gibt es Kuchen. | Whenever I visit Grandma, there's cake.
+
+klein weil
+It gives the reason. The verb goes to the very end of that part. | Ich bleibe im Bett, weil ich krank bin. | I'm staying in bed because I'm ill.
+
+klein denn
+It gives the reason, like „weil“, but the word order stays as it was. | Ich bleibe im Bett, denn ich bin krank. | I'm staying in bed, because I'm ill.
+In a question it makes you sound interested and friendly. You could leave it out, and the meaning would be the same. | Wie heißt du denn? | So what's your name?
+
+klein dass
+It joins what you know, think, say or hope to the sentence before it. In English you can leave out “that”, in German „dass“ stays. The verb goes to the end. | Ich glaube, dass er heute kommt. | I think he's coming today.
+
+klein ob
+It puts a yes or no question into a sentence: “whether”. The verb goes to the end. | Ich weiß nicht, ob er heute kommt. | I don't know whether he's coming today.
+
+klein obwohl
+Something happens although you would expect the opposite. The verb goes to the end of its part. | Sie geht spazieren, obwohl es regnet. | She's going for a walk although it's raining.
+
+klein trotzdem
+You say what stands in the way first, then „trotzdem“ and what happens all the same. The verb comes right after it. | Es regnet. Trotzdem gehen wir spazieren. | It's raining. We're going for a walk all the same.
+
+klein deshalb
+You say the reason first, then „deshalb“ and the result. The verb comes right after it. | Ich bin krank, deshalb bleibe ich im Bett. | I'm ill, so I'm staying in bed.
+
+klein aber
+It joins two sentences that don't quite fit together. The word order stays as it was. | Ich bin müde, aber ich gehe tanzen. | I'm tired, but I'm going dancing.
+
+klein sondern
+It means “but”, only after „nicht“ or „kein“, when you put the right thing in place of the wrong one. | Das ist kein Kaffee, sondern Tee. | That's not coffee but tea.
+
+klein bevor
+It joins two things that happen one after the other: the part with „bevor“ comes later. The verb goes to the end of its part. | Ich putze mir die Zähne, bevor ich ins Bett gehe. | I brush my teeth before I go to bed.
+
+klein nachdem
+The part with „nachdem“ happened first, so it stands one step further back in the past. The verb goes to the end of its part. | Nachdem wir gegessen hatten, haben wir getanzt. | After we had eaten, we danced.
+
+klein während
+With a verb at the end it means “while”: two things at the same time. | Ich koche, während du aufräumst. | I'm cooking while you tidy up.
+Before a noun it means “during”. | Während der Fahrt schlafe ich. | I sleep during the journey.
+
+klein damit
+It means “with it”, for things you have just talked about. | Ich habe einen neuen Stift. Damit schreibe ich dir. | I have a new pen. I'm writing to you with it.
+Between two sentences it means “so that”: you do one thing to make the other possible. The verb goes to the end. | Ich spreche langsam, damit du mich verstehst. | I'm speaking slowly so that you understand me.
+
+klein sobald
+One thing happens right after the other. The verb goes to the end of its part. | Ich rufe dich an, sobald ich zu Hause bin. | I'll call you as soon as I'm at home.
+
+klein solange
+Something lasts for the same time as something else. The verb goes to the end of its part. | Du darfst nicht raus, solange du krank bist. | You can't go out as long as you're ill.
+
+klein falls
+It means “if”, for something that may not happen at all. The verb goes to the end of its part. | Nimm die Jacke mit, falls es kalt wird. | Take your jacket in case it gets cold.
+
+klein indem
+It says how you reach something: by doing what follows. The verb goes to the end of its part. | Du lernst Deutsch, indem du viel sprichst. | You learn German by speaking a lot.
+
+klein sodass
+It gives the result of what was said before. The verb goes to the end. | Es war sehr laut, sodass ich nicht schlafen konnte. | It was very loud, so I couldn't sleep.
+
+klein nämlich
+It gives the reason for what you have just said. It never comes first, it stands after the verb. | Ich gehe ins Bett. Ich bin nämlich müde. | I'm going to bed. You see, I'm tired.
+
+klein zwar
+It admits something first, and then „aber“ brings what matters more. | Die Wohnung ist zwar klein, aber schön. | The flat may be small, but it's beautiful.
+
+klein entweder
+It comes with „oder“: one of two things, not both. | Wir essen entweder Pizza oder Nudeln. | We're having either pizza or pasta.
+
+klein weder
+It comes with „noch“: not the one and not the other either. You don't need „nicht“ as well. | Ich trinke weder Kaffee noch Tee. | I drink neither coffee nor tea.
+
+klein sowohl
+It comes with „als auch“: both the one and the other. | Sie spricht sowohl Deutsch als auch Englisch. | She speaks both German and English.
+
+klein je
+With „desto“ it says that two things grow together. After „je“ the verb goes to the end, after „desto“ it comes right behind the first words. | Je mehr ich lerne, desto besser spreche ich. | The more I learn, the better I speak.
+
+klein desto
+It is the second half of „je … desto“: the more, the better. | Je älter er wird, desto ruhiger ist er. | The older he gets, the calmer he is.
+
+klein nicht
+It says no to a verb, an adjective or a whole sentence. With a simple verb it stands at the end. | Ich komme heute nicht. | I'm not coming today.
+It stands in front of an adjective or a place. | Die Suppe ist nicht heiß. | The soup isn't hot.
+Before a noun with „ein“ or no article, German uses „kein“ instead. | Das ist kein Hund, das ist ein Wolf. | That's not a dog, that's a wolf.
+
+klein doch
+Somebody says no, or asks with „nicht“ or „kein“, and you mean yes. „Ja“ would not be clear here. | Hast du keinen Hunger? Doch! | Aren't you hungry? Yes, I am!
+In a request it makes you sound warm: go on, do. | Setz dich doch! | Do sit down!
+In a statement it reminds somebody of what they know already. | Du weißt doch, dass ich keinen Fisch mag. | You know that I don't like fish.
+
+klein ja
+It means “yes”. If the question had „nicht“ or „kein“ in it and you still mean yes, say „doch“. | Magst du Eis? Ja! | Do you like ice cream? Yes!
+In the middle of a sentence it doesn't mean “yes”. It shows surprise, or that you both know something already. | Das ist ja toll! | Oh, that's great!
+
+klein mal
+It makes a request sound light and friendly, like just in English. | Komm mal her! | Come here a moment!
+After a number it means “times”. | Drei mal zwei ist sechs. | Three times two is six.
+
+klein eben
+It means “a moment ago” or “for a moment”. | Ich war eben im Garten. | I was in the garden just now.
+It also says that something is so and you can't change it. | Dann gehen wir eben zu Fuß. | Then we'll just have to walk.
+
+klein auch
+It means “also” or “too”, and stands close to the word it is about. | Ich komme auch mit. | I'm coming along too.
+With „nicht“ or „kein“ it means “not either”. | Ich habe auch keine Zeit. | I don't have time either.
+
+klein schon
+It has happened or begun, often earlier than you would think. | Bist du schon fertig? | Are you ready already?
+In a question about your life it means “ever” or “yet”. | Warst du schon mal in Berlin? | Have you ever been to Berlin?
+
+klein noch
+Something goes on: still. | Schläfst du noch? | Are you still asleep?
+With „ein“ it means “one more”. | Ich möchte noch ein Eis. | I'd like another ice cream.
+„noch nicht“ means “not yet”. The opposite, no longer, is „nicht mehr“. | Ich bin noch nicht fertig. | I'm not ready yet.
+
+klein mehr
+It means “more”. With „als“ after it you compare. | Ich trinke mehr Tee als Kaffee. | I drink more tea than coffee.
+„nicht mehr“ and „kein … mehr“ mean that something is over. | Opa arbeitet nicht mehr. | Grandpa doesn't work any more.
+
+klein nur
+It means “only”: this much and nothing else. When you mean so far, or not before a certain time, use „erst“. | Ich habe nur fünf Euro. | I only have five euros.
+
+klein erst
+It is earlier than you think, or somebody is younger, and it will go on from there. English says only here too. | Es ist erst sieben Uhr. | It's only seven o'clock.
+With a time to come it means “not before then”. | Ich komme erst morgen. | I'm not coming until tomorrow.
+It also puts something first: first this, then that. | Erst essen wir, dann spielen wir. | First we eat, then we play.
+
+klein sehr
+It makes an adjective stronger. With a verb it means “a lot”. | Ich mag dich sehr. | I like you a lot.
+
+klein zu
+It says where you are going, for people, shops and many places. After it come „dem“ and „der“, often as „zum“ and „zur“. | Ich gehe zum Arzt. | I'm going to the doctor.
+Before an adjective it means “too”, more than is good. | Die Suppe ist zu heiß. | The soup is too hot.
+Before a verb at the end it works like to in English. | Ich habe keine Lust zu kochen. | I don't feel like cooking.
+A door or a shop that is „zu“ is closed. | Die Tür ist zu. | The door is closed.
+
+klein so
+It means “like this”, or to that degree. | Das Baby ist so klein! | The baby is so small!
+With „wie“ it says that two things are the same. | Er ist so alt wie ich. | He's as old as me.
+
+klein ganz
+Before a noun it means “whole”. | Ich habe den ganzen Tag geschlafen. | I slept the whole day.
+Before an adjective it can mean “very”, or only “fairly”. With „gut“ it mostly means not bad, no more than that. | Der Film war ganz gut. | The film was quite good.
+
+klein gerade
+It is happening at this very moment. German has no form like I am eating, so „gerade“ does that job. | Ich esse gerade. | I'm eating right now.
+
+klein gern
+Put it after a verb and you say that you like doing it. | Ich koche gern. | I like cooking.
+With „hätte“ it asks for something politely. | Ich hätte gern einen Tee. | I'd like a tea.
+
+klein fast
+It means “almost”. It has nothing to do with speed: the English word “fast” is „schnell“. | Ich bin fast fertig. | I'm almost ready.
+
+klein kaum
+It means “almost not”. The sentence already says no, so there is no „nicht“ in it. | Ich kann dich kaum hören. | I can hardly hear you.
+
+klein eigentlich
+It says how things really are, often before a “but” that may stay unspoken. | Eigentlich habe ich keine Zeit. | Actually, I don't have time.
+In a question it brings up something new in a friendly way. | Wie alt bist du eigentlich? | How old are you, by the way?
+
+klein überhaupt
+With „nicht“ or „kein“ it means “at all”. | Das ist überhaupt nicht schwer. | That's not hard at all.
+
+klein sowieso
+It would be so in any case, with or without the thing you are talking about. | Ich gehe sowieso in die Stadt. | I'm going into town anyway.
+
+klein wohl
+It shows that you are guessing: probably. | Er ist wohl noch im Büro. | He's probably still at the office.
+With „sich fühlen“ it means “well” or “at home”. | Ich fühle mich hier wohl. | I feel at home here.
+
+klein sonst
+It says what will happen if you don't do something: or else. | Zieh eine Jacke an, sonst wirst du krank! | Put on a jacket or you'll get ill!
+It also asks for more: anything else. | Möchten Sie sonst noch etwas? | Would you like anything else?
+
+klein also
+It means “so”, and draws the conclusion. It never means “also”, which is „auch“. | Es ist spät, also gehe ich ins Bett. | It's late, so I'm going to bed.
+
+klein selbst
+You do it without help. It never changes. | Ich habe den Kuchen selbst gebacken. | I baked the cake myself.
+In front of a noun it means “even”. | Selbst mein Opa hat getanzt. | Even my grandpa danced.
+
+klein einander
+It means “each other”. It often grows together with a preposition: „miteinander“, with each other. | Wir helfen einander. | We help each other.
+
+klein alles
+It means “everything”, all of it. For people, say „alle“. | Ich habe alles gegessen. | I ate everything.
+
+klein alle
+It means “all” or “everybody”. The verb is in the plural. | Alle sind schon da. | Everybody is here already.
+
+klein in
+It says where: inside something. After it come „dem“ and „der“, and „in dem“ becomes „im“. | Die Milch ist im Kühlschrank. | The milk is in the fridge.
+It also says where to: into something. After it come „den“, „die“ and „das“, and „in das“ becomes „ins“. | Ich gehe in den Garten. | I'm going into the garden.
+With time it means “from now”. | In zehn Minuten kommt der Bus. | The bus is coming in ten minutes.
+
+klein im
+It is short for „in dem“ and says where something is, for „der“ and „das“ words. | Die Kinder spielen im Garten. | The children are playing in the garden.
+It also goes with months and seasons. | Im Winter ist es kalt. | It's cold in winter.
+
+klein ins
+It is short for „in das“ and says where somebody is going, for „das“ words. For being there, say „im“. | Ich gehe ins Bett. | I'm going to bed.
+
+klein an
+Something touches the side of a thing or is right beside it, such as a wall, a window or the sea. On top of something is „auf“. | Das Bild hängt an der Wand. | The picture is hanging on the wall.
+
+klein am
+It is short for „an dem“: beside or on the edge of something. | Wir sitzen am Fenster. | We're sitting by the window.
+It goes with days and parts of the day. | Am Montag habe ich frei. | I have Monday off.
+It also makes the strongest form of an adjective. | Lena läuft am schnellsten. | Lena runs the fastest.
+
+klein auf
+Something is on top and touches it. Being there takes „dem“ and „der“, putting it there takes „den“, „die“ and „das“. | Das Buch liegt auf dem Tisch. | The book is lying on the table.
+With verbs that come apart it means “open”. | Mach bitte die Tür auf! | Please open the door!
+
+klein über
+Something is higher up and does not touch, or goes across. | Die Lampe hängt über dem Tisch. | The lamp is hanging above the table.
+With „sprechen“ or „lachen“ it means “about”. | Wir sprechen über den Film. | We're talking about the film.
+
+klein aus
+It says where somebody or something comes from: a town, a country, a room. After it come „dem“ and „der“. | Emre kommt aus Köln. | Emre is from Cologne.
+It says what something is made of. | Der Tisch ist aus Holz. | The table is made of wood.
+A lamp or a phone that is „aus“ is off. | Das Licht ist aus. | The light is off.
+
+klein bei
+You are with a person, at their home, or work for a company. To go there, use „zu“. After it come „dem“ and „der“. | Ich bin heute bei meiner Oma. | I'm at my grandma's today.
+
+klein beim
+It is short for „bei dem“. | Ich bin beim Arzt. | I'm at the doctor's.
+With a verb written as a noun it means “while doing it”. | Beim Essen spricht man nicht. | You don't talk while eating.
+
+klein mit
+It means “together with” or “by means of”. After it always come „dem“, „der“ and in the plural „den“. | Ich fahre mit dem Zug. | I'm going by train.
+As part of a verb it means “along”. | Kommst du mit? | Are you coming along?
+
+klein nach
+It says where to, for towns and most countries, and in „nach Hause“. | Wir fahren nach Berlin. | We're going to Berlin.
+With time it means “after”. | Nach dem Essen gehen wir spazieren. | After the meal we go for a walk.
+
+klein von
+It says whose something is, in everyday German. | Das ist das Fahrrad von Lena. | That's Lena's bike.
+It says where something starts or who it is from. After it come „dem“ and „der“. | Der Brief ist von meiner Tante. | The letter is from my aunt.
+
+klein bis
+It gives the end of a time or a way. | Ich arbeite bis fünf Uhr. | I work until five o'clock.
+With a deadline it means “by”. | Ich brauche das bis Freitag. | I need it by Friday.
+
+klein für
+It says who gets something or whom it helps. After it always come „den“, „die“ and „das“. | Der Kuchen ist für den Opa. | The cake is for Grandpa.
+For a time that has gone on until now, use „seit“, not „für“. | Ich fahre für eine Woche nach Wien. | I'm going to Vienna for a week.
+
+klein seit
+It began in the past and still goes on. English says I have lived, German says „ich wohne“, as it is still true today. | Ich wohne seit einem Jahr hier. | I've lived here for a year.
+
+klein vor
+It says where: in front of. | Das Auto steht vor dem Haus. | The car is in front of the house.
+With a time it means “ago”, and it stands before the time, not after it. | Ich war vor einem Jahr in Berlin. | I was in Berlin a year ago.
+
+klein durch
+You go in on one side and out on the other. After it come „den“, „die“ and „das“. | Wir gehen durch den Wald. | We're walking through the forest.
+
+klein gegen
+It means “against”, or into something with a bump. After it come „den“, „die“ and „das“. | Der Ball fliegt gegen das Fenster. | The ball flies against the window.
+With the clock it means around that time. | Ich komme gegen acht. | I'm coming at around eight.
+
+klein ohne
+It means “without”. After it come „den“, „die“ and „das“. | Ich trinke Kaffee ohne Zucker. | I drink coffee without sugar.
+
+klein um
+It gives the exact time on the clock. | Der Film beginnt um acht Uhr. | The film starts at eight o'clock.
+It means around something, often with „herum“ at the end. After it come „den“, „die“ and „das“. | Wir laufen um den See. | We're running around the lake.
+With „zu“ and a verb it says what you do something for. | Ich lerne Deutsch, um in Wien zu arbeiten. | I'm learning German to work in Vienna.
+
+klein ab
+It gives the beginning: from then on. | Ab Montag habe ich Ferien. | From Monday I'm on holiday.
+
+klein wegen
+It gives the reason with a noun, where „weil“ needs a whole sentence. In writing „des“ and „der“ follow it, in speech often „dem“. | Wegen des Regens bleiben wir zu Hause. | Because of the rain we're staying at home.
+
+klein trotz
+Something happens although a thing stands in the way. It is used with a noun, „obwohl“ with a whole sentence. | Trotz des Regens gehen wir spazieren. | In spite of the rain we're going for a walk.
+
+klein statt
+You take one thing and leave the other. | Ich nehme Tee statt Kaffee. | I'll have tea instead of coffee.
+
+klein außer
+It means “except”: everybody or everything, but not this one. After it come „dem“ and „der“. | Alle sind da außer meinem Bruder. | Everybody is here except my brother.
+
+klein gegenüber
+It is on the other side of the street or the table, face to face. „dem“ or „der“ goes with it. | Die Bank ist gegenüber dem Bahnhof. | The bank is opposite the station.
+
+klein hin
+Away from me, to a place. You often hear it in „wohin“. The opposite is „her“. | Das Konzert ist heute. Gehst du hin? | The concert is today. Are you going?
+
+klein her
+Towards me. You often hear it in „woher“. The opposite is „hin“. | Komm bitte her! | Come here, please!
+
+klein los
+As part of a verb it means to start or to set off. | Wir müssen jetzt los. | We have to go now.
+„Was ist los?“ asks what is wrong or what is happening. | Du weinst ja! Was ist los? | You're crying! What's wrong?
+
+klein da
+It points at something, near or far, or says that somebody is present. | Da ist der Bus! Ist Lena auch da? | There's the bus! Is Lena here too?
+
+klein darauf
+It stands for „auf“ and a thing you have just named, or something about to be explained. For a person, say „auf ihn“ or „auf sie“. | Morgen ist das Fest. Ich freue mich darauf. | The party is tomorrow. I'm looking forward to it.
+
+klein davon
+It stands for „von“ and a thing you have just named. | Der Kuchen ist lecker. Möchtest du etwas davon? | The cake is delicious. Would you like some of it?
+
+klein dafür
+It stands for „für“ and a thing you have just named. | Das Fahrrad ist alt. Ich gebe dir zehn Euro dafür. | The bike is old. I'll give you ten euros for it.
+
+klein darüber
+It stands for „über“ and a thing: about it, or above it. | Das ist lustig. Wir lachen oft darüber. | That's funny. We often laugh about it.
+
+klein worauf
+It is „auf“ in a question about a thing. For a person, say „auf wen“. | Worauf wartest du? | What are you waiting for?
+
+klein womit
+It is „mit“ in a question about a thing. For a person, say „mit wem“. | Womit fährst du zur Schule? | How do you get to school?
+
+klein wofür
+It is „für“ in a question about a thing. For a person, say „für wen“. | Wofür brauchst du das Geld? | What do you need the money for?
+
+klein werden
+On its own it means “to become” or “to get”. | Es wird kalt. | It's getting cold.
+With another verb at the end it speaks about the future. | Ich werde dir helfen. | I will help you.
+With a form such as „gebaut“ at the end it says what is done to something, without saying who does it. | Hier wird ein Haus gebaut. | A house is being built here.
+
+klein würde
+It means “would”. The other verb goes to the end. | Ich würde gern nach Wien fahren. | I'd like to go to Vienna.
+
+klein wäre
+It means “would be”, for something that is not so, or a polite suggestion. | Ein Kaffee wäre jetzt schön. | A coffee would be nice now.
+
+klein hätte
+It means “would have”, for something you don't have or would like. The dots matter: „ich hatte“ means “I had”. | Ich hätte gern mehr Zeit. | I'd like to have more time.
+
+klein könnte
+It means “could”. It makes a request polite, or says that something is possible. | Könnten Sie mir bitte helfen? | Could you help me, please?
+
+klein lassen
+Somebody else does it for you. | Ich lasse mir die Haare schneiden. | I'm having my hair cut.
+You allow it, or leave something as it is. | Lass mich bitte schlafen! | Please let me sleep!

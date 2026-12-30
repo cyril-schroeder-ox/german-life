@@ -19,7 +19,7 @@ const turm=()=>play1('turm',async()=>{art('room','papa',{e:['🧱','🧸']});awa
    if(a==ANS){S.up.push(a);await sway(S,.25);if(!bad){used(s);credit(b.k)}showHeard();continue}
    bad++;miss(b.k);S.up.push(a);await sway(S,1);S.up.pop();paint(S);if(bad%3==0){fell=true;await drop(S);await tell((told||talk('papa',W('Oh nein! Noch einmal von vorn.'),'Oh no! Once more from the start.')),t('Next'));continue}
    if(!told)await tell(EX(s,en))}
-  save();if(!fell)need('mood',3);ANS=null;await tell(talk('papa',W('So ein hoher Turm! Wirf ihn um!'),'What a tall tower! Knock it over!'),'💥');await drop(S)}
+  save();if(!fell)need('mood',3);ANS=null;await tellEnd(talk('papa',W('So ein hoher Turm! Wirf ihn um!'),'What a tall tower! Knock it over!'),'💥');await drop(S)}
  need('mood',6);spend(8)});
 const turmSays=()=>Object.keys(KLOTZ9).flatMap(k=>['','groß','klein'].flatMap(z=>[0,1,2].map(i=>towerSay([0,0,0].map(()=>({k,z})),i)[0])));
 /* The blocks are for building; showing what was learned has its own place now. */

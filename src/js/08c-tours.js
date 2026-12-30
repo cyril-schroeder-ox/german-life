@@ -13,7 +13,7 @@ Object.assign(PLAY,{
    a+=await series(shuffle(L),([w,d,en,pic])=>{const back=Math.random()<.5,no=x=>three(null,T.w.filter(y=>y[0]!=w&&y[1]!=d).map(y=>y[x]),y=>y,2);return pick(`<p class="mid mute de" lang="de">${back?de(`${W('Wie sagt man hier?')}`):de(W('Wie heißt das in Deutschland?'))}</p>`+line(back?de(d):plain(w))+`<div class="mid">${enBtn(en)}</div>`,back?w:d,no(back?0:1),{html:plain,cls:'opts mid',why:`<div class="reveal"><span class="pic">${pic}</span><b>${plain(w)}</b><p>${de(d)}</p></div>`})});m++}
   const b=await series(shuffle(T.L).slice(0,4),manner);show();
   const c=await series(shuffle(T.q).slice(0,3),([q,en,...A])=>pick(EN(q,en),A[0],A.slice(1),{html:plain,text:q,why:EX(q,en)+line(de(A[0]),'sm')}));
-  await tell(stampOf(T));return (a/m+b+c)/3}
+  await tellEnd(stampOf(T));return (a/m+b+c)/3}
 });
 /* The stamp in the passport: the country and the day of this life. */
 const stampOf=T=>`<div class="stamp"><i>${T.pic}</i><b class="de" lang="de">${esc(T.de)}</b><small>${t('Day %1',G.d)}</small></div>`;
