@@ -57,14 +57,19 @@ function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').
 function closeAll(){closeWord();closeSheet()}
 
 /* A place: a picture, someone speaking and answers to choose from. Words can be looked up everywhere. */
-const LEFT=Symbol('left');let askRes=null,curArt=null;
+const LEFT=Symbol('left');let askRes=null,curArt=null,goOut=false,closed=false;
 /* true when the scene ran to its end, false when the player left early */
 /* One scene at a time: a second one, from a double tap or a timer, does not start. After an error the street goes on. */
 let inScene=false;
-async function scene(fn){if(inScene)return false;inScene=true;closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist();$('body').innerHTML='';let whole=true,wrong;try{await fn()}catch(e){whole=false;if(e!==LEFT)wrong=e}inScene=false;
+async function scene(fn){if(inScene)return false;inScene=true;goOut=closed=false;closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist();$('body').innerHTML='';setJob();let whole=true,wrong;try{await fn()}catch(e){whole=false;if(e!==LEFT)wrong=e}inScene=false;
  $('scene').className='';hush();askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud();if(wrong)throw wrong;return whole}
 function art(...a){curArt=a;paintArt()}
 function talk(who,s,en){const n=WHO[who];return `<div class="say">${n?`<small>${esc(n)}</small>`:''}<p>${de(s)}</p>${en?enBtn(en,s):''}</div>`}
+/* Left while nothing was asked: out at the next step. */
+const quit=()=>{if(goOut){goOut=false;throw LEFT}};
+/* What to do in a game, <h3 class="job"> at the start of what is asked, stands large inside the picture, where there is room: low over a person,
+   at the top over things. Without a picture it stays above the answers. */
+function setJob(top=''){const j=$('job'),m=!$('scene').classList.contains('noart')&&/^<h3 class="job">(.*?)<\/h3>/.exec(top);j.hidden=!m;j.innerHTML=m?`<p>${m[1]}</p>`:'';j.className=/^(pet|domino|heim|phone)$/.test(curArt?.[0])?'high':'';return m?top.slice(m[0].length):top}
 /* rows: [html, value, 'tile' or nothing]. Resolves with the value. */
 let lastRows=[],testing=false;   // the level check asks for words on purpose that may be new
 /* Answers hold only words that were seen before: new ones are shown first, with what they mean. */
@@ -75,12 +80,16 @@ const zeigText=s=>zeig(...parseDe(s).map(x=>x.w).filter(Boolean));
 /* Not known: said instead of guessed. It counts like a wrong answer, and the right one is shown. ask() resolves with undefined, or write() with ''. */
 let nixed=false;const nixBtn=()=>`<button class="btn nix" data-nix>${t("I don't know")}</button>`;
 function ask(top,rows,o={}){const {bar='',cls='',tail='',leave=true}=o,fresh=testing||o.met?[]:unseenIn(rows);if(fresh.length){const en=enOpen;return meet(fresh).then(()=>{enOpen=en;return ask(top,rows,{...o,met:1})})}
- nixed=false;lastRows=rows;VOICE.after=0;VOICE.asked=performance.now();if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar+(o.nix?nixBtn():'');$('body').scrollTop=o.end?1e5:0;hud();
- return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
-const tell=(top,label=t('OK'))=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave:false});
+ if(leave=='end')goOut=false;else quit();nixed=false;lastRows=rows;VOICE.after=0;VOICE.asked=performance.now();if(!$('type').hidden){$('type').hidden=true;roomForKeys()}$('leave').hidden=!leave;$('body').innerHTML=setJob(top)+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`${r[3]||''}<button class="tile" data-i="${i}">${r[0]}</button>`:`<div class="row"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="${t('Choose')}">${I.go}</button></div>`).join('')+`${tail}</div>`+bar+(o.nix?nixBtn():'');$('body').scrollTop=o.end?1e5:0;hud();
+ return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>{if(leave!='end')return rej(LEFT);closed=true;res('x')},next:()=>res()}})}
+const tell=(top,label=t('OK'),leave=true)=>ask(top,[],{bar:`<button class="btn main wide" data-next>${label}</button>`,leave});
+/* A page at the end of something: what was reached counts already, so the cross only closes it ('x').
+   closed: the stars for the game need not follow then. */
+const tellEnd=(top,label)=>tell(top,label,'end');
 function answer(k,v){const a=askRes;if(!a?.[k])return;askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(askRes?.tap)return;if(b){b.classList.add('hit');answer('pick',+b.dataset.i)}else if(e.target.closest('[data-nix]')){nixed=true;answer('next')}else if(e.target.closest('[data-next]'))answer('next')});
-$('leave').addEventListener('click',()=>answer('leave'));
+/* The cross is there all the time. While something moves or is said and nothing is asked, it is kept until the next step. */
+$('leave').addEventListener('click',()=>{if(askRes)answer('leave');else if(inScene){goOut=true;hush()}});
 /* After a right answer its line is heard, and the scene goes on when it has been said. G.stay: '' a moment more, 'kurz' none, 'tap' until a tap. With the sound off it stays for a moment if something new
    can be read, otherwise it goes on at once. A tap anywhere but on a word, EN or a speaker goes on, as do space, enter and the right arrow. */
 /* The right answer after a question (G.sa): said if it was not heard since the question came or in the last half minute, always, or never. After a wrong answer it is said in any case (wrongSay). */
@@ -88,7 +97,7 @@ const plainSaid=s=>' '+s.replace(/^[♀♂]/,'').toLowerCase().replace(/[^\p{L}\
 const heardIt=s=>{const k=plainSaid(s),from=Math.min(VOICE.asked||0,performance.now()-3e4);for(const [h,at] of VOICE.log)if(at>=from&&h.includes(k))return true;return false};
 const after=(s,force)=>{VOICE.after=1;VOICE.held=null;if(!s)return;if(!force&&(G.sa=='nie'||!G.sa&&heardIt(s))){VOICE.held=s;return}window.HEARD?.(s);if(!PACE||G.mute)return;VOICE.soon=1;setTimeout(()=>{if(!VOICE.soon)return;VOICE.soon=0;speak(s)},150)};
 const wrongSay=()=>{if(VOICE.held)after(VOICE.held,true)};
-const stay=(least=0)=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{const tap=G.stay=='tap';let left=Math.max(least,G.stay=='kurz'?350:800)*PACE,more=0;if(tap)$('body').insertAdjacentHTML('beforeend',`<button class="btn main wide stay" data-next>${t('Next')}</button>`);const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),
+const stay=(least=0)=>PACE<.1?Promise.resolve():new Promise((res,rej)=>{quit();const tap=G.stay=='tap';let left=Math.max(least,G.stay=='kurz'?350:800)*PACE,more=0;if(tap)$('body').insertAdjacentHTML('beforeend',`<button class="btn main wide stay" data-next>${t('Next')}</button>`);const end=f=>v=>{clearInterval(id);askRes=null;f(v)},go=end(res),
  id=setInterval(()=>{if(tap||$('pop').classList.contains('on'))return;if((VOICE.soon||VOICE.on)&&VOICE.after&&more++<300){left=Math.max(left,250*PACE);return}if((left-=50)<=0)go()},50);
  askRes={rows:[],pick:go,next:go,write:go,hold:()=>{VOICE.after=1;more=0;left=Math.max(left,1500*PACE)},tap:performance.now()+250,leave:()=>end(rej)(LEFT)}});
 $('scene').addEventListener('click',e=>{if(askRes?.tap<performance.now()&&!e.target.closest('.en,.ic,.z,.ohr,#leave')){hush();answer('next')}});
@@ -118,7 +127,7 @@ function hist(){try{if(!going&&entries()<depth()+isOn('scene'))history.pushState
 function tidyHist(){if(!going&&!depth()&&entries()){going=1;setTimeout(()=>going=0,800);history.go(-entries())}}
 {let id=0;const later=()=>{clearTimeout(id);id=setTimeout(tidyHist,300)};for(const k of ['pop','sheet','scene'])new MutationObserver(later).observe($(k),{attributes:true,attributeFilter:['class']});later();
  addEventListener('click',()=>setTimeout(()=>depth()&&hist()),true)}
-addEventListener('popstate',()=>{if(going){going=0;hist();return}if(isOn('pop'))cardUp();else if(isOn('sheet')){if(sheetUp)sheetUp();else closeAll()}else if(isOn('scene')&&!$('leave').hidden&&askRes)$('leave').click();setTimeout(()=>entries()<depth()&&hist(),100)});
+addEventListener('popstate',()=>{if(going){going=0;hist();return}if(isOn('pop'))cardUp();else if(isOn('sheet')){if(sheetUp)sheetUp();else closeAll()}else if(isOn('scene')&&!$('leave').hidden)$('leave').click();setTimeout(()=>entries()<depth()&&hist(),100)});
 
 /* Escape closes the word, then the panel. A game is only left with its button. */
 addEventListener('keydown',e=>{if(e.key!='Escape'||e.isComposing)return;if($('pop').classList.contains('on'))closeWord();else if($('sheet').querySelector('.close')?.offsetWidth){if(sheetUp)sheetUp();else closeAll()}else return;e.preventDefault()});

@@ -26,12 +26,12 @@ Object.assign(PLAY,{
    const top=()=>`<div class="say"><p>${q.P.map((p,i)=>q.I.includes(i)?got.has(i)?`<mark>${esc(p.t)}</mark>`:'<span class="blank sm"></span>':esc(p.t)).join('')}</p>${got.size<2?enBtn(q.en):`<span class="ens">${esc(t(q.en))}</span>`}</div>`;
    while(got.size<2&&S.hearts){const c=await catchOne(S,top());if(S.good(c))got.add(q.I.find(i=>!got.has(i)&&(q.P[i].t==c||i==q.I[0]&&low==c)));else{clean=false;S.hearts--;S.fx={s:c,bad:1,t:.9}}}
    if(got.size<2){seen.push(q);break}S.n++;S.v+=4;seen.push(q);if(clean){good++;used(q.s)}$('body').innerHTML=top();if(PACE)speak(q.s);await fallOn(S,1.5)}
-  $('scene').classList.remove('close-up','arcade');art('fall',null,S);await tell(`<h2 class="mid">${good} / ${L.length}</h2>`+seen.map(q=>EX(q.s,q.en)).join(''));return setTempo('fall',good/L.length)},
+  $('scene').classList.remove('close-up','arcade');art('fall',null,S);await tellEnd(`<h2 class="mid">${good} / ${L.length}</h2>`+seen.map(q=>EX(q.s,q.en)).join(''));return setTempo('fall',good/L.length)},
  /* Carnival: sweets fly from the float, but only the nouns of one gender count. */
  async kamelle(){const pool=shuffle(metUpTo(k=>DICT[k].g&&DICT[k].pic&&!DICT[k].only&&k.length<13)),S={x:null,P:[],hearts:3,n:0,N:12,v:62*tempo('fall')};let bad=0;$('scene').classList.add('close-up','arcade');
   for(const g of shuffle(['der','die','das'])){const own=pool.filter(k=>DICT[k].g==g),no=pool.filter(k=>DICT[k].g!=g);S.P=[];S.good=x=>DICT[x].g==g;S.next=need=>{const k=any(need?own:no);return {s:k,e:DICT[k].pic}};
    for(let n=0;n<4&&S.hearts;){const c=await catchOne(S,`<div class="line"><span class="g-${g}">${g}</span></div><p class="mid mute">${n} / 4</p>`);if(S.good(c)){n++;S.n++;credit(c);S.fx={s:`${g} ${c}`,t:.8}}else{bad++;S.hearts--;miss(c);S.fx={s:`${DICT[c].g} ${c}`,bad:1,t:1.4}}}S.v+=6}
-  $('scene').classList.remove('close-up','arcade');art('fall',null,S);await tell(`<div class="reveal"><b>${S.n} / 12</b></div>`);return setTempo('fall',clamp((S.n-bad)/12,0,1))},
+  $('scene').classList.remove('close-up','arcade');art('fall',null,S);await tellEnd(`<div class="reveal"><b>${S.n} / 12</b></div>`);return setTempo('fall',clamp((S.n-bad)/12,0,1))},
  /* An egg hunt: the preposition says which one is meant. */
  async eggs(){$('scene').classList.add('close-up');const left=Object.keys(EGGS),n=await series(shuffle(left).slice(0,6),async k=>{const s=W('Ein Ei liegt ')+EGGS[k][2]+'.',en=`There is an egg ${EGGS[k][3]}.`;ANS=k;art('eggs',null,{left});const a=await askArt(EN(s,en),(x,y,W1,H)=>nearest(left.map(q=>[q,...eggAt(q,W1,H)]),x,y,110*Math.min(1,W1/400)));if(a==k)used(s);else await tell(EX(s,en));left.splice(left.indexOf(k),1);art('eggs',null,{left});if(a==k){after(s);await stay()}return a==k});return n},
  /* Hear a sentence and put it down. */
@@ -48,7 +48,7 @@ Object.assign(PLAY,{
   await tell(head+EN(...F.crime),t('Next'));
   for(;;){const all=seen.size==items.length;ANS=items.find(x=>!seen.has(x));const a=await ask(head,items.map(x=>[`<span class="pt mid">${x.pic}</span><small class="de">${esc(x.n)}</small>${seen.has(x)?'<em>✓</em>':''}`,x,'tile']),{cls:'by3 stock',bar:all?`<button class="btn main wide" data-next>${esc(W('Wer war es?'))}</button>`:''});if(!a)break;seen.add(a);await tell(`<div class="reveal"><span class="pic sm">${a.pic}</span><p class="de">${esc(a.n)}</p></div>`+EN(a.s,a.en))}
   const notes=`<div class="slip">${items.map(x=>`<p>${x.pic} ${de(x.s)}</p>`).join('')}</div>`,by=n=>F.who.find(w=>w[0]==n),ok=await pick(`<div class="ask1">${de(W('Wer war es?'))}</div>`,F.end[0],F.who.map(w=>w[0]).filter(n=>n!=F.end[0]),{html:n=>`${by(n)[1]} ${plain(n)}`,cls:'pics words',bar:notes,why:EX(F.end[1],F.end[2])});
-  if(ok){for(const x of items)used(x.s);await tell(`<div class="reveal"><span class="pic">${by(F.end[0])[1]}</span></div>`+EX(F.end[1],F.end[2]))}return ok?1:.5},
+  if(ok){for(const x of items)used(x.s);await tellEnd(`<div class="reveal"><span class="pic">${by(F.end[0])[1]}</span></div>`+EX(F.end[1],F.end[2]))}return ok?1:.5},
  /* The cleaning rota: a new one every time. */
  async rota(){const N=shuffle(['Emre','Lena','Jonas','Mia']),C=shuffle(CHORES).slice(0,4),Q=[[W('diese Woche'),'this week'],[W('nächste Woche'),'next week'],[W('in zwei Wochen'),'in two weeks']],who=(w,c)=>N[(w+c)%4],table=`<table class="rota"><tr><td></td>${C.map(c=>`<th>${c[0]}</th>`).join('')}</tr>${Q.map((q,w)=>`<tr><th class="de">${esc(q[0])}</th>${C.map((c,i)=>`<td>${who(w,i)}</td>`).join('')}</tr>`).join('')}</table>`;
   return series([0,1,2,0,1],async(m,i)=>{const w=rnd(3),c=rnd(4),[pic,ask1,does,doing]=C[c],n=who(w,c);
@@ -58,7 +58,7 @@ Object.assign(PLAY,{
  polite:()=>PLAY.cases('polite'),
  /* Every line of a CV under its heading. */
  async cv(){const H=[...new Set(DATA.cv.map(c=>c[2]))],L=frisch(DATA.cv).slice(0,7),done=[],sheet1=()=>`<div class="slip cv"><h3 class="mid">${de(W('Lebenslauf'))}</h3>${H.map(h=>{const R=done.filter(c=>c[2]==h);return R.length?`<b class="de">${esc(h)}</b>${R.map(c=>`<p>${de(c[0])}</p>`).join('')}`:''}).join('')}</div>`;
-  const n=await series(L,async c=>{const ok=await pick(EN(c[0],c[1]),c[2],three(c[2],H),{html:plain,cls:'pics words',text:c[0],why:EX(c[0],c[1])+line(plain(c[2]),'sm')});done.push(c);return ok});await tell(sheet1());return n},
+  const n=await series(L,async c=>{const ok=await pick(EN(c[0],c[1]),c[2],three(c[2],H),{html:plain,cls:'pics words',text:c[0],why:EX(c[0],c[1])+line(plain(c[2]),'sm')});done.push(c);return ok});await tellEnd(sheet1());return n},
  async fest(k){const f=DATA.fest.find(f=>f.k==k),m=/^(\d+)\. (\S+)$/.exec(f.date),show=()=>art('fest',null,f);show();
   await tell(`<div class="fest"><div class="leaf"><i class="de">${esc(m?m[2]:f.date)}</i><b>${m?m[1]:f.pic}</b></div><h2>${de(f.de)}</h2><p class="mute">${esc(t(f.en))}</p></div>`+talk(...f.say),t('Start'));
   for(const w of f.words)if(!G.sk[w]?.in){const s=skill(w);s.n++;s.in=1;await tell(card(w),t('Next'))}
@@ -67,9 +67,9 @@ Object.assign(PLAY,{
   const N='fest'+k;if(!G.notes[N])await noteScene(N);return (a+b*(f.game?1:0)+c)/(f.game?3:2)},
  /* New Year's Eve: from ten to one, then the sky lights up. */
  async countdown(){const L=[10,9,8,7,6,5,4,3,2,1],mix=shuffle(L),off=new Set;let bad=0;for(const n of L){ANS=n;for(;;){const a=await ask(line(off.size?plain(numDe(n+1)+' …'):'🕛'),mix.filter(x=>!off.has(x)).map(x=>[plain(numDe(x)),x,'tile']),{cls:'by3 words'});if(a==n)break;bad++;await mark(false)}off.add(n)}
-  const p=tell(line(qde(W('Frohes neues Jahr!'))));await flames(2.6);await p;return bad<3?1:.6},
+  const p=tellEnd(line(qde(W('Frohes neues Jahr!'))));await flames(2.6);await p;return bad<3?1:.6},
  /* The Advent calendar: find the door from its number in words. */
- async doors(){const D=shuffle(Array.from({length:24},(_,i)=>i+1)),open=new Map,gifts=shuffle(['🍫','🧸','⭐','🥨','🎁','🍪','🛷','🧣','🔔']);return series(shuffle([rnd(12)+1,13+rnd(7),20,21,22,23]).slice(0,4).concat(24),async n=>{const s=`${W('Öffne die Nummer')} ${numDe(n)}!`,row=()=>D.map(d=>[open.has(d)?open.get(d):`<b>${d}</b>`,d,'tile']);ANS=n;const a=await ask(EN(s,`Open number ${n}!`),row(),{cls:'doors',nix:1});if(a!=n)return mark(false,EX(s,`Open number ${n}!`)+line(n));open.set(n,n==24?'🎄':gifts.pop());used(s);ask(EN(s,`Open number ${n}!`),row(),{cls:'doors',leave:false});after(s);await stay();return true})}
+ async doors(){const D=shuffle(Array.from({length:24},(_,i)=>i+1)),open=new Map,gifts=shuffle(['🍫','🧸','⭐','🥨','🎁','🍪','🛷','🧣','🔔']);return series(shuffle([rnd(12)+1,13+rnd(7),20,21,22,23]).slice(0,4).concat(24),async n=>{const s=`${W('Öffne die Nummer')} ${numDe(n)}!`,row=()=>D.map(d=>[open.has(d)?open.get(d):`<b>${d}</b>`,d,'tile']);ANS=n;const a=await ask(EN(s,`Open number ${n}!`),row(),{cls:'doors',nix:1});if(a!=n)return mark(false,EX(s,`Open number ${n}!`)+line(n));open.set(n,n==24?'🎄':gifts.pop());used(s);ask(EN(s,`Open number ${n}!`),row(),{cls:'doors'});after(s);await stay();return true})}
 });
 const CHORES=[['🛁',W('putzt @ das Bad'),W('putzt das Bad'),'cleaning the bathroom'],['🍳',W('putzt @ die Küche'),W('putzt die Küche'),'cleaning the kitchen'],['🗑️',W('bringt @ den Müll raus'),W('bringt den Müll raus'),'taking out the rubbish'],['🧹',W('kehrt @ die Treppe'),W('kehrt die Treppe'),'sweeping the stairs'],['🛒',W('kauft @ das Klopapier'),W('kauft das Klopapier'),'buying the toilet paper']];
 

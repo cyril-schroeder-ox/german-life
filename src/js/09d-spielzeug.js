@@ -47,11 +47,11 @@ ARTS.betten=(c,W,H,S={L:[],done:[],now:-1})=>{c.fillStyle='#26304f';c.fillRect(0
  const n=S.L.length,w=Math.min(96,(W-16)/Math.max(n,1)),x0=(W-w*n)/2,y=H-12,e=Math.min(w*.7,H*.34);for(let i=0;i<n;i++){const x=x0+i*w+4,k=S.done[i]||(S.now==i&&S.L[i]);rr(c,x,y-34,w-8,34,7,'#8a5d31');rr(c,x+3,y-42,w-14,16,6,'#fff');if(k)big(c,DICT[k].pic,x+(w-8)/2,y-30,e);rr(c,x+2,y-26,w-12,24,6,['#5f97b6','#c9704a','#6fa25a','#b8478a'][i%4]);if(S.done[i])txt(c,'z',x+w*.78,y-32-e*.8,15,'#fff')}};
 const betten=()=>play1('betten',async()=>{const A9=some9(BABY.animals,5);art('betten');await ready9(A9);$('scene').classList.add('half');const says=k=>[`${cap1(nomOf(k))} ${W('geht ins Bett.')}`,`The ${mean1(k).split(', ')[0]} goes to bed.`];
  for(let v=2;v<=4;v++){const S={L:A9.slice(0,v),done:[],now:-1};let bad=0,heard=false;
-  const tell9=async()=>{S.done=[];$('leave').hidden=true;for(const [i,k] of S.L.entries()){S.now=i;art('betten',null,S);const s=says(k)[0];$('body').innerHTML=line(de(s),'sm');window.HEARD?.(s);if(PACE>.2&&!G.mute){await speak(s);await wait(250)}else await wait(1500)}S.now=-1;art('betten',null,S)};
+  const tell9=async()=>{S.done=[];for(const [i,k] of S.L.entries()){quit();S.now=i;art('betten',null,S);const s=says(k)[0];$('body').innerHTML=line(de(s),'sm');window.HEARD?.(s);if(PACE>.2&&!G.mute){await speak(s);await wait(250)}else await wait(1500)}S.now=-1;art('betten',null,S)};
   while(S.done.length<v){enOpen='';if(!heard){heard=true;await tell9()}const k=S.L[S.done.length];ANS=k;const a=await ask(line(de(W('Wer geht jetzt ins Bett?')),'sm')+enBtn('Who goes to bed now?'),[...A9.map(x=>[picture(x,'pt'),x,'tile']),[I.spk,'again','tile']],{cls:'pics by3'});
    if(a=='again'){await tell9();continue}if(a==k){S.done.push(k);art('betten',null,S);credit(k)}else{bad++;miss(k);await tell(picture(k)+EX(...says(k)))}save()}
   if(!bad)need('mood',4);ANS=null;await wait(500)}
- await tell(talk('mama',W('Alle Tiere schlafen. Gute Nacht!'),'All the animals are asleep. Good night!'));need('mood',4);spend(8)});
+ await tellEnd(talk('mama',W('Alle Tiere schlafen. Gute Nacht!'),'All the animals are asleep. Good night!'));need('mood',4);spend(8)});
 
 /* Feeding the toy animals: who wants what is said first, then the food is shared out. */
 const HUNGRY=['Hund','Katze','Kuh','Pferd','Hase','Schwein'],wants=(z,k)=>[`${cap1(nomOf(z))} ${W('möchte')} ${accOf(k)}.`,`The ${mean1(z).split(', ')[0]} would like the ${mean1(k)}.`];
@@ -71,7 +71,7 @@ const reim=()=>play1('reim',async()=>{const D=G.reim??={},R=shuffle(REIME).sort(
  art('room','oma',{e:[R[1],'🪴']});sayNow(whole);await tell(head+all(9)+enBtn(en,whole)+'</div>',t('Next'));const T9=shuffle(L);let bad=0;
  for(let i=0;i<L.length;i++){enOpen='';for(;;){ANS=L[i];const a=await ask(head+(i?all(i)+'</div>':line(de(W('Wie fängt es an?')),'sm')),T9.map(l=>[`<span class="pt"${L.indexOf(l)<i?' style="opacity:.25"':''}>${l[2]}</span>`,l,'tile']),{cls:'pics reim'});if(a==L[i])break;bad++;await tell(line(L[i][2])+EX(L[i][0],L[i][1]))}
   $('body').innerHTML=head+all(i+1)+'</div>';after(L[i][0]);await stay(400)}
- if(!D[R[0]])await tell(head+`<div class="line">${R[1]}</div><p class="hint mid">${t(R[2])}</p>`);D[R[0]]=(D[R[0]]||0)+1;need('mood',bad?5:9);spend(8)});
+ if(!D[R[0]])await tellEnd(head+`<div class="line">${R[1]}</div><p class="hint mid">${t(R[2])}</p>`);D[R[0]]=(D[R[0]]||0)+1;need('mood',bad?5:9);spend(8)});
 /* What these games can say, for the recordings. */
 const toySays=()=>[...BUBBLE.flatMap(k=>[each9(k),each9(k,'groß'),each9(k,'klein')]),...SHADOW.map(k=>`Wo ist der Schatten ${('von '+datOf(k)).replace(/^von dem/,'vom')}?`),...BABY.animals.map(k=>`${cap1(nomOf(k))} geht ins Bett.`),...HUNGRY.flatMap(z=>BABY.food.map(k=>wants(z,k)[0])),...REIME.flatMap(R=>{const L=R.slice(3).map(l=>l[0]);return [R[0],...L,...pieces(L.join(' '))]})];
 

@@ -6,7 +6,7 @@ const add=L=>{for(const s of L)all.add(s)};
 await Promise.all([...Array(PAGES).keys()].map(async w=>{const c=await browser.newContext({viewport:{width:400,height:800},serviceWorkers:'block'});
  await c.addInitScript(n=>{let s=n*7919+13;Math.random=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}},w);
  const p=await c.newPage();await p.goto(S.url);await p.waitForFunction(()=>window.T&&!document.querySelector('#load'));await p.evaluate(bot);
- if(!w)add(await p.evaluate(()=>{const L=[];for(const k in T.DICT){const e=T.DICT[k];L.push((e.g?e.g+' ':e.ref?'sich ':'')+k);if(e.ex)L.push(e.ex[0])}for(const s of Object.values(T.DATA.song))for(const l of s.lines)L.push(l[0]);for(const k in T.DATA.note)L.push(...[...T.noteHTML(k).matchAll(/data-say="([^"]+)"/g)].map(m=>new DOMParser().parseFromString(m[1],'text/html').body.textContent));
+ if(!w)add(await p.evaluate(()=>{const L=[];for(const k in T.DICT){const e=T.DICT[k];L.push((e.g?e.g+' ':e.ref?'sich ':'')+k);if(e.ex)L.push(e.ex[0])}for(const U of Object.values(T.DATA.klein))for(const u of U)L.push(u[1]);for(const s of Object.values(T.DATA.song))for(const l of s.lines)L.push(l[0]);for(const k in T.DATA.note)L.push(...[...T.noteHTML(k).matchAll(/data-say="([^"]+)"/g)].map(m=>new DOMParser().parseFromString(m[1],'text/html').body.textContent));
   /* Orders in a shop are put together from pieces. */
   for(const S of Object.values(T.DATA.shop))for(const i of S.items)for(const n of [1,2,3])if(n==1||i.pl!='-')for(const u of ['','und '])L.push(u+T.count(i,n));
   L.push(...T.streetSays(),...T.moreSays(),...T.toySays());

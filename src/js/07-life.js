@@ -35,7 +35,7 @@ function pickWords(pool,n){let news=0;const room=NEWDAY-G.fresh,r=k=>{const s=G.
 const picture=(k,c='pic')=>DICT[k].pic?`<span class="${c}"${/^[🔴🔵🟡🟢🟠🟣🟤]/u.test(DICT[k].pic)?` data-en="${esc(mean1(k))}"`:''}>${DICT[k].pic}</span>`:'';
 const card=k=>`<div class="reveal">${picture(k)}<b data-w="${esc(k)}" class="z">${markedHTML(k)}</b><button class="ic" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button><p>${esc(mean(k))}</p>${DICT[k].pl?`<p class="mute de">die ${esc(DICT[k].pl)}</p>`:''}</div>`;
 const line=(s,cls='')=>`<div class="line ${cls}">${s}</div>`;
-async function intro(k){met(k);sayNow(wordTxt(k));newWord(k);const x=exOf(k);await tell(card(k)+(x?`<div class="say"><p>${de(x[0])}</p>${enBtn(x[1],x[0])}</div>`:''))}
+async function intro(k){met(k);sayNow(wordTxt(k));newWord(k);const x=exOf(k),u=G.stage!='baby'&&DATA.klein[k]?.[0];await tell(card(k)+(u?useOf(u):x?`<div class="say"><p>${de(x[0])}</p>${enBtn(x[1],x[0])}</div>`:''))}
 /* Every word until it was right once; a missed one comes back after two others. */
 async function drill(ws,test){const q=ws.map(k=>[k,{}]),bad=new Set();while(q.length){const c=q.shift(),[k,rep]=c,again=()=>q.splice(Math.min(2,q.length),0,c);if(unmet(k)){await intro(k);again();continue}
   if(await asked(rep,()=>test(k))){if(!bad.has(k)){credit(k);need('mood',2)}}else{bad.add(k);miss(k);again()}save();hud()}}
@@ -82,7 +82,7 @@ function plan(){if(G.req||!G.seenIntro||paused)return;if(recapDue())return recap
 const planSoon=(ms=500)=>setTimeout(plan,ms*PACE);
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req?.k==k){used(G.req.de);G.req=null}hud();planSoon()}
 const wordList=L=>`<div class="wl">${L.map(k=>rowOf(k)).join('')}</div>`;
-async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.rec.includes(k)),p=prog();art('night');await tell(`<h2>${qde(W('Gute Nacht!'))}</h2><div class="prog"><b>${p.n}</b> ${t('of %1 words read without help',p.all)}<i><u style="width:${p.part*100}%"></u></i></div>${L.length?`<h3>${t('New today')}</h3>${wordList(L)}`:''}`,t('Sleep'));
+async function sleep(){const L=[...new Set(G.newd)].filter(k=>G.rec.includes(k)),p=prog();art('night');await tellEnd(`<h2>${qde(W('Gute Nacht!'))}</h2><div class="prog"><b>${p.n}</b> ${t('of %1 words read without help',p.all)}<i><u style="width:${p.part*100}%"></u></i></div>${L.length?`<h3>${t('New today')}</h3>${wordList(L)}`:''}`,t('Sleep'));
  if(lebt(G.pet))petDay(G.pet);Object.assign(G,{newd:[],fresh:0,d:G.d+1,energy:100,food:clamp(G.food,45,100),t:480,todo:null,req:null,wx:Math.random()<.2?'rain':'sun'});save();planSoon()}
 /* The share of a place's games not played yet: errands lead there first. */
 const unplayed=p=>p.play.filter(g=>!G.fun[g]).length/p.play.length;
@@ -95,27 +95,27 @@ function enter(k){if(G.stage=='baby')return babyGo(k);if(k=='job')return jobTuer
 /* A visit: some words of the place, one of its games, then something about life there. */
 async function visit(k){const S=stage(),p=S.place[k],show=()=>{$('scene').className='on full';art(...(PLACEART[S.k+'.'+k]||['room',p.ask[0]]))};
  const whole=await scene(async()=>{show();await drill(pickWords(p.g.flatMap(g=>S.words[g]),6),wordGame);const T=[...p.play].sort((a,b)=>(G.fun[a]?.last||0)-(G.fun[b]?.last||0));await playIn(T[0]);await nachspiel();show();
-  if(p.note&&!G.notes[p.note])await noteScene(p.note);if(p.bye)await tell(talk(...p.bye));(G.album[S.k]=G.album[S.k]||{})[k]=G.d;need('mood',10);spend(15)});if(whole)done(k);else planSoon()}
-const noteScene=async k=>{const n=DATA.note[k];G.notes[k]=G.d;await tell(noteHTML(k))};
+  if(p.note&&!G.notes[p.note])await noteScene(p.note);if(p.bye)await tellEnd(talk(...p.bye));(G.album[S.k]=G.album[S.k]||{})[k]=G.d;need('mood',10);spend(15)});if(whole)done(k);else planSoon()}
+const noteScene=async k=>{const n=DATA.note[k];G.notes[k]=G.d;await tellEnd(noteHTML(k))};
 const noteHTML=k=>{const n=DATA.note[k];return `<div class="note"><span class="pic">${n.pic}</span><h2>${de(n.de)}</h2><h3>${esc(t(n.en))}</h3><p>${mixed(t(n.text))}</p></div>`};
 /* English with German in „…“: tappable when every word has an entry. */
 const mixed=s=>esc(s).replace(/„([^“]+)“/g,(m,x)=>`„${parseDe(x).every(y=>!y.word||y.w&&(y.w[0]=='#'||DICT[y.w]))?qde(x):plain(x)}“`);
 async function homeScene(){let then=null;await scene(async()=>{const S=stage(),L=S.lines;art('room',L.home[0],{e:['🛏️','🪴','🖼️']});const r=G.req?.k;ANS=['eat','work','sleep'].includes(r)?r:'sleep';
  const a=await ask(talk(...L.home),[[de(W('Ich möchte etwas essen.')),'eat'],...(recallable().length>=4?[[de(`Ich möchte ${L.recall[0]}.`),'work']]:[]),[de(W('Ich möchte schlafen.')),'sleep']]);
  if(a=='sleep'){spend(4);await sleep();return}if(a=='work'){then=async()=>{if(await recallScene())done('work')};return}
- const M=shuffle(S.meals).slice(0,3);ANS=M[0];const f=await ask(talk(L.eat[0],W('Was möchtest du essen?'),'What would you like to eat?'),M.map(m=>[`${DICT[m].pic} ${de(einAcc(m))}`,m]));credit(f);await tell(card(f)+line(de(W('Guten Appetit!')),'sm'));G.food=100;need('mood',6);done('eat')});if(then)await then();else planSoon()}
+ const M=shuffle(S.meals).slice(0,3);ANS=M[0];const f=await ask(talk(L.eat[0],W('Was möchtest du essen?'),'What would you like to eat?'),M.map(m=>[`${DICT[m].pic} ${de(einAcc(m))}`,m]));credit(f);await tellEnd(card(f)+line(de(W('Guten Appetit!')),'sm'));G.food=100;need('mood',6);done('eat')});if(then)await then();else planSoon()}
 
 /* ---------- growing up ---------- */
 const milestone=()=>scene(async()=>{const M=stage().mile,A=PLACEART[G.stage+'.'+M.at]||['room',M.start[0],{e:['🎓','🌹']}];art(A[0],M.start[0],A[2]);await tell(`<h2 class="mid">${de(M.title[0])}</h2>`+talk(...M.start),t('Start'));
  /* No word of the stage is left behind. */
  await drill(stageWords().filter(unmet),wordGame);
  const L=shuffle(stageWords().filter(learned)).slice(0,10);let n=0;for(const k of L){if(await wordGame(k)){n++;credit(k)}else miss(k);save()}const s=n/L.length;
- if(s<.8){await tell(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.fail));spend(20);G.req=null;return}
- await tell(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.pass));if(G.stage=='gross')await albumScene();else await grow(ORDER[ORDER.indexOf(G.stage)+1])}).then(()=>planSoon());
+ if(s<.8){await tellEnd(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.fail));spend(20);G.req=null;return}
+ await tellEnd(`<div class="exam"><b>${n} / ${L.length}</b></div>`+talk(M.start[0],...M.pass));if(G.stage=='gross')await albumScene();else await grow(ORDER[ORDER.indexOf(G.stage)+1])}).then(()=>planSoon());
 async function grow(k){const was=stage(),S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,req:null,todo:null,fresh:0,newd:[],energy:100,food:75,mood:85,wx:'sun'});[G.x,G.y]=k=='baby'?[4.5,8.7]:[MAPS[k].door.home[0],6.4];
- $('scene').className='on full';art('town');await tell(`<div class="towns">${townSign(was.de,true)}${townSign(S.de)}</div>${line(esc(t(S.en)),'sm')}${talk('',...S.lines.hello)}`,t('Go'));enterStage();save()}
+ $('scene').className='on full';art('town');await tellEnd(`<div class="towns">${townSign(was.de,true)}${townSign(S.de)}</div>${line(esc(t(S.en)),'sm')}${talk('',...S.lines.hello)}`,t('Go'));enterStage();save()}
 function enterStage(){useStreet();useMap(MAPS[G.stage]);bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);cam.y=inView(q[1]);hudKey='';hud()}
 /* The end of a life: a page for every stage, then a new one. What was learned stays. */
-async function albumScene(){for(const s of DATA.stages){const a=G.album[s.k]||{};art('town');await tell(`${townSign(s.de)}<div class="shots">${(s.k=='baby'?['🛁','📖','🎂']:Object.keys(s.place).filter(k=>a[k]).map(k=>s.place[k].pic)).map((p,i)=>`<span style="rotate:${[-4,3,-2,5,-5,2][i%6]}deg">${p}</span>`).join('')}</div>`)}
- const n=Object.keys(G.sk).filter(learned).length,days=Object.keys(G.days).length;G.fin=1;ANS='new';art('night');const a=await ask(`<div class="reveal"><b>${de(W('Es war ein schönes Leben.'))}</b><p>${t('%1 words, %2 days',n,days)}</p></div>`,[[de(W('Ein neues Leben beginnen')),'new'],[de(W('Hier bleiben')),'stay']],{leave:false});
- if(a=='stay'){G.over=true;G.req=null;return}for(const s of Object.values(G.sk))if(s.ok>1)s.ok=1,s.lv=Math.min(s.lv,1);G.over=false;G.album={};G.pet=G.job=G.zwi=null;G.jobs={};await grow('baby')}
+async function albumScene(){for(const s of DATA.stages){const a=G.album[s.k]||{};art('town');if(await tellEnd(`${townSign(s.de)}<div class="shots">${(s.k=='baby'?['🛁','📖','🎂']:Object.keys(s.place).filter(k=>a[k]).map(k=>s.place[k].pic)).map((p,i)=>`<span style="rotate:${[-4,3,-2,5,-5,2][i%6]}deg">${p}</span>`).join('')}</div>`)=='x')break}
+ const n=Object.keys(G.sk).filter(learned).length,days=Object.keys(G.days).length;G.fin=1;ANS='new';art('night');const a=await ask(`<div class="reveal"><b>${de(W('Es war ein schönes Leben.'))}</b><p>${t('%1 words, %2 days',n,days)}</p></div>`,[[de(W('Ein neues Leben beginnen')),'new'],[de(W('Hier bleiben')),'stay']],{leave:'end'});
+ if(a!='new'){G.over=true;G.req=null;return}for(const s of Object.values(G.sk))if(s.ok>1)s.ok=1,s.lv=Math.min(s.lv,1);G.over=false;G.album={};G.pet=G.job=G.zwi=null;G.jobs={};await grow('baby')}

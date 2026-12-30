@@ -55,7 +55,7 @@ const chips=L=>`<div class="chips">${L.map(k=>`<span>${DICT[k].pic||''} ${wordHT
 async function recap(){const L=G.rec.slice(-16);G.rec=[];save();const pics=L.map(k=>DICT[k].pic).filter(Boolean).slice(0,10);art('rain',null,{pics});
  await ask(`<div class="reveal"><b>${L.length}</b><p>${t('new words')}</p></div>${chips(L)}`,[],{bar:`<button class="btn main wide" data-next>${t('Quick check')}</button>`});
  const Q=shuffle(L).slice(0,5);let n=0;const b=$('rbar');b.hidden=false;try{for(const k of Q){b.firstElementChild.style.width=n/Q.length*100+'%';enOpen='';const ok=await(!G.mute&&n%2?hearWord(k):wordToMean(k));graded(k,ok);n++;save()}}finally{b.hidden=true}
- art('rain',null,{pics});const all=known(),p=tell(`<div class="reveal"><b class="count">${all}</b><p>${t('words you know')}</p></div><p class="plus">+${L.length}</p>`,t('Next'));
+ art('rain',null,{pics});const all=known(),p=tellEnd(`<div class="reveal"><b class="count">${all}</b><p>${t('words you know')}</p></div><p class="plus">+${L.length}</p>`,t('Next'));
  if(PACE){const e=document.querySelector('#body .count'),t0=performance.now(),from=all-L.length;const up=now=>{if(!e.isConnected)return;const x=Math.min(1,(now-t0)/900);e.textContent=Math.round(from+(all-from)*(1-(1-x)**3));if(x<1)requestAnimationFrame(up)};up(t0)}await p}
 /* Enough new words since the last time: a short break, which ends the day if that is still open. */
 const recapDue=()=>G.rec.length>=RECAP;
@@ -67,19 +67,19 @@ const sagaHTML=(n,heard)=>{const [,s,en]=DATA.saga[n/7|0].P[n%7];return heard&&!
 const sagaHead=c=>`<h3 class="kap">${de(W('Kapitel'))} ${c+1}: ${de(DATA.saga[c].de)}</h3>`;
 /* One page a day. After the last one the story starts again, this time to listen to. */
 async function sagaNext(){const n=G.saga.n%sagaPages,again=G.saga.n>=sagaPages,K=DATA.saga[n/7|0];enOpen='';G.saga={n:G.saga.n+1,d:dkey(0)};save();art('saga',null,{e:K.P[n%7][0].split(' ')});if(!again)sayNow(K.P[n%7][1]);
- await tell(sagaHead(n/7|0)+sagaHTML(n,again)+`<p class="more">${de(n==sagaPages-1?W('Ende'):W('Fortsetzung folgt …'))}</p>`,t('See you tomorrow'))}
+ await tellEnd(sagaHead(n/7|0)+sagaHTML(n,again)+`<p class="more">${de(n==sagaPages-1?W('Ende'):W('Fortsetzung folgt …'))}</p>`,t('See you tomorrow'))}
 const sagaList=()=>DATA.saga.slice(0,Math.ceil(Math.min(G.saga.n,sagaPages)/7)).map((K,i)=>`<button class="set" data-k="${i}"><span>${K.pic}</span><b class="de" lang="de">${esc(K.de)}</b></button>`).reverse().join('');
 const sagaRead=c=>`<div class="note"><span class="pic">${DATA.saga[c].pic}</span><h2>${de(DATA.saga[c].de)}</h2>${DATA.saga[c].P.slice(0,Math.min(G.saga.n,sagaPages)-c*7).map((_,i)=>sagaHTML(c*7+i)).join('')}</div>`;
 
 /* ---------- the day ---------- */
 async function dayEnd(){const L=G.rec.slice(-5);G.five={d:dkey(0),n:3};dayMark();need('mood',12);save();
- if(G.owe&&G.gifts<GIFTS.length){const [k,s]=GIFTS[G.gifts++];G.owe--;G.ice=Math.min(2,G.ice+1);G.wear[s]=k;skill(k).in=1;save();art('gift');await tell(`<p class="fire mid">🔥 ${t('%1 days in a row',streak())}</p>${card(k)}`,t('Put it on'))}
- art('out',null,['🌻','🌳']);ANS=undefined;await tell(`<div class="reveal"><b>${de(W('Geschafft!'))}</b><p>${t('Done for today')}</p>${fire()}</div>${weekRow()}${L.length?`<h3>${t('New words')}</h3>${chips(L)}`:''}`,newestDay()?t('OK'):t('The story goes on'));
- if(!newestDay())await sagaNext()}
+ if(G.owe&&G.gifts<GIFTS.length){const [k,s]=GIFTS[G.gifts++];G.owe--;G.ice=Math.min(2,G.ice+1);G.wear[s]=k;skill(k).in=1;save();art('gift');await tellEnd(`<p class="fire mid">🔥 ${t('%1 days in a row',streak())}</p>${card(k)}`,t('Put it on'))}
+ art('out',null,['🌻','🌳']);ANS=undefined;const x=await tellEnd(`<div class="reveal"><b>${de(W('Geschafft!'))}</b><p>${t('Done for today')}</p>${fire()}</div>${weekRow()}${L.length?`<h3>${t('New words')}</h3>${chips(L)}`:''}`,newestDay()?t('OK'):t('The story goes on'));
+ if(!newestDay()&&x!='x')await sagaNext()}
 /* Every other time a game that an earlier stage ended without; else one met before, rather not played for a while or not yet mastered. */
 function dayGame(){const past=ORDER.slice(1,Math.max(1,ORDER.indexOf(G.stage))).flatMap(s=>Object.values(STAGES[s].place).flatMap(p=>p.play)).filter(id=>!G.fun[id]&&titleOf(id)&&!/^(tour|file)/.test(id));if(past.length&&Math.random()<.5)return past[0];const L=Object.keys(G.fun).filter(id=>titleOf(id)&&!/^(fest|tour|file|folge|muster|tier)/.test(id)).sort((a,b)=>G.fun[a].last+G.fun[a].best*DAY-G.fun[b].last-G.fun[b].best*DAY).slice(0,4);return L.length?any(L):null}
 /* After the short revision: as many more sets as wanted. The first one counts as done, whatever happens then. */
-async function mehr(bar){while(!G.five.no){if(rvOpen('day'))await rvRun(bar);if(G.rv?.w!='day'||G.rv.d!=dkey(0)||dueLeft().length<4||await revEnd(G.rv,[],t('Next'))!=1){G.five.no=1;save();return}rvNew('day',Math.min(revN(),dueLeft().length),0,0)}}
+async function mehr(bar){let r;while(!G.five.no){if(rvOpen('day'))await rvRun(bar);if(G.rv?.w!='day'||G.rv.d!=dkey(0)||dueLeft().length<4||(r=await revEnd(G.rv,[],t('Next')))!=1){G.five.no=1;save();if(r=='x')throw LEFT;return}rvNew('day',Math.min(revN(),dueLeft().length),0,0)}}
 /* Parts done stay done when the player leaves in between. */
 const day=()=>scene(()=>onScreen('day',async()=>{if(G.five.d!=dkey(0)&&G.five.on!=dkey(0))G.five={on:dkey(0),n:0};const b=$('rbar'),bar=x=>{b.hidden=false;b.firstElementChild.style.width=x*100+'%'},step=f=>async()=>{await f();G.five.n++;save()};
  art('out',null,['🌻','🌳']);
@@ -91,6 +91,6 @@ const day=()=>scene(()=>onScreen('day',async()=>{if(G.five.d!=dkey(0)&&G.five.on
 const gruss=()=>{const h=new Date().getHours();return h>4&&h<11?W('Guten Morgen!'):h>4&&h<18?W('Guten Tag!'):W('Guten Abend!')};
 function dayStart(){const now=Date.now(),lang=now-G.weg>36e5;G.weg=now;if(!G.seenIntro||paused)return;const words=recallable().length>3,neu=words&&G.hi!=dkey(0);if(neu){G.hi=dkey(0);coverDays()}if(!neu&&!lang)return;save();const los=words&&!dayDone();if(los||lang)return hallo(neu&&los,los)}
 const hallo=(neu,los)=>scene(async()=>{art('out',null,['🌻','🌳']);ANS=undefined;
- await ask(`<div class="reveal"><b id="gruss">${qde(gruss())}</b>${fire()}</div>${neu?iced()+weekRow():''}`,[],{leave:los,bar:`<button class="btn main wide" data-next>${t(neu?'Start':!los?'Play':G.five.on==dkey(0)&&G.five.n||rvOpen('day')?'Carry on':'Five minutes for today')}</button>`})}).then(ok=>ok&&los?day():planSoon());
+ await ask(`<div class="reveal"><b id="gruss">${qde(gruss())}</b>${fire()}</div>${neu?iced()+weekRow():''}`,[],{leave:los||'end',bar:`<button class="btn main wide" data-next>${t(neu?'Start':!los?'Play':G.five.on==dkey(0)&&G.five.n||rvOpen('day')?'Carry on':'Five minutes for today')}</button>`})}).then(ok=>ok&&los?day():planSoon());
 {let seen=0;const da=()=>{const now=Date.now();if(now-seen<1e3||document.visibilityState!='visible')return;seen=now;if($('gruss'))$('gruss').innerHTML=qde(gruss());dayStart()};
  document.addEventListener('visibilitychange',()=>{seen=0;da()});addEventListener('focus',da);for(const e of ['pointerdown','pointermove','keydown'])addEventListener(e,da,{passive:true})}

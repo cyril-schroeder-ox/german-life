@@ -43,6 +43,8 @@ const partRow=p=>{if(!p[1])return `<div class="cr"><b class="de" lang="de">${esc
 const rowOf=(k,more='')=>`<button class="cr" data-peek="${esc(k)}"><b>${wordHTML(k)}${more}</b><i>${esc(mean1(k))}</i></button>`;
 const status=k=>{const s=G.sk[k];return !LEARN.has(k)&&!s?'':!s||!s.n&&!s.ok?t('New'):s.lv>=4?t('Known'):t('Learning')};
 const PRON=['ich','du','er/sie/es','wir','ihr','sie/Sie'];
+/* One use of a small word: what it does there, and a sentence that shows it (56-kleine.txt). */
+const useOf=([info,s,en])=>`<p class="whatis">${mixed(t(info))}</p><div class="say"><p>${qde(s)}</p>${enBtn(en,s)}</div>`;
 let trail=[],onCard=null;
 function cardHTML(k,form){const up=trail.at(-1),back=up?`<button class="cback" data-act="back">‹ ${esc(up)}</button>`:'';
  if(k[0]=='#')return `<div class="ctop">${back}</div><div class="ph"><b class="de">${esc(k.slice(1))}</b></div><div class="mean">${mean(k)}</div><button class="ic cx" data-act="shut" aria-label="${t('Close')}">${I.x}</button>`;
@@ -53,8 +55,8 @@ function cardHTML(k,form){const up=trail.at(-1),back=up?`<button class="cback" d
  else if(v){const [pre,...f]=v,end=pre?` … ${pre}`:'',R=e.ref?['mich','dich','sich','uns','euch','sich'].map(x=>' '+x):['','','','','',''];forms=`<table class="ft">${PRON.map((p,i)=>`<tr><td>${p}</td><td class="de">${esc(f[i]+R[i]+end)}</td></tr>`).join('')}<tr><td>${t('Past')}</td><td class="de">${f[8]?'ist':'hat'}${e.ref?' sich':''} ${esc(f[7])}</td></tr><tr><td>${t('Past in stories')}</td><td class="de">${esc(f[6]+end)}</td></tr></table>`}
  return `<div class="ctop">${back}<span class="tag">${status(k)}</span><button class="ic" data-act="say" data-say="${esc(wordTxt(k))}" aria-label="${t('Listen')}">${I.spk}</button>${e.pic?`<span class="cpic">${e.pic}</span>`:''}</div>
  <div class="ph"><b>${markedHTML(k,true)}</b></div>
- ${form&&form!=k&&form.toLowerCase()!=k.toLowerCase()?`<div class="tform de">${esc(form)}</div>`:''}<div class="mean">${esc(mean(k))}</div>${DATA.mehr[k]?`<p class="whatis">${mixed(t(DATA.mehr[k]))}</p>`:''}${h?`<div class="cs">${h.map(partRow).join('')}</div>`:''}${forms}
- ${e.ex?`<div class="say"><p>${qde(e.ex[0])}</p>${enBtn(e.ex[1],e.ex[0])}</div>`:''}
+ ${form&&form!=k&&form.toLowerCase()!=k.toLowerCase()?`<div class="tform de">${esc(form)}</div>`:''}<div class="mean">${esc(mean(k))}</div>${DATA.mehr[k]?`<p class="whatis">${mixed(t(DATA.mehr[k]))}</p>`:''}${(DATA.klein[k]||[]).map(useOf).join('')}${h?`<div class="cs">${h.map(partRow).join('')}</div>`:''}${forms}
+ ${e.ex&&!DATA.klein[k]?`<div class="say"><p>${qde(e.ex[0])}</p>${enBtn(e.ex[1],e.ex[0])}</div>`:''}
  <div class="cfoot">${LEARN.has(k)||G.sk[k]?`<button class="btn ghost" data-act="again">${t('Practise')}</button><button class="btn ghost" data-act="known">${t('I know this')}</button>`:''}</div><button class="ic cx" data-act="shut" aria-label="${t('Close')}">${I.x}</button>`}
 function drawCard(k,form){onCard=k;$('pop').innerHTML=cardHTML(k,form);$('pop').classList.add('on');$('pop').scrollTop=0}
 /* Only the word tapped in a text counts as looked up; going on from its card does not. */

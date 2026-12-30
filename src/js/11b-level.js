@@ -17,6 +17,6 @@ function levelSkip(k,bad){const now=Date.now();shuffle(ORDER.slice(0,ORDER.index
 const levelCheck=n=>scene(async()=>{const from=ORDER.indexOf(G.stage),end=ORDER.length-1,bad=new Set,known={};let i=from;const bar=()=>{const b=$('rbar');b.hidden=false;b.firstElementChild.style.width=i/end*100+'%'};
  const test=async i=>known[i]=await levelStage(ORDER[i],n,bad);
  testing=true;try{while(i<end){const S=STAGES[ORDER[i]],P=Object.entries(S.place||{})[0];art(...(P&&PLACEART[ORDER[i]+'.'+P[0]]||['out',null,['🌻','🌳']]));bar();const r=await test(i);if(!r){if(i>from&&!(i-1 in known)&&!await test(i-1))i--;break}i=Math.min(end,i+r)}}finally{testing=false;$('rbar').hidden=true}
- art('out',null,['🌻','🌳']);if(i==from)return tell(`<div class="reveal"><span class="pic">${stage().pic}</span><p>${t('This stage is the right one for you.')}</p></div>`);
- const L=[...new Set([i,i-1,from])].filter(x=>x>=from).map(x=>ORDER[x]);ANS=L[0];const k=await ask(`<h2>${t('Where would you like to go on?')}</h2>`,L.map(k=>[`${STAGES[k].pic} ${plain(STAGES[k].de)}<br><small class="mute">${esc(t(STAGES[k].en))}</small>`,k]),{leave:false});
- if(k!=G.stage){levelSkip(k,bad);await grow(k)}}).then(()=>planSoon());
+ art('out',null,['🌻','🌳']);if(i==from)return tellEnd(`<div class="reveal"><span class="pic">${stage().pic}</span><p>${t('This stage is the right one for you.')}</p></div>`);
+ const L=[...new Set([i,i-1,from])].filter(x=>x>=from).map(x=>ORDER[x]);ANS=L[0];const k=await ask(`<h2>${t('Where would you like to go on?')}</h2>`,L.map(k=>[`${STAGES[k].pic} ${plain(STAGES[k].de)}<br><small class="mute">${esc(t(STAGES[k].en))}</small>`,k]),{leave:'end'});
+ if(k!='x'&&k!=G.stage){levelSkip(k,bad);await grow(k)}}).then(()=>planSoon());

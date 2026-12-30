@@ -167,12 +167,12 @@ let drawn=null;{const B=$('body'),cell=e=>{const b=document.elementFromPoint(e.c
 PLAY.wortsuche=async()=>{const best=G.fun.wortsuche?.best||0,n=8,fits=k=>/^[A-Za-zÄÖÜäöüß]{3,7}$/.test(k),L=[];for(const k of [...pickWords(metUpTo(k=>fits(k)&&!!DICT[k].pic),12),...shuffle(stageWords('baby').filter(k=>fits(k)&&DICT[k].pic))])if(L.length<6&&!L.some(x=>x.toLowerCase().includes(k.toLowerCase())||k.toLowerCase().includes(x.toLowerCase())||DICT[x].pic==DICT[k].pic||mean1(x)==mean1(k)))L.push(k);
  await meet(L.filter(k=>!taught(k)));let H9=null;while(!(H9=hideWords(L,n,best>1)))L.pop();const hue=['#ffd3cf','#cfe3ff','#cdeecb','#ffe6ad','#e6d5f7','#c9efec'],found=[],hint=new Set;let path1=[],bad=null;$('scene').classList.add('noart');
  try{while(found.length<L.length){const left=L.filter(w=>!found.includes(w)),aim=H9.at[left[0]],mark1=i=>{const w=found.find(w=>H9.at[w].includes(i));return w?hue[L.indexOf(w)]:''};ANS=aim[path1.length&&path1.every((p,i)=>p==aim[i])?path1.length:0];
-   const p=ask(`<h3 class="mid">${de(W('Finde sechs Wörter!'))}</h3>`,[...H9.T.map((c,i)=>[c,i,'tile']),...L.map((w,j)=>[found.includes(w)?wordHTML(w):DICT[w].pic?picture(w,'pt mid'):esc(mean1(w)),'h'+j,'tile'])],{cls:'srch',met:1});
+   const p=ask(`<h3 class="job">${de(W('Finde sechs Wörter!'))}</h3>`,[...H9.T.map((c,i)=>[c,i,'tile']),...L.map((w,j)=>[found.includes(w)?wordHTML(w):DICT[w].pic?picture(w,'pt mid'):esc(mean1(w)),'h'+j,'tile'])],{cls:'srch',met:1});
    [...$('body').querySelectorAll('.tile')].forEach((b,i)=>{if(i<n*n){b.classList.add('c9');b.style.background=mark1(i);b.classList.toggle('on',path1.includes(i));b.classList.toggle('no',!!bad?.includes(i));b.classList.toggle('tip9',[...hint].some(w=>!found.includes(w)&&H9.at[w][0]==i))}else{b.classList.add('k9');const w=L[i-n*n];if(found.includes(w))b.style.background=hue[L.indexOf(w)]}});
    bad=null;let x=await p;if(drawn?.done){path1=drawn.done;drawn=null}else if(typeof x=='string'){const w=L[+x.slice(1)];if(!found.includes(w))hint.add(w);path1=[];continue}
    else{const l=path1.length,step=l>1?path1[1]-path1[0]:0,d=l?x-path1[l-1]:0,near=l&&[1,n,n+1].includes(Math.abs(d))&&Math.abs(x%n-path1[l-1]%n)<2;path1=near&&(!step||d==step)&&!path1.includes(x)?[...path1,x]:[x]}
    const s=path1.map(i=>H9.T[i]).join(''),r=[...s].reverse().join(''),w=left.find(w=>H9.at[w].map(i=>H9.T[i]).join('')==s||H9.at[w].map(i=>H9.T[i]).join('')==r);if(w){found.push(w);path1=[];hint.has(w)?miss(w):credit(w);if(PACE)speak(wordTxt(w))}else if(path1.length>=Math.max(...left.map(w=>w.length))){bad=path1;path1=[]}}
-  await tell(`<h3 class="mid">${de(W('Alles gefunden!'))}</h3>`+wordList(L))}finally{$('scene').classList.remove('noart');drawn=null}
+  await tellEnd(`<h3 class="mid">${de(W('Alles gefunden!'))}</h3>`+wordList(L))}finally{$('scene').classList.remove('noart');drawn=null}
  return (L.length-hint.size)/L.length};
 
 /* ---------- odd one out ----------

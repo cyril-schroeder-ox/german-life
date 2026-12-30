@@ -122,4 +122,4 @@ const SONG=[[W('Zum Geburtstag viel Glück,'),'Happy birthday to you,'],[W('zum 
 const birthday=()=>scene(async()=>{art('party');await tell(`<div class="say song">${SONG.map(s=>`<p>${de(s[0])}</p>`).join('')}${enBtn(SONG.map(s=>s[1]).join(' '),SONG.map(s=>s[0]).join(' '))}</div>`,'🎂');
  await drill(stageWords().filter(unmet),wordGame);
  const L=shuffle(stageWords().filter(learned)).slice(0,10);let n=0;for(const k of L){if(await(DICT[k].pic?wordToPic:wordToMean)(k)){n++;credit(k)}else miss(k);save()}
- art('party');await tell(`<div class="reveal"><span class="pic">🎁</span><b>${n} / ${L.length}</b></div>`+talk('mama',W('Alles Gute zum Geburtstag, mein Schatz!'),'Happy birthday, my darling!'));await grow('kind')}).then(()=>planSoon());
+ art('party');await tellEnd(`<div class="reveal"><span class="pic">🎁</span><b>${n} / ${L.length}</b></div>`+talk('mama',W('Alles Gute zum Geburtstag, mein Schatz!'),'Happy birthday, my darling!'));await grow('kind')}).then(()=>planSoon());

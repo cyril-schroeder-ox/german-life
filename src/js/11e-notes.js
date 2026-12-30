@@ -14,7 +14,7 @@ async function playNote(m){const x=m.x,why=`<div class="say"><p>${freeDe(x.t)}</
  else if(x.k=='o'){await sequence(head+`<div class="say"><p>${t('Put the words in order.')}</p></div>`,x.t.split(/\s+/),(x.m?`<div class="say me"><p>${freeDe(x.m)}</p></div>`:''));end=2}
  else if(x.k=='q')end=await pick(`${head}<div class="say"><p>${freeDe(x.t)}</p></div>`,x.a[0],x.a.slice(1),{html:plain,why:line(plain(x.a[0]),'sm')});
  m.d=m.d||dkey(0);if(parseDe(x.t).some(y=>y.w))dayMark();save();
- if(end!==2)await tell(head+(x.k=='q'?'':why)+(x.m?`<div class="say me"><p>${freeDe(x.m)}</p></div>`:x.k=='q'?line(plain(x.a[0]),'sm'):''))}
+ if(end!==2)await tellEnd(head+(x.k=='q'?'':why)+(x.m?`<div class="say me"><p>${freeDe(x.m)}</p></div>`:x.k=='q'?line(plain(x.a[0]),'sm'):''))}
 const openNote=m=>scene(()=>playNote(m)).then(whole=>{if(whole)notesSheet();else planSoon()});
 /* From a link or pasted text. What does not fit here says why. */
 function takeNote(s){const r=NOTE.from(s);if(r.error||r.lang!='de')return r;const id=JSON.stringify(r.note);let m=G.mail.find(m=>JSON.stringify(m.x)==id);if(!m){m={x:r.note,on:dkey(0)};G.mail.unshift(m);G.mail.length=Math.min(G.mail.length,100);save()}return {m}}

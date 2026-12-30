@@ -6,7 +6,7 @@ Object.assign(PLAY,{
   const Q=go.flatMap((g,i)=>i%3==2||i>4||!warn[i-(i/3|0)]?[g]:[g,warn[i-(i/3|0)]]),S={lane:1,x:1,z:0,hearts:3,n:0,N:Q.length,t:0},seen=[];let good=0;$('scene').classList.add('close-up','arcade');
   for(const q of Q){enOpen='';q.free??=[q.L.indexOf(q.to)];S.sec=(4.5+.075*(q.s+(q.L||[]).join('')).length)/tempo('road');const a=await driveOne(S,q,q.L?talk('',q.s,q.en):`<p class="mid mute de" lang="de">${de(W('Lies das Schild!'))}</p><div class="mid">${enBtn(q.en)}</div>`),ok=q.free.includes(a);seen.push(q);S.n++;
    if(ok){good++;used(q.s);S.fx={s:'✓',t:.8}}else{S.hearts--;S.fx={s:q.L?q.L[a]:'💥',bad:1,t:1.3};if(!S.hearts)break}}
-  $('scene').classList.remove('close-up','arcade');art('road',null,S);await tell(`<h2 class="mid">${good} / ${Q.length}</h2>`+seen.map(q=>EX(q.s,q.en)+(q.to?line('🛣️ '+de(q.to),'sm'):'')).join(''));return setTempo('road',good/Q.length)}
+  $('scene').classList.remove('close-up','arcade');art('road',null,S);await tellEnd(`<h2 class="mid">${good} / ${Q.length}</h2>`+seen.map(q=>EX(q.s,q.en)+(q.to?line('🛣️ '+de(q.to),'sm'):'')).join(''));return setTempo('road',good/Q.length)}
 });
 function driveOne(S,q,top){S.q=q;S.z=0;art('road',null,S);const p=askArt(top,()=>null),res=artHit.res;ANS=q.free[0];let on=PACE>0,last1=performance.now();
  const step=now=>{if(!on)return;const dt=Math.min(.05,(now-last1)/1000);last1=now;if(!halted()){S.t+=dt;S.z+=dt/S.sec;S.x+=(S.lane-S.x)*Math.min(1,dt*9);if(S.fx&&(S.fx.t-=dt)<=0)S.fx=null;paintArt()}if(S.z>=1)return res(S.lane);requestAnimationFrame(step)};requestAnimationFrame(step);return p.finally(()=>{on=false})}

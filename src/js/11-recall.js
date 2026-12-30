@@ -8,8 +8,8 @@ function ranked(){const now=Date.now(),r=k=>{const s=G.sk[k],iv=Math.max(DAY,IVL
 function recallTest(k){const lv=keep('lv',()=>G.sk[k]?.lv||0),x=dice(),e=DICT[k];if(e.g&&!e.only&&lv&&x<.18)return askArticle(k);if(!G.mute&&lv&&x>.85)return hearWord(k);if(x<(lv>1?.6:.3))return e.pic&&x<.15?picToWord(k):meanToWord(k);return wordToMean(k)}
 /* Asks each word until it was right once. onRight draws the progress. */
 async function recallRound(L,{right=()=>{}}={}){const q=L.map(k=>[k,{}]),bad=new Set();while(q.length){const c=q.shift(),[k,rep]=c,ok=await asked(rep,()=>recallTest(k));if(!bad.has(k)||!ok)graded(k,ok);save();if(ok)right(k,!bad.has(k));else{bad.add(k);q.splice(Math.min(2,q.length),0,c)}}return bad}
-const recallScene=()=>scene(async()=>{const a=G.stage=='baby'?'blocks':'cards',L=ranked().slice(0,HAND),F=stage().lines.few;let n=0;art(a,null,0);if(L.length<4)return tell(F?talk(...F):line('👶'));
- const bad=await recallRound(L,{right:()=>art(a,null,++n)});spend(10);need('mood',12);await tell(`<div class="reveal"><b>${L.length-bad.size} / ${L.length}</b></div>`+(bad.size?wordList([...bad]):''))});
+const recallScene=()=>scene(async()=>{const a=G.stage=='baby'?'blocks':'cards',L=ranked().slice(0,HAND),F=stage().lines.few;let n=0;art(a,null,0);if(L.length<4)return tellEnd(F?talk(...F):line('👶'));
+ const bad=await recallRound(L,{right:()=>art(a,null,++n)});spend(10);need('mood',12);await tellEnd(`<div class="reveal"><b>${L.length-bad.size} / ${L.length}</b></div>`+(bad.size?wordList([...bad]):''))});
 
 /* ---------- the day's revision ----------
    The set is chosen once and saved with its place, so that it never grows and goes on where it was left, whatever happened in between.
@@ -40,11 +40,11 @@ const revForm=()=>{const m=revAll(),n=Math.min(revN(),m);return `<div class="rfo
 $('body').addEventListener('click',e=>{const b=e.target.closest('.rform button');if(!b)return;const m=revAll(),n=Math.min(revN(),m),by=+b.dataset.by;G.rn=by?Math.max(5,by<0?Math.ceil(n/5)*5-5:Math.floor(n/5)*5+5):1e4;save();b.closest('.rform').outerHTML=revForm()});
 const fire=()=>streak()?`<p class="fire">🔥 ${streak()>1?t('%1-day streak',streak()):t('Your streak has started')}</p>`:'';
 const onScreen=async(w,f)=>{G.run={d:dkey(0),w};save();try{await f()}finally{G.run=null;save()}};
-const revision=()=>scene(()=>onScreen('rev',async()=>{art('out',null,['🌻','🌳']);let more=0;do{if(!rvOpen('rev')){if(more!=1){ANS=undefined;await ask(`<h2 class="mid">${t('Daily revision')}</h2><div class="rarts">${artHTML()}</div>${revForm()}`,[],{bar:`<button class="btn main wide" data-next>${t('Start')}</button>`})}rvNew('rev',Math.min(revN(),revAll()),4,6)}more=await revise();if(more==2)rvAgain()}while(more)})).then(()=>planSoon());
+const revision=()=>scene(()=>onScreen('rev',async()=>{art('out',null,['🌻','🌳']);let more=0;do{if(!rvOpen('rev')){if(more!=1){ANS=undefined;await ask(`<h2 class="mid">${t('Daily revision')}</h2><div class="rarts">${artHTML()}</div>${revForm()}`,[],{bar:`<button class="btn main wide" data-next>${t('Start')}</button>`})}rvNew('rev',Math.min(revN(),revAll()),4,6)}more=await revise();if(more==2)rvAgain()}while(more&&more!='x')})).then(()=>planSoon());
 async function revise(){const b=$('rbar');b.hidden=false;let R;try{R=await rvRun(x=>b.firstElementChild.style.width=x*100+'%')}finally{b.hidden=true}
  G.rev=G.revD=dkey(0);need('mood',12);save();return revEnd(R,[...(R.again.length?[[`${t('Only the wrong ones')}<span class="pr">${R.again.length}</span>`,2]]:[])],t('Done'))}
 /* What was right, what to remember, and the next set for whoever wants to go on. */
 function revEnd(R,rows,next){const left=dueLeft().length,n=Math.min(revN(),left);ANS=0;
- return ask(`<div class="reveal"><b>${R.first} / ${R.of}</b>${fire()}</div>${badList(R)}`,[...rows,...(left>=4?[[`${t('Another %1 cards',n)}${left>n?`<span class="pr">${n} / ${left}</span>`:''}`,1]]:[])],{bar:`<button class="btn main wide" data-next>${next}</button>`,leave:false})}
+ return ask(`<div class="reveal"><b>${R.first} / ${R.of}</b>${fire()}</div>${badList(R)}`,[...rows,...(left>=4?[[`${t('Another %1 cards',n)}${left>n?`<span class="pr">${n} / ${left}</span>`:''}`,1]]:[])],{bar:`<button class="btn main wide" data-next>${next}</button>`,leave:'end'})}
 /* The page was closed in the middle of it: go on at that card. */
 const resume=()=>{const r=G.run;if(r?.d!=dkey(0)||!G.seenIntro)return false;if(r.w=='day'&&!dayDone()){day();return true}if(r.w=='rev'&&rvOpen('rev')){revision();return true}G.run=null;return false};
