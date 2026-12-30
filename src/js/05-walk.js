@@ -38,7 +38,7 @@ let last=0,tdir=1,tback=false,turnFor=0;
 function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/d,sy=(dx+dy)/d,w=Math.abs(sx)>.2?sx>0?1:-1:mdir,b=sy<-.35||sy<.1&&mback;if(w==mdir&&b==mback){turnFor=0;tdir=w;tback=b;return}if(w!=tdir||b!=tback){tdir=w;tback=b;turnFor=0}turnFor+=dt;if(turnFor>=(path.length>1?.16:.05)){mdir=w;mback=b;turnFor=0}}
 /* Up or down, the view stops at the edge of the place, so that the screen is not half empty. The cards at the top cover the first 150 pixels. */
 function inView(y){const h=VH/2/cam.z,a=-110+h-150/cam.z,b=(MW+MH)*16+50-h;return a<b?clamp(y,a,b):(a+b)/2}
-function step(dt){ph+=dt;lost9(dt);moving=false;petStep(dt);
+function step(dt){ph+=dt;moving=false;petStep(dt);
  if(!walkOn(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
   }
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
@@ -52,7 +52,7 @@ function draw(){const dpr=DPR()*fine,w=Math.round(VW*dpr),H=Math.round(VH*dpr);f
  const near=p=>{const q=iso(p[0],p[1]);return Math.abs(q[0]-cam.x)<VW/2/cam.z+300&&q[1]>cam.y-VH/2/cam.z-100&&q[1]<cam.y+VH/2/cam.z+350},Z=MAP.props.filter(near).map(p=>[p[0]+p[1],p[2],p]);const rain=G.wx=='rain';for(const n of MAP.npc)if(h>6&&h<23)Z.push([n.x+n.y,c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
  Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain})]);Z.push(...petSprite());if(MAP.sprites)Z.push(...MAP.sprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[2]?still(cx,z[1],z[2][0],z[2][1],s,ox,oy):z[1](cx);
  const [a,k]=shade(),m=a>.01?`rgb(${k.split(',').map(v=>255-(255-v)*a|0)})`:'',dark=m&&(h<6.5||h>18);if(m!=shade0){$('shade').hidden=!m;$('shade').style.background=shade0=m}
- lampsOn(dark?clamp(h<6.5?6.5-h:(h-18)/1.5,0,1):0,where);const front=!!(rain||byKeys||MAP.over&&(MAP==HOME||!moving||leads()));if(fx.hidden==front)fx.hidden=!front;if(!front)return;fc.setTransform(1,0,0,1,0,0);fc.clearRect(0,0,w,H);world(fc);if(MAP.over)MAP.over(fc);keyMark(fc);
+ lampsOn(dark?clamp(h<6.5?6.5-h:(h-18)/1.5,0,1):0,where);const front=!!(rain||byKeys||MAP.over&&(MAP==HOME||leads()));if(fx.hidden==front)fx.hidden=!front;if(!front)return;fc.setTransform(1,0,0,1,0,0);fc.clearRect(0,0,w,H);world(fc);if(MAP.over)MAP.over(fc);keyMark(fc);
  if(rain){fc.setTransform(dpr,0,0,dpr,0,0);fc.strokeStyle='rgba(220,235,245,.4)';fc.lineWidth=1.2;fc.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;fc.moveTo(x,y);fc.lineTo(x-3,y+13)}fc.stroke()}}
 /* Slow frames are walked in several short steps, so that people keep their speed on a slow phone; after a real stop the rest is let go.
    When walking stays below about 45 frames a second, the street is drawn with fewer pixels, a step at a time; the next time the page opens it tries one step more again. Where fewer pixels do not help (a phone that saves power), the last step is taken back and that is that. */
