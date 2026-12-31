@@ -199,3 +199,5 @@ body:not(.stickr) #stick{right:auto;left:14px}body.stickr #dock{bottom:calc(92px
 /* Regional words */
 .orte{margin:12px 0}.orte>div{display:flex;align-items:center;gap:10px;padding:5px 0;border-top:1.5px solid var(--line)}.orte span{flex:1;min-width:0}.orte b{display:block;font-size:21px}.orte small{color:var(--mute);font-size:15px}
 .gegend summary{display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;padding:10px 0}.gegend summary>span{grid-row:1/3;font-size:26px}.gegend summary small{color:var(--mute);font-size:15px;font-weight:500}.gegend>.sbar{margin-top:12px}.gegend>p{margin:0 0 18px}.back~h2:has(+.gegend){margin-left:52px}
+/* what can be tapped in a picture, and the hand that shows it */
+.taps,.hand{position:fixed;z-index:3;pointer-events:none}.taps i{position:absolute;width:52px;height:52px;margin:-26px;border:4px solid #1d1d1b;outline:3px solid #ffd23a;border-radius:50%;animation:taps .6s ease-in-out infinite alternate}@keyframes taps{to{scale:1.15}}.hand{left:0;top:0;font-size:44px;line-height:1}#scene.close-up #art,#scene.half #art{touch-action:none}

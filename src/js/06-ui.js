@@ -110,9 +110,29 @@ function lineSaid(){const ok=s=>s&&s.length<170&&!s.includes('…')&&/\p{L}{2}/u
 function fillIn(L){const E=[...document.querySelectorAll('#body .blank:not(.right)')];if(!E.length||E.length>L.length)return 0;E.forEach((e,i)=>{e.textContent=i==E.length-1?L.slice(i).join(' '):L[i];e.classList.add('live','right')});return 1}
 /* A picture to tap: hit(x,y,W,H) gives the name of what is there. */
 let artHit=null;
-function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
+/* o.end: a last touch after all the work is done. It has a button to go on without it, and the cross does the same, so nothing is lost. */
+function askArt(top,hit,o={}){ask(top,[],o.end?{bar:`<button class="btn main wide" data-next>${o.end}</button>`}:{});return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={rows:[],pick(){},next(){if(o.end)end(res)(null);else askRes=this},leave:()=>o.end?end(res)(null):end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}};handIn()})}
 const ac=$('art'),A=ac.getContext('2d');
-ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k||k===0)artHit.res(k)});
+/* Pictures are tapped: whoever drags has chosen where the finger went down. A tap beside everything shows what can be tapped. */
+let artGo=null;const artXY=(x,y)=>{const r=ac.getBoundingClientRect();return [x-r.left,y-r.top,r.width,r.height]},artAt=(...a)=>{const k=artHit.hit(...a);return k||k===0?k:null},artPick=(x,y)=>{const k=artAt(...artXY(x,y));if(k==null)showTaps();else artHit.res(k)};
+ac.addEventListener('pointerdown',e=>{artGo=artHit&&curArt?.[0]!='schatten'?{x:e.clientX,y:e.clientY,h:artHit,far:false}:null;if(artGo)try{ac.setPointerCapture(e.pointerId)}catch(_){}});
+ac.addEventListener('pointermove',e=>{if(artGo&&Math.hypot(e.clientX-artGo.x,e.clientY-artGo.y)>24)artGo.far=true});
+ac.addEventListener('pointerup',()=>{const g=artGo;if(g?.far&&g.h==artHit){artGo={gone:true};artPick(g.x,g.y)}});
+ac.addEventListener('pointercancel',()=>artGo=null);
+ac.addEventListener('click',e=>{const g=artGo;artGo=null;if(artHit&&!g?.gone)artPick(e.clientX,e.clientY)});
+/* Every place that answers a tap, found by trying: the middle of each. */
+function tapSpots(){if(!artHit)return [];const [,,W1,H]=artXY(0,0),st=10,nx=Math.ceil(W1/st),ny=Math.ceil(H/st),K=Array.from({length:nx*ny},(_,i)=>artAt((i%nx+.5)*st,((i/nx|0)+.5)*st,W1,H)),seen=new Set(),out=[];
+ for(let i=0;i<K.length;i++){if(K[i]==null||seen.has(i))continue;const L=[i];seen.add(i);for(let j=0;j<L.length;j++){const c=L[j],x=c%nx;for(const d of [c-nx,c+nx,x?c-1:-1,x<nx-1?c+1:-1])if(d>=0&&d<K.length&&K[d]===K[i]&&!seen.has(d)){seen.add(d);L.push(d)}}
+  if(L.length<4)continue;const mx=L.reduce((s,c)=>s+c%nx,0)/L.length,my=L.reduce((s,c)=>s+(c/nx|0),0)/L.length,far=c=>Math.hypot(c%nx-mx,(c/nx|0)-my),b=L.reduce((a,c)=>far(c)<far(a)?c:a);out.push([(b%nx+.5)*st,((b/nx|0)+.5)*st])}return out}
+function showTaps(){$('scene').querySelector('.taps')?.remove();const L=tapSpots();if(!L.length)return;const r=ac.getBoundingClientRect(),d=document.createElement('div');d.className='taps';d.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;d.innerHTML=L.map(([x,y])=>`<i style="left:${x}px;top:${y}px"></i>`).join('');$('scene').append(d);setTimeout(()=>d.remove(),1800)}
+/* Whoever does nothing for a while, counted from the last tap or the end of the voice, sees a hand tap. It visits several places, so that it does
+   not say which one is right. Eight seconds, and more the longer the text. */
+let handT=0,handAt=0;const noHand=()=>$('scene').querySelector('.hand')?.remove();addEventListener('pointerdown',()=>{handAt=performance.now();noHand()},true);
+function handIn(){clearInterval(handT);noHand();if(!PACE)return;const me=artHit,n=[...$('body').querySelectorAll('.de')].reduce((a,e)=>a+e.textContent.length,0),ms=window.HAND??Math.min(30,8+n*.15)*1000;handAt=performance.now();
+ handT=setInterval(()=>{if(artHit!==me){clearInterval(handT);noHand();return}const now=performance.now();if($('pop').classList.contains('on')||document.hidden||VOICE.on||VOICE.soon){handAt=Math.max(handAt,now);return}if(now-handAt<ms)return;
+  const r=ac.getBoundingClientRect(),L=tapSpots(),P=(L.length>4?shuffle(L).slice(0,4):L).map(([x,y])=>[x+r.left,y+r.top]);if(!P.length)return;handAt=now+P.length*1100;showHand(P)},250)}
+function showHand(P){noHand();const h=document.createElement('div');h.className='hand';h.textContent='👆';$('scene').append(h);const n=P.length,at=([x,y],s)=>`translate(${x-22}px,${y-4}px) scale(${s})`,K=P.flatMap((p,i)=>[[.45,1.1],[.6,.82],[.75,1.1]].map(([d,s])=>({transform:at(p,s),opacity:1,offset:(i+d)/n})));
+ h.animate([{transform:at(P[0],1.1),opacity:0,offset:0},...K,{transform:at(P[n-1],1.1),opacity:0,offset:1}],{duration:n*1100,easing:'ease-in-out'}).onfinish=()=>h.remove()}
 /* Names written into a picture belong to their place too: [place, x, y, width, height], set down as the picture is drawn. */
 let NAMES=[];
 const nearest=(pts,x,y,r)=>{const n=NAMES.find(n=>x>=n[1]&&x<=n[1]+n[3]&&y>=n[2]&&y<=n[2]+n[4]&&pts.some(p=>p[0]==n[0]));if(n)return n[0];let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};

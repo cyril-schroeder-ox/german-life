@@ -26,7 +26,7 @@ async function einkauf(S,say){const O=Object.fromEntries(S.karte.map(i=>[i,20]))
 async function gast(S){const D=G.gast=G.gast||{},x=nextOf(D,DATA.gast.map((g,i)=>({k:i,g}))),[s,en,...A]=x.g;D[x.k]=(D[x.k]||0)+1;enOpen='';ANS=A[0];sayNow(s);const ok=await ask(`<div class="say"><small lang="de">${esc(W('Gast'))}</small><p>${de(s)}</p>${enBtn(en,s)}</div>`,tiles(shuffle(A),plain),{cls:'opts',nix:1})==A[0];if(ok){used(s);S.ruf=clamp(S.ruf+1,0,100)}await mark(ok,EX(s,en)+line(de(A[0]),'sm'));return ok}
 /* A whole week: the forecast, the order, guests, what they write, the accounts. */
 SPIEL.woche=async(S,wx=any(Object.keys(CAFE.WX)),ev=any(Object.keys(CAFE.EV)))=>{let good=0,of=0;const who=S.team[0]||'emre',P=o=>art('cafe',null,{S,wx,...o});P({who});const [a,ae]=satz('wetter_'+wx),[b,be]=satz('woche_'+ev);await weiter(sag(who,[a,ae],[b,be]));used(a);
- P({});const O=await einkauf(S,`<div class="say"><p>${de(a)} ${de(b)}</p></div>`),R=CAFE.week(S,O,wx,ev);
+ P({});const O=await einkauf(S,`<div class="say"><p>${de(a)} ${de(b)}</p>${enBtn(ae+' '+be,a+' '+b)}</div>`),R=CAFE.week(S,O,wx,ev);
  /* the week goes by, with two people who want something */
  for(let i=0;i<2;i++){let go=1,t0=performance.now();const tick=now=>{if(!go)return;P({run:.05+i*.5+(now-t0)/9000});requestAnimationFrame(tick)};if(PACE)requestAnimationFrame(tick);P({run:.05+i*.5});try{const q=i?W('Freitag'):W('Montag');$('body').innerHTML=`<h3 class="mid">${qde(q)}</h3>`;await wait(1300);of++;if(await gast(S))good++}finally{go=0}}
  /* what they write */
