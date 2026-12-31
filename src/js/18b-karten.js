@@ -5,7 +5,7 @@
 if(G.kshare==null){G.kshare=G.karten?1:0;if(G.karten)G.kdir=G.karten}
 const vorn=(it,w)=>{const wort=!!w,k=wort?w:it.k,en=wort?enMean(w):t(it.L[1]);return G.kdir=='e'?`<h2 class="fc-q">${esc(en)}</h2>`:`<h2 class="fc-q">${wort?wordHTML(w):qde(k)}</h2><div class="mid">${sayBtn(wort?wordTxt(w):k)}</div>`};
 /* The plural, or how a verb goes on: er geht, er ging, er ist gegangen. */
-const fcForms=k=>{const e=DICT[k];return e.g?e.only?t('only in the plural'):e.pl?`<span class="de" lang="de">die ${esc(e.pl)}</span>`:t('no plural'):e.v?`<span class="de" lang="de">${['h2','s','p'].map(f=>esc(verbSay(k,f)+(e.ref&&f=='h2'?' sich':''))).join(' · ')}</span>`:''};
+const fcForms=k=>{const e=DICT[k];return e.g?e.only?t('only in the plural'):e.pl?`<span class="de" lang="de">die ${esc(e.pl)}</span>`:t('no plural'):e.v?`<span class="de" lang="de">${['h2','s','p'].map(f=>esc(verbSay(k,f,e.ref))).join(' · ')}</span>`:''};
 function hinten(it,w){if(!w)return `<div class="fc-a"><h2>${qde(it.k)}</h2>${sayBtn(it.k)}<p class="mean">${esc(t(it.L[1]))}</p><p class="mute">${rich(it.info)}</p></div>`;const e=DICT[w],f=fcForms(w);
  return `<div class="fc-a">${e.pic?`<span class="pic sm">${e.pic}</span>`:''}<h2>${wordHTML(w)}</h2>${sayBtn(wordTxt(w))}${f?`<p class="mute">${f}</p>`:''}<p class="mean">${esc(mean(w))}</p></div>${e.ex?EX(e.ex[0],e.ex[1]):''}`}
 async function karte(x){const w=typeof x=='string'?x:'',it=w?null:x,s=w?wordTxt(w):it.k,B=$('scene').classList,had=B.contains('noart');B.add('noart');try{
