@@ -11,13 +11,13 @@ meal | die Käsespätzle, pl | noodles with cheese | 🧀
 meal | die Rösti, - | fried grated potatoes | 🥔
 meal | der Kaiserschmarrn, - | shredded pancake | 🥞
 
-place rail | der Bahnhof | 🚉 | rail | train,knigge unterwegs,tour be,tour li,wagon reise,clock,taxi,signs rail,fundbuero,ansage | bahn
+place rail | der Bahnhof | 🚉 | rail | train,gegend,knigge unterwegs,tour be,tour li,wagon reise,clock,taxi,signs rail,fundbuero,ansage | bahn
 ask schaffner | Ihr Zug fährt heute von einem anderen Gleis. Kommen Sie schnell! | Your train leaves from a different platform today. Come quickly!
 place info | die Touristeninformation | ℹ️ | town | way,hoeren,read towns,schatz,tour at,tour lu,dusie,imbiss,allein,text | dialekt
 ask info | Suchen Sie etwas? Ich habe einen Stadtplan für Sie! | Are you looking for something? I have a map of the town for you!
 place inn | das Wirtshaus | 🍺 | menu,polite | menu inn,essen draussen,pay,essen tipp,akzent,domino artikel,handy | trinkgeld
 ask kellner | Hier ist noch ein Tisch frei. Kommen Sie rein! | There is a free table here. Come in!
-place castle | das Schloss | 🏰 | sights | story,stamm,read sights,order travel,compounds town,ubahn,eigen | schloesser
+place castle | das Schloss | 🏰 | sights | story,gegend,stamm,read sights,order travel,compounds town,ubahn,eigen | schloesser
 ask info | Die Führung durch das Schloss beginnt in zehn Minuten! | The tour of the castle starts in ten minutes!
 place alps | die Berge | 🏔️ | nature | perfect,tour ch,tour st,signs nature,conj,prep | huette
 ask wanderer | Grüß Gott! Heute ist gutes Wetter für die Berge. | Hello! The weather is good for the mountains today.

@@ -1,0 +1,116 @@
+# The same thing by another name (20-regional.js), from the travelling year on.
+# gegend
+# standard | English | picture | where: other word | English of these words | what is worth knowing (German between _ and _)
+# Places: n in the north, hh Hamburg, be Berlin, o in the east, w Rhineland, he Hesse, sw in the south-west, by Bavaria, a Austria, ch Switzerland.
+# In brackets: heard there too, so never a wrong answer. After a comma the plural, as in the glossary. Areas after the Atlas zur deutschen Alltagssprache and the lists of Austrian and Swiss words.
+
+gegend
+das Brötchen | 🥖 | by,a(o) die Semmel, Semmeln; be die Schrippe, Schrippen; hh das Rundstück, Rundstücke; sw(he,w) der Weck, Wecke; ch das Weggli, Weggli | bread roll | At a bakery you can always say _Brötchen_ and point. Nobody will be cross.
+Guten Tag! | 👋 | n Moin!; by,a(sw) Grüß Gott!; ch Grüezi! | hello | _Moin_ is right at any time of day. _Grüß Gott_ is an ordinary greeting, for people who believe and for those who don't.
+Tschüss! | 🚶 | by Pfiat di!; a Baba!; ch(sw) Adieu! | bye | _Servus_ can mean both hello and bye in Bavaria and Austria. It is for people you call _du_.
+die Kartoffel | 🥔 | a(by) der Erdapfel, Erdäpfel | potato | The word says _Apfel der Erde_, apple of the earth. You also hear it in Bavaria.
+die Tomate | 🍅 | a der Paradeiser, Paradeiser | tomato | Mostly in and around Vienna. The name comes from _Paradies_, paradise.
+der Metzger | 🥩 | n der Schlachter, Schlachter; o(n,w) der Fleischer, Fleischer; a der Fleischhauer, Fleischhauer | butcher | _Metzger_ is the word of the south and the west. All four sell sausage.
+der Berliner | 🍩 | be,o der Pfannkuchen, Pfannkuchen; by,a(sw) der Krapfen, Krapfen; he(w) der Kreppel, Kreppel | jam doughnut | In Berlin itself nobody calls it a _Berliner_. At carnival it is eaten everywhere.
+der Pfannkuchen | 🥞 | be,o der Eierkuchen, Eierkuchen; a die Palatschinke, Palatschinken; ch die Omelette, Omeletten | pancake | Take care in Berlin: there a _Pfannkuchen_ is a doughnut with jam inside.
+die Frikadelle | 🍔 | be(o) die Bulette, Buletten; by das Fleischpflanzerl, Fleischpflanzerl; a das Fleischlaberl, Fleischlaberln; sw das Fleischküchle, Fleischküchle | meatball, flat and fried | Every region is sure that its own is the best. It is eaten warm or cold, with mustard.
+der Samstag | 📅 | n,o der Sonnabend, Sonnabende | Saturday | _Sonnabend_ is not Sunday evening! It is the whole day before Sunday.
+dieses Jahr | 🗓️ | by,a(ch,sw) heuer | this year | One short word for two. You also find it in newspapers there.
+der Januar | ❄️ | a der Jänner, - | January | It stands on every form in Austria. February is sometimes called _Feber_.
+die Tüte | 🛍️ | o(n,w) der Beutel, Beutel; a(by) das Sackerl, Sackerln; ch der Sack, Säcke | bag | At the checkout you are asked whether you need one. It usually costs a few cents.
+der Stuhl | 🪑 | a der Sessel, Sessel | chair | In Germany a _Sessel_ is a soft armchair. In Austria you sit on it at the kitchen table.
+der Schrank | 🚪 | a,ch(by,sw) der Kasten, Kästen | cupboard | In Germany a _Kasten_ is a box, for example one full of bottles.
+die Treppe | 🪜 | a(by,sw) die Stiege, Stiegen | stairs | In Vienna _Stiege 2_ in an address is the second staircase of the building.
+das Krankenhaus | 🏥 | a,ch(by,sw) das Spital, Spitäler | hospital | Worth knowing before you need it. The signs there say _Spital_ too.
+das Fahrrad | 🚲 | by(a) das Radl, Radl; ch das Velo, Velos | bicycle | In the north many people say _das Rad_. All of them need a lock.
+die Straßenbahn | 🚋 | by(ch,sw) die Tram, Trams; a die Bim, Bims; ch(by,sw) das Tram, Trams | tram | _Bim_ is the sound of its bell. The Swiss say _das Tram_, the people of Munich _die Tram_.
+der Schornsteinfeger | 🧹 | by(a) der Kaminkehrer, Kaminkehrer; a der Rauchfangkehrer, Rauchfangkehrer; ch(sw,he) der Kaminfeger, Kaminfeger | chimney sweep | He brings luck under every name. Some people touch a button of his jacket.
+der Junge | 👦 | by,a(sw,ch,he) der Bub, Buben; hh der Buttje, Buttjes | boy | _Bub_ is also understood in the north, but there it sounds like holidays in the mountains.
+das Mädchen | 👧 | n die Deern, Deerns; sw das Mädle, Mädle; a(by,o,n,w,he,sw) das Mädel, Mädeln | girl | The ending “-le” makes things small in Swabia, as “-chen” does elsewhere.
+gucken | 👀 | be kieken; by,a(sw,ch) schauen | to look | _Schau mal!_ and _guck mal!_ mean the same. In writing _schauen_ is the better choice.
+arbeiten | 💪 | sw(ch,he,w) schaffen; a hackeln | to work | In the rest of Germany _etwas schaffen_ means to manage something. A Swabian just goes to work.
+fegen | 🍂 | by,sw(a,ch,he) kehren; ch wischen | to sweep | A trap: in Germany _wischen_ is done with water, in Switzerland with a broom.
+Viertel vor elf | ⏰ | o,by,sw(a,he) drei viertel elf | a quarter to eleven | Three quarters of the eleventh hour are over. Think of it like _halb elf_, half of it.
+Viertel nach zehn | ⏰ | o,sw(by) viertel elf | a quarter past ten | Only a quarter of the eleventh hour is over, so it is 10:15 and not 11:15. It is easy to arrive an hour late because of this.
+das Abendessen | 🍽️ | n(o,w,he) das Abendbrot, -; ch das Nachtessen, Nachtessen | evening meal | In the north it is often really bread, with cheese and sausage.
+der Imbiss | 🥨 | by(a,sw) die Brotzeit, Brotzeiten; a(by) die Jause, Jausen; sw(by,o) das Vesper, Vesper; ch das Znüni, Znüni | snack | A small cold meal between the others. _Znüni_ is eaten at nine, as the word says.
+die Mütze | 🧢 | by,a(ch) die Haube, Hauben | cap, woolly hat | In Germany a _Haube_ is what covers the engine of a car.
+der Quark | 🥣 | a(by) der Topfen, - | soft white cheese, curd | It is in cakes and strudel. _So ein Quark!_ means what nonsense, but nobody says that with _Topfen_.
+die Sahne | 🍦 | a das Obers, -; ch(by,sw) der Rahm, - | cream | On your cake in Vienna it is _Schlagobers_, whipped cream.
+das Hackfleisch | 🍝 | o(n,w) das Gehackte, -; a das Faschierte, - | minced meat | _hacken_ is what is done with a knife, and in Austria the machine is a _Faschiermaschine_.
+die Aprikose | 🍑 | a(by) die Marille, Marillen | apricot | Dumplings with a whole _Marille_ inside are a summer dish in Austria.
+der Mais | 🌽 | a der Kukuruz, - | maize, sweetcorn | The word came from the languages in the east and south-east.
+grillen | 🍖 | ch grillieren | to barbecue | Many Swiss verbs end in “-ieren”: a car is not _geparkt_ but _parkiert_.
+die Karotte | 🥕 | o(n,w) die Möhre, Möhren; hh die Wurzel, Wurzeln; ch das Rüebli, Rüebli | carrot | _Wurzel_ really means root, and that is what a carrot is.
+
+note dorf | Stadt und Dorf | Town and village | 🐄
+In a village people greet everyone they meet, and they usually know who you are before you arrive. Many say „du“ quickly, and a promise counts as much as a paper. Rents and a meal at the inn cost less than in the city, but there is often only a bus or two a day, so nearly everyone needs a car. The fire brigade is made up of volunteers in most places: when the siren goes, the baker and the teacher run. Clubs hold everything together, for football, for brass music, for the maypole. In the city you can do as you like and nobody asks. In the village somebody asks, and somebody also helps.
+
+# A trip to the village: Aunt Resi and Uncle Sepp in Upper Bavaria. Format in 41-cafe. The place is made up.
+satz dorf | Tante Resi lädt dich in ihr Dorf ein. Pack deine Tasche! | Aunt Resi is inviting you to her village. Pack your bag!
+satz dorfneu | Tante Resi ruft an: Im Dorf ist heute viel los. Mach dich fertig! | Aunt Resi is phoning: a lot is going on in the village today. Get ready!
+
+folge dorf1 | 🚌 | Der Bus fährt zweimal am Tag | The bus runs twice a day
+bild out 🚌 🐄
+*: Du besuchst deine Tante Resi. Sie wohnt in einem kleinen Dorf in Bayern. | You are visiting your Aunt Resi. She lives in a small village in Bavaria.
+*: An der Haltestelle hängt ein Fahrplan. | There is a timetable at the bus stop.
+> Montag bis Samstag: 7:12 Uhr und 16:40 Uhr | Monday to Saturday: 7:12 am and 4:40 pm
+> Am Sonntag fährt kein Bus. | No buses on Sunday.
+? Wie oft fährt der Bus am Montag? | How often does the bus run on Monday? | zweimal | einmal | gar nicht
+bild out 🐄 🏡
+*: Eine fremde Frau kommt dir entgegen. Sie sagt: „Grüß Gott!“ | A woman you don't know comes towards you. She says: “Hello!”
+? Was machst du? | What do you do? | Ich grüße auch. | Ich grüße nicht. | Ich grüße nur ihren Hund.
+bild room 🥨 🧀 | resi
+resi: Servus! Schön, dass du da bist! Frau Huber hat mich schon angerufen. Sie hat dich an der Haltestelle gesehen. | Hello! How nice that you're here! Mrs Huber has already phoned me. She saw you at the bus stop.
+? Woher weiß Resi, dass du da bist? | How does Resi know that you are here? | Frau Huber hat sie angerufen. | Frau Huber hat ihr geschrieben. | Frau Huber hat sie besucht.
+resi: Hier kennt jeder jeden. Kennst du in der Stadt deine Nachbarn? | Here everyone knows everyone. Do you know your neighbours in the city?
+! Was antwortest du? | What do you answer?
+- Ja, aber nur ein paar. | Yes, but only a few. | paar | Hier kennst du bald alle! | Here you'll soon know them all!
+- Nein, leider nicht. | No, I'm afraid not. | nein | Dann fängst du heute damit an! | Then you'll start today!
+- Nein, und das ist auch gut so. | No, and that's just as well. | ruhe | Ach was! Wer holt dann deine Pakete? | Nonsense! Who fetches your parcels then?
+resi: Setz dich! Zur Brotzeit gibt es Semmeln, Käse und Wurst. | Sit down! For our snack there are rolls, cheese and sausage.
+? Was ist eine Brotzeit? | What is a „Brotzeit“? | ein kaltes Essen | eine heiße Suppe | ein süßer Kuchen
+sepp: Ich bin der Sepp. Wir sagen hier alle du. | I'm Sepp. We all say du here.
+? Was sagst du zu Sepp? | What do you say to Sepp? | Freut mich, dich kennenzulernen! | Freut mich, Sie kennenzulernen! | Freut mich, euch kennenzulernen!
+
+folge dorf2 | 🥚 | Ein Laden ohne Verkäufer | A shop without a shop assistant
+bild room 🥚 🍯 | resi
+resi: Holst du bitte zehn Eier, einen Liter Milch und ein Glas Honig? Der Laden ist neben der Kirche. | Will you get ten eggs, a litre of milk and a jar of honey, please? The shop is next to the church.
+*: Im Laden ist niemand. Auf dem Tisch steht nur eine kleine Kasse. | There is nobody in the shop. There is only a small cash box on the table.
+> 10 Eier: 3,50 Euro | 10 eggs: 3.50 euros
+> 1 Liter Milch: 1,30 Euro | 1 litre of milk: 1.30 euros
+> 1 Glas Honig: 6,50 Euro | 1 jar of honey: 6.50 euros
+> Bitte legen Sie das Geld in die Kasse. Danke! | Please put the money in the box. Thank you!
+? Wie viel Geld legst du in die Kasse? | How much money do you put in the box? | 11,30 Euro | 10,30 Euro | 13,10 Euro
+? Warum steht hier kein Verkäufer? | Why is there no shop assistant? | Der Bauer vertraut den Leuten. | Der Bauer kennt die Leute nicht. | Der Bauer hat heute geschlossen.
+bild room 🍺 🍖 | sepp
+*: Am Abend sitzt ihr im Wirtshaus. | In the evening you are at the inn.
+> Im Dorf: Schweinebraten 12,90 Euro, ein halber Liter Bier 3,90 Euro | In the village: roast pork 12.90 euros, half a litre of beer 3.90 euros
+> In München: Schweinebraten 19,50 Euro, ein halber Liter Bier 5,50 Euro | In Munich: roast pork 19.50 euros, half a litre of beer 5.50 euros
+? Wie viel billiger ist das Bier im Dorf? | How much cheaper is the beer in the village? | 1,60 Euro | 2,60 Euro | 6,60 Euro
+bild room 🏘️ 🍺 | sepp
+sepp: Auch die Wohnungen sind hier billiger. Aber ohne Auto kommst du nicht zum Arzt. | Flats are cheaper here, too. But without a car you can't get to the doctor.
+? Was ist im Dorf schwieriger? | What is more difficult in the village? | der Weg zum Arzt | der Weg zur Kirche | der Weg zum Wirtshaus
+sepp: Dafür helfen wir uns. Morgen fahre ich drei Nachbarn in die Stadt. | But we help each other. Tomorrow I'm driving three neighbours into town.
+! Wo möchtest du lieber wohnen? | Where would you rather live?
+- Lieber im Dorf. | Rather in the village. | dorf | Dann suchen wir dir ein Haus mit Garten! | Then we'll look for a house with a garden for you!
+- Lieber in der Stadt. | Rather in the city. | stadt | Das verstehe ich. Aber im Sommer kommst du zu uns! | I understand. But in summer you're coming to us!
+- Zwei Tage hier und fünf Tage dort. | Two days here and five days there. | beides | Das machen viele so. Der Zug am Freitag ist immer voll! | Lots of people do that. The train on Friday is always full!
+
+folge dorf3 | 🌲 | Der Baum steht! | The tree is up!
+bild out 🌲 🎺 | resi
+resi: Heute stellen wir unseren Maibaum auf. Er ist dreißig Meter lang! | Today we are putting up our maypole. It's thirty metres long!
+sepp: Wir brauchen keine Maschine, nur lange Stangen und viele Leute. | We don't need a machine, just long poles and lots of people.
+? Womit stellen sie den Baum auf? | What do they put the tree up with? | mit langen Stangen | mit einer großen Maschine | mit einem alten Traktor
+resi: Im letzten Jahr war der Baum plötzlich weg. Die Leute aus dem nächsten Dorf haben ihn in der Nacht gestohlen! | Last year the tree was suddenly gone. The people from the next village stole it during the night!
+sepp: Das ist ein alter Brauch. Wir haben ihn mit Bier und einer Brotzeit zurückgekauft. | It's an old custom. We bought it back with beer and a snack.
+? Was hat das Dorf für den Baum bezahlt? | What did the village pay for the tree? | Bier und etwas zu essen | Geld und etwas zu essen | Bier und neue Stangen
+! Du darfst helfen. Was machst du? | You may help. What do you do?
+- Ich nehme auch eine Stange. | I take a pole as well. | stange | Langsam! Alle zusammen: Hau ruck! | Slowly! All together: heave-ho!
+- Ich halte lieber die Hunde fest. | I'd rather hold the dogs. | hunde | Gut! Letztes Mal ist einer mitgelaufen. | Good! Last time one of them ran along.
+- Ich passe auf die Semmeln auf. | I look after the rolls. | semmel | Und warum fehlen jetzt schon drei? | And why are three missing already?
+*: Plötzlich heult die Sirene. Der Bäcker und die Lehrerin rennen los. | Suddenly the siren wails. The baker and the teacher start running.
+resi: Keine Angst! Unsere Feuerwehr ist freiwillig. Es hat nur ein Mülleimer gebrannt. | Don't worry! Our fire brigade is made up of volunteers. It was only a rubbish bin on fire.
+? Wer hilft hier, wenn es brennt? | Who helps here when there is a fire? | Leute aus dem Dorf | Leute aus der Stadt | nur der Bäcker
+resi: Servus! Nimm den Kuchen mit und komm bald wieder! | Bye! Take the cake with you and come back soon!
+? Was heißt „Servus“ hier? | What does “Servus” mean here? | Tschüss! | Danke! | Guten Tag!

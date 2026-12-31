@@ -36,11 +36,11 @@ const kapitel=(F,no,S,keep)=>scene(async()=>{art('room',null,{e:[F.pic]});await 
   keep();need('mood',14);spend(12);closed||await tellEnd(`<div class="reveal"><b>${stars(s>=.95?3:s>=.7?2:1)}</b><p>${plain(F.de)}</p></div>`)});
 /* What is due: a taster day in the teenage years, the direction at university, the choice of a job, its next episode, visitors in retirement. */
 const probeNext=()=>Object.keys(BERUF).find(k=>!G.probe?.[k]&&FOLGE['probe_'+k]);
-const jobDue=()=>berufDue()||(essenDue()?'essen':'');
+const jobDue=()=>berufDue()||(dorfDue()?'dorf':essenDue()?'essen':'');
 function berufDue(){const spaeter=G.d>G.since;if(G.stage=='teen')return spaeter&&G.prD!=G.d&&probeNext()?'probe':'';if(G.stage=='student')return spaeter&&!G.fach?'richtung':'';if(G.stage=='rente')return spaeter&&G.job?.n&&!G.job.f.besuch&&FOLGE['besuch_'+G.job.k]?'besuch':'';
  if(hausDue())return 'haus';if(!JOBSTAGES.includes(G.stage))return '';return G.job?G.job.n<jobStory().length&&G.d>G.job.d?'folge':'':spaeter||G.stage!='karriere'?'wahl':''}
-const jobReq=()=>{const ev=jobDue(),[s,en]=satz(ev=='folge'?'auf_'+G.job.k:ev=='wahl'?'beruf':ev=='haus'&&G.haus?.n?'hausneu':ev);return {k:'job',ev,at:ev=='folge'&&MAP?.door.job?'job':'home',who:{probe:'mama',richtung:'papa',besuch:'freund',haus:'alex',essen:JOBSTAGES.includes(G.stage)?'alex':'freundin'}[ev]||'emre',de:s,en}};
-const jobGo=ev=>ev=='probe'?probeTag():ev=='haus'?hausTag():ev=='essen'?essenTag():ev=='richtung'?richtung():ev=='besuch'?besuch():G.job?jobTuer():berufWahl();
+const jobReq=()=>{const ev=jobDue(),[s,en]=satz(ev=='folge'?'auf_'+G.job.k:ev=='wahl'?'beruf':ev=='haus'&&G.haus?.n?'hausneu':ev=='dorf'&&G.dorf?.n?'dorfneu':ev);return {k:'job',ev,at:ev=='folge'&&MAP?.door.job?'job':'home',who:{probe:'mama',richtung:'papa',besuch:'freund',haus:'alex',essen:JOBSTAGES.includes(G.stage)?'alex':'freundin',dorf:''}[ev]??'emre',de:s,en}};
+const jobGo=ev=>ev=='probe'?probeTag():ev=='haus'?hausTag():ev=='essen'?essenTag():ev=='dorf'?dorfTag():ev=='richtung'?richtung():ev=='besuch'?besuch():G.job?jobTuer():berufWahl();
 const probeTag=async()=>{const k=probeNext(),F=FOLGE['probe_'+k],S={f:{},mag:0};if(await kapitel(F,`${Object.keys(G.probe||{}).length+1} / ${Object.keys(BERUF).length}`,S,()=>{G.prD=G.d;(G.probe??={})[k]=G.d;(G.mag??={})[k]=S.mag})&&G.req?.k=='job')G.req=null;hud();planSoon()};
 const besuch=async()=>{const S=structuredClone(G.job);if(await kapitel(FOLGE['besuch_'+S.k],BERUF[S.k].pic,S,()=>{G.job.f.besuch=1})&&G.req?.k=='job')G.req=null;hud();planSoon()};
 /* What to study: it gives the first job there a good start. */

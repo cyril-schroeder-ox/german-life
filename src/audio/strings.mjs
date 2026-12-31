@@ -9,7 +9,7 @@ await Promise.all([...Array(PAGES).keys()].map(async w=>{const c=await browser.n
  if(!w)add(await p.evaluate(()=>{const L=[];for(const k in T.DICT){const e=T.DICT[k];L.push((e.g?e.g+' ':e.ref?'sich ':'')+k);if(e.ex)L.push(e.ex[0])}for(const U of Object.values(T.DATA.klein))for(const u of U)L.push(u[1]);for(const s of Object.values(T.DATA.song))for(const l of s.lines)L.push(l[0]);for(const k in T.DATA.note)L.push(...[...T.noteHTML(k).matchAll(/data-say="([^"]+)"/g)].map(m=>new DOMParser().parseFromString(m[1],'text/html').body.textContent));
   /* Orders in a shop are put together from pieces. */
   for(const S of Object.values(T.DATA.shop))for(const i of S.items)for(const n of [1,2,3])if(n==1||i.pl!='-')for(const u of ['','und '])L.push(u+T.count(i,n));
-  L.push(...T.streetSays(),...T.moreSays(),...T.toySays());
+  L.push(...T.streetSays(),...T.moreSays(),...T.toySays(),...T.regionSays());
   return [...L.map(T.spoken),...T.pieces('Ich hätte gern zwei Eier, bitte.')]}));
  add(await p.evaluate(async([w,PAGES,ROUNDS])=>{const got=new Set;window.HEARD=s=>{for(const x of T.pieces(T.spoken(s)))got.add(x)};new MutationObserver(M=>{for(const m of M)for(const n of m.addedNodes)if(n.querySelectorAll)for(const e of [n,...n.querySelectorAll('[data-say]')])if(e.dataset?.say)for(const x of T.pieces(T.spoken(e.dataset.say)))got.add(x)}).observe(document.body,{childList:true,subtree:true});
   T.closeAll();T.pace=0;SKILL=1;const ids=[...Object.keys(T.baby),...T.GAMES()].filter((x,i)=>i%PAGES==w);

@@ -324,6 +324,7 @@ Brief=kas-ten
 Brief=käs-ten
 Brief=mar-ken
 Brief=marke
+Brot=zei-ten
 Bü-che-reien
 Bü-cher=re-gal
 Bü-cher=re-gale
@@ -414,6 +415,7 @@ Ei-sen=bahn
 Ei-sen=bahn=brü-cke
 Ei-sen=bahn=brü-cken
 Eich-hörn-chen
+Eier=ku-chen
 Ein-bahn=stra-ßen
 Ein-bahn=straße
 ein-fa-ches
@@ -519,6 +521,9 @@ Ess=zim-mer
 Fa-mi-lien=fo-tos
 Fa-mi-lien=foto
 Fa-mi-lien=zim-mer
+Fa-schierte
+Fa-schier=ma-schi-nen
+Fa-schier=ma-schine
 Fach=frauen
 Fach=leute
 Fahr-bah-nen
@@ -530,6 +535,7 @@ Fahr-rad=prü-fun-gen
 Fahr-rad=prü-fung
 Fahr=kar-ten
 Fahr=karte
+Fahr=pläne
 Fahr=rä-der
 Fahr=rad=helm
 Fahr=rad=helme
@@ -568,6 +574,11 @@ Fla-schen=post
 Flamm=ku-chen
 flau-schig
 Flei-scher
+Fleisch=hauer
+Fleisch=küchle
+Fleisch=la-berl
+Fleisch=la-berln
+Fleisch=pflan-zerl
 Flie-gen=pilz
 Flie-gen=pilze
 Flug-zeuge
@@ -596,6 +607,7 @@ Frech-heit
 Frei-hei-ten
 Frei-tag=nach-mit-tag
 Frei-tag=nach-mit-tage
+frei-wil-lig
 Frei=bä-der
 frei=ge-nom-men
 frei=hal-ten
@@ -608,6 +620,8 @@ freund-li-chen
 freund-lich
 Freund-schaf-ten
 Freund-schaft
+Fri-ka-delle
+Fri-ka-del-len
 Fried=höfe
 Früh-linge
 früh-stü-cken
@@ -810,6 +824,7 @@ Gym-na-sien
 Gym-na-sium
 Ha-fen=straße
 Ha-fer-milch
+Hack=fleisch
 Hal-lo-ween
 Hal-te=stel-len
 Hal-te=stelle
@@ -939,6 +954,8 @@ Ju-gend=her-berge
 Ju-gend=zen-tren
 Ju-gend=zen-trum
 Ju-we-liere
+Ka-min=fe-ger
+Ka-min=keh-rer
 ka-putt=ge-hen
 ka-putt=geht
 Ka-rus-sell
@@ -996,6 +1013,7 @@ Kel-ler=tü-ren
 Kel-ler=tür
 ken-nen=ge-lernt
 ken-nen=ler-nen
+ken-nen=zu-ler-nen
 Kennt-nisse
 kern-ge-sund
 Kilo=me-ter
@@ -1222,7 +1240,9 @@ mit=fah-ren
 mit=fei-ern
 mit=ge-bracht
 mit=ge-kom-men
+mit=ge-lau-fen
 mit=kom-men
+mit=lau-fen
 mit=ma-chen
 mit=neh-men
 mit=spie-len
@@ -1243,6 +1263,7 @@ Mu-sik=schu-len
 Mu-sik=schule
 Mül-lers=toch-ter
 Mül-lers=töch-ter
+Müll=ei-mer
 Mut-ter=tag
 Mut-ter=tage
 Na-tio-nal=fei-er-tag
@@ -1270,6 +1291,7 @@ Nach=tisch
 nach=zu-fül-len
 Nacht=dienst
 Nacht=dienste
+Nacht=es-sen
 Nacht=hem-den
 Nacht=hemd
 Nacht=ruhe
@@ -1304,6 +1326,7 @@ Nuss=ku-chen
 Ohr=läpp-chen
 Ok-to-ber=fest
 Ok-to-ber=feste
+Ome-let-ten
 or-dent-lich
 or-ga-ni-sie-ren
 or-ga-ni-siere
@@ -1324,7 +1347,10 @@ Pa-pa-geien
 Pa-pier=korb
 Pa-pier=körbe
 Pa-pier=müll
+Pa-ra-dei-ser
+Pa-ra-diese
 Pa-ti-en-ten
+par-kie-ren
 Par-la-ment
 Par-la-mente
 Park=platz
@@ -1398,6 +1424,7 @@ Rat-schläge
 Rat=häu-ser
 Rau-cher=be-rei-che
 Rau-cher=be-reich
+Rauch=fang=keh-rer
 raus=brin-gen
 raus=ge-gan-gen
 raus=ge-hen
@@ -1474,6 +1501,8 @@ Rück=sei-ten
 Rück=seite
 Ruhe=zei-ten
 Rum-pel-stilz-chen
+Rund=stü-cke
+Rund=stück
 Sack-gas-sen
 Sack-gasse
 Sack-hüp-fen
@@ -1503,12 +1532,14 @@ schimpfte
 schla-fen-des
 schla-fend
 Schlach-ten
+Schlach-ter
 Schlaf=stö-run-gen
 Schlaf=stö-rung
 Schlaf=tee
 Schlaf=tees
 Schlaf=zim-mer
 Schlaf=zim-mers
+Schlag=obers
 Schlag=sahne
 Schlan-gen
 schlech-ter
@@ -1565,6 +1596,7 @@ Schnurr=bärte
 Scho-ko-la-den
 Scho-ko-la-den=ku-chen
 Scho-ko-lade
+Schorn=stein=fe-ger
 Schrau-ben
 Schre-ber=gar-ten
 Schre-ber=gär-ten
@@ -1664,6 +1696,8 @@ Sonn-tag=mit-tag
 Sonn-tag=mit-tage
 Sonn-tag=mor-gen
 Sonn-tags=ruhe
+Sonn=abend
+Sonn=abende
 Sons-ti-ges
 Spa-ghetti
 Spa-ghetti=eis
@@ -1752,6 +1786,7 @@ Su-per=markt
 Su-per=märkte
 Sü-ßig-kei-ten
 Sü-ßig-keit
+Süd=wes-ten
 sym-pa-thisch
 Ta-blet-ten
 Ta-ges-schau
@@ -1800,6 +1835,7 @@ Trach-ten=hüte
 trai-nie-ren
 trai-niere
 Trai-nings
+Trak-to-ren
 Trau-ri-ges
 Traum-la-gen
 Traum-lage
@@ -1926,6 +1962,7 @@ ver-hei-ra-tet
 Ver-käu-fe-rin
 Ver-käu-fe-rin-nen
 ver-kau-fen
+Ver-käu-fer
 Ver-kaufst
 ver-klä-ren
 ver-klei-den
@@ -2181,8 +2218,10 @@ zu-rück=fah-ren
 zu-rück=ge-ben
 zu-rück=ge-bracht
 zu-rück=ge-ge-ben
+zu-rück=ge-kauft
 zu-rück=ge-kom-men
 zu-rück=ho-len
+zu-rück=kau-fen
 zu-rück=kom-men
 zu-rück=komme
 zu-rück=lie-gen

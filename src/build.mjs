@@ -20,6 +20,8 @@ function entry(src,en,pic,ex,forms,where){const k=wordKey(src),[head,pl,weak]=sr
 /* The glossary comes first: its listed forms win over derived ones. */
 for(const [src,en,...r] of C.gloss){const where=r.pop();entry(src,en,'',null,(r[0]||'').split(' ').filter(Boolean),where)}
 for(const w of Object.values(C.words)){const g=DICT[wordKey(w.src)];if(g){delete DICT[wordKey(w.src)]}entry(w.src,w.en,w.pic,w.ex,null,w.where)}
+/* Words of one region: known to the dictionary, but nothing to be learned with the words of the stages. */
+for(const x of C.gegend)for(const v of x.v)if(/^(der|die|das) \S+(,|$)/.test(v.src)&&!DICT[wordKey(v.src)])entry(v.src,x.en+' (local word)','',null,null,'gegend');
 for(const [src,en,pic,where] of C.extra)entry(src,en,pic,null,null,where);
 
 
@@ -43,6 +45,7 @@ for(const [k,P] of Object.entries(C.teile)){if(!DICT[k])problems.push(`parts: no
 for(const k of C.ganz)if(!DICT[k])problems.push(`parts: no entry ${k}`);
 for(const k in DICT)if(DICT[k].v?.[0]&&!C.prefix[DICT[k].v[0]])problems.push(`parts: no meaning for the prefix of ${k}`);
 for(const o of C.schatz){if(!DICT[o.k]?.g)problems.push(`treasure hunt: no noun ${o.k}`);for(const x of o.L)de(x[0],'schatz')}
+for(const x of C.gegend){de(x.k,'gegend');for(const y of x.info.matchAll(/_([^_]+)_/g))if(y[1][0]!='-')de(y[1],'gegend '+x.k)}
 for(const o of C.akzent)for(const x of o.L)for(const s of [x[1],...x.slice(4)])de(s,'akzent');
 for(const k of C.saga){if(k.P.length!=7)throw Error(`saga ${k.de}: seven pages expected`);de(k.de,'saga');for(const p of k.P)de(p[1],'saga')}
 for(const d of C.dialog){for(const x of d.L)de(x[0].slice(1),'dialog');for(const q of d.q)for(const x of [q[0],...q.slice(2)])de(x,'dialog')}
@@ -109,7 +112,7 @@ if(hyNo.length){console.error(`src/trennung.txt lacks ${hyNo.length} words, see 
 /* ---------- new words of the day ----------
    Words outside the lists of the stages: the stage where each first stands in a text, and the shortest good sentence from there with its English. */
 const NEU={};{const O=C.stages.map(s=>s.k),at={},low=(k,i)=>{at[k]=Math.min(at[k]??99,i)};C.stages.forEach((s,i)=>{for(const p of Object.values(s.place)){for(const x of p.play){const a=x.split(' ')[1];if(a)low(a,i)}if(p.note)low(p.note,i)}});
- const DEF={saga:1,fest:1,riddle:1,tier:1,bedarf:1,befehl:1,versteck:1,train:1,schatz:2,dusie:2,trash:3,umgang:3,autobahn:4,spuren:4,tag:4,ausflug:4,flohmarkt:4,app:3,brief:7,gast:7},FOL=[[/^tier/,1],[/^probe/,2],[/^haus/,8],[/^besuch/,9]],pure=s=>s.replace(/[[\]*]/g,'').replace(/^[♀♂]/,'');
+ const DEF={saga:1,fest:1,riddle:1,tier:1,bedarf:1,befehl:1,versteck:1,train:1,schatz:2,dusie:2,trash:3,umgang:3,autobahn:4,spuren:4,tag:4,gegend:4,ausflug:4,flohmarkt:4,app:3,brief:7,gast:7},FOL=[[/^tier/,1],[/^probe/,2],[/^dorf/,4],[/^haus/,8],[/^besuch/,9]],pure=s=>s.replace(/[[\]*]/g,'').replace(/^[♀♂]/,'');
  const first={},put=(s,en,i)=>{s=pure(s);for(const x of parseDe(s))if(x.w)first[x.w]=Math.min(first[x.w]??99,i);if(!en)return;const cut=t=>t.split(/(?<=[.!?]) (?=[„A-ZÄÖÜ“"'])/),A=cut(s),B=cut(en);if(A.length>1&&A.length==B.length)A.forEach((a,j)=>one(a,B[j],i));one(s,en,i)},one=(s,en,i)=>{if(!/[.!?]$/.test(s)||/[{…]|\d{3}/.test(s))return;const P=parseDe(s),n=P.filter(x=>x.word).length;if(n<3||n>16)return;for(const x of P)if(x.w&&DICT[x.w]&&!C.words[x.w]){const v=i*100+Math.abs(n-6)*4,o=NEU[x.w];if(!o||v<o[0])NEU[x.w]=[v,i,s,en]}};
  const said=new Set(T.map(x=>x[0])),isEn=s=>typeof s=='string'&&/[a-z]{2}/i.test(s)&&!said.has(pure(s)),walk=(x,i)=>{if(!x||typeof x!='object')return;if(Array.isArray(x)){x.forEach((s,j)=>{if(typeof s=='string'){if(said.has(pure(s)))put(s,isEn(x[j+1])?x[j+1]:'',i)}else walk(s,i)});return}
   if(typeof x.de=='string')put(x.de,isEn(x.en)?x.en:'',i);for(const [k,v] of Object.entries(x))if(typeof v=='string'){if(k!='de'&&said.has(pure(v)))put(v,k=='t'&&isEn(x.en)?x.en:'',i)}else if(v)walk(k=='a'&&Array.isArray(v)?v.slice(0,1):v,i)};
@@ -124,7 +127,7 @@ if(process.argv.includes('-n'))fs.writeFileSync('/tmp/neu.json',JSON.stringify(N
 
 /* ---------- the page ---------- */
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-const DATA={trenn:HY.filter(l=>/[-=]/.test(l)).join(' '),neu:NEU,mail:C.mail,hinweis:C.hinweis,zettel:C.zettel,meldung:C.meldung,geruecht:C.geruecht,wendung:C.wendung,derb:C.derb,derbwort:C.derbwort,families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,teile:C.teile,mehr:C.mehr,klein:C.klein,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses,gruppe:C.gruppe,ansage:C.ansage,umgang:C.umgang,flohmarkt:C.flohmarkt,folge:C.folge,satz:C.satz,krank:C.krank,heft:C.heft,erklaer:C.erklaer,klasse:C.klasse,gast:C.gast,muster:C.muster,text:C.text,klemme:C.klemme,eigen:C.eigen,adj:[...soft].filter(k=>C.words[k]),tier:C.tier,bedarf:C.bedarf,befehl:C.befehl,versteck:C.versteck,antwort:C.antwort,app:C.app,ausflug:C.ausflug,brief:C.brief,tag:C.tag};
+const DATA={trenn:HY.filter(l=>/[-=]/.test(l)).join(' '),neu:NEU,mail:C.mail,hinweis:C.hinweis,zettel:C.zettel,meldung:C.meldung,geruecht:C.geruecht,wendung:C.wendung,derb:C.derb,derbwort:C.derbwort,families:C.families,bau:C.bau,dialog:C.dialog,saga:C.saga,schatz:C.schatz,akzent:C.akzent,gegend:C.gegend,teile:C.teile,mehr:C.mehr,klein:C.klein,prefix:C.prefix,ganz:C.ganz,train:C.train,riddle:C.riddle,file:C.file,fest:C.fest,cv:C.cv,custom:C.custom,tour:C.tour,autobahn:C.autobahn,spuren:C.spuren,stages:C.stages,shop:C.shop,menu:C.menu,trash:C.trash,cases:C.cases,order:C.order,compounds:C.compounds,dusie:C.dusie,signs:C.signs,read:C.read,chat:C.chat,reply:C.reply,song:C.song,cook:C.cook,note:C.note,guide:C.guide,tenses:C.tenses,gruppe:C.gruppe,ansage:C.ansage,umgang:C.umgang,flohmarkt:C.flohmarkt,folge:C.folge,satz:C.satz,krank:C.krank,heft:C.heft,erklaer:C.erklaer,klasse:C.klasse,gast:C.gast,muster:C.muster,text:C.text,klemme:C.klemme,eigen:C.eigen,adj:[...soft].filter(k=>C.words[k]),tier:C.tier,bedarf:C.bedarf,befehl:C.befehl,versteck:C.versteck,antwort:C.antwort,app:C.app,ausflug:C.ausflug,brief:C.brief,tag:C.tag};
 let html=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p).replace(/^\/\*[^]*?\*\/\n/gm,'')).replace('__DICT__',()=>lit(DICT)).replace('__FORMS__',()=>lit(FORMS)).replace('__SEP__',()=>lit(SEP)).replace('__DATA__',()=>lit(DATA));
 const VER=crypto.createHash('sha1').update(html).digest('hex').slice(0,7);html=html.replace('@@VER',VER);
 const assets=fs.readdirSync(path.join(SRC,'assets')).sort(),put=(d,f,x)=>{fs.mkdirSync(path.dirname(path.join(d,f)),{recursive:true});fs.writeFileSync(path.join(d,f),x)};
