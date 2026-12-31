@@ -7,9 +7,10 @@ function ranked(){const r=k=>{const s=G.sk[k],now=dueBy(s),iv=Math.max(DAY,IVL[s
 /* German to its meaning at first, now and then only heard; the other way round and the article as a word settles. */
 function recallTest(k){const lv=keep('lv',()=>G.sk[k]?.lv||0),x=dice(),e=DICT[k];if(e.g&&!e.only&&lv&&x<.18)return askArticle(k);if(!G.mute&&lv&&x>.85)return hearWord(k);if(x<(lv>1?.6:.3))return e.pic&&x<.15?picToWord(k):meanToWord(k);return wordToMean(k)}
 /* Asks each word until it was right once. onRight draws the progress. */
-async function recallRound(L,{right=()=>{}}={}){const q=L.map(k=>[k,{}]),bad=new Set();while(q.length){const c=q.shift(),[k,rep]=c,ok=await asked(rep,()=>recallTest(k));if(!bad.has(k)||!ok)graded(k,ok);save();if(ok)right(k,!bad.has(k));else{bad.add(k);q.splice(Math.min(2,q.length),0,c)}}return bad}
+async function recallRound(L,{right=()=>{}}={}){const q=L.map(k=>[k,{}]),bad=new Set();while(q.length){const c=q.shift(),[k,rep]=c,fc=rep.f??=Math.random()<G.kshare?1:0,ok=await asked(rep,()=>fc?karte(k):recallTest(k));if(!bad.has(k)||!ok)graded(k,ok);heute().k[k]=1;save();if(ok)right(k,!bad.has(k));else{bad.add(k);q.splice(Math.min(2,q.length),0,c)}}return bad}
+/* The short round at home, as quiz or flashcards like the revision; with flashcards in it, it has the look of the revision throughout and the picture comes back at the end. */
 const recallScene=()=>scene(async()=>{const a=G.stage=='baby'?'blocks':'cards',L=ranked().slice(0,HAND),F=stage().lines.few;let n=0;art(a,null,0);if(L.length<4)return tellEnd(F?talk(...F):line('👶'));
- const bad=await recallRound(L,{right:()=>art(a,null,++n)});spend(10);need('mood',12);await tellEnd(`<div class="reveal"><b>${L.length-bad.size} / ${L.length}</b></div>`+(bad.size?wordList([...bad]):''))});
+ const round=()=>recallRound(L,{right:()=>{art(a,null,++n);if(G.kshare)rvBar({n,of:L.length})}});let bad;if(G.kshare)try{rvBar({n,of:L.length});bad=await revLook(round)}finally{$('rbar').hidden=true}else bad=await round();spend(10);need('mood',12);await tellEnd(`<div class="reveal"><b>${L.length-bad.size} / ${L.length}</b></div>`+(bad.size?wordList([...bad]):''))});
 
 /* ---------- the day's revision ----------
    The set is chosen once and saved with its place, so that it never grows and goes on where it was left, whatever happened in between.
@@ -32,7 +33,7 @@ async function askCard([a,k,rep]){enOpen='';const fc=/[kw]/.test(a)&&(rep.f??=Ma
 const cardIs=([a,k])=>a=='k'?DICT[k]&&G.sk[k]:a=='v'?DICT[k.slice(0,k.lastIndexOf(' '))]?.v:a=='m'?MU[k]:WD.some(x=>x.k==k);
 /* One look from the first card to the last, quiz or flashcard: no picture, the question in the middle, the answers down by the thumb. */
 const ohneBild=async f=>{const B=$('scene').classList,had=B.contains('noart');B.add('noart');try{return await f()}finally{if(!had){B.remove('noart');paintArt()}}};
-const rvRun=()=>ohneBild(async()=>{const B=$('scene').classList;B.add('rev');try{return await rvCards()}finally{B.remove('rev')}});
+const revLook=f=>ohneBild(async()=>{const B=$('scene').classList;B.add('rev');try{return await f()}finally{B.remove('rev')}}),rvRun=()=>revLook(rvCards);
 /* A plain bar with a count of the cards done. */
 function rvBar(R){const b=$('rbar');b.hidden=false;b.style.setProperty('--w',2*String(R.of).length+2);b.firstElementChild.style.width=100*R.n/R.of+'%';$('rcount').textContent=`${R.n} / ${R.of}`}
 async function rvCards(){const R=G.rv;R.q=R.q.filter(cardIs);rvBar(R);while(R.q.length){const c=R.q[0],id=c[0]+c[1],ok=await askCard(c);R.q.shift();if(ok){R.n++;if(!R.bad.includes(id))R.first++}else{if(!R.bad.includes(id)){R.bad.push(id);R.again.push(c)}R.q.splice(Math.min(2,R.q.length),0,c)}save();rvBar(R)}return R}
