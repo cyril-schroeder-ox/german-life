@@ -50,12 +50,12 @@ const newestDay=()=>G.saga.d==dkey(0);
 const iced=()=>G.iced[dkey(1)]?`<p class="hint">❄️ ${t('The day you missed is covered.')}</p>`:'';
 
 /* ---------- the words just learned ---------- */
-const known=()=>Object.keys(G.sk).filter(k=>DICT[k]&&(G.sk[k].in||learned(k))).length;
+const met9=()=>Object.keys(G.sk).filter(k=>DICT[k]&&taught(k)).length;
 const chips=L=>`<div class="chips">${L.map(k=>`<span>${DICT[k].pic||''} ${wordHTML(k)}</span>`).join('')}</div>`;
 async function recap(){const L=G.rec.slice(-16);G.rec=[];save();const pics=L.map(k=>DICT[k].pic).filter(Boolean).slice(0,10);art('rain',null,{pics});
  await ask(`<div class="reveal"><b>${L.length}</b><p>${t('new words')}</p></div>${chips(L)}`,[],{bar:`<button class="btn main wide" data-next>${t('Quick check')}</button>`});
  const Q=shuffle(L).slice(0,5);let n=0;const b=$('rbar');b.hidden=false;try{for(const k of Q){b.firstElementChild.style.width=n/Q.length*100+'%';enOpen='';const ok=await(!G.mute&&n%2?hearWord(k):wordToMean(k));graded(k,ok);n++;save()}}finally{b.hidden=true}
- art('rain',null,{pics});const all=known(),p=tellEnd(`<div class="reveal"><b class="count">${all}</b><p>${t('words you know')}</p></div><p class="plus">+${L.length}</p>`,t('Next'));
+ art('rain',null,{pics});const all=met9(),p=tellEnd(`<div class="reveal"><b class="count">${all}</b><p>${t("words you've seen")}</p></div><p class="plus">+${L.length}</p>`,t('Next'));
  if(PACE){const e=document.querySelector('#body .count'),t0=performance.now(),from=all-L.length;const up=now=>{if(!e.isConnected)return;const x=Math.min(1,(now-t0)/900);e.textContent=Math.round(from+(all-from)*(1-(1-x)**3));if(x<1)requestAnimationFrame(up)};up(t0)}await p}
 /* Enough new words since the last time: a short break, which ends the day if that is still open. */
 const recapDue=()=>G.rec.length>=RECAP;
