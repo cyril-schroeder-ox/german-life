@@ -6,13 +6,14 @@ if(G.kshare==null){G.kshare=G.karten?1:0;if(G.karten)G.kdir=G.karten}
 const vorn=(it,w)=>{const wort=!!w,k=wort?w:it.k,en=wort?enMean(w):t(it.L[1]);return G.kdir=='e'?`<h2 class="fc-q">${esc(en)}</h2>`:`<h2 class="fc-q">${wort?wordHTML(w):qde(k)}</h2><div class="mid">${sayBtn(wort?wordTxt(w):k)}</div>`};
 /* The plural, or how a verb goes on: er geht, er ging, er ist gegangen. */
 const fcForms=k=>{const e=DICT[k];return e.g?e.only?t('only in the plural'):e.pl?`<span class="de" lang="de">die ${esc(e.pl)}</span>`:t('no plural'):e.v?`<span class="de" lang="de">${['h2','s','p'].map(f=>esc(verbSay(k,f,e.ref))).join(' · ')}</span>`:''};
-function hinten(it,w){if(!w)return `<div class="fc-a"><h2>${qde(it.k)}</h2>${sayBtn(it.k)}<p class="mean">${esc(t(it.L[1]))}</p><p class="mute">${rich(it.info)}</p></div>`;const e=DICT[w],f=fcForms(w);
- return `<div class="fc-a">${e.pic?`<span class="pic sm">${e.pic}</span>`:''}<h2>${wordHTML(w)}</h2>${sayBtn(wordTxt(w))}${f?`<p class="mute">${f}</p>`:''}<p class="mean">${esc(mean(w))}</p></div>${e.ex?EX(e.ex[0],e.ex[1]):''}`}
+/* What the turned card adds below the question, which stays where it is. */
+function hinten(it,w){const E=G.kdir=='e',deutsch=(html,say)=>E?`<h2>${html}</h2>${sayBtn(say)}`:'';if(!w)return `<div class="fc-a">${deutsch(qde(it.k),it.k)}${E?'':`<p class="mean">${esc(t(it.L[1]))}</p>`}<p class="mute">${rich(it.info)}</p></div>`;const e=DICT[w],f=fcForms(w);
+ return `<div class="fc-a">${deutsch(wordHTML(w),wordTxt(w))}${f?`<p class="mute">${f}</p>`:''}<p class="mean">${esc(mean(w))}</p>${e.pic?`<span class="pic sm">${e.pic}</span>`:''}</div>${e.ex?EX(e.ex[0],e.ex[1]):''}`}
 /* A cross and a check mark; the words are there for screen readers. */
 const jn=(s,d)=>`<span role="img" aria-label="${t(s)}">${svg(`<path d="${d}" class="s"/>`)}</span>`;
 async function karte(x){const w=typeof x=='string'?x:'',it=w?null:x,s=w?wordTxt(w):it.k,B=$('scene').classList,had=B.contains('noart');B.add('noart');try{
   enOpen='';ANS=null;if(G.kdir!='e')sayNow(s);await ask(`<div class="fc">${vorn(it,w)}</div>`,[],{bar:`<button class="btn main wide" data-next>${t('Show')}</button>`,met:1});
-  hush();enOpen='';ANS=1;sayNow(s);const p=ask(`<div class="fc back">${hinten(it,w)}</div>`,[[jn('Not yet','M6 6l12 12M18 6L6 18'),0,'tile'],[jn('Knew it','M4.500 12.500l5 5L19.500 7'),1,'tile']],{cls:'yn',met:1});if(askRes)askRes.karte=1;const ok=!!await p;hush();return ok}finally{if(!had)B.remove('noart')}}
+  hush();enOpen='';ANS=1;sayNow(s);const p=ask(`<div class="fc back">${vorn(it,w)}${hinten(it,w)}</div>`,[[jn('Not yet','M6 6l12 12M18 6L6 18'),0,'tile'],[jn('Knew it','M4.500 12.500l5 5L19.500 7'),1,'tile']],{cls:'yn',met:1});if(askRes)askRes.karte=1;const ok=!!await p;hush();return ok}finally{if(!had)B.remove('noart')}}
 addEventListener('keydown',e=>{if(!askRes?.karte||e.repeat||!/^Arrow(Left|Right)$/.test(e.key)||e.ctrlKey||e.metaKey||e.altKey||$('pop').classList.contains('on')||$('sheet').classList.contains('on'))return;answer('pick',e.key=='ArrowRight'?1:0);e.preventDefault();e.stopImmediatePropagation()},true);
 /* A tap on the card turns it as well. */
 $('body').addEventListener('click',e=>{if(askRes?.rows?.length===0&&$('body').querySelector('.fc:not(.back)')&&!e.target.closest('button,.w'))answer('next')});

@@ -37,7 +37,7 @@ const LOWER=['low','lower','least'];
 let endOf=null;
 function fitBody(){const b=$('body'),n=b.querySelectorAll('[data-i]').length,all=b.querySelector('[data-next],.all'),few=!all&&n>1&&n<7&&b.querySelector('.rows');b.classList.remove(...LOWER);fit(b);if(!b.offsetWidth||!all&&!few)return;
  const high=()=>b.scrollHeight>b.clientHeight+1;for(const c of few?LOWER.slice(0,2):LOWER){if(!high())return;b.classList.add(c);fit(b)}
- if(few&&high()&&endOf!=few){endOf=few;b.scrollTop=1e5}}
+ if(few&&!b.querySelector('.fc')&&high()&&endOf!=few){endOf=few;b.scrollTop=1e5}}
 const FITS={body:fitBody,sheet:()=>fit($('sheet')),pop:()=>fit($('pop')),task:()=>fit($('task'))};
 for(const id in FITS)new MutationObserver(FITS[id]).observe($(id),{childList:true,subtree:true});addEventListener('resize',()=>{for(const id in FITS)FITS[id]()});
 
