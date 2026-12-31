@@ -36,7 +36,7 @@ const nacht=()=>play1('nacht',async()=>{art('room','mama',{e:['🧸','🍪']});a
    if(bad){miss(p[4]);miss(p[5])}else{credit(p[4]);credit(p[5]);need('mood',1)}save()}
   S.L=[];S.open=null;enOpen='';
   if(S.bites>2){ANS=null;await page(talk('mama',W('Der Keks ist weg! Morgen passt der Teddy wieder auf.'),'The biscuit is gone! Tomorrow the teddy will keep watch again.'),t('Next'))}
-  else{await leap(.3,.8);S.bear.flip=0;S.run=[...Array(7).keys()].map(k=>({x:.72+k%4*.08+(k>3?.04:0),y:k>3?.86:.95,v:0,f:0}));ANS=1;await askArt(talk('mama',W('Alle Mäuse kommen! Teddy, brumm laut!'),'All the mice are coming! Teddy, growl loudly!'),(x,y,W1,H)=>Math.hypot(x-W1*S.bear.x,y-H*S.bear.y)<W1/3.2?1:null);ANS=null;S.shake=.9;for(const m of S.run){m.f=1;m.v=.55+Math.random()*.5}await move(900,t1=>S.bear.roar=t1<1?Math.sin(t1*Math.PI):0);
+  else{await leap(.3,.8);S.bear.flip=0;S.run=[...Array(7).keys()].map(k=>({x:.72+k%4*.08+(k>3?.04:0),y:k>3?.86:.95,v:0,f:0}));ANS=1;await askArt(talk('mama',W('Alle Mäuse kommen! Teddy, brumm laut!'),'All the mice are coming! Teddy, growl loudly!'),(x,y,W1,H)=>Math.hypot(x-W1*S.bear.x,y-H*S.bear.y)<W1/3.2?1:null,{end:t('Next')});ANS=null;S.shake=.9;for(const m of S.run){m.f=1;m.v=.55+Math.random()*.5}await move(900,t1=>S.bear.roar=t1<1?Math.sin(t1*Math.PI):0);
    S.day=1;S.run=[];S.bear={x:.4,y:.82};paint();need('mood',5);await page(talk('mama',W('Guten Morgen! Der Keks ist noch da.'),'Good morning! The biscuit is still there.'),t('Next'))}}finally{on=false}
  need('mood',4);spend(8)});
 const teddySays=()=>[...ECKEN.map(mouseAt),...DOZE.map(oopsSay)];
