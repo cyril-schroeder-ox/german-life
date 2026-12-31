@@ -3,7 +3,7 @@
    homework later on, or a game of cards. Only words and short expressions, never whole sentences. */
 const HAND=8;
 /* Most overdue for its interval first, then what comes up soonest. */
-function ranked(){const now=Date.now(),r=k=>{const s=G.sk[k],iv=Math.max(DAY,IVL[s.lv||0]),f=inFocus(k),over=(now-(s.due||0)+(f?iv/2:0))/iv;return (over>=0?-9-Math.min(8,over):-over)-(s.lk&&over>=0?1:0)-(f?1:0)+Math.random()*.3};return recallable().map(k=>[r(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+function ranked(){const r=k=>{const s=G.sk[k],now=dueBy(s),iv=Math.max(DAY,IVL[s.lv||0]),f=inFocus(k),over=(now-(s.due||0)+(f?iv/2:0))/iv;return (over>=0?-9-Math.min(8,over):-over)-(s.lk&&over>=0?1:0)-(f?1:0)+Math.random()*.3};return recallable().map(k=>[r(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
 /* German to its meaning at first, now and then only heard; the other way round and the article as a word settles. */
 function recallTest(k){const lv=keep('lv',()=>G.sk[k]?.lv||0),x=dice(),e=DICT[k];if(e.g&&!e.only&&lv&&x<.18)return askArticle(k);if(!G.mute&&lv&&x>.85)return hearWord(k);if(x<(lv>1?.6:.3))return e.pic&&x<.15?picToWord(k):meanToWord(k);return wordToMean(k)}
 /* Asks each word until it was right once. onRight draws the progress. */

@@ -7,7 +7,7 @@ const MUSTER=[...DATA.muster,...Object.entries(ALT).map(([k,g])=>{const x=DATA.g
 const musterMet=m=>!!G.mu[m.k]||m.alt&&!!(G.fun[m.k]||G.taught[m.alt]);
 const mu=m=>G.mu[m.k]=G.mu[m.k]||{lv:0,due:0,n:0,i:rnd(m.L.length),r:[]};
 const inFocusM=m=>G.focus.includes('m:'+m.k)||G.focus.includes('p:'+m.typ);
-const dueMuster=()=>MUSTER.filter(musterMet).map(m=>{const s=G.mu[m.k]||{},f=inFocusM(m),due=(s.due||0)-(f?IVL[s.lv||0]/2:0);return [due>Date.now()?0:(f?2:1)*(1+Math.random()),m]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+const dueMuster=()=>MUSTER.filter(musterMet).map(m=>{const s=G.mu[m.k]||{},f=inFocusM(m),due=(s.due||0)-(f?IVL[s.lv||0]/2:0);return [due>dueBy(s)?0:(f?2:1)*(1+Math.random()),m]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
 async function askMuster(m){const s=mu(m),x=m.L[keep('m',()=>s.i++)%m.L.length],ok=await luecke(x[3]?x:[...x,m.info],{hand:keep('h',()=>s.n>1)&&x[2][0].length>1&&!m.alt&&m.typ!='klein'});s.n++;s.r=[...s.r,ok?1:0].slice(-12);if(!ok)setLv(s,0);else if(isDue(s))setLv(s,(s.lv||0)+1);tallyM(m,ok);save();return ok}
 /* The next one to meet: what the player focuses on, then this stage, then what was left behind. */
 function nextMuster(){const now=ORDER.indexOf(G.stage);return DATA.muster.filter(m=>!G.mu[m.k]&&ORDER.indexOf(m.s)<=now).map((m,i)=>[(inFocusM(m)?100:0)+ORDER.indexOf(m.s)*2-i/100,m]).sort((a,b)=>b[0]-a[0])[0]?.[1]}

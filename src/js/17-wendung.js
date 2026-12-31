@@ -3,7 +3,7 @@
    situation. What helps when nothing was understood comes first and more often, and can be used whenever somebody speaks.
    State: G.sp {sentence:{lv,due,n}}. */
 const WD=[...DATA.wendung,...DATA.derb].map(w=>({...w,k:w.L[0].replace(/[[\]]/g,'')})),wdAll=()=>WD.filter(w=>w.g!='c'||G.derb),wdMet=()=>wdAll().filter(w=>G.sp[w.k]),wd=w=>G.sp[w.k]=G.sp[w.k]||{lv:0,due:0,n:0};
-const dueWendung=()=>wdMet().map(w=>{const s=G.sp[w.k];return [(s.due||0)-(w.g=='h'?IVL[s.lv||0]/2:0)>Date.now()?0:(w.g=='h'?2:1)*(1+Math.random()),w]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+const dueWendung=()=>wdMet().map(w=>{const s=G.sp[w.k];return [(s.due||0)-(w.g=='h'?IVL[s.lv||0]/2:0)>dueBy(s)?0:(w.g=='h'?2:1)*(1+Math.random()),w]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
 /* The next one to meet: help first, then this stage, then what was left behind; two on each day of the life and six on a real day. */
 function nextWendung(all){if(!all&&(G.spD==G.d&&G.spN>1||G.spR?.d==dkey(0)&&G.spR.n>5))return;const now=ORDER.indexOf(G.stage);return wdAll().filter(w=>!G.sp[w.k]&&ORDER.indexOf(w.s)<=now).map((w,i)=>[(w.g=='h'&&ORDER.indexOf(w.s)<3?100:w.g=='c'&&G.d%2?50:0)+(w.g=='h'?-1:1)*ORDER.indexOf(w.s)*2-i/200,w]).sort((a,b)=>b[0]-a[0])[0]?.[1]}
 const wdCard=w=>`<div class="note"><h2>${de(w.k)}</h2><div class="sbar">${sayBtn(w.k)}<span class="ens">${esc(t(w.L[1]))}</span></div><p>${rich(w.info)}</p>${w.g=='c'?derbInfo(w):''}</div>`;
