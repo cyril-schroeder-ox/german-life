@@ -30,7 +30,12 @@ async function askCard([a,k,rep]){enOpen='';const fc=/[kw]/.test(a)&&(rep.f??=Ma
  if(a=='m')return asked(rep,()=>askMuster(MU[k]));const w=WD.find(x=>x.k==k);return fc?karteWendung(w):asked(rep,()=>askWendung(w))}
 /* A word or text that a new version dropped is passed over. */
 const cardIs=([a,k])=>a=='k'?DICT[k]&&G.sk[k]:a=='v'?DICT[k.slice(0,k.lastIndexOf(' '))]?.v:a=='m'?MU[k]:WD.some(x=>x.k==k);
-async function rvRun(bar){const R=G.rv;R.q=R.q.filter(cardIs);bar(R.n/R.of);while(R.q.length){const c=R.q[0],id=c[0]+c[1],ok=await askCard(c);R.q.shift();if(ok){R.n++;if(!R.bad.includes(id))R.first++}else{if(!R.bad.includes(id)){R.bad.push(id);R.again.push(c)}R.q.splice(Math.min(2,R.q.length),0,c)}save();bar(R.n/R.of)}return R}
+/* One look from the first card to the last, quiz or flashcard: no picture, the question in the middle, the answers down by the thumb. */
+const ohneBild=async f=>{const B=$('scene').classList,had=B.contains('noart');B.add('noart');try{return await f()}finally{if(!had){B.remove('noart');paintArt()}}};
+const rvRun=()=>ohneBild(async()=>{const B=$('scene').classList;B.add('rev');try{return await rvCards()}finally{B.remove('rev')}});
+/* A plain bar with a count of the cards done. */
+function rvBar(R){const b=$('rbar');b.hidden=false;b.style.setProperty('--w',2*String(R.of).length+2);b.firstElementChild.style.width=100*R.n/R.of+'%';$('rcount').textContent=`${R.n} / ${R.of}`}
+async function rvCards(){const R=G.rv;R.q=R.q.filter(cardIs);rvBar(R);while(R.q.length){const c=R.q[0],id=c[0]+c[1],ok=await askCard(c);R.q.shift();if(ok){R.n++;if(!R.bad.includes(id))R.first++}else{if(!R.bad.includes(id)){R.bad.push(id);R.again.push(c)}R.q.splice(Math.min(2,R.q.length),0,c)}save();rvBar(R)}return R}
 /* What was missed, in the order it came: words and sentences as rows of the same kind, each with its translation. */
 const satzRow=(s,en)=>`<div class="cr satz"><b>${de(s)}</b><i>${esc(t(en))}</i></div>`;
 const badList=R=>{const got=new Set,H=R.bad.map(x=>{const a=x[0],k=x.slice(1);if(a=='k'||a=='v'){const w=a=='k'?k:k.slice(0,k.lastIndexOf(' '));if(!DICT[w]||got.has(w))return '';got.add(w);return rowOf(w)}
@@ -40,8 +45,8 @@ const revForm=()=>{const m=revAll(),n=Math.min(revN(),m);return `<div class="rfo
 $('body').addEventListener('click',e=>{const b=e.target.closest('.rform button');if(!b)return;const m=revAll(),n=Math.min(revN(),m),by=+b.dataset.by;G.rn=by?Math.max(5,by<0?Math.ceil(n/5)*5-5:Math.floor(n/5)*5+5):1e4;save();b.closest('.rform').outerHTML=revForm()});
 const fire=()=>streak()?`<p class="fire">🔥 ${streak()>1?t('%1-day streak',streak()):t('Your streak has started')}</p>`:'';
 const onScreen=async(w,f)=>{G.run={d:dkey(0),w};save();try{await f()}finally{G.run=null;save()}};
-const revision=()=>scene(()=>onScreen('rev',async()=>{art('out',null,['🌻','🌳']);let more=0;do{if(!rvOpen('rev')){if(more!=1){ANS=undefined;await ask(`<h2 class="mid">${t('Daily revision')}</h2><div class="rarts">${artHTML()}</div>${revForm()}`,[],{bar:`<button class="btn main wide" data-next>${t('Start')}</button>`})}rvNew('rev',Math.min(revN(),revAll()),4,6)}more=await revise();if(more==2)rvAgain()}while(more&&more!='x')})).then(()=>planSoon());
-async function revise(){const b=$('rbar');b.hidden=false;let R;try{R=await rvRun(x=>b.firstElementChild.style.width=x*100+'%')}finally{b.hidden=true}
+const revision=()=>scene(()=>onScreen('rev',()=>ohneBild(async()=>{let more=0;do{if(!rvOpen('rev')){if(more!=1){ANS=undefined;await ask(`<h2 class="mid">${t('Daily revision')}</h2><div class="rarts">${artHTML()}</div>${revForm()}`,[],{bar:`<button class="btn main wide" data-next>${t('Start')}</button>`})}rvNew('rev',Math.min(revN(),revAll()),4,6)}more=await revise();if(more==2)rvAgain()}while(more&&more!='x')}))).then(()=>planSoon());
+async function revise(){const b=$('rbar');b.hidden=false;let R;try{R=await rvRun()}finally{b.hidden=true}
  G.rev=G.revD=dkey(0);need('mood',12);save();return revEnd(R,[...(R.again.length?[[`${t('Only the wrong ones')}<span class="pr">${R.again.length}</span>`,2]]:[])],t('Done'))}
 /* What was right, what to remember, and the next set for whoever wants to go on. */
 function revEnd(R,rows,next){const left=dueLeft().length,n=Math.min(revN(),left);ANS=0;
