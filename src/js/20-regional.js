@@ -23,8 +23,7 @@ const RGASK=[
   return pick(line(plain(v.de))+`<div class="mid">${sayBtn(v.de)}</div><div class="ask1 mid">${de(W('Wo sagt man das?'))}</div>`,GEB[p][0],L.map(q=>GEB[q][0]),{html:plain,cls:'opts mid',met:1,say:v.de,why:rgCard(x)})}];
 const rgSt=x=>G.rg[x.k]??={lv:0,due:0,n:0},rgEnd=(s,ok)=>{if(!ok)setLv(s,0);else if(isDue(s))setLv(s,(s.lv||0)+1);save();return ok};
 async function askRegional(x){const s=rgSt(x);enOpen='';const m=keep('m',()=>s.n++),v=x.v[keep('v',()=>rnd(x.v.length))],p=keep('p',()=>any(v.o));return rgEnd(s,await RGASK[m%3](x,v,p))}
-async function karteRegional(x,rep){const s=rgSt(x),v=x.v[rep.v??=rnd(x.v.length)],ok=await karte({k:v.de,L:[0,`${t(x.en)} (${v.o.map(p=>t(GEBEN[p])).join(', ')})`],info:`_${x.k}_: ${x.info}`});s.n++;return rgEnd(s,ok)}
-const GEBEN={n:'the north',hh:'Hamburg',be:'Berlin',o:'the east',w:'the west',he:'Hesse',sw:'the south-west',by:'Bavaria',a:'Austria',ch:'Switzerland'};
+async function karteRegional(x,rep){const s=rgSt(x),v=x.v[rep.v??=rnd(x.v.length)],ok=await karte({k:v.de,L:[0,t(x.en)],small:`${de(x.k)} · ${v.o.map(p=>de(GEB[p][0])).join(', ')}`,pic:x.pic,info:x.info});s.n++;return rgEnd(s,ok)}
 async function zeigRegional(x){rgSt(x);G.rgD=G.d;art('gegend',null,{x});enOpen='';ANS=null;await tell(rgCard(x),t('Next'))}
 async function meetRegional(x){await zeigRegional(x);await askRegional(x);rgSt(x).due=Date.now()+IVL[0];save()}
 /* Three new ones, then these and what is due. */
