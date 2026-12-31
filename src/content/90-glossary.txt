@@ -255,7 +255,7 @@ golden | golden
 deutsch | German
 Schwarzwälder | from the Black Forest
 Brandenburger | of Brandenburg
-Berliner | of Berlin; Berliner
+Berliner | of Berlin; a jam doughnut; Berliner
 wau | woof
 miau | meow
 muh | moo
@@ -1959,3 +1959,31 @@ der Blödmann, Blödmänner | idiot
 der Kaufmann, Kaufleute | merchant
 der Gartenzwerg, Gartenzwerge | garden gnome
 pinkeln | to pee
+die Erde, - | earth, ground
+das Paradies, Paradiese | paradise
+die Frikadelle, Frikadellen | meatball, flat and fried
+der Feber, - | February (local word)
+der Schornsteinfeger, Schornsteinfeger | chimney sweep
+fegen | to sweep
+das Schlagobers, - | whipped cream (local word)
+das Hackfleisch, - | minced meat
+hacken | to chop
+die Faschiermaschine, Faschiermaschinen | mincer (local word)
+parkieren | to park (local word)
+das Tässchen, Tässchen | little cup
+das Gläschen, Gläschen | little glass
+Resi | a woman's name, short for Theresia
+Sepp | a man's name, short for Josef
+der Fahrplan, Fahrpläne | timetable
+der Verkäufer, Verkäufer | shop assistant
+die Stange, Stangen | pole
+der Traktor, Traktoren | tractor
+zurück·kaufen | to buy back
+hau ruck | heave-ho | Hau ruck
+mit·laufen | to run along
+heulen | to howl, to wail
+die Sirene, Sirenen | siren
+freiwillig | voluntary, of one's own free will
+der Mülleimer, Mülleimer | rubbish bin
+Hessen | Hesse, a federal state in the middle of Germany
+der Südwesten, - | the south-west

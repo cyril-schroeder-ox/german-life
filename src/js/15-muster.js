@@ -14,12 +14,12 @@ function nextMuster(){const now=ORDER.indexOf(G.stage);return DATA.muster.filter
 const mark1=s=>s.replace(/^(.*?)\[(.*?)\](.*)$/,(x,a,b,c)=>`${a?de(a):''}<mark>${de(b)}</mark>${de(c)}`);
 const musterCard=(m,L)=>`<div class="note"><h2>${plain(m.de)}</h2><h3>${esc(t(m.en))}</h3><p>${rich(m.info)}</p></div>${L.map(x=>`<div class="say"><p>${mark1(x[0])}</p>${enBtn(x[1],x[0].replace(/[[\]]/g,''))}</div>`).join('')}`;
 /* What is due besides words: patterns and expressions, n at most, each as something to run. */
-const dueMore=n=>dueIds(n).map(([a,k])=>()=>a=='m'?askMuster(MU[k]):askWendung(WD.find(w=>w.k==k)));
-const dueIds=n=>{const A=dueMuster().map(m=>['m',m.k,{}]),B=dueWendung().map(w=>['w',w.k,{}]),L=[];while(L.length<n&&(A.length||B.length)){if(A.length)L.push(A.shift());if(B.length&&L.length<n)L.push(B.shift())}return L};
+const dueMore=n=>dueIds(n).map(([a,k])=>()=>a=='m'?askMuster(MU[k]):a=='g'?askRegional(RG[k]):askWendung(WD.find(w=>w.k==k)));
+const dueIds=n=>{const A=dueMuster().map(m=>['m',m.k,{}]),B=dueWendung().map(w=>['w',w.k,{}]),C=dueRegional().map(x=>['g',x.k,{}]).slice(0,2),L=[];while(L.length<n&&(A.length||B.length||C.length)){if(A.length)L.push(A.shift());if(B.length&&L.length<n)L.push(B.shift());if(C.length&&L.length<n)L.push(C.shift())}return L};
 async function meetMuster(m){const s=mu(m),L=m.L;enOpen='';ANS=null;await ask(musterCard(m,[L[s.i%L.length],L[(s.i+1)%L.length]]),[],{bar:`<button class="btn main wide" data-next>${t('Next')}</button>`});s.i+=2;G.muD=G.d;G.muR=G.muR?.d==dkey(0)?{d:dkey(0),n:G.muR.n+1}:{d:dkey(0),n:1};for(let i=0;i<2;i++){enOpen='';await askMuster(m)}s.due=Date.now()+IVL[0];save()}
 const nachfrage=async()=>{if(G.stage=='baby'||G.muL){G.muL=0;return}const L=dueMore(2);if(!L.length)return;G.muL=1;enOpen='';await any(L)()};
 /* After a visit: help first, then the pattern of the day, then an expression, else something that is due; new and due take turns. */
-const nachspiel=async()=>{if(G.stage=='baby')return nachfrage();const w=nextWendung(),m=G.muD!=G.d&&!(G.muR?.d==dkey(0)&&G.muR.n>2)&&nextMuster(),go=w?.g=='h'?0:m?1:w&&!G.muL?0:2;if(go<2)G.muL=1;return go==0?meetWendung(w):go==1?meetMuster(m):nachfrage()};
+const nachspiel=async()=>{if(G.stage=='baby')return nachfrage();const w=nextWendung(),m=G.muD!=G.d&&!(G.muR?.d==dkey(0)&&G.muR.n>2)&&nextMuster(),go=w?.g=='h'?0:m?1:w&&!G.muL?0:2;if(go<2)G.muL=1;return go==0?meetWendung(w):go==1?meetMuster(m):rgNow()?meetRegional(rgNext()):nachfrage()};
 PLAY.muster=k=>rounds([1,2,3,4,5],()=>askMuster(MU[k]));
 const musterList=()=>DATA.muster.filter(m=>G.mu[m.k]).map(m=>`<button class="set" data-m="${m.k}"><span>🧩</span><b class="de" lang="de">${esc(m.de)}</b></button>`).join('');
 const musterPage=k=>musterCard(MU[k],MU[k].L)+`<button class="btn main wide" data-p>${t('Practise')}</button>`;

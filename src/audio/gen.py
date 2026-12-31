@@ -49,7 +49,7 @@ def ordinal(n, end):
 
 
 MONTH = 'Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
-LETTERS = {'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'PIN': 'Pin', 'LKW': 'El-Ka-We', 'PKW': 'Pe-Ka-We', 'TÜV': 'Tüff', 'MfG': 'Em-Eff-Geh', '20*C+M+B*27': 'zwanzig, Ce, Em, Be, siebenundzwanzig', "O'zapft": 'Ozapft', 'CD': 'Ce-De',
+LETTERS = {'Sonnabend': 'Sonn-Abend', 'DDR': 'De-De-Er', 'WG': 'Weh-Geh', 'ICE': 'I-Ce-E', 'EC': 'E-Ce', 'PIN': 'Pin', 'LKW': 'El-Ka-We', 'PKW': 'Pe-Ka-We', 'TÜV': 'Tüff', 'MfG': 'Em-Eff-Geh', '20*C+M+B*27': 'zwanzig, Ce, Em, Be, siebenundzwanzig', "O'zapft": 'Ozapft', 'CD': 'Ce-De',
            'km/h': 'Kilometer pro Stunde', 'km': 'Kilometer', 'kg': 'Kilo', 'z. B.': 'zum Beispiel', 'Nr.': 'Nummer', 'Str.': 'Straße', 'ca.': 'circa', '€': 'Euro', '%': 'Prozent', '&': 'und', 'EU': 'E-U', 'VHS': 'Vau-Ha-Ess', 'OV': 'O-Vau', 'EG': 'E-Geh', 'cm': 'Zentimeter', 'WLAN': 'Weh-Lahn', 'Pst': 'Pscht', 'Zi. heißt': 'Zett, Ie, heißt', 'Blk. heißt': 'Be, El, Ka, heißt', 'Zi.,': 'Zimmer,', 'Blk.,': 'Balkon,', 'Zi': 'Zimmer', 'Blk': 'Balkon',
            'Ärztin': 'Ährztin', 'Igel': 'Iegel', 'mähen': 'mä-en', 'dauern': 'dau-ern', 'verzieh': 'verzieh,'}  # the last ones are unclear as they are written
 

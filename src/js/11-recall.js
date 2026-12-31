@@ -15,22 +15,23 @@ const recallScene=()=>scene(async()=>{const a=G.stage=='baby'?'blocks':'cards',L
 /* ---------- the day's revision ----------
    The set is chosen once and saved with its place, so that it never grows and goes on where it was left, whatever happened in between.
    G.rv: d the day, w 'day' (inside the five minutes) or 'rev', q what is left as [kind, key, how it is asked], n done, of all, first right the first time, bad.
-   Kinds: k a word, v a missed verb form, m a pattern, w an expression. G.run says what is on screen; it stays there only if the page was closed on the way. */
+   Kinds: k a word, v a missed verb form, m a pattern, w an expression, g a regional word. G.run says what is on screen; it stays there only if the page was closed on the way. */
 /* How many at a time is up to the player, up to all that are due; an older game may still hold the former start value of 20. */
 const revN=()=>Math.max(5,G.rn||(G.revN&&G.revN!=20?G.revN:30));
 /* What is still due and was not asked today: a word that was missed is due again soon, and there would never be an end. With hardly any left, a few that come up soonest. */
 const heute=()=>G.asked?.d==dkey(0)?G.asked:G.asked={d:dkey(0),k:{}},dueLeft=()=>{const A=heute().k;return dueNow().filter(k=>!A[k])},revAll=()=>{const d=dueLeft().length;return d>=4?d:Math.min(10,recallable().length)};
 const rvOpen=w=>G.rv?.d==dkey(0)&&G.rv.w==w&&G.rv.q.length?G.rv:null;
 const revLeft=()=>rvOpen('rev')?`${G.rv.n} / ${G.rv.of}`:G.revD==dkey(0)||dueLeft().length<4?'✓':Math.min(revN(),revAll());
-function rvNew(w,n,v,m){const cards=G.kshare>=1,D=new Set(dueLeft()),L=ranked();G.rv={d:dkey(0),w,n:0,first:0,bad:[],again:[],q:[...(D.size>=4?L.filter(k=>D.has(k)):L).slice(0,n).map(k=>['k',k,{}]),...(cards?dueWendung().slice(0,m).map(x=>['w',x.k,{}]):[...missedVerbs().slice(0,v).map(x=>['v',x.join(' '),{}]),...dueIds(m)])]};G.rv.of=G.rv.q.length;save();return G.rv}
+function rvNew(w,n,v,m){const cards=G.kshare>=1,D=new Set(dueLeft()),L=ranked();G.rv={d:dkey(0),w,n:0,first:0,bad:[],again:[],q:[...(D.size>=4?L.filter(k=>D.has(k)):L).slice(0,n).map(k=>['k',k,{}]),...(cards?[...dueWendung().slice(0,m).map(x=>['w',x.k,{}]),...dueRegional().slice(0,2).map(x=>['g',x.k,{}])]:[...missedVerbs().slice(0,v).map(x=>['v',x.join(' '),{}]),...dueIds(m)])]};G.rv.of=G.rv.q.length;save();return G.rv}
 /* Once more, only what was wrong, asked as it was. */
 function rvAgain(){const q=shuffle(G.rv.again);G.rv={d:dkey(0),w:'rev',n:0,first:0,bad:[],again:[],q,of:q.length};save()}
-async function askCard([a,k,rep]){enOpen='';const fc=/[kw]/.test(a)&&(rep.f??=Math.random()<G.kshare?1:0);
+async function askCard([a,k,rep]){enOpen='';const fc=/[kwg]/.test(a)&&(rep.f??=Math.random()<G.kshare?1:0);
  if(a=='k'){const ok=await asked(rep,()=>fc?karte(k):recallTest(k));graded(k,ok);heute().k[k]=1;return ok}
  if(a=='v'){const i=k.lastIndexOf(' ');return asked(rep,()=>verbForm(k.slice(0,i),k.slice(i+1)))}
+ if(a=='g')return fc?karteRegional(RG[k],rep):asked(rep,()=>askRegional(RG[k]));
  if(a=='m')return asked(rep,()=>askMuster(MU[k]));const w=WD.find(x=>x.k==k);return fc?karteWendung(w):asked(rep,()=>askWendung(w))}
 /* A word or text that a new version dropped is passed over. */
-const cardIs=([a,k])=>a=='k'?DICT[k]&&G.sk[k]:a=='v'?DICT[k.slice(0,k.lastIndexOf(' '))]?.v:a=='m'?MU[k]:WD.some(x=>x.k==k);
+const cardIs=([a,k])=>a=='k'?DICT[k]&&G.sk[k]:a=='v'?DICT[k.slice(0,k.lastIndexOf(' '))]?.v:a=='m'?MU[k]:a=='g'?RG[k]:WD.some(x=>x.k==k);
 /* One look from the first card to the last, quiz or flashcard: no picture, the question in the middle, the answers down by the thumb. */
 const ohneBild=async f=>{const B=$('scene').classList,had=B.contains('noart');B.add('noart');try{return await f()}finally{if(!had){B.remove('noart');paintArt()}}};
 const revLook=f=>ohneBild(async()=>{const B=$('scene').classList;B.add('rev');try{return await f()}finally{B.remove('rev')}}),rvRun=()=>revLook(rvCards);
@@ -41,6 +42,7 @@ async function rvCards(){const R=G.rv;R.q=R.q.filter(cardIs);rvBar(R);while(R.q.
 const satzRow=(s,en)=>`<div class="cr satz"><b>${de(s)}</b><i>${esc(t(en))}</i></div>`;
 const badList=R=>{const got=new Set,H=R.bad.map(x=>{const a=x[0],k=x.slice(1);if(a=='k'||a=='v'){const w=a=='k'?k:k.slice(0,k.lastIndexOf(' '));if(!DICT[w]||got.has(w))return '';got.add(w);return rowOf(w)}
   if(a=='m'){const m=MU[k],i=R.again.find(c=>c[0]=='m'&&c[1]==k)?.[2].m,s=m&&i!=null&&m.L[i%m.L.length];return s?satzRow(s[0].replace(/[[\]]/g,''),s[1]):''}
+  if(a=='g'){const x=RG[k];return x?satzRow(x.v.map(v=>v.de).join(', '),x.en):''}
   const w=WD.find(w=>w.k==k);return w?satzRow(w.k,w.L[1]):''}).join('');return H?`<h3>${t('To remember')}</h3><div class="wl">${H}</div>`:''};
 const revForm=()=>{const m=revAll(),n=Math.min(revN(),m);return `<div class="rform"><div class="step"><button data-by="-5" aria-label="${t('Less')}">−</button><b>${n}</b><button data-by="5" aria-label="${t('More')}"${n<m?'':' disabled'}>+</button><span class="mute">${t('cards')}</span></div>${m>5?`<button class="btn" data-by="all"${n<m?'':' disabled'}>${t('All')} <span class="pr">${m}</span></button>`:''}</div>`};
 $('body').addEventListener('click',e=>{const b=e.target.closest('.rform button');if(!b)return;const m=revAll(),n=Math.min(revN(),m),by=+b.dataset.by;G.rn=by?Math.max(5,by<0?Math.ceil(n/5)*5-5:Math.floor(n/5)*5+5):1e4;save();b.closest('.rform').outerHTML=revForm()});
