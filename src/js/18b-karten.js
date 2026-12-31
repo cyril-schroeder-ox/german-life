@@ -6,9 +6,9 @@ if(G.kshare==null){G.kshare=G.karten?1:0;if(G.karten)G.kdir=G.karten}
 const vorn=(it,w)=>{const wort=!!w,k=wort?w:it.k,en=wort?enMean(w):t(it.L[1]);return G.kdir=='e'?`<h2 class="fc-q">${esc(en)}</h2>`:`<h2 class="fc-q">${wort?wordHTML(w):qde(k)}</h2><div class="mid">${sayBtn(wort?wordTxt(w):k)}</div>`};
 /* The plural, or how a verb goes on: er geht, er ging, er ist gegangen. */
 const fcForms=k=>{const e=DICT[k];return e.g?e.only?t('only in the plural'):e.pl?`<span class="de" lang="de">die ${esc(e.pl)}</span>`:t('no plural'):e.v?`<span class="de" lang="de">${['h2','s','p'].map(f=>esc(verbSay(k,f,e.ref))).join(' · ')}</span>`:''};
-/* What the turned card adds below the question, which stays where it is. */
-function hinten(it,w){const E=G.kdir=='e',deutsch=(html,say)=>E?`<h2>${html}</h2>${sayBtn(say)}`:'';if(!w)return `<div class="fc-a">${deutsch(qde(it.k),it.k)}${E?'':`<p class="mean">${esc(t(it.L[1]))}</p>`}<p class="mute">${rich(it.info)}</p></div>`;const e=DICT[w],f=fcForms(w);
- return `<div class="fc-a">${deutsch(wordHTML(w),wordTxt(w))}${f?`<p class="mute">${f}</p>`:''}<p class="mean">${esc(mean(w))}</p>${e.pic?`<span class="pic sm">${e.pic}</span>`:''}</div>${e.ex?EX(e.ex[0],e.ex[1]):''}`}
+/* What the turned card adds below the question, which stays where it is. Every kind has the same parts in the same order: the other language, a small line, a picture, a box. */
+function hinten(it,w){const e=w?DICT[w]:it,s=w?wordTxt(w):it.k,small=w?fcForms(w):it.small||rich(it.info),box=w?e.ex?EX(e.ex[0],e.ex[1]):'':it.sit?EX(it.sit,it.sen):`<div class="say"><p class="ens">${rich(it.info)}</p></div>`;
+ return `<div class="fc-a">${G.kdir=='e'?`<h2>${w?wordHTML(w):qde(s)}</h2>${sayBtn(s)}`:''}${G.kdir!='e'||w&&mean(w)!=enMean(w)?`<p class="mean">${esc(w?mean(w):t(it.L[1]))}</p>`:''}${small?`<p class="mute">${small}</p>`:''}${e.pic?`<span class="pic sm">${e.pic}</span>`:''}</div>${box}`}
 /* A cross and a check mark; the words are there for screen readers. */
 const jn=(s,d)=>`<span role="img" aria-label="${t(s)}">${svg(`<path d="${d}" class="s"/>`)}</span>`;
 async function karte(x){const w=typeof x=='string'?x:'',it=w?null:x,s=w?wordTxt(w):it.k,B=$('scene').classList,had=B.contains('noart');B.add('noart');try{
